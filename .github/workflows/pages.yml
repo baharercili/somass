@@ -222,6 +222,10 @@ jobs:
         run: python3 sofa-publish/layout-expansion-v196-01/restore.py --site _source/_site
       - name: Remove only the two requested catalogue filters while preserving the full catalogue
         run: python3 sofa-publish/filter-cleanup-v197-01/restore.py --site _source/_site
+      - name: Apply the reviewed interface retirements and front-facing corner covers
+        run: python3 sofa-publish/front-covers-v204-01/restore.py --site _source/_site
+      - name: Add only complete reviewed commercial variant sets with exact source preservation
+        run: python3 sofa-publish/commercial-205-01-r2/restore.py --site _source/_site
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload the assembled website
