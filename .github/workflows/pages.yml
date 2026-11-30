@@ -258,6 +258,8 @@ jobs:
         run: python3 sofa-publish/studio-sets-v206-01/restore.py --site _source/_site
       - name: Add only reviewed inside-corner front covers with exact source preservation
         run: python3 sofa-publish/front-covers-v207-01/restore.py --site _source/_site
+      - name: Apply the reviewed pricing and local order tools with exact catalogue preservation
+        run: python3 sofa-publish/pricing-orders-v208-01/restore.py --site _source/_site
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload the assembled website
