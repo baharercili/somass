@@ -250,6 +250,8 @@ jobs:
         run: python3 sofa-publish/commercial-205-12/restore.py --site _source/_site
       - name: Add only complete reviewed commercial variant sets with exact source preservation
         run: python3 sofa-publish/commercial-205-13/restore.py --site _source/_site
+      - name: Add only complete reviewed commercial variant sets with exact source preservation
+        run: python3 sofa-publish/commercial-205-14/restore.py --site _source/_site
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload the assembled website
