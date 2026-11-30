@@ -266,6 +266,8 @@ jobs:
         run: python3 sofa-publish/pricing-top-thumbnails-v211-01/restore.py --site _source/_site
       - name: Add reviewed source-bound bicolour sofa variants without changing existing products
         run: python3 sofa-publish/bicolour-v212-01/restore.py --site _source/_site
+      - name: Update one reviewed inward-facing armchair team image
+        run: python3 sofa-publish/team-armchair-v214-01/restore.py --site _source/_site
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload the assembled website
