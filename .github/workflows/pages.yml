@@ -262,6 +262,8 @@ jobs:
         run: python3 sofa-publish/pricing-orders-v208-01/restore.py --site _source/_site
       - name: Refine pricing and manual module orders with exact catalogue preservation
         run: python3 sofa-publish/pricing-refinement-v210-01/restore.py --site _source/_site
+      - name: Add existing approved top-view thumbnails to pricing placement choices
+        run: python3 sofa-publish/pricing-top-thumbnails-v211-01/restore.py --site _source/_site
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload the assembled website
