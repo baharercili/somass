@@ -62,6 +62,9 @@ const storage=new Map();
 const context={document,location:{hash:''},history:{replaceState(){}},window:{addEventListener(){}},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},navigator:{clipboard:{writeText:async()=>{}}},setTimeout:()=>0,URL:{createObjectURL:()=>'',revokeObjectURL(){}},Blob:class{}};
 vm.createContext(context);vm.runInContext(script,context);
 const count=(id,pattern)=>(elements.get(id).innerHTML.match(pattern)||[]).length;
+const builderPinterest=()=>{const m=elements.get('builder-preview').innerHTML.match(/id="builder-pinterest" href="([^"]+)"/);return m?new URL(m[1].replace(/&amp;/g,'&')):null;};
+assert.equal(builderPinterest(),null);
+
 assert.equal(count('grid',/class="card"/g),37);
 assert.equal(count('editorial',/data-combo-card=/g),10);
 assert.equal(count('library-grid',/data-combo-card=/g),18);
@@ -73,12 +76,20 @@ click({filter:'familyName',value:'Natural Melanj Boucle'});assert.equal(count('g
 elements.get('clear-filters').click();assert.equal(count('grid',/class="card"/g),37);
 click({builder:'mora-1036'});click({builder:'mora-1018'});click({builder:'veronza-263267001041'});
 assert(elements.get('builder-preview').innerHTML.includes('class="laybar"'));
+const selectedPinterest=builderPinterest();
+assert.equal(selectedPinterest.hostname,'tr.pinterest.com');
+for(const colour of ['cream','sage green','chestnut brown'])assert(selectedPinterest.searchParams.get('q').includes(colour));
+assert(elements.get('builder-preview').innerHTML.includes('target="_blank" rel="noopener noreferrer"'));
+
 elements.get('rename-builder').click();assert(elements.get('builder-preview').innerHTML.includes('Sakin Katman'));
 click({builder:'mora-1018'});assert(!elements.get('builder-preview').innerHTML.includes('class="laybar"'));
+assert(!builderPinterest().searchParams.get('q').includes('sage green'));
+assert(builderPinterest().searchParams.get('q').includes('chestnut brown'));
+
 click({altCombo:'editor-0',altSlot:'0',altId:'mora-1006'});assert(elements.get('editorial').innerHTML.includes('Ana kurguya dön'));
 click({resetCombo:'editor-0'});assert(!elements.get('editorial').innerHTML.includes('Ana kurguya dön'));
 navButtons.find(b=>b.dataset.p==='ren').click();assert.equal(count('render-grid',/class="rcard"/g),24);
 elements.get('render-kind').value='studio';elements.get('render-kind').handlers.change[0]();assert.equal(count('render-grid',/class="rcard"/g),8);
 assert(elements.get('sales-summary').innerHTML.includes('Henüz SO-MASS satış verisi yüklenmedi'));
-console.log(JSON.stringify({pass:true,colours:37,families:4,combinations:100,allColoursCovered:true,archetypes:8,views:1147,filters:true,builder:true,alternatives:true,salesMath:true,renderSelection:true,browserVisualTest:false}));
+console.log(JSON.stringify({pass:true,colours:37,families:4,combinations:100,allColoursCovered:true,archetypes:8,views:1147,filters:true,builder:true,alternatives:true,salesMath:true,renderSelection:true,pinterestSelectionUpdates:true,browserVisualTest:false}));
 

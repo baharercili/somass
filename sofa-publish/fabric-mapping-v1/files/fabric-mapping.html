@@ -474,6 +474,7 @@ body{font-size:16px}.wrap{max-width:1250px}button,a,input,select{touch-action:ma
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 .dot{min-height:24px;width:24px;height:24px}
+.pinterest-link{display:block;width:max-content;max-width:100%;font-size:16px;line-height:1.5;margin-top:18px;margin-bottom:8px}
 </style>
 </head>
 <body>
@@ -639,6 +640,23 @@ const $=id=>document.getElementById(id);
 const E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const F=(n,d=1)=>Number(n).toLocaleString('tr-TR',{maximumFractionDigits:d,minimumFractionDigits:d});
 const uri=s=>/^https?:/.test(s)?s:s.startsWith('/')?'https://baharercili.github.io'+s:'https://baharercili.github.io/somass/sofa/'+s.replace(/^\.\//,'');
+
+const pinterestColours={
+ Calce:'cream',Avorio:'warm ivory',Avena:'oat beige',Cammello:'taupe',Ombra:'dark warm grey',Arenaria:'warm light grey',Tortora:'greige',Antracite:'anthracite',
+ Ocra:'ochre',Ambra:'golden olive',Cotto:'terracotta',Siena:'caramel brown',Bruno:'rose brown',Pesca:'peach',Carminio:'burgundy',Amarena:'dark cherry',
+ Salvia:'sage green',Oliva:'olive green',Bosco:'forest green',Ardesia:'slate blue',Indaco:'navy blue',Biscotto:'warm ecru',Sabbia:'sand beige',Pietra:'stone grey',
+ Grafite:'charcoal grey',Moka:'mocha brown',Lichene:'khaki olive',Eucalipto:'eucalyptus green',Nebbia:'blue grey',Conchiglia:'pearl ecru',Nocciola:'hazelnut brown',
+ Castagna:'chestnut brown',Cacao:'dark chocolate brown',Rame:'copper rose',Alloro:'olive green','Ecrù':'ecru',Mimosa:'soft yellow'
+};
+function pinterestURL(rows){
+ const colours=[...new Set(rows.map(r=>pinterestColours[r.name]||r.secondary))];
+ const textures=[...new Set(rows.map(r=>r.type==='Kadife'?'velvet':r.type==='Şönil'?'chenille':'boucle'))];
+ return 'https://tr.pinterest.com/search/pins/?q='+encodeURIComponent(colours.concat(textures,'living room interior palette').join(' '));
+}
+function pinterestLink(rows,id){
+ return '<a class="plink pinterest-link" '+(id?'id="'+E(id)+'" ':'')+'href="'+E(pinterestURL(rows))+'" target="_blank" rel="noopener noreferrer" aria-label="Seçilen renklerle Pinterest üzerinde benzerlerini ara, yeni sekmede açılır">Pinterest&#39;te benzerlerini gör →</a>';
+}
+
 const R=D.materials.map(m=>K.enrich(m,D.families));
 const byId=new Map(R.map(r=>[r.id,r]));
 const familyById=new Map(D.families.map(f=>[f.id,f]));
@@ -708,7 +726,7 @@ function layoutHTML(rows){
 }
 function comboHTML(original){
  const c=resolvedCombo(original),rows=c.members;
- return '<article class="combo" data-combo-card="'+E(c.id)+'"><span class="arcpill">'+E(c.arc)+'</span><div class="collage">'+rows.map(r=>'<div class="chi"><button data-material="'+E(r.id)+'" aria-label="'+E(r.name+' detayını aç')+'">'+image(r)+'</button></div>').join('')+'</div><h3 class="cname">'+E(c.name)+'</h3><div class="cfab">'+rows.map(r=>'<span><i style="background:'+E(r.hex)+'"></i><button data-material="'+E(r.id)+'">'+E(r.name)+'</button></span>').join('')+'</div><p class="ed">'+E(rationale(rows))+'</p><p class="tc">Görsel denge '+c.score+'/100 · L* aralığı '+F(Math.min(...rows.map(r=>r.L)),0)+'–'+F(Math.max(...rows.map(r=>r.L)),0)+' · '+c.types+' yüzey türü</p>'+layoutHTML(rows)+(c.busy>1?'<p class="laynote">Birden fazla doygun rengi büyük yüzeyde eşit paylaştırmak yerine, birini vurgu olarak kullan.</p>':'')+(c.editorial?rows.map((r,index)=>'<div class="altrow"><span class="altlbl">'+E(r.name)+' yerine</span>'+R.filter(a=>!rows.some(x=>x.id===a.id)).sort((a,b)=>K.deltaE(a,r)-K.deltaE(b,r)).slice(0,3).map(a=>'<button class="altc" data-alt-combo="'+E(c.id)+'" data-alt-slot="'+index+'" data-alt-id="'+E(a.id)+'"><i style="background:'+E(a.hex)+'"></i>'+E(a.name)+'</button>').join('')+'</div>').join('')+(comboOverrides.has(c.id)?'<button class="altc back" data-reset-combo="'+E(c.id)+'">Ana kurguya dön</button>':''):'')+'<button class="kbtn ghost" data-use-combo="'+E(c.id)+'">Bu kombinle devam et</button></article>';
+ return '<article class="combo" data-combo-card="'+E(c.id)+'"><span class="arcpill">'+E(c.arc)+'</span><div class="collage">'+rows.map(r=>'<div class="chi"><button data-material="'+E(r.id)+'" aria-label="'+E(r.name+' detayını aç')+'">'+image(r)+'</button></div>').join('')+'</div><h3 class="cname">'+E(c.name)+'</h3><div class="cfab">'+rows.map(r=>'<span><i style="background:'+E(r.hex)+'"></i><button data-material="'+E(r.id)+'">'+E(r.name)+'</button></span>').join('')+'</div><p class="ed">'+E(rationale(rows))+'</p><p class="tc">Görsel denge '+c.score+'/100 · L* aralığı '+F(Math.min(...rows.map(r=>r.L)),0)+'–'+F(Math.max(...rows.map(r=>r.L)),0)+' · '+c.types+' yüzey türü</p>'+layoutHTML(rows)+(c.busy>1?'<p class="laynote">Birden fazla doygun rengi büyük yüzeyde eşit paylaştırmak yerine, birini vurgu olarak kullan.</p>':'')+(c.editorial?rows.map((r,index)=>'<div class="altrow"><span class="altlbl">'+E(r.name)+' yerine</span>'+R.filter(a=>!rows.some(x=>x.id===a.id)).sort((a,b)=>K.deltaE(a,r)-K.deltaE(b,r)).slice(0,3).map(a=>'<button class="altc" data-alt-combo="'+E(c.id)+'" data-alt-slot="'+index+'" data-alt-id="'+E(a.id)+'"><i style="background:'+E(a.hex)+'"></i>'+E(a.name)+'</button>').join('')+'</div>').join('')+(comboOverrides.has(c.id)?'<button class="altc back" data-reset-combo="'+E(c.id)+'">Ana kurguya dön</button>':''):'')+'<button class="kbtn ghost" data-use-combo="'+E(c.id)+'">Bu kombinle devam et</button>'+pinterestLink(rows)+'</article>';
 }
 const comboFilters={arc:new Set(),family:new Set(),group:new Set(),light:new Set(),type:new Set()};let comboLimit=18;
 function drawCombos(){
@@ -750,7 +768,7 @@ function drawBuilder(){
  const suggestion=(title,items)=>'<div class="sgroup"><p class="rl">'+title+'</p><div class="srow">'+items.slice(0,4).map(r=>'<button class="sc" data-builder="'+E(r.id)+'">'+image(r)+'<b>'+E(r.name)+'</b></button>').join('')+'</div>';
  $('suggestions').innerHTML=members.length<3?'<div class="step">'+(members.length+1)+' · '+(members.length===1?'Yol seç':'Üçüncü parçayı ekle')+'</div>'+suggestion('Yakın ton',available.slice().sort((a,b)=>K.deltaE(a,anchor)-K.deltaE(b,anchor)))+suggestion('Açık zemin',available.filter(r=>r.L>=60&&r.C<23).sort((a,b)=>b.L-a.L))+suggestion('Doku katmanı',available.filter(r=>r.type!==anchor.type).sort((a,b)=>K.deltaE(a,anchor)-K.deltaE(b,anchor)))+suggestion('Karşıt veya koyu vurgu',available.slice().sort((a,b)=>(K.hueDistance(b.h,anchor.h)+Math.abs(b.L-anchor.L))-(K.hueDistance(a.h,anchor.h)+Math.abs(a.L-anchor.L)))):'<p class="tradeoff">Üç renk seçili. Seçili bir renge yeniden tıklayarak çıkarabilir veya başka bir renk seçerek yeni bir kombin başlatabilirsin.</p>';
  const ev=K.evaluate(rows);
- $('builder-preview').innerHTML='<div class="step">Önizleme</div><h3 class="cname">'+E(builderName||rows.map(r=>r.name).join(' · '))+'</h3><div class="collage'+(rows.length===2?' n2':'')+'">'+rows.map(r=>'<div class="chi"><button data-material="'+E(r.id)+'">'+image(r)+'</button></div>').join('')+'</div><div class="cfab">'+rows.map(r=>'<span>'+E(r.name)+' <button data-builder="'+E(r.id)+'" aria-label="'+E(r.name+' rengini çıkar')+'">×</button></span>').join('')+'</div>'+(rows.length>1?'<div class="kchip k1">'+E(ev.arc)+' · '+ev.score+'/100</div><p class="layout-rule">'+E(rationale(rows))+'</p>'+(rows.length===3?layoutHTML(rows):'<p class="tradeoff">Üçüncü renk eklendiğinde 60 / 30 / 10 yerleşimi oluşur.</p>'):'<p class="lead">İkinci rengi bekliyor.</p>')+'<div class="cbl">Teknik okuma</div><p class="tc">L* '+rows.map(r=>F(r.L,0)).join(' / ')+' · en yüksek C* '+F(ev.maxC)+'.</p><button class="kbtn" id="copy-builder">Metni kopyala</button><button class="kbtn ghost" id="rename-builder">İsim değiştir</button><button class="kbtn ghost" id="reset-builder">Sıfırla</button><p id="builder-status" role="status" class="tradeoff"></p>';
+ $('builder-preview').innerHTML='<div class="step">Önizleme</div><h3 class="cname">'+E(builderName||rows.map(r=>r.name).join(' · '))+'</h3><div class="collage'+(rows.length===2?' n2':'')+'">'+rows.map(r=>'<div class="chi"><button data-material="'+E(r.id)+'">'+image(r)+'</button></div>').join('')+'</div><div class="cfab">'+rows.map(r=>'<span>'+E(r.name)+' <button data-builder="'+E(r.id)+'" aria-label="'+E(r.name+' rengini çıkar')+'">×</button></span>').join('')+'</div>'+(rows.length>1?'<div class="kchip k1">'+E(ev.arc)+' · '+ev.score+'/100</div><p class="layout-rule">'+E(rationale(rows))+'</p>'+(rows.length===3?layoutHTML(rows):'<p class="tradeoff">Üçüncü renk eklendiğinde 60 / 30 / 10 yerleşimi oluşur.</p>'):'<p class="lead">İkinci rengi bekliyor.</p>')+'<div class="cbl">Teknik okuma</div><p class="tc">L* '+rows.map(r=>F(r.L,0)).join(' / ')+' · en yüksek C* '+F(ev.maxC)+'.</p><button class="kbtn" id="copy-builder">Metni kopyala</button><button class="kbtn ghost" id="rename-builder">İsim değiştir</button><button class="kbtn ghost" id="reset-builder">Sıfırla</button>'+pinterestLink(rows,'builder-pinterest')+'<p id="builder-status" role="status" class="tradeoff"></p>';
  $('reset-builder').addEventListener('click',()=>{members=[];builderName='';drawBuilder();});
  $('rename-builder').addEventListener('click',()=>{const names=['Sakin Katman','Yumuşak Ritim','Derin Ton','Sessiz Denge','Doğal İz','Işık ve Doku'];builderName=rows[0].name+' · '+names[nameSequence++%names.length];drawBuilder();});
  $('copy-builder').addEventListener('click',async()=>{
