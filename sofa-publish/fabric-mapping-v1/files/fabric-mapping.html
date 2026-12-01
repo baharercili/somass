@@ -695,7 +695,7 @@ const directions=[
  ['Yeşil ekseni',r=>r.group==='Yeşil','Zeytin ve adaçayı tonlarını açık dokular ya da koyu bir karşılıkla dengele.'],
  ['Mavi derinlik',r=>r.group==='Mavi','Dumanlı mavi ve lacivert, sıcak açık zeminlerle açıklık kontrastı kurar.'],
  ['Kızıl vurgu',r=>['Kırmızı / bordo','Pembe / bakır'].includes(r.group),'Kiremit, şeftali ve vişne ailesini küçük alanlarda odak olarak kullan.'],
- ['Dokuyla denge',r=>r.type==='Bukle','Bukleyi farklı bir renk kadar, aynı tonun dokulu karşılığı olarak da düşün.']
+ ['Dokuyla denge',r=>/bukle/i.test(r.type),'Bukleyi farklı bir renk kadar, aynı tonun dokulu karşılığı olarak da düşün.']
 ];
 $('colour-directions').innerHTML=directions.map(([name,fn,description])=>'<article class="tcard"><h4>'+name+'</h4><p>'+description+'</p><div class="tdots">'+R.filter(fn).slice(0,12).map(materialButton).join('')+'</div></article>').join('');
 function resolvedCombo(c){const ids=comboOverrides.get(c.id);return ids?{...c,members:ids.map(id=>byId.get(id)),...K.evaluate(ids.map(id=>byId.get(id)))}:c;}
@@ -739,7 +739,7 @@ function drawCompare(){
  $('compare-photo').classList.toggle('on',comparePhoto);$('compare-colour').classList.toggle('on',!comparePhoto);
 }
 $('compare-photo').addEventListener('click',()=>{comparePhoto=true;drawCompare();});$('compare-colour').addEventListener('click',()=>{comparePhoto=false;drawCompare();});
-const bases=R.filter(r=>r.type!=='Bukle'&&r.L>=60&&r.C<23);
+const bases=R.filter(r=>['Kadife','Şönil'].includes(r.type)&&r.L>=60&&r.C<23);
 function bestBase(r){return [...bases].filter(n=>n.id!==r.id).sort((a,b)=>(Math.abs(a.lab[1]-r.lab[1])+Math.abs(a.lab[2]-r.lab[2])*0.6-Math.abs(a.L-r.L)*0.15)-(Math.abs(b.lab[1]-r.lab[1])+Math.abs(b.lab[2]-r.lab[2])*0.6-Math.abs(b.L-r.L)*0.15))[0];}
 $('neutral-pairs').innerHTML=R.filter(r=>!bases.includes(r)).map(r=>{const n=bestBase(r);return '<article class="pcard"><div class="pair"><button class="image-button" data-material="'+E(r.id)+'">'+image(r)+'</button><button class="image-button" data-material="'+E(n.id)+'">'+image(n)+'</button></div><h4>'+E(r.name)+' + '+E(n.name)+'</h4><p class="sm">ΔL* '+F(Math.abs(r.L-n.L))+' · '+E(n.familyName)+' zemin. Fiziksel numuneleri birlikte değerlendirmek, alt ton ve ışık kararını netleştirir.</p><button class="altc" data-pair-builder="'+E(r.id)+'" data-pair-base="'+E(n.id)+'">Bu eşle başla</button></article>';}).join('');
 let members=[],builderName='',nameSequence=0;
