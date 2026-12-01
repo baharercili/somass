@@ -290,6 +290,10 @@ jobs:
         run: python3 sofa-publish/fabric-mapping-v1/restore.py --site _source/_site --baseline
       - name: Add 5 reviewed actual-CAD-foot hero-only colour variants
         run: python3 sofa-publish/catalogue-heroes-v216-08/restore.py --site _source/_site
+      - name: Return to independent catalogue scope after frozen snapshots
+        run: python3 sofa-publish/catalogue-heroes-v216-09/compatibility/bridge.py --phase owner-after --site _source/_site
+      - name: Add 5 reviewed actual-CAD-foot hero-only colour variants
+        run: python3 sofa-publish/catalogue-heroes-v216-09/restore.py --site _source/_site
       - name: Configure Pages
         uses: actions/configure-pages@v5
       # Apply the visitor interface after all snapshot-verified catalogue packages.
