@@ -20,15 +20,16 @@ def read_payload(html):
         raise ValueError("Missing source-bound material data")
     return json.loads(match.group(1))
 
-def restore(package, site):
+def restore(package, site, baseline=False):
     sofa = site / "sofa"
     if not sofa.is_dir() or not (sofa / "material-gallery.html").is_file():
         raise ValueError("The existing SO-MASS gallery must be assembled first")
-    manifest = json.loads((package / "manifest.json").read_text())
+    manifest_name = "baseline-manifest.json" if baseline else "manifest.json"
+    manifest = json.loads((package / manifest_name).read_text())
     record = manifest["files"][0]
     if record["path"] != TARGET or len(manifest["files"]) != 1:
         raise ValueError("Only the new colour mapping page may be written")
-    source = package / "files" / TARGET
+    source = package / ("baseline" if baseline else "files") / TARGET
     if source.is_symlink():
         raise ValueError("Symlinked mapping source")
     data = source.read_bytes()
@@ -73,13 +74,14 @@ def restore(package, site):
         raise ValueError("Written mapping page differs")
     if digest((sofa / "material-gallery.html").read_bytes()) != gallery_hash:
         raise ValueError("Existing material gallery was changed")
-    print(json.dumps({"pass": True, "newPage": TARGET, "colours": 37, "families": 4,
+    print(json.dumps({"pass": True, "newPage": TARGET, "stage": "snapshot-baseline" if baseline else "consumer-interface", "colours": 37, "families": 4,
         "views": 1147, "localMediaReferencesVerified": len(local_references),
         "existingGalleryPreserved": True, "siteBytesAfter": before + delta}, sort_keys=True))
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--site", type=Path, required=True)
+    parser.add_argument("--baseline", action="store_true", help="Restore the approved interface expected by frozen catalogue packages")
     args = parser.parse_args()
-    restore(Path(__file__).resolve().parent, args.site.resolve())
+    restore(Path(__file__).resolve().parent, args.site.resolve(), baseline=args.baseline)
 

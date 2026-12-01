@@ -282,14 +282,19 @@ jobs:
         run: python3 sofa-publish/catalogue-heroes-v216-06/restore.py --site _source/_site
       - name: Add 5 reviewed actual-CAD-foot hero-only colour variants
         run: python3 sofa-publish/catalogue-heroes-v216-07/restore.py --site _source/_site
-      - name: Verify SO-MASS fabric mapping calculations and interactions
-        run: node sofa-publish/fabric-mapping-v1/test-mapping.cjs
-      - name: Add the SO-MASS fabric mapping page beside the existing gallery
-        run: python3 sofa-publish/fabric-mapping-v1/restore.py --site _source/_site
+      - name: Verify SO-MASS inspiration interactions and interface staging
+        run: |
+          node sofa-publish/fabric-mapping-v1/test-mapping.cjs
+          python3 sofa-publish/fabric-mapping-v1/test-restore.py
+      - name: Restore the approved interface expected by frozen catalogue packages
+        run: python3 sofa-publish/fabric-mapping-v1/restore.py --site _source/_site --baseline
       - name: Add 5 reviewed actual-CAD-foot hero-only colour variants
         run: python3 sofa-publish/catalogue-heroes-v216-08/restore.py --site _source/_site
       - name: Configure Pages
         uses: actions/configure-pages@v5
+      # Apply the visitor interface after all snapshot-verified catalogue packages.
+      - name: Apply the SO-MASS colour and texture visitor experience
+        run: python3 sofa-publish/fabric-mapping-v1/restore.py --site _source/_site
       - name: Upload the assembled website
         id: upload-pages
         uses: actions/upload-pages-artifact@v4
