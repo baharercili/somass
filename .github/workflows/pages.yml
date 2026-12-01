@@ -296,6 +296,8 @@ jobs:
         run: python3 sofa-publish/catalogue-heroes-v216-09/restore.py --site _source/_site
       - name: Add 15 reviewed actual-CAD-foot hero-only colour variants
         run: python3 sofa-publish/catalogue-heroes-v216-10/restore.py --site _source/_site
+      - name: Append two reviewed source-bound team colour options
+        run: python3 sofa-publish/fresh-teams-v216-11/restore.py --site _source/_site
       - name: Configure Pages
         uses: actions/configure-pages@v5
       # Apply the visitor interface after all snapshot-verified catalogue packages.
