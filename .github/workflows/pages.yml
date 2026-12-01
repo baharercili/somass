@@ -286,6 +286,8 @@ jobs:
         run: node sofa-publish/fabric-mapping-v1/test-mapping.cjs
       - name: Add the SO-MASS fabric mapping page beside the existing gallery
         run: python3 sofa-publish/fabric-mapping-v1/restore.py --site _source/_site
+      - name: Add 5 reviewed actual-CAD-foot hero-only colour variants
+        run: python3 sofa-publish/catalogue-heroes-v216-08/restore.py --site _source/_site
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload the assembled website
