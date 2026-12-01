@@ -280,6 +280,8 @@ jobs:
         run: python3 sofa-publish/catalogue-heroes-v216-02/restore.py --site _source/_site
       - name: Add 5 reviewed actual-CAD-foot hero-only colour variants
         run: python3 sofa-publish/catalogue-heroes-v216-06/restore.py --site _source/_site
+      - name: Add 5 reviewed actual-CAD-foot hero-only colour variants
+        run: python3 sofa-publish/catalogue-heroes-v216-07/restore.py --site _source/_site
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload the assembled website
