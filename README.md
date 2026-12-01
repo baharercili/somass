@@ -31,3 +31,9 @@ Koltuk uygulaması bağımsız `sofa-source.part-*` parçaları ve `sofa-source-
 - Bono Yemek Masası'nın özgün GLB modeli doğrudan açılır. Diğer model kayıtları için özgün yerel GLB dosyası veya arşiv klasörü bağlanabilir; dosyalar tarayıcı dışına gönderilmez.
 
 Koleksiyon incelemesi `collections-web.part-*` parçaları ve `collections-web-manifest.json` ile saklanır. Yayın sırasında tüm parça, arşiv ve dosya SHA-256 değerleri doğrulanır; çıktı yalnız `/koleksiyonlar/` dizinine eklenir. Önceki mağaza düzenleyicisi, müşteri görünümü ve koltuk uygulaması korunur. Malzeme, ölçü ve üretim onayları ayrı inceleme kayıtlarıdır.
+
+
+## Kumaş × Renk Mapping
+
+- [SO-MASS Kumaş × Renk Mapping](https://baharercili.github.io/somass/sofa/fabric-mapping.html): dört kumaş ailesinde 37 onaylı renk, 100 kombin, kapsam matrisi, yan yana algı ve kombin oluşturucu.
+- Görseller ve renk adları mevcut malzeme galerisinden gelir. Satış ve birlikte alım bölümleri, tarayıcıda işlenen kullanıcı CSV verisiyle çalışır. Görsel referanslardan hesaplanan CIELAB değerleri fiziksel ölçüm olarak sunulmaz.

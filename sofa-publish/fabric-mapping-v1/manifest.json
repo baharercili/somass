@@ -1,0 +1,12 @@
+{
+  "format": "somass-fabric-mapping-v1",
+  "sourceGalleryVersion": 179,
+  "sourceCommit": "a9e9de29b722abb9211ec01ae9f627aeac878a10",
+  "files": [
+    {
+      "path": "fabric-mapping.html",
+      "bytes": 609381,
+      "sha256": "15d3d2c7193a0941e8447ce77affe4fce06ad811666b06a74411c167eb44e8c2"
+    }
+  ]
+}
