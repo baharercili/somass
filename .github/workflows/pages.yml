@@ -272,6 +272,8 @@ jobs:
         run: python3 sofa-publish/team-foot-v216-01/restore.py --site _source/_site
       - name: Update three reviewed existing team armchairs and actual-CAD foot photographs
         run: python3 sofa-publish/team-corrections-v216-03/restore.py --site _source/_site
+      - name: Update four reviewed existing team armchairs and actual-CAD foot photographs
+        run: python3 sofa-publish/team-corrections-v216-04/restore.py --site _source/_site
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload the assembled website
