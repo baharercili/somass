@@ -5,9 +5,8 @@
   "files": [
     {
       "path": "fabric-mapping.html",
-      "bytes": 600652,
-      "sha256": "2f8411e9bf73730017ed6bbb4e4f5700550efb4dc6593fe7bb751019c9aaf8ac"
+      "bytes": 611084,
+      "sha256": "3e2180cfa5f5bc504b78256109de23dc2f4ea0c36d546a01ff830d6600403768"
     }
-  ],
-  "interface": "consumer-inspiration-v2"
+  ]
 }
