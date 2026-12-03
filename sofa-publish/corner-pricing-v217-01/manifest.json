@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "revision": "217-01",
+  "scope": "main",
+  "publicationAuthorized": true,
+  "sourceCommit": "2600957e14da006ced45f51745fa4853cfdddc07",
+  "sourceManifestBlobSHA": "a40d0fcf2afc422c55a7514d5ac01fe17b590e84",
+  "changedSiteFiles": [
+    "pricing-data-v217.js",
+    "pricing-engine-v217.js",
+    "pricing.js",
+    "pricing.html"
+  ],
+  "files": [
+    {
+      "path": "pricing-data-v217.js",
+      "bytes": 3142,
+      "sha256": "da7ba52e45bd3a144a9483acb3f5b8f1e8ef33015768ebca80b5d6669b268ace",
+      "expectedBase": null
+    },
+    {
+      "path": "pricing-engine-v217.js",
+      "bytes": 22246,
+      "sha256": "944d057ba69da018b3354f036ea72bccf84ae1afed89fc584bcdc6fcf8ab3409",
+      "expectedBase": null
+    },
+    {
+      "path": "pricing.js",
+      "bytes": 39640,
+      "sha256": "d150439ffa5aded2c135b6dda855fd37aa7789829336beea47d0056a9951e1aa",
+      "expectedBase": {
+        "bytes": 39339,
+        "sha256": "cf62d4b9c830a2dc1665b6429dc2f579608d993d941d953c9162d5bf47cbba5a"
+      }
+    },
+    {
+      "path": "pricing.html",
+      "bytes": 10271,
+      "sha256": "b23ef69a7f6a1e1ae6d77a02438e720b64b3bdff3e0e122e06d3670935dd1f6e",
+      "expectedBase": {
+        "bytes": 10134,
+        "sha256": "9fba6e546d16a395cc0004496489690eaf48eab7718a6018ff2d32d4a185c765"
+      }
+    }
+  ],
+  "protectedFiles": {
+    "INTERFACE-OVERRIDES.json": {
+      "bytes": 362537,
+      "sha256": "519750ef7d394dbe30464a80b5d6076dcafd14cfe55e1c62610b1ca45adb5b4a"
+    },
+    "PACKAGE-MEMBERS.json": {
+      "bytes": 915338,
+      "sha256": "a0417d9fc9593c5c1e854584961633b7e4e618989f62436eb7523193dbc22256"
+    },
+    "pricing-data-v210.js": {
+      "bytes": 2974,
+      "sha256": "376228dac1df815ce07b077ec469372008f842cf1b9075257ed2906b6a6cd7b8"
+    },
+    "pricing-engine-v212.js": {
+      "bytes": 21697,
+      "sha256": "123cb9f62423a45a261df1cb3cc24a0cf40125e5eddf05b56b2b3643c687ab18"
+    },
+    "order-exports-v212.js": {
+      "bytes": 26609,
+      "sha256": "307e70b010a7908ccde026e2626751971939a70f0b29d713c4e5f275a310ceba"
+    },
+    "pricing-breakdown-v211.js": {
+      "bytes": 6309,
+      "sha256": "70b0de61ab84655b917d4c017998523160a1c3a4f6c9bde48eeaed1f4515b24c"
+    },
+    "pricing.css": {
+      "bytes": 12817,
+      "sha256": "152d6f07864e0fa9314c8b225d590e69e28159f1c77aa50a6e398e7365dcbd7e"
+    },
+    "approved-fabrics.js": {
+      "bytes": 29278,
+      "sha256": "7d64ad58ae4dbf44bca3ac7d6af26ded0977deeb7e799da37070d19de91b9687"
+    },
+    "catalogue-refresh-v178.js": {
+      "bytes": 27114,
+      "sha256": "bfb4916f5d4c363fd42e3a160298f1e6a69063a835de09a47ea3567611abb4d7"
+    },
+    "assets/pricing/catalogue-skus.json": {
+      "bytes": 619369,
+      "sha256": "b78a2a4ee3b01972390bb440b6f45d42c5af04efb91b5ea4a9196fca72646679"
+    },
+    "assets/pricing/SOMASS-SKU-Fiyatlandirma.xlsx": {
+      "bytes": 55231,
+      "sha256": "6c6df4f6c4218eb89ef0fb954304eb684c086c21100aaa47312d0e698a6e20a9"
+    }
+  },
+  "expectedSiteByteDelta": 25826,
+  "previousVerifiedFullSiteBytes": 998240539,
+  "predictedFullSiteBytes": 998266365,
+  "maximumSiteBytes": 1000000000,
+  "unchangedSourcePackageInventory": true,
+  "confirmedCornerInputs": {
+    "moduleGrossTRY": 23779.8,
+    "priceRule": "Matching-handed fabric/wood-free chaise gross TRY × 1.10; no second VAT addition.",
+    "bodyMeters": 8.5,
+    "backMeters": 1.6,
+    "accentMeters": 1.1,
+    "totalMeters": 11.2,
+    "standardMetalFeetIncluded": true,
+    "separateWoodNetUSD": 91,
+    "defaultVATPercent": 10
+  },
+  "tests": {
+    "runtimeCount": 11,
+    "reportSHA256": "756c2cd366161843c8a93fb48be4541e05e2e118d38a00d05cd26d090907d72b"
+  }
+}

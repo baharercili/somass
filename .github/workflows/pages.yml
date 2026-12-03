@@ -307,6 +307,8 @@ jobs:
       # Apply the visitor interface after all snapshot-verified catalogue packages.
       - name: Apply the SO-MASS colour and texture visitor experience
         run: python3 sofa-publish/fabric-mapping-v1/restore.py --site _source/_site
+      - name: Apply confirmed corner prices and fabric metres
+        run: python3 sofa-publish/corner-pricing-v217-01/restore.py --site _source/_site
       - name: Upload the assembled website
         id: upload-pages
         uses: actions/upload-pages-artifact@v4
