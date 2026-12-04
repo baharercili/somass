@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fbfbf7">
+  <meta name="description" content="SOFF kumaşsız modül, ahşap ve kumaş metrajı hesabı. Üretici ve kumaş tedarikçisi sipariş formlarını ayrı hazırla.">
+  <title>SOFF — SKU, fiyat ve sipariş</title>
+  <link rel="stylesheet" href="./pricing.css?v=219-01">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#pricing-main">Fiyat hesabına geç</a>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="./kombinasyonlar.html" aria-label="SOFF kombinasyonları">SOMASS</a>
+    <nav aria-label="Ana gezinme"><a href="./index.html">Koltuğunu oluştur</a><a href="./kombinasyonlar.html">Kombinasyonlar</a><a href="./pricing.html" aria-current="page">SKU ve fiyat</a><a href="./material-gallery.html">Malzeme galerisi</a><a href="./takimlar.html">Koltuk takımları</a></nav>
+  </div></header>
+  <main id="pricing-main" class="pricing-main">
+    <section class="pricing-intro">
+      <div><p class="eyebrow">SOFF · FİYAT VE SİPARİŞ</p><h1>Malzemeden<br>siparişe.</h1><p>Kumaşsız modül, ahşap ve kumaşı ayrı hesapla. Seçtiklerini siparişe ekle; üretici ve kumaş tedarikçisi için ayrı form hazırla.</p></div>
+      <div class="basis-note"><span id="vat-summary">%10 KDV</span><p>Modül fiyatları KDV dahil; ahşap ve kumaş birim fiyatları KDV hariçtir. Ahşap baza ayrıca eklenir.</p></div>
+    </section>
+    <p id="pricing-status" role="status" aria-live="polite">SKU ve malzeme listeleri yükleniyor…</p>
+    <div id="pricing-content" hidden>
+      <section class="panel controls-panel" aria-labelledby="calculation-title">
+        <div class="section-heading"><h2 id="calculation-title">Hesap ayarları</h2><button type="button" class="text-button" id="toggle-settings" aria-expanded="false" aria-controls="price-settings">Birim fiyatlar ve metrajlar</button></div>
+        <div class="controls-grid">
+          <label>Hesap kuru · USD / TL<input id="usd-try" type="text" readonly placeholder="Günlük kur alınıyor" aria-describedby="fx-note"></label>
+          <label>KDV (%)<input id="vat-percent" type="text" inputmode="decimal" autocomplete="off" value="10"></label>
+          <div class="refresh-control"><button id="refresh-fx" type="button" class="outline-button">Kuru güncelle</button></div>
+        </div>
+        <p id="fx-note" class="section-note">Günlük dolar kuru alınıyor. Hesaplamada kura %2 pay eklenir.</p>
+        <p id="price-save-status" class="save-status" role="status" aria-live="polite"></p>
+        <div id="price-settings" hidden>
+          <h3>Kumaşsız modül ve metraj</h3><p class="section-note">Modül tutarı TL ve KDV dahil. Gövde, sırt minderi ve kırlent metrajı bir adet modül içindir. Köşe: gövde 8,50 m, iki sırt minderi 1,60 m ve iki kırlent 1,10 m; toplam 11,20 m. Kumaşsız köşe fiyatı aynı yöndeki dinlenme modülünün %10 üzeridir.</p>
+          <div class="table-scroll" role="region" aria-label="Modül fiyat ve metrajları" tabindex="0"><table><thead><tr><th>Modül / SKU</th><th>Kumaşsız TL<br>KDV dahil</th><th>Gövde m</th><th>Sırt m</th><th>Kırlent m</th></tr></thead><tbody id="module-settings"></tbody></table></div>
+          <h3>Ahşap baza ve sehpalar</h3><p class="section-note">USD / adet, KDV hariç. Sehpa bedeli burada bir kez hesaplanır. Siyah ahşap için fiyat verilmedi.</p>
+          <div class="table-scroll" role="region" aria-label="Ahşap birim fiyatları" tabindex="0"><table><thead><tr><th>Parça / SKU</th><th>Naturel meşe $</th><th>Koyu meşe $</th><th>Siyah ahşap $</th></tr></thead><tbody id="wood-settings"></tbody></table></div>
+          
+          <button type="button" id="reset-prices" class="text-button">Verilen fiyatlara ve metrajlara dön</button>
+        </div>
+      </section>
+      <div class="entry-mode" role="group" aria-label="Sipariş giriş şekli"><button id="mode-placement" type="button" aria-pressed="true">Yerleşim seç</button><button id="mode-module" type="button" aria-pressed="false">Modül modül ekle</button></div>
+      <div class="pricing-workspace">
+        <section class="panel placements-panel" aria-labelledby="placements-title">
+          <div class="section-heading"><h2 id="placements-title">Yerleşim seç</h2><span id="placement-count" class="count-pill"></span></div>
+          <label><span id="sku-search-label">SKU veya yerleşim adı</span><input id="sku-search" type="search" autocomplete="off" placeholder="Örn. SOM-Y0005 veya dinlenmeli"></label>
+          <div class="placement-list" id="placement-list" role="group" aria-label="Yerleşim veya modüller"></div><p id="sku-empty" hidden>Bu aramada yerleşim bulunamadı.</p>
+        </section>
+        <section class="panel detail-panel" id="selected-placement" tabindex="-1" aria-labelledby="selected-title">
+          <div class="section-heading"><p id="selected-sku" class="selected-sku"></p><a id="selected-product-link" class="text-link" href="./kombinasyonlar.html">Yerleşimi incele</a></div>
+          <h2 id="selected-title"></h2><p id="selected-dimensions" class="section-note"></p>
+          <p class="section-note">Gövde, sırt minderi ve kırlent için karteladaki tüm renklerden seçim yapabilirsin.</p>
+          <div class="material-grid">
+            <label>Gövde kumaşı<select id="body-fabric"></select></label>
+            <label>Sırt minderi kumaşı<select id="back-fabric"></select></label>
+            <label>Kırlent kumaşı<select id="accent-fabric"></select></label>
+            <label>Ahşap<select id="wood-finish"><option value="oak">Naturel meşe</option><option value="dark-oak">Koyu meşe</option><option value="black-oak">Siyah ahşap</option></select></label>
+          </div>
+          <div id="bom-rows" class="module-price-list" aria-label="Modül bazında KDV dahil TL hesabı"></div>
+          <div id="selected-totals" class="cost-summary"></div><ul id="selected-issues" class="calculation-issues"></ul>
+          <div class="add-order-row"><label><span id="quantity-label">Yerleşim adedi</span><input id="order-quantity" type="number" min="1" max="999" step="1" value="1"></label><button type="button" id="add-to-order" class="primary-button">Siparişe ekle</button></div>
+          <p id="selected-add-note" class="section-note"></p>
+        </section>
+      </div>
+      <section class="panel order-panel" aria-labelledby="order-title">
+        <div class="section-heading"><div><p class="eyebrow">SİPARİŞ DOSYASI</p><h2 id="order-title">Üretime hazırla.</h2></div><span id="order-count" class="count-pill">0 kalem</span></div>
+        <p class="section-note">Seçili yerleşim veya modül, adet ve malzemeler siparişe kaydedilir. Üretici formu modülleri; kumaş formu aynı kodlu kumaşların toplam metrajını içerir.</p>
+        <div class="metadata-grid">
+          <label>Sipariş no<input id="order-number" type="text" maxlength="80" autocomplete="off"></label>
+          <label>Müşteri / proje<input id="order-customer" type="text" maxlength="160" autocomplete="off"></label>
+          <label>Referans<input id="order-reference" type="text" maxlength="120" autocomplete="off"></label>
+          <label>Talep edilen teslim tarihi<input id="order-due-date" type="date"></label>
+          <label class="wide">Sipariş notu<textarea id="order-notes" rows="2" maxlength="2000" placeholder="Üreticiye iletilecek ek bilgiler"></textarea></label>
+        </div>
+        <div id="order-empty" class="empty-note">Bir yerleşim seç veya modülleri tek tek ekleyerek başla.</div>
+        <div id="order-lines"></div>
+        <div id="order-calculation" hidden><div id="order-totals" class="cost-summary"></div><ul id="order-issues" class="calculation-issues"></ul>
+          <h3>Kumaş ihtiyaç listesi</h3><div id="fabric-order-rows" class="fabric-procurement-list" aria-label="Kumaş sipariş metrajları"></div>
+          <div class="export-grid">
+            <div><h3>Üretici siparişi</h3><p>Modül adetleri, malzeme dağılımı, ahşap ve üretim notları.</p><div class="export-actions"><button type="button" data-export="manufacturer" data-format="html" class="primary-button">Formu indir</button><button type="button" data-export="manufacturer" data-format="csv" class="outline-button">CSV</button><button type="button" data-export="manufacturer" data-format="copy" class="text-button">Metni kopyala</button></div></div>
+            <div><h3>Kumaş tedarik siparişi</h3><p>Kumaş adı, üretici kodu ve sipariş metrajı.</p><div class="export-actions"><button type="button" data-export="fabric" data-format="html" class="primary-button">Formu indir</button><button type="button" data-export="fabric" data-format="csv" class="outline-button">CSV</button><button type="button" data-export="fabric" data-format="copy" class="text-button">Metni kopyala</button></div></div>
+          </div>
+          <p class="section-note">İndirilen formlar yazdırılabilir veya PDF olarak kaydedilebilir. Dosyalar bu tarayıcıda hazırlanır; sipariş otomatik gönderilmez.</p>
+          <button id="export-order-json" type="button" class="text-button">Sipariş kaydını indir (JSON)</button><button id="clear-order" type="button" class="text-button">Siparişi temizle</button>
+        </div>
+        <p id="order-save-status" class="save-status" role="status" aria-live="polite"></p>
+        <p id="export-status" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+    <noscript><p>Fiyat ve sipariş hesabı için JavaScript’i etkinleştir.</p></noscript>
+  </main>
+  <footer class="site-footer"><span class="brand">SOMASS</span><a href="./kombinasyonlar.html">Kombinasyonlara dön</a></footer>
+  <script type="module" src="./pricing.js?v=219-01"></script>
+</body>
+</html>
