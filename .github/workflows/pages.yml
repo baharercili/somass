@@ -12,6 +12,7 @@ on:
       - 'sofa-publish/**'
       - 'collections-web-manifest.json'
       - 'collections-publish/**'
+      - 'klog-mobler/**'
 
 permissions:
   contents: read
@@ -317,6 +318,8 @@ jobs:
         run: python3 sofa-publish/procurement-v219-01/restore.py --site _source/_site
       - name: Remove manufacturer imagery and displayed exchange-rate information
         run: python3 sofa-publish/clean-orders-v220-01/restore.py --site _source/_site
+      - name: Include Klog Møbler storefront
+        run: cp -R klog-mobler _source/_site/klog-mobler
       - name: Upload the assembled website
         id: upload-pages
         uses: actions/upload-pages-artifact@v4
@@ -345,3 +348,34 @@ jobs:
           SOMASS_PAGES_URL: ${{ steps.deployment.outputs.page_url }}
         run: python3 collections-publish/check-published.py
 
+
+      - name: Verify published Klog Møbler storefront and product models
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          python3 - <<'PY'
+          from hashlib import sha256
+          from pathlib import Path
+          import os, time, urllib.request
+          root = Path('klog-mobler')
+          models = sorted((root / 'assets/models').glob('*.glb'))
+          posters = sorted((root / 'assets/posters').glob('*.png'))
+          assert len(models) == len(posters) == 15
+          base = os.environ['PAGES_URL'].rstrip('/') + '/klog-mobler/'
+          for file in [root / 'index.html', root / 'store.js', root / 'styles.css', root / 'klog-viewer.js', *models, *posters]:
+              relative = file.relative_to(root).as_posix()
+              path = '' if relative == 'index.html' else relative
+              url = base + path + '?rev=' + os.environ['GITHUB_SHA'][:12]
+              expected = sha256(file.read_bytes()).digest()
+              for attempt in range(5):
+                  try:
+                      with urllib.request.urlopen(url, timeout=30) as response:
+                          if sha256(response.read()).digest() != expected:
+                              raise ValueError('Published content differs from the release')
+                      break
+                  except (OSError, ValueError):
+                      if attempt == 4:
+                          raise
+                      time.sleep(4)
+          print('Verified storefront, 15 models and 15 posters at ' + base)
+          PY

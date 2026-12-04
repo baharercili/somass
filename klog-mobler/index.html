@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f2">
+  <meta name="description" content="Klog Møbler mobilya koleksiyonu. Ürünleri üç boyutlu inceleyin ve seçiminizi oluşturun.">
+  <title>Klog Møbler — Mobilya koleksiyonu</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./klog-viewer.js" defer></script>
+  <script src="./store.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#koleksiyon">Koleksiyona geç</a>
+  <header class="top">
+    <a class="brand" href="#baslangic" lang="da" aria-label="Klog Møbler ana sayfa">klog møbler<span>.</span></a>
+    <nav aria-label="Ana menü">
+      <a href="#koleksiyon">Koleksiyon</a>
+      <button class="bag" id="show-cart" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 7.5h14l1 13H4l1-13Z"/><path d="M8.5 9V6a3.5 3.5 0 0 1 7 0v3"/></svg>
+        Sepet <span id="cart-count">0</span>
+      </button>
+    </nav>
+  </header>
+  <main id="baslangic">
+    <section class="feature" aria-labelledby="feature-name" id="feature">
+      <div class="feature-copy">
+        <div class="kicker"><span class="kicker-rule"></span> Koleksiyondan</div>
+        <div class="feature-content">
+          <p class="feature-kind" id="feature-kind"></p>
+          <h1 id="feature-name" lang="da"></h1>
+          <p class="feature-desc" id="feature-desc"></p>
+          <div class="feature-actions">
+            <button class="solid" id="feature-open" aria-haspopup="dialog">Ürünü incele</button>
+            <a class="underline" href="#koleksiyon">Tüm koleksiyon</a>
+          </div>
+        </div>
+        <div class="feature-switch">
+          <button id="feature-prev" aria-label="Önceki ürünü göster">Önceki</button>
+          <div class="switch-track" id="slide-marks" aria-hidden="true"></div>
+          <button id="feature-next" aria-label="Sonraki ürünü göster">Sonraki</button>
+        </div>
+      </div>
+      <div class="feature-art" id="feature-art">
+        <div class="stage" id="feature-stage"></div>
+        <button class="view-toggle" id="activate-viewer" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z M3 7l9 5 9-5m-9 5v10"/></svg>
+          <span>3D görünümü aç</span>
+        </button>
+      </div>
+    </section>
+    <section class="collection" id="koleksiyon" aria-labelledby="collection-title">
+      <div class="collection-head">
+        <h2 id="collection-title">Koleksiyon</h2>
+        <span class="count" id="result-count" aria-live="polite"></span>
+      </div>
+      <div id="filters" class="filters" role="group" aria-label="Ürün kategorileri"></div>
+      <div class="grid" id="products"></div>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="#baslangic" lang="da">klog møbler<span>.</span></a>
+    <a class="underline" href="#koleksiyon">Koleksiyona dön</a>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-name">
+    <button data-close class="close" aria-label="Ürün detayını kapat">×</button>
+    <div class="detail-layout">
+      <div class="detail-stage" id="detail-stage"></div>
+      <div class="detail-copy">
+        <p id="detail-kind" class="kicker"></p>
+        <h2 id="detail-name" lang="da"></h2>
+        <p id="detail-desc"></p>
+        <button class="solid" id="add-cart">Sepete ekle</button>
+        <button class="underline" id="detail-cart">Sepeti görüntüle</button>
+        <div class="detail-note" id="detail-note" role="status"></div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="cart" class="cart" aria-labelledby="cart-title">
+    <button data-close class="close" aria-label="Sepeti kapat">×</button>
+    <h2 id="cart-title">Sepetim</h2>
+    <div id="cart-lines"></div>
+    <div id="cart-footer"></div>
+  </dialog>
+  <noscript><p class="noscript">Koleksiyonu ve 3D ürünleri incelemek için tarayıcınızda JavaScript’i etkinleştirin.</p></noscript>
+</body>
+</html>
