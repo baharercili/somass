@@ -315,6 +315,8 @@ jobs:
         run: python3 sofa-publish/catalogue-heroes-v218-02/restore.py --site _source/_site
       - name: Apply reviewed basic fabric procurement and illustrated manufacturer orders
         run: python3 sofa-publish/procurement-v219-01/restore.py --site _source/_site
+      - name: Remove manufacturer imagery and displayed exchange-rate information
+        run: python3 sofa-publish/clean-orders-v220-01/restore.py --site _source/_site
       - name: Upload the assembled website
         id: upload-pages
         uses: actions/upload-pages-artifact@v4
