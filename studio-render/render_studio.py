@@ -91,7 +91,7 @@ def studio_scene(args, product):
     scene.render.image_settings.color_depth = "8"
     scene.render.image_settings.compression = 35
     scene.render.film_transparent = False
-    scene.view_settings.exposure = 0
+    scene.view_settings.exposure = -0.85
     scene.view_settings.gamma = 1
     if bpy.app.version >= (4, 0, 0):
         scene.view_settings.view_transform = "AgX"
@@ -104,7 +104,7 @@ def studio_scene(args, product):
     world.use_nodes = True
     background = world.node_tree.nodes.get("Background")
     background.inputs["Color"].default_value = (0.95, 0.97, 1, 1)
-    background.inputs["Strength"].default_value = 0.32
+    background.inputs["Strength"].default_value = 0.13
     scene.world = world
     return scene
 
@@ -122,11 +122,11 @@ def bounds(points):
 def camera_setup(scene, product, points, center, unit):
     # Blender's glTF importer maps the furniture's +Z front onto Blender -Y.
     if product <= 7:
-        azimuth, elevation, lens = 24, 10, 78
+        azimuth, elevation, lens = 30, 14, 78
     elif product in (10, 14):
-        azimuth, elevation, lens = 27, 15, 76
+        azimuth, elevation, lens = 32, 23, 76
     else:
-        azimuth, elevation, lens = 30, 17, 72
+        azimuth, elevation, lens = 32, 20, 72
     a, e = math.radians(azimuth), math.radians(elevation)
     out = Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e)))
     rotation = (-out).to_track_quat("-Z", "Y")
@@ -189,7 +189,7 @@ def smoked_glass(meshes, product):
         nodes.clear()
         output = nodes.new("ShaderNodeOutputMaterial")
         glass = nodes.new("ShaderNodeBsdfGlass")
-        roughness = (0.13 if product == 8 else 0.11) if top else (0.14 if product == 8 else 0.15)
+        roughness = (0.046 if product == 8 else 0.040) if top else (0.061 if product == 8 else 0.065)
         glass.inputs["Color"].default_value = (0.99, 0.99, 0.99, 1)
         glass.inputs["Roughness"].default_value = roughness
         glass.inputs["IOR"].default_value = 1.52
@@ -197,7 +197,7 @@ def smoked_glass(meshes, product):
         # Density follows geometric thickness, so the same neutral smoke becomes darker along edges.
         tint = (0.52, 0.50, 0.48, 1) if product == 8 else (0.49, 0.48, 0.50, 1)
         absorption.inputs["Color"].default_value = tint
-        transmission = 0.31 if top else 0.49
+        transmission = 0.22 if top else 0.40
         absorption.inputs["Density"].default_value = -math.log(transmission) / (thickness * 0.50)
         material.node_tree.links.new(glass.outputs[0], output.inputs["Surface"])
         material.node_tree.links.new(absorption.outputs[0], output.inputs["Volume"])
@@ -235,6 +235,29 @@ def vary_color(tree, bsdf, variation):
         color.inputs[1].default_value = base.default_value
     tree.links.new(variation, color.inputs[2])
     tree.links.new(color.outputs[0], base)
+
+
+def enhance_wood(tree, bsdf, product):
+    base = bsdf.inputs["Base Color"]
+    if not base.is_linked:
+        return
+    # Center the contrast increase on each embedded bitmap's own average in linear RGB.
+    # This retains the measured direction and texture while keeping pale highlights off the shoulder.
+    pivot = (0.627, 0.528, 0.317) if product == 10 else (0.753, 0.658, 0.521)
+    source = base.links[0].from_socket
+    subtract = tree.nodes.new("ShaderNodeVectorMath")
+    subtract.operation = "SUBTRACT"
+    subtract.inputs[1].default_value = pivot
+    tree.links.new(source, subtract.inputs[0])
+    stretch = tree.nodes.new("ShaderNodeVectorMath")
+    stretch.operation = "SCALE"
+    stretch.inputs["Scale"].default_value = 1.65 if product == 10 else 2.15
+    tree.links.new(subtract.outputs[0], stretch.inputs[0])
+    restore = tree.nodes.new("ShaderNodeVectorMath")
+    restore.operation = "ADD"
+    restore.inputs[1].default_value = tuple(value * bias for value, bias in zip(pivot, (0.96, 0.95, 0.93)))
+    tree.links.new(stretch.outputs[0], restore.inputs[0])
+    tree.links.new(restore.outputs[0], base)
 
 
 def micro_bump(tree, bsdf, source, distance, strength):
@@ -288,8 +311,8 @@ def finish_surfaces(meshes, product):
                 tree.links.new(phase.outputs[0], wave.inputs[0])
                 layers = tree.nodes.new("ShaderNodeMapRange")
                 layers.inputs["From Min"].default_value = -1
-                layers.inputs["To Min"].default_value = 0.91
-                layers.inputs["To Max"].default_value = 1.025
+                layers.inputs["To Min"].default_value = 0.83
+                layers.inputs["To Max"].default_value = 1.045
                 tree.links.new(wave.outputs[0], layers.inputs["Value"])
                 vary_color(tree, bsdf, layers.outputs[0])
                 grain = micro_noise(tree, texcoord.outputs["Object"], (2200, 2200, 2200), 2)
@@ -307,7 +330,8 @@ def finish_surfaces(meshes, product):
                 tree.links.new(fiber, mix.inputs[1])
                 tree.links.new(figure, mix.inputs[2])
                 grain = mix.outputs[0]
-                vary_color(tree, bsdf, range_node(tree, figure, 0.925, 1.055))
+                enhance_wood(tree, bsdf, product)
+                vary_color(tree, bsdf, range_node(tree, figure, 0.89, 1.06))
                 micro_bump(tree, bsdf, grain, 0.000070 if product == 10 else 0.000047, 0.26)
             else:
                 # Cured paint has very fine finish variation; the pigment and existing bevels stay original.
@@ -322,9 +346,9 @@ def finish_surfaces(meshes, product):
 def detail_camera(scene, product):
     # Model-space points measured from the original GLBs. Each crop photographs an actual junction.
     views = {
-        7: ((0.345, -0.040, 1.028), 0.47, 23, 13),   # curved shelf into right front upright
-        8: ((0.190, -0.108, 0.255), 0.455, 28, 17),  # smoked edge, rim and crossed plate
-        14: ((0.394, -0.082, 0.387), 0.39, 35, 16),  # visible birch seat edge, tenon and arch
+        7: ((0.345, -0.040, 1.028), 0.47, 27, 16),   # curved shelf into right front upright
+        8: ((0.190, -0.108, 0.255), 0.455, 30, 22),  # smoked edge, rim and crossed plate
+        14: ((0.394, -0.082, 0.387), 0.39, 36, 23),  # visible birch seat edge, tenon and arch
     }
     center, field_width, angle, tilt = views[product]
     a, e = math.radians(angle), math.radians(tilt)
@@ -366,7 +390,7 @@ def flags(scene, floor, unit, out, right, product):
     mesh.materials.append(material)
     if product in (7, 8, 9):
         softbox(scene, "Narrow reflection strip", floor + unit * (-1.2 * right - 0.85 * out + 1.05 * up),
-                floor + 0.39 * unit * up, 0.23 * unit, 1.95 * unit, 55 * unit ** 2, (1, 0.992, 0.985))
+                floor + 0.39 * unit * up, 0.20 * unit, 1.95 * unit, 35 * unit ** 2, (1, 0.992, 0.985))
 
 
 def cyclorama(scene, floor, unit, out, right):
@@ -393,7 +417,7 @@ def cyclorama(scene, floor, unit, out, right):
     material.use_nodes = True
     tree = material.node_tree
     bsdf = tree.nodes.get("Principled BSDF")
-    bsdf.inputs["Base Color"].default_value = (0.855, 0.845, 0.824, 1)
+    bsdf.inputs["Base Color"].default_value = (0.375, 0.365, 0.351, 1)
     noise = tree.nodes.new("ShaderNodeTexNoise")
     noise.inputs["Scale"].default_value = 860 / unit
     noise.inputs["Detail"].default_value = 2
@@ -429,14 +453,14 @@ def lighting(scene, floor, unit, out, right):
         return floor + unit * (right * x + out * front + up * z)
     target = position(0, 0, 0.40)
     # Output scales with distance squared, preserving the light ratios without scaling the furniture.
-    softbox(scene, "Large left window", position(-2.1, 2.0, 3.0), target,
-            2.4 * unit, 3.1 * unit, 490 * unit ** 2, (1.0, 0.976, 0.945))
+    softbox(scene, "Large left window", position(-2.4, 1.30, 2.65), target,
+            1.65 * unit, 2.65 * unit, 355 * unit ** 2, (1.0, 0.976, 0.945))
     softbox(scene, "Right bounce", position(2.3, 1.3, 1.6), target,
-            3.3 * unit, 2.7 * unit, 148 * unit ** 2, (0.94, 0.97, 1.0))
+            3.0 * unit, 2.5 * unit, 36 * unit ** 2, (0.94, 0.97, 1.0))
     softbox(scene, "Overhead strip", position(1.0, -1.6, 2.9), target,
-            1.5 * unit, 2.7 * unit, 300 * unit ** 2, (1.0, 0.995, 0.98))
+            1.1 * unit, 2.35 * unit, 96 * unit ** 2, (1.0, 0.995, 0.98))
     softbox(scene, "Sweep wash", position(-1.0, -1.0, 3.5), position(0, -3.1, 0.65),
-            4.3 * unit, 2.6 * unit, 320 * unit ** 2, (1.0, 0.985, 0.967))
+            4.0 * unit, 2.2 * unit, 124 * unit ** 2, (1.0, 0.985, 0.967))
 
 
 def render_one(args, product):
