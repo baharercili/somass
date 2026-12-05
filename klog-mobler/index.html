@@ -3,51 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f8f2">
-  <meta name="description" content="Klog Møbler mobilya koleksiyonu. Ürünleri üç boyutlu inceleyin ve seçiminizi oluşturun.">
-  <title>Klog Møbler — Mobilya koleksiyonu</title>
-  <link rel="stylesheet" href="./styles.css">
+  <meta name="theme-color" content="#f5f5f1">
+  <meta name="description" content="Klog Møbler’in sanal showroomunda mobilyaları üç boyutlu inceleyin. Kitaplık, sehpa ve oturma koleksiyonunu keşfedin.">
+  <title>Klog Møbler — Sanal showroom ve koleksiyon</title>
+  <link rel="stylesheet" href="./styles.css?v=showroom-2">
+  <link rel="stylesheet" href="./showroom.css?v=showroom-2">
+  <link rel="stylesheet" href="./shopping.css?v=showroom-2">
+  <link rel="preload" as="image" href="./assets/posters/07.png">
   <script src="./klog-viewer.js" defer></script>
-  <script src="./store.js" defer></script>
+  <script src="./showroom.js?v=showroom-2" defer></script>
+  <script src="./store.js?v=showroom-2" defer></script>
 </head>
 <body>
   <a class="skip" href="#koleksiyon">Koleksiyona geç</a>
-  <header class="top">
-    <a class="brand" href="#baslangic" lang="da" aria-label="Klog Møbler ana sayfa">klog møbler<span>.</span></a>
-    <nav aria-label="Ana menü">
+  <header class="masthead" id="baslangic">
+    <a class="wordmark" href="#baslangic" lang="da" aria-label="Klog Møbler ana sayfa">klog møbler<span>.</span></a>
+    <nav class="mast-nav" aria-label="Ana menü">
+      <a class="showroom-nav" href="#showroom">Showroom</a>
       <a href="#koleksiyon">Koleksiyon</a>
-      <button class="bag" id="show-cart" aria-haspopup="dialog">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 7.5h14l1 13H4l1-13Z"/><path d="M8.5 9V6a3.5 3.5 0 0 1 7 0v3"/></svg>
-        Sepet <span id="cart-count">0</span>
-      </button>
     </nav>
+    <button class="bag" id="show-cart" type="button" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8.5h14l1 12H4l1-12Z"/><path d="M8.5 9.5V7a3.5 3.5 0 0 1 7 0v2.5"/></svg>
+      Sepet <span id="cart-count">0</span>
+    </button>
   </header>
-  <main id="baslangic">
-    <section class="feature" aria-labelledby="feature-name" id="feature">
-      <div class="feature-copy">
-        <div class="kicker"><span class="kicker-rule"></span> Koleksiyondan</div>
-        <div class="feature-content">
-          <p class="feature-kind" id="feature-kind"></p>
-          <h1 id="feature-name" lang="da"></h1>
-          <p class="feature-desc" id="feature-desc"></p>
-          <div class="feature-actions">
-            <button class="solid" id="feature-open" aria-haspopup="dialog">Ürünü incele</button>
-            <a class="underline" href="#koleksiyon">Tüm koleksiyon</a>
-          </div>
+  <main>
+    <section class="showroom" id="showroom" aria-label="Sanal showroom">
+      <div class="showroom-frame">
+        <div class="stage-title">
+          <svg viewBox="0 0 22 22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><path d="m11 1.8 8.5 4.8v9l-8.5 4.7-8.5-4.7v-9Z M2.5 6.6l8.5 4.8 8.5-4.8 M11 11.4v8.9"/></svg>
+          <span>Sanal showroom</span>
         </div>
-        <div class="feature-switch">
-          <button id="feature-prev" aria-label="Önceki ürünü göster">Önceki</button>
-          <div class="switch-track" id="slide-marks" aria-hidden="true"></div>
-          <button id="feature-next" aria-label="Sonraki ürünü göster">Sonraki</button>
+        <div id="showroom-stage"></div>
+      </div>
+      <article class="object-sheet" aria-labelledby="featured-name">
+        <div class="object-meta"><span id="featured-type">Kitaplık</span><span id="featured-index">07 / 15</span></div>
+        <div class="object-text">
+          <h1 id="featured-name" lang="da">Blå Bølge</h1>
+          <p id="featured-description">Eğimli raflar ve lacivert kobalt rengi kitaplığın profilini tanımlıyor.</p>
         </div>
-      </div>
-      <div class="feature-art" id="feature-art">
-        <div class="stage" id="feature-stage"></div>
-        <button class="view-toggle" id="activate-viewer" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z M3 7l9 5 9-5m-9 5v10"/></svg>
-          <span>3D görünümü aç</span>
-        </button>
-      </div>
+        <div class="object-actions">
+          <button id="featured-link" type="button" class="product-open" aria-haspopup="dialog">Ürünü incele <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 15.9 15.7 4.2M5 4h11v11"/></svg></button>
+          <button id="featured-cart" class="product-add" type="button" aria-haspopup="dialog">Sepete ekle <span aria-hidden="true">+</span></button>
+        </div>
+      </article>
     </section>
     <section class="collection" id="koleksiyon" aria-labelledby="collection-title">
       <div class="collection-head">
@@ -58,30 +57,12 @@
       <div class="grid" id="products"></div>
     </section>
   </main>
-  <footer>
-    <a class="brand" href="#baslangic" lang="da">klog møbler<span>.</span></a>
-    <a class="underline" href="#koleksiyon">Koleksiyona dön</a>
+  <footer class="site-footer">
+    <a class="wordmark" href="#baslangic" lang="da">klog møbler<span>.</span></a>
+    <a class="back-top" href="#baslangic">Yukarı dön <span aria-hidden="true">↑</span></a>
   </footer>
-  <dialog id="detail" aria-labelledby="detail-name">
-    <button data-close class="close" aria-label="Ürün detayını kapat">×</button>
-    <div class="detail-layout">
-      <div class="detail-stage" id="detail-stage"></div>
-      <div class="detail-copy">
-        <p id="detail-kind" class="kicker"></p>
-        <h2 id="detail-name" lang="da"></h2>
-        <p id="detail-desc"></p>
-        <button class="solid" id="add-cart">Sepete ekle</button>
-        <button class="underline" id="detail-cart">Sepeti görüntüle</button>
-        <div class="detail-note" id="detail-note" role="status"></div>
-      </div>
-    </div>
-  </dialog>
-  <dialog id="cart" class="cart" aria-labelledby="cart-title">
-    <button data-close class="close" aria-label="Sepeti kapat">×</button>
-    <h2 id="cart-title">Sepetim</h2>
-    <div id="cart-lines"></div>
-    <div id="cart-footer"></div>
-  </dialog>
-  <noscript><p class="noscript">Koleksiyonu ve 3D ürünleri incelemek için tarayıcınızda JavaScript’i etkinleştirin.</p></noscript>
+  <dialog id="detail" aria-labelledby="detail-name"></dialog>
+  <dialog id="cart" aria-labelledby="cart-title"></dialog>
+  <noscript><p class="noscript">3D showroomu açmak ve alışveriş yapmak için tarayıcınızda JavaScript’i etkinleştirin.</p></noscript>
 </body>
 </html>

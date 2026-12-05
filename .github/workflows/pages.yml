@@ -362,7 +362,7 @@ jobs:
           posters = sorted((root / 'assets/posters').glob('*.png'))
           assert len(models) == len(posters) == 15
           base = os.environ['PAGES_URL'].rstrip('/') + '/klog-mobler/'
-          for file in [root / 'index.html', root / 'store.js', root / 'styles.css', root / 'klog-viewer.js', *models, *posters]:
+          for file in [root / 'index.html', *sorted(root.glob('*.js')), *sorted(root.glob('*.css')), *models, *posters]:
               relative = file.relative_to(root).as_posix()
               path = '' if relative == 'index.html' else relative
               url = base + path + '?rev=' + os.environ['GITHUB_SHA'][:12]
