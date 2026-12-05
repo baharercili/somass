@@ -1,0 +1,32 @@
+name: Klog showroom browser checks
+on:
+  push:
+    branches: ['klog-qa-showroom-*']
+permissions:
+  contents: read
+jobs:
+  showroom:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            klog-mobler
+            .github/qa
+      - name: Set up browser test tooling
+        run: |
+          python3 -m venv /tmp/klog-qa
+          /tmp/klog-qa/bin/pip install --disable-pip-version-check playwright==1.55.0 Pillow==11.3.0
+          google-chrome --version
+      - name: Test showroom in desktop and mobile Chrome
+        run: /tmp/klog-qa/bin/python -u .github/qa/klog-showroom.py
+      - name: Save browser screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: klog-browser-screenshots
+          path: qa-output
+          if-no-files-found: ignore
+          retention-days: 2
