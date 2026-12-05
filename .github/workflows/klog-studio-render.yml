@@ -1,0 +1,144 @@
+name: Klog studio photography
+on:
+  push:
+    branches: [klog-studio-render-20261205-v1]
+    paths:
+      - '.github/workflows/klog-studio-render.yml'
+      - 'studio-render/**'
+permissions:
+  contents: read
+jobs:
+  prepare:
+    name: Studio renderer
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    outputs:
+      shots: ${{ steps.select.outputs.shots }}
+      mode: ${{ steps.select.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: studio-render
+      - name: Select photographs
+        id: select
+        run: |
+          mode=$(cat studio-render/batch)
+          case "$mode" in
+            warm) shots='["07"]' ;;
+            pilot) shots='["07","08","14"]' ;;
+            final) shots='["07","08","14","07-detail","08-detail","14-detail","01","02","03","04","05","06","09","10","11","12","13","15"]' ;;
+            *) exit 2 ;;
+          esac
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          echo "shots=$shots" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          key: klog-studio-linux-x64-blender-4.2.9-v1
+          path: ~/blender-package
+      - name: Prepare Blender 4.2 LTS
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p ~/blender-package
+          cd ~/blender-package
+          release=https://download.blender.org/release/Blender4.2
+          file=blender-4.2.9-linux-x64.tar.xz
+          curl -fsSL --retry 3 "$release/$file" -o "$file"
+          curl -fsSL --retry 3 "$release/blender-4.2.9.sha256" -o checksums.txt
+          grep -E "[ *]$file$" checksums.txt | sha256sum -c -
+  render:
+    name: ${{ needs.prepare.outputs.mode }} / ${{ matrix.photo }}
+    needs: prepare
+    if: needs.prepare.outputs.mode != 'warm'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 32
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        photo: ${{ fromJSON(needs.prepare.outputs.shots) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            studio-render
+            klog-mobler/assets/models
+      - uses: actions/cache/restore@v4
+        with:
+          key: klog-studio-linux-x64-blender-4.2.9-v1
+          path: ~/blender-package
+          fail-on-cache-miss: true
+      - name: Prepare studio
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/blender" render/raw render/photos
+          tar -xf ~/blender-package/blender-4.2.9-linux-x64.tar.xz -C "$RUNNER_TEMP/blender" --strip-components=1
+          "$RUNNER_TEMP/blender/blender" --version | head -2
+          if ! /usr/bin/python3 -c 'from PIL import Image'; then
+            sudo apt-get -qq update
+            sudo apt-get -yqq install python3-pil
+          fi
+      - name: Photograph furniture
+        env:
+          PHOTO: ${{ matrix.photo }}
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          set -euo pipefail
+          studio="$RUNNER_TEMP/blender/blender"
+          src=studio-render/render_studio.py
+          model="${PHOTO%%-*}"
+          base=(--model-dir klog-mobler/assets/models --out-dir render/raw --ids "$model" --auto-aspect)
+          if [[ "$MODE" == pilot ]]; then
+            flags=(--width 480 --height 600 --samples 14 --fast)
+          else
+            flags=(--width 1440 --height 1800 --samples 64)
+          fi
+          take() {
+            local name="$1"
+            shift
+            if ! "$studio" -b -noaudio --factory-startup --python-exit-code 1 -P "$src" -- "${base[@]}" "${flags[@]}" "$@" > "render/$name.log" 2>&1; then
+              tail -50 "render/$name.log"
+              exit 1
+            fi
+            tail -7 "render/$name.log"
+            /usr/bin/python3 studio-render/photos.py convert "render/raw/$name.png" "render/photos/$name.jpg"
+          }
+          if [[ "$PHOTO" == *-detail ]]; then
+            take "$PHOTO" --detail
+          else
+            take "$PHOTO"
+            if [[ "$MODE" == pilot ]]; then take "$model-detail" --detail; fi
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ needs.prepare.outputs.mode }}-${{ matrix.photo }}
+          path: render/photos/*.jpg
+          if-no-files-found: error
+          retention-days: 5
+      - name: Export photographs
+        run: /usr/bin/python3 studio-render/photos.py export render/photos/*.jpg
+  contact:
+    name: ${{ needs.prepare.outputs.mode }} contact sheet
+    needs: [prepare,render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: studio-render
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ${{ needs.prepare.outputs.mode }}-*
+          path: render/photos
+          merge-multiple: true
+      - name: Build and inspect contact sheet
+        run: |
+          if ! /usr/bin/python3 -c 'from PIL import Image'; then sudo apt-get -qq update && sudo apt-get -yqq install python3-pil; fi
+          /usr/bin/python3 studio-render/photos.py contact ${{ needs.prepare.outputs.mode }} render/photos
+          /usr/bin/python3 studio-render/photos.py export render/${{ needs.prepare.outputs.mode }}-contact.jpg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ needs.prepare.outputs.mode }}-studio-set
+          path: render
+          retention-days: 5
