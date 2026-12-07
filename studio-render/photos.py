@@ -15,6 +15,16 @@ def convert(source, output):
         std = ImageStat.Stat(thumb).stddev
         assert max(std) > 8, (source, std)
         print(f'{Path(output).name}  {image.size}  RGB deviation {std}')
+        if '-detail' not in Path(output).stem:
+            w,h = image.size
+            def background_patch(x, y):
+                px,py = int(w*x),int(h*y)
+                radius = max(2, min(w,h)//200)
+                sample = image.crop((px-radius,py-radius,px+radius,py+radius))
+                return tuple(round(v,1) for v in ImageStat.Stat(sample).mean)
+            samples = [background_patch(x,y) for y in (0.025,0.5,0.975)
+                       for x in (0.025,0.975)]
+            print(f'BACKGROUND|{Path(output).name}|{samples}')
 
 
 def export(files):
@@ -34,7 +44,7 @@ def contact(mode, folder):
         files = [folder / f'{n}{suffix}.jpg' for suffix in ('','-detail') for n in ('07','08','14')]
         cols, cw, ch = 3, 450, 460
     elif mode == 'final':
-        files = sorted(files, key=lambda p: ('-detail' in p.stem, p.stem))
+        files = sorted(files, key=lambda p: ('-' in p.stem, p.stem))
         assert len(files) == 18, len(files)
         cols, cw, ch = 5, 240, 245
     else:
