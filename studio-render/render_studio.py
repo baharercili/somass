@@ -452,7 +452,57 @@ def attach_matte_output(scene, folder):
     tree.links.new(layer.outputs["StudioFloorMatte"], file.inputs[0])
 
 
-def composite_studio_plate(path, temp):
+def glass_foot_contact(scene, meshes, floor, unit, width, height):
+    """Floor attenuation around the actual glass-to-paper interfaces, in scene metres.
+
+    Cycles' ambient-occlusion closure ignores these transparent slabs. A tight penumbra
+    at the measured lower edges restores the local loss of light to the smoked glass.
+    """
+    import numpy as np
+    camera = scene.camera
+    rotation = camera.matrix_world.to_quaternion()
+    right = rotation @ Vector((1, 0, 0))
+    up = rotation @ Vector((0, 1, 0))
+    forward = rotation @ Vector((0, 0, -1))
+    origin = camera.matrix_world.translation
+    tan_x = camera.data.sensor_width / (2 * camera.data.lens)
+    sx = ((np.arange(width, dtype=np.float32) + 0.5) / width * 2 - 1)[None, :] * tan_x
+    sy = (1 - (np.arange(height, dtype=np.float32) + 0.5) / height * 2)[:, None] * tan_x * height / width
+    rz = forward.z + sx * right.z + sy * up.z
+    step = np.where(rz < -0.0001, (floor.z - origin.z) / np.minimum(rz, -0.0001), -1e5)
+    wx = origin.x + step * (forward.x + sx * right.x + sy * up.x)
+    wy = origin.y + step * (forward.y + sx * right.y + sy * up.y)
+    contact = np.zeros((height, width), np.float32)
+    found = 0
+    for obj in meshes:
+        if not any(slot.material and "cam" in slot.material.name.lower() for slot in obj.material_slots):
+            continue
+        points = np.array([tuple(obj.matrix_world @ v.co) for v in obj.data.vertices], dtype=np.float64)
+        lowest = points[:, 2].min()
+        if lowest - floor.z > 0.007 * unit:
+            continue
+        feet = points[points[:, 2] < lowest + 0.0035 * unit, :2]
+        if len(feet) < 3:
+            continue
+        # Principal axes come directly from the mesh footprint, including its world rotation.
+        axes = np.linalg.eigh(np.cov( (feet - feet.mean(axis=0)).T ))[1]
+        basis = feet @ axes
+        lo, hi = basis.min(axis=0), basis.max(axis=0)
+        center, half = (lo + hi) * 0.5, (hi - lo) * 0.5
+        du = np.maximum(np.abs(wx * axes[0, 0] + wy * axes[1, 0] - center[0]) - half[0], 0)
+        dv = np.maximum(np.abs(wx * axes[0, 1] + wy * axes[1, 1] - center[1]) - half[1], 0)
+        d2 = du * du + dv * dv
+        sigma_near, sigma_soft = 0.0165 * unit, 0.043 * unit
+        penumbra = 0.34 * np.exp(-0.5 * d2 / sigma_near ** 2) + 0.09 * np.exp(-0.5 * d2 / sigma_soft ** 2)
+        np.maximum(contact, penumbra, out=contact)
+        found += 1
+    if found != 2:
+        raise ValueError(f"Expected two ground-touching smoked-glass slabs, measured {found}")
+    print("Grounded real glass footprints:", found, flush=True)
+    return contact
+
+
+def composite_studio_plate(path, temp, scene, meshes, floor, unit, product):
     import numpy as np
     raw = sorted(temp.glob("floor-*.exr"))
     if len(raw) != 1:
@@ -469,6 +519,9 @@ def composite_studio_plate(path, temp):
     # Finite radii mean a truly clear field outside the object's footprint; softly deepen
     # near-contact occlusion, keeping the shallow penumbra but none of the old sweep's falloff.
     contact = np.power(np.clip(1.0 - accessibility, 0.0, 1.0), 0.84)
+    if product in (8, 9):
+        # Ambient visibility alone cannot ground surfaces that transmit incoming rays.
+        np.maximum(contact, glass_foot_contact(scene, meshes, floor, unit, width, height), out=contact)
     contact *= np.minimum(1.0, cover * 255.0)
     plate = np.array([245, 242, 236], dtype=np.float32)
     shade = np.clip(1.0 - 0.54 * contact[:, :, None], 0.0, 1.0)
@@ -613,7 +666,7 @@ def render_one(args, product):
             raise RuntimeError(f"Rendering failed for {matches[0]}")
         if not path.exists():
             raise IOError(f"Missing rendered output: {path}")
-        composite_studio_plate(path, temp)
+        composite_studio_plate(path, temp, scene, meshes, floor, unit, product)
 
 
 def main(argv=None):

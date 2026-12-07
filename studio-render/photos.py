@@ -43,6 +43,9 @@ def contact(mode, folder):
     if mode == 'pilot':
         files = [folder / f'{n}{suffix}.jpg' for suffix in ('','-detail') for n in ('07','08','14')]
         cols, cw, ch = 3, 450, 460
+    elif mode == 'glass':
+        files = [folder / name for name in ('08.jpg','09.jpg','08-detail.jpg')]
+        cols, cw, ch = 3, 450, 460
     elif mode == 'final':
         files = sorted(files, key=lambda p: ('-' in p.stem, p.stem))
         assert len(files) == 18, len(files)
