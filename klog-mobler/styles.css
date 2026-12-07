@@ -5,7 +5,7 @@
   --paper: #fff;
   --rule: #deded8;
   --accent: #3c48c4;
-  --showroom-bg: #f5f5f1;
+  --showroom-bg: #f5f2ec;
   --gutter: clamp(20px, 4.15vw, 82px);
   --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --mono: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
@@ -60,9 +60,9 @@ button { color: inherit; border: 0; background: none; padding: 0; font: inherit;
 .filters button[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: white; }
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 3.15vw, 64px) clamp(10px, 1.4vw, 28px); }
 .card { display: flex; flex-direction: column; width: 100%; text-align: left; min-width: 0; }
-.card-art { position: relative; display: grid; place-items: center; overflow: hidden; width: 100%; aspect-ratio: 1.17; isolation: isolate; background: #f1f1ed; background: color-mix(in srgb, var(--tone) 23%, #f6f6f2); }
-.card-art img { display: block; position: absolute; width: 79%; height: 80%; object-fit: contain; filter: drop-shadow(0 7px 4px #24241e12); transition: transform .5s cubic-bezier(.2,.7,.2,1); }
-.card:hover .card-art img, .card:focus-visible .card-art img { transform: translateY(-2px) scale(1.05); }
+.card-art { position: relative; display: grid; place-items: center; overflow: hidden; width: 100%; aspect-ratio: 1.17; isolation: isolate; background: var(--showroom-bg); }
+.card-art img { display: block; position: absolute; width: 100%; height: 100%; object-fit: contain; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.card:hover .card-art img, .card:focus-visible .card-art img { transform: scale(1.025); }
 .card-index { position: absolute; top: 13px; left: 14px; font: 500 .66rem/1 var(--mono); color: #66665e; }
 .card-info { display: grid; grid-template-columns: 1fr auto; align-items: center; width: 100%; gap: 0 12px; padding-top: 11px; }
 .card-title { grid-column: 1; font: 540 clamp(1.3rem, 2.25vw, 2.65rem)/1.13 var(--sans); letter-spacing: -.055em; }
