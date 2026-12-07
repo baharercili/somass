@@ -10,6 +10,9 @@ import argparse
 import math
 from pathlib import Path
 import sys
+import shutil
+import subprocess
+import tempfile
 
 import bpy
 from mathutils import Vector
@@ -119,9 +122,11 @@ def bounds(points):
             Vector([max(p[i] for p in points) for i in range(3)]))
 
 
-def camera_setup(scene, product, points, center, unit):
+def camera_setup(scene, product, points, center, unit, detail=False):
     # Blender's glTF importer maps the furniture's +Z front onto Blender -Y.
-    if product <= 7:
+    if product == 7 and not detail:
+        azimuth, elevation, lens = 0, 8, 210
+    elif product <= 7:
         azimuth, elevation, lens = 30, 14, 78
     elif product in (10, 14):
         azimuth, elevation, lens = 32, 23, 76
@@ -163,6 +168,10 @@ def camera_setup(scene, product, points, center, unit):
         shift_y += (0.5 * (max(py) + min(py)) - target_y * tan_y) * distance
     camera.location = center + right * shift_x + up * shift_y + out * distance
     horizontal_out = Vector((out.x, out.y, 0)).normalized()
+    if product == 7 and not detail:
+        # Keep the established studio lights in model space despite the front-camera change.
+        a = math.radians(30)
+        return Vector((math.sin(a), -math.cos(a), 0)), Vector((math.cos(a), math.sin(a), 0))
     return horizontal_out, right
 
 
@@ -393,6 +402,110 @@ def flags(scene, floor, unit, out, right, product):
                 floor + 0.39 * unit * up, 0.20 * unit, 1.95 * unit, 35 * unit ** 2, (1, 0.992, 0.985))
 
 
+def add_contact_matte(scene, material, unit):
+    # This utility pass records just the first camera-visible floor. No material IDs, RGB keying,
+    # or alpha estimation are applied to the furniture. Glass and its entire optical path stay in beauty.
+    view_layer = scene.view_layers[0]
+    aov = view_layer.aovs.add()
+    aov.name = "StudioFloorMatte"
+    aov.type = "COLOR"
+    tree = material.node_tree
+    access = tree.nodes.new("ShaderNodeLightPath").outputs["Is Camera Ray"]
+    def ambient(radius, samples):
+        node = tree.nodes.new("ShaderNodeAmbientOcclusion")
+        node.inputs["Distance"].default_value = radius * unit
+        node.samples = samples
+        return node.outputs["AO"]
+    blend = tree.nodes.new("ShaderNodeMixRGB")
+    blend.inputs[0].default_value = 0.35
+    tree.links.new(ambient(0.095, 12), blend.inputs[1])
+    tree.links.new(ambient(0.235, 16), blend.inputs[2])
+    coverage_ao = tree.nodes.new("ShaderNodeMath")
+    coverage_ao.operation = "MULTIPLY"
+    tree.links.new(access, coverage_ao.inputs[0])
+    tree.links.new(blend.outputs[0], coverage_ao.inputs[1])
+    channels = tree.nodes.new("ShaderNodeCombineColor")
+    channels.mode = "RGB"
+    tree.links.new(access, channels.inputs[0])
+    tree.links.new(coverage_ao.outputs[0], channels.inputs[1])
+    output = tree.nodes.new("ShaderNodeOutputAOV")
+    if hasattr(output, "aov_name"):
+        output.aov_name = aov.name
+    else:
+        output.name = aov.name
+    tree.links.new(channels.outputs[0], output.inputs["Color"])
+
+
+def attach_matte_output(scene, folder):
+    scene.use_nodes = True
+    tree = scene.node_tree
+    tree.nodes.clear()
+    layer = tree.nodes.new("CompositorNodeRLayers")
+    composite = tree.nodes.new("CompositorNodeComposite")
+    tree.links.new(layer.outputs["Image"], composite.inputs["Image"])
+    file = tree.nodes.new("CompositorNodeOutputFile")
+    file.base_path = str(folder)
+    file.format.file_format = "OPEN_EXR"
+    file.format.color_mode = "RGBA"
+    file.format.color_depth = "16"
+    file.file_slots[0].path = "floor-"
+    tree.links.new(layer.outputs["StudioFloorMatte"], file.inputs[0])
+
+
+def composite_studio_plate(path, temp):
+    import numpy as np
+    raw = sorted(temp.glob("floor-*.exr"))
+    if len(raw) != 1:
+        raise RuntimeError(f"Expected a single floor AOV, got {raw}")
+    image = bpy.data.images.load(str(raw[0]))
+    image.colorspace_settings.name = "Non-Color"
+    width, height = image.size
+    rgba = np.empty(width * height * 4, np.float32)
+    image.pixels.foreach_get(rgba)
+    bpy.data.images.remove(image)
+    data = rgba.reshape(height, width, 4)[::-1]
+    cover = np.clip(data[:, :, 0], 0.0, 1.0)
+    accessibility = np.clip(data[:, :, 1] / np.maximum(cover, 0.0001), 0.0, 1.0)
+    # Finite radii mean a truly clear field outside the object's footprint; softly deepen
+    # near-contact occlusion, keeping the shallow penumbra but none of the old sweep's falloff.
+    contact = np.power(np.clip(1.0 - accessibility, 0.0, 1.0), 0.84)
+    contact *= np.minimum(1.0, cover * 255.0)
+    plate = np.array([245, 242, 236], dtype=np.float32)
+    shade = np.clip(1.0 - 0.54 * contact[:, :, None], 0.0, 1.0)
+    colors = np.rint(plate * shade).astype(np.uint8)
+    alpha = np.rint(255 * cover).astype(np.uint8)
+    if float(np.mean(cover)) < 0.01 or float(np.mean(cover)) > 0.999:
+        raise RuntimeError(f"Invalid product/floor matte coverage {float(np.mean(cover)):.4f}")
+    (temp / "plate.rgb").write_bytes(colors.tobytes())
+    (temp / "coverage.gray").write_bytes(alpha.tobytes())
+    # Blend after the real AgX product exposure is written. Thus every unoccluded background
+    # pixel is an explicit sRGB value, independent of highlight compression or exposure.
+    python = shutil.which("python3") or sys.executable
+    painter = """
+import sys
+from pathlib import Path
+from PIL import Image, ImageStat
+path, folder, w, h = sys.argv[1:]
+w, h = int(w), int(h)
+root = Path(folder)
+with Image.open(path) as rendered:
+    if rendered.size != (w,h):
+        raise ValueError((rendered.size,w,h))
+    beauty = rendered.convert('RGB')
+plate = Image.frombytes('RGB', (w,h), (root/'plate.rgb').read_bytes())
+alpha = Image.frombytes('L', (w,h), (root/'coverage.gray').read_bytes())
+result = Image.composite(plate, beauty, alpha)
+result.save(path, 'PNG', compress_level=3)
+step = max(3, min(w,h)//50)
+corners = [(0,0),(w-step,0),(0,h-step),(w-step,h-step)]
+print('Warm plate corner medians, direct sRGB:', [ImageStat.Stat(result.crop((x,y,x+step,y+step))).median for x,y in corners], flush=True)
+"""
+    # The action's trusted system Python includes Pillow; a Python+bpy installation can use its own.
+    if Path("/usr/bin/python3").is_file() and sys.platform.startswith("linux"):
+        python = "/usr/bin/python3"
+    subprocess.run([python, "-c", painter, str(path), str(temp), str(width), str(height)], check=True)
+
+
 def cyclorama(scene, floor, unit, out, right):
     away = -out
     up = Vector((0, 0, 1))
@@ -429,6 +542,7 @@ def cyclorama(scene, floor, unit, out, right):
     tree.links.new(noise.outputs["Fac"], remap.inputs["Value"])
     tree.links.new(remap.outputs[0], bsdf.inputs["Roughness"])
     mesh.materials.append(material)
+    add_contact_matte(scene, material, unit)
     if hasattr(sweep.cycles, "is_caustics_receiver"):
         sweep.cycles.is_caustics_receiver = True
 
@@ -482,7 +596,7 @@ def render_one(args, product):
     unit = max(hi - lo)
     smoked_glass(meshes, product)
     finish_surfaces(meshes, product)
-    out, right = camera_setup(scene, product, points, center, unit)
+    out, right = camera_setup(scene, product, points, center, unit, args.detail)
     cyclorama(scene, floor, unit, out, right)
     lighting(scene, floor, unit, out, right)
     flags(scene, floor, unit, out, right, product)
@@ -492,10 +606,14 @@ def render_one(args, product):
     path = args.out_dir / f"{product:02d}{suffix}.png"
     scene.render.filepath = str(path.resolve())
     print(f"Studio {product:02d}: {matches[0].name} -> {scene.render.resolution_x}x{scene.render.resolution_y}, {args.samples} samples, {path}", flush=True)
-    if "FINISHED" not in bpy.ops.render.render(write_still=True):
-        raise RuntimeError(f"Rendering failed for {matches[0]}")
-    if not path.exists():
-        raise IOError(f"Missing rendered output: {path}")
+    with tempfile.TemporaryDirectory(prefix="klog-floor-") as temp_dir:
+        temp = Path(temp_dir)
+        attach_matte_output(scene, temp)
+        if "FINISHED" not in bpy.ops.render.render(write_still=True):
+            raise RuntimeError(f"Rendering failed for {matches[0]}")
+        if not path.exists():
+            raise IOError(f"Missing rendered output: {path}")
+        composite_studio_plate(path, temp)
 
 
 def main(argv=None):

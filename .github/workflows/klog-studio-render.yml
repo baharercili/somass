@@ -88,6 +88,9 @@ jobs:
           studio="$RUNNER_TEMP/blender/blender"
           src=studio-render/render_studio.py
           model="${PHOTO%%-*}"
+          if [[ "$model" == 07 ]]; then
+            echo '92864e648be4301c466314f105d00a415bca9fad66f5d4980bf53c32de27be25  klog-mobler/assets/models/07-Kivrimli-Mavi-Kitaplik.glb' | sha256sum -c -
+          fi
           base=(--model-dir klog-mobler/assets/models --out-dir render/raw --ids "$model" --auto-aspect)
           if [[ "$MODE" == pilot ]]; then
             flags=(--width 576 --height 720 --samples 18 --fast)
