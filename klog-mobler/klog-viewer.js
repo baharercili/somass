@@ -50,7 +50,7 @@
       this.shadowRoot.innerHTML = `<style>
         :host{display:block;position:relative;min-height:170px;aspect-ratio:4/3;isolation:isolate}
         .frame,.poster{position:absolute;inset:0;width:100%;height:100%;box-sizing:border-box}
-        .frame{overflow:hidden;background:var(--viewer-background,#eae7de)}
+        .frame{overflow:hidden;background:var(--viewer-background,#f5f2ec)}
         .poster{object-fit:contain;pointer-events:none}
         canvas{position:absolute;inset:0;display:block;width:100%;height:100%;cursor:grab;touch-action:none;outline:none}
         canvas:active{cursor:grabbing}

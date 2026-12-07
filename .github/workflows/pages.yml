@@ -360,9 +360,12 @@ jobs:
           root = Path('klog-mobler')
           models = sorted((root / 'assets/models').glob('*.glb'))
           posters = sorted((root / 'assets/posters').glob('*.png'))
+          studio = sorted((root / 'assets/studio').glob('*.jpg'))
+          expected_studio = {f'{i:02}.jpg' for i in range(1, 16)} | {'07-detail.jpg', '08-detail.jpg', '14-detail.jpg'}
           assert len(models) == len(posters) == 15
+          assert {p.name for p in studio} == expected_studio
           base = os.environ['PAGES_URL'].rstrip('/') + '/klog-mobler/'
-          for file in [root / 'index.html', *sorted(root.glob('*.js')), *sorted(root.glob('*.css')), *models, *posters]:
+          for file in [root / 'index.html', *sorted(root.glob('*.js')), *sorted(root.glob('*.css')), *models, *posters, *studio]:
               relative = file.relative_to(root).as_posix()
               path = '' if relative == 'index.html' else relative
               url = base + path + '?rev=' + os.environ['GITHUB_SHA'][:12]
@@ -377,5 +380,5 @@ jobs:
                       if attempt == 4:
                           raise
                       time.sleep(4)
-          print('Verified storefront, 15 models and 15 posters at ' + base)
+          print('Verified storefront, 15 models, 15 posters and 18 studio photos at ' + base)
           PY

@@ -9,28 +9,30 @@
     seat: { label: 'Oturma', singular: 'Bank' }
   };
   const products = [
-    ['01-Ollie', 'Holm', 'shelf', '#d8e1eb', 'Kobalt mavisi oval raflar, iki ince kolon arasında yükseliyor.'],
-    ['02-Pillar', 'Søjlen', 'shelf', '#e3e1d9', 'Gece mavisi eliptik rafları arkadaki tek bir kolon taşıyor.'],
-    ['03-Siyah-Kenarli-Kule', 'Kanttårn', 'shelf', '#e1ddd7', 'Antrasit kenarlar, bal sarısı rafların çizgisini belirginleştiriyor.'],
-    ['04-Billie', 'Drejeskive', 'shelf', '#dfe3cf', 'Kare raflar merkezdeki mil etrafında farklı yönlere açılıyor.'],
-    ['05-Mikaela', 'Eng', 'shelf', '#e7e2d7', 'Adaçayı tonundaki çelik rafları dört ince dikme bir arada tutuyor.'],
-    ['06-Camille-Wave', 'Havbølge', 'shelf', '#cedde8', 'Okyanus mavisi raflar, dalgalı bir arka panelin çizgisini takip ediyor.'],
-    ['07-Kivrimli-Mavi-Kitaplik', 'Blå Bølge', 'shelf', '#dbe0d3', 'Dört yatay raf, lacivert kobalt tonundaki dalgalı arka panellerle birleşiyor.'],
-    ['08-Cemberli-Fume-Sehpa', 'Røgring', 'table', '#e3ded4', 'Yükseltilmiş antrasit çember, koyu füme cam tablayı çevreliyor.'],
-    ['09-Konik-Fume-Sehpa', 'Keglen', 'table', '#dedfdd', 'İnce cam tablanın altında füme levhalar grafit bir koniyle buluşuyor.'],
-    ['10-Oval-Bank', 'Ovalen', 'seat', '#dfe2da', 'Soluk sarı ahşap oturağın yuvarlak uçları iki geniş ayakta tekrarlanıyor.'],
-    ['11-Mavi-Panel-Sehpa', 'Blåt Blad', 'table', '#e6e0d6', 'Açık mavi, yuvarlak tablayı geçme bir kayıtla birleşen iki panel taşıyor.'],
-    ['12-Zeytin-Kanat-Sehpa', 'Olivenvinge', 'table', '#dfdfc9', 'Zeytin yeşili dört kanat, dairesel tablanın altında açılıyor.'],
-    ['13-Mavi-Iki-Tablali-Sehpa', 'Dobbeltlag', 'table', '#d9e0e9', 'Kobalt mavisi iki daire, üstte bir tabla ve altta açık bir raf oluşturuyor.'],
-    ['14-Kemer-Ayakli-Bank', 'Buebro', 'seat', '#e4d8c6', 'Huş kaplamalı oval oturağı kemer açıklıklı iki ayak taşıyor.'],
-    ['15-Yesil-Kemerli-Tabure', 'Skovbue', 'seat', '#d9dfd1', 'Orman yeşili iki kemer, yuvarlak oturağın altında kesişiyor.']
-  ].map(([file, name, group, color, description]) => {
+    ['01-Ollie', 'Holm', 'shelf', 'Kobalt mavisi oval raflar, iki ince kolon arasında yükseliyor.'],
+    ['02-Pillar', 'Søjlen', 'shelf', 'Gece mavisi eliptik rafları arkadaki tek bir kolon taşıyor.'],
+    ['03-Siyah-Kenarli-Kule', 'Kanttårn', 'shelf', 'Antrasit kenarlar, bal sarısı rafların çizgisini belirginleştiriyor.'],
+    ['04-Billie', 'Drejeskive', 'shelf', 'Kare raflar merkezdeki mil etrafında farklı yönlere açılıyor.'],
+    ['05-Mikaela', 'Eng', 'shelf', 'Adaçayı tonundaki çelik rafları dört ince dikme bir arada tutuyor.'],
+    ['06-Camille-Wave', 'Havbølge', 'shelf', 'Okyanus mavisi raflar, dalgalı bir arka panelin çizgisini takip ediyor.'],
+    ['07-Kivrimli-Mavi-Kitaplik', 'Blå Bølge', 'shelf', 'Dört yatay raf, lacivert kobalt tonundaki dalgalı arka panellerle birleşiyor.'],
+    ['08-Cemberli-Fume-Sehpa', 'Røgring', 'table', 'Yükseltilmiş antrasit çember, koyu füme cam tablayı çevreliyor.'],
+    ['09-Konik-Fume-Sehpa', 'Keglen', 'table', 'İnce cam tablanın altında füme levhalar grafit bir koniyle buluşuyor.'],
+    ['10-Oval-Bank', 'Ovalen', 'seat', 'Soluk sarı ahşap oturağın yuvarlak uçları iki geniş ayakta tekrarlanıyor.'],
+    ['11-Mavi-Panel-Sehpa', 'Blåt Blad', 'table', 'Açık mavi, yuvarlak tablayı geçme bir kayıtla birleşen iki panel taşıyor.'],
+    ['12-Zeytin-Kanat-Sehpa', 'Olivenvinge', 'table', 'Zeytin yeşili dört kanat, dairesel tablanın altında açılıyor.'],
+    ['13-Mavi-Iki-Tablali-Sehpa', 'Dobbeltlag', 'table', 'Kobalt mavisi iki daire, üstte bir tabla ve altta açık bir raf oluşturuyor.'],
+    ['14-Kemer-Ayakli-Bank', 'Buebro', 'seat', 'Huş kaplamalı oval oturağı kemer açıklıklı iki ayak taşıyor.'],
+    ['15-Yesil-Kemerli-Tabure', 'Skovbue', 'seat', 'Orman yeşili iki kemer, yuvarlak oturağın altında kesişiyor.']
+  ].map(([file, name, group, description]) => {
     const id = file.slice(0, 2);
     return {
-      id, name, group, color, description,
+      id, name, group, description,
       type: id === '15' ? 'Tabure' : groups[group].singular,
       model: './assets/models/' + file + '.glb',
-      poster: './assets/posters/' + id + '.png'
+      poster: './assets/posters/' + id + '.png',
+      photo: './assets/studio/' + id + '.jpg',
+      detailPhoto: ['07', '08', '14'].includes(id) ? './assets/studio/' + id + '-detail.jpg' : null
     };
   });
 
@@ -142,16 +144,16 @@
     viewer.setAttribute('alt', product.name + ' ' + product.type.toLocaleLowerCase('tr') + ' modeli');
     viewer.setAttribute('poster', product.poster);
     viewer.setAttribute('src', product.model);
-    viewer.style.setProperty('--viewer-background', 'transparent');
+    viewer.style.setProperty('--viewer-background', 'var(--showroom-bg)');
     return viewer;
   }
 
-  function picture(product, eager = false) {
+  function picture(product, eager = false, source = product.photo) {
     const img = element('img');
     img.alt = product.name + ' ' + product.type.toLocaleLowerCase('tr');
     img.loading = eager ? 'eager' : 'lazy';
     img.decoding = 'async';
-    img.src = product.poster;
+    img.src = source;
     return img;
   }
 
@@ -165,7 +167,6 @@
       card.dataset.productId = product.id;
       card.onclick = () => openProduct(product);
       const visual = element('span', 'card-art');
-      visual.style.setProperty('--tone', product.color);
       const img = picture(product);
       img.alt = '';
       img.onerror = () => visual.replaceChildren(element('span', 'empty-poster', '3D modeli incele'));
@@ -236,8 +237,12 @@
     if (mode === 'model') {
       stage.replaceChildren(viewerFor(product));
     } else {
-      const image = picture(product, true);
-      if (mode === 'closeup') image.alt += ', yakın plan';
+      const detail = mode === 'closeup' && product.detailPhoto;
+      const image = picture(product, true, detail || product.photo);
+      if (mode === 'closeup') {
+        image.alt += detail ? ', malzeme detayı' : ', yakın plan';
+        if (!detail) image.classList.add('pd-enlarged');
+      }
       const toggle = action('pd-open-viewer', '', () => {
         showGallery('model');
         by('detail-thumbs').querySelector('[data-mode="model"]').focus();
@@ -256,7 +261,7 @@
     const [finish, color] = finishes[Number(product.id) - 1];
     by('detail-swatch').style.backgroundColor = color;
     by('detail-finish').textContent = finish;
-    const thumbs = [['poster', 'Ürün görseli'], ['closeup', 'Yakın plan'], ['model', '3D görünüm']].map(([key, label]) => {
+    const thumbs = [['poster', 'Ürün görseli'], ['closeup', product.detailPhoto ? 'Malzeme detayı' : 'Fotoğrafı yakınlaştır'], ['model', '3D görünüm']].map(([key, label]) => {
       const button = action('pd-thumb', '', () => showGallery(key));
       button.dataset.mode = key;
       button.title = label;
@@ -264,7 +269,8 @@
       if (key === 'model') {
         button.innerHTML = icon('cube') + '<span>3D</span>';
       } else {
-        const image = picture(product, true);
+        const image = picture(product, true, key === 'closeup' && product.detailPhoto || product.photo);
+        if (key === 'closeup' && !product.detailPhoto) image.classList.add('pd-enlarged');
         image.alt = '';
         button.append(image);
         if (key === 'closeup') button.insertAdjacentHTML('beforeend', icon('expand'));
@@ -395,6 +401,11 @@
 
   renderGrid();
   updateCount();
-  feature(byId.get('07'));
+  const linked = byId.get(new URLSearchParams(window.location.search).get('product'));
+  feature(linked || byId.get('07'));
   if (window.KlogShowroom) showroom = window.KlogShowroom.mount(by('showroom-stage'), products, feature);
+  if (linked) {
+    showroom?.select(linked.id);
+    openProduct(linked);
+  }
 })();

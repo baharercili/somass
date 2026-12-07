@@ -3,8 +3,6 @@
 
   // Neighbouring silhouettes alternate shelves, tables and seating.
   const order = ['02','13','05','08','15','07','14','04','09','01','12','06','11','03','10'];
-  // Foot height and approximate ground contact width in each square render (%).
-  const feet = [[93,39],[93,24],[94,17],[94,28],[94,25],[94,35],[94,46],[82,78],[91,77],[69,78],[94,46],[94,62],[94,62],[80,78],[94,43]];
   const instances = new WeakMap();
 
   function make(tag, className) {
@@ -27,12 +25,13 @@
     svg.append(line);
     return svg;
   }
-  function poster(product) {
+  function productImage(url,priority) {
     const image = make('img');
     image.alt = '';
     image.draggable = false;
     image.decoding = 'async';
-    image.src = product.poster;
+    if (priority) image.fetchPriority = priority;
+    image.src = url;
     return image;
   }
 
@@ -72,11 +71,8 @@
     const thumbs = [];
     for (const [index,product] of lineup.entries()) {
       const object = button('ksr-object',product.name);
-      const [foot,width] = feet[Number(product.id)-1] || [94,48];
-      object.style.setProperty('--ksr-feet',foot+'%');
-      object.style.setProperty('--ksr-footprint',width+'%');
-      const image = poster(product);
-      if (index === selected) image.fetchPriority = 'high';
+      const selectedPhoto = index === selected;
+      const image = productImage(selectedPhoto ? product.photo : product.poster, selectedPhoto ? 'high' : 'low');
       object.append(image);
       object.onclick = () => {
         if (performance.now() < swallowClickUntil) return;
@@ -87,7 +83,7 @@
       display.append(object);
       const thumb = button('ksr-thumb',product.name+' — '+product.type);
       thumb.title = product.name;
-      thumb.append(poster(product));
+      thumb.append(productImage(product.photo, index === selected ? 'high' : 'low'));
       thumb.onclick = () => choose(index);
       thumbs.push(thumb);
       rail.append(thumb);
@@ -134,6 +130,9 @@
         if (distance < -total/2) distance += total;
         const object = objects[i];
         const show = Math.abs(distance) <= 1;
+        const image = object.querySelector('img');
+        const imageUrl = i === selected ? lineup[i].photo : lineup[i].poster;
+        if (image.getAttribute('src') !== imageUrl) image.src = imageUrl;
         object.dataset.slot = String(Math.max(-2,Math.min(2,distance)));
         object.inert = !show;
         object.tabIndex = show ? 0 : -1;
