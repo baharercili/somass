@@ -15,7 +15,7 @@
     ['04-Billie', 'Drejeskive', 'shelf', '#dfe3cf', 'Kare raflar merkezdeki mil etrafında farklı yönlere açılıyor.'],
     ['05-Mikaela', 'Eng', 'shelf', '#e7e2d7', 'Adaçayı tonundaki çelik rafları dört ince dikme bir arada tutuyor.'],
     ['06-Camille-Wave', 'Havbølge', 'shelf', '#cedde8', 'Okyanus mavisi raflar, dalgalı bir arka panelin çizgisini takip ediyor.'],
-    ['07-Kivrimli-Mavi-Kitaplik', 'Blå Bølge', 'shelf', '#dbe0d3', 'Eğimli raflar ve lacivert kobalt rengi kitaplığın profilini tanımlıyor.'],
+    ['07-Kivrimli-Mavi-Kitaplik', 'Blå Bølge', 'shelf', '#dbe0d3', 'Dört yatay raf, lacivert kobalt tonundaki dalgalı arka panellerle birleşiyor.'],
     ['08-Cemberli-Fume-Sehpa', 'Røgring', 'table', '#e3ded4', 'Yükseltilmiş antrasit çember, koyu füme cam tablayı çevreliyor.'],
     ['09-Konik-Fume-Sehpa', 'Keglen', 'table', '#dedfdd', 'İnce cam tablanın altında füme levhalar grafit bir koniyle buluşuyor.'],
     ['10-Oval-Bank', 'Ovalen', 'seat', '#dfe2da', 'Soluk sarı ahşap oturağın yuvarlak uçları iki geniş ayakta tekrarlanıyor.'],
