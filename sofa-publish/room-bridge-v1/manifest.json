@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "revision": "room-bridge-1",
+  "scope": "main",
+  "publicationAuthorized": true,
+  "independentReviewAccepted": true,
+  "predecessorManifestSHA256": "f8ab7bba358bfa304c422b959143e5150e51422ec583d7797caeff49a62f46ea",
+  "maximumSiteBytes": 1000000000,
+  "catalogueStatePreserved": {
+    "layouts": 100,
+    "photos": 3469,
+    "products": 753,
+    "studioSets": 14
+  },
+  "preserveAllNonChangedFiles": true,
+  "changedSiteFiles": [
+    "index.html",
+    "room-export.html",
+    "room-export.js",
+    "room-placement.js",
+    "room-state.js"
+  ],
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 31274,
+      "sha256": "dcf02ec3832f4b8a6139ac0d8ef3c1060ba6f34d4b191a0e80c77f52e6273338",
+      "expectedBase": {
+        "bytes": 30734,
+        "sha256": "b44755543c5bfd332c598594a6e3544de4711304b52c2d96a0e12d33724e7edb"
+      }
+    },
+    {
+      "path": "room-state.js",
+      "bytes": 5885,
+      "sha256": "f5469fe27d109586afdc801af5c498965506031e13866db3e2caa0d36aceb002",
+      "expectedBase": null
+    },
+    {
+      "path": "room-export.html",
+      "bytes": 388,
+      "sha256": "6338ae65314591526fd7fb336fc12fe276fad4537f12b58075846623e2d1289b",
+      "expectedBase": null
+    },
+    {
+      "path": "room-export.js",
+      "bytes": 3931,
+      "sha256": "7e032e620ac3fa58150811e37308d62af2b8c757ee77adbca77d35b53a89515c",
+      "expectedBase": null
+    },
+    {
+      "path": "room-placement.js",
+      "bytes": 3661,
+      "sha256": "f71c112f2e3e0d96f788c71819ca7a917e00ead4540045e7a5b7a8a8695a9ba6",
+      "expectedBase": null
+    }
+  ],
+  "protectedFileCount": 5216,
+  "protectedInventorySHA256": "a51c5d8990a091a219e4a648ee40ecc61114f4c341982b8b96d27bffd58efd1f",
+  "previousVerifiedFullSiteBytes": 998975163,
+  "expectedSiteByteDelta": 14405,
+  "predictedFullSiteBytes": 998989568,
+  "finalSofaFileCount": 5221,
+  "finalSofaBytes": 649816032
+}

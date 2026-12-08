@@ -66,4 +66,9 @@ def restore(package,site,local_preview=False):
  return {'pass':True,'revision':m['revision'],'localPreviewOnly':local_preview,'changedSiteFiles':sorted(ALLOWED),'protectedFilesExact':len(protected),'outsideFilesPreserved':len(outside_after),'siteByteDelta':delta,'fullSiteBytes':after_bytes,'candidateHashesVerified':3,**COUNTS}
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--site',type=Path,required=True);args=p.parse_args()
- print(json.dumps(restore(Path(__file__).resolve().parent,args.site.resolve()),sort_keys=True))
+ # Continue through the reviewed Room Planner overlay; restore() above stays unchanged.
+ import runpy
+ package=Path(__file__).resolve().parent
+ bridge=package.parent/'room-bridge-v1'
+ namespace=runpy.run_path(str(bridge/'restore.py'))
+ print(json.dumps(namespace['restore_after'](restore,package,bridge,args.site.resolve()),sort_keys=True))
