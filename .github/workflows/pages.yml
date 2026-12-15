@@ -321,6 +321,8 @@ jobs:
         run: python3 sofa-publish/clean-orders-v220-01/restore.py --site _source/_site
       - name: Add SOFF products to the showroom planner after frozen catalogue checks
         run: python3 planner-publish/soff-v1/apply.py --site _source/_site
+      - name: Add multi-selection and group movement to the showroom planner
+        run: python3 planner-publish/multiselect-v1/apply.py --site _source/_site
       - name: Include Klog Møbler storefront
         run: cp -R klog-mobler _source/_site/klog-mobler
       - name: Upload the assembled website

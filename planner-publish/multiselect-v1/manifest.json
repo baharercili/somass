@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "editor/index.html",
+      "baseSha256": "53198af072ad570e856334c361b75e35fcfa00b15bb3b16c6b53f2adec5521e1",
+      "bytes": 19701,
+      "sha256": "0c6e98f6425f32c67248a5f1ac01fd47bfc3d3a0ea4e8fcf07bb0282bbc5aaec"
+    },
+    {
+      "path": "editor/multiselect-core.js",
+      "baseSha256": null,
+      "bytes": 5462,
+      "sha256": "79737cfdc8bbe74ccb3320e2243b9379b6ee7422e23cfd1584fa659b73c1c204"
+    },
+    {
+      "path": "editor/multiselect.js",
+      "baseSha256": null,
+      "bytes": 15716,
+      "sha256": "51c86d495cd6259038b28938f2ada35530a3ec7a71db5c1100e30764b9e4153c"
+    },
+    {
+      "path": "editor/multiselect.css",
+      "baseSha256": null,
+      "bytes": 2194,
+      "sha256": "3e3f63b19c2e021f273fd986638d0018d471c2d8637cd40536d49aa3239adaf7"
+    },
+    {
+      "path": "space-3d.js",
+      "baseSha256": "710f86f1911cdaffe1b34aee2d6da8478f958643c293a395c729811fcc764dab",
+      "bytes": 73614,
+      "sha256": "0e3952fc613ea827217d7055472578126f9d14d0d6a7a9231404a52eaf3f4116"
+    }
+  ]
+}

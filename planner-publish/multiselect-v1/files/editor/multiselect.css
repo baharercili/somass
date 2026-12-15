@@ -1,0 +1,16 @@
+#drawingPanel{position:relative}
+#multiSelectToggle{white-space:nowrap}
+#multiSelectToggle[aria-pressed=true]{background:#526346;color:#fff;border-color:#526346}
+.multi-selection-bar{position:absolute;z-index:65;left:14px;right:14px;bottom:20px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:#fffef8f5;border:1px solid #bdc9ac;border-radius:12px;box-shadow:0 5px 24px #26321e1a;color:#35432d}
+.multi-selection-bar[hidden]{display:none}
+.multi-selection-copy{display:flex;flex-direction:column;gap:4px;font-size:12px;min-width:160px}
+.multi-selection-copy strong{font-size:14px}.multi-selection-copy span{color:#78846c;max-width:390px}
+.multi-selection-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.multi-selection-actions label{display:flex;align-items:center;gap:5px;font-size:12px;white-space:nowrap}
+.multi-selection-actions select,.multi-selection-actions button{font:inherit;font-size:12px;border:1px solid #d5decb;border-radius:7px;padding:8px;background:#fffef8;color:#415135;min-height:36px;cursor:pointer}
+.multi-selection-arrows{display:flex;gap:3px}.multi-selection-arrows button{min-width:36px;font-size:18px;line-height:1}
+.multi-selection-actions button:disabled{opacity:.4;cursor:default}
+.multi-select-active #catalogLoadStatus{bottom:135px!important}
+.multi-select-active .toast{bottom:145px}
+@media(max-width:900px){.multi-selection-bar{flex-wrap:wrap}.multi-selection-copy{flex-basis:100%}.multi-selection-copy span{max-width:none}.multi-selection-actions{gap:6px}.multi-select-active #catalogLoadStatus{bottom:180px!important}}
+@media(max-width:760px){.studio-enabled .history #multiSelectToggle{width:auto!important;min-width:64px!important;padding:4px 7px!important;font-size:10px!important}.multi-selection-bar{left:8px;right:8px;bottom:10px;padding:10px;gap:8px}.multi-selection-copy{font-size:11px}.multi-selection-copy strong{font-size:12px}.multi-selection-actions{gap:5px;width:100%}.multi-selection-actions button,.multi-selection-actions select{font-size:11px;padding:6px;min-height:34px}.multi-selection-arrows button{min-width:30px;font-size:17px}.multi-select-active .toast{bottom:220px}}
