@@ -44,8 +44,8 @@
     {
       "path": "web-source/editor/index.html",
       "baseSha256": "47c8bff4d085271a6c02369102b3db67aa573098ddf62fc173684bcd2befd73e",
-      "bytes": 19356,
-      "sha256": "f63c2e5eab8a94f6159b250a9d67420c6660eb4f75ea32cc86ecad342e86ba3d"
+      "bytes": 19529,
+      "sha256": "53198af072ad570e856334c361b75e35fcfa00b15bb3b16c6b53f2adec5521e1"
     },
     {
       "path": "web-source/project-save.js",
@@ -148,6 +148,36 @@
       "baseSha256": null,
       "bytes": 11651,
       "sha256": "cd9c0aefa4c86dd466e65de33d5f27e457780f5a24f1e98c5a8d0a8cf08126ee"
+    },
+    {
+      "path": "web-source/editor/soff-catalog.js",
+      "baseSha256": null,
+      "bytes": 9397,
+      "sha256": "f088b90c6a737c5c449a71e274e8e6a9855e4c99a9dfae279fe156557255696b"
+    },
+    {
+      "path": "web-source/editor/soff-catalog.css",
+      "baseSha256": null,
+      "bytes": 429,
+      "sha256": "776e2278e1363e0814921374d9b1273357bc88bd958e3b70af0cf435d1b52756"
+    },
+    {
+      "path": "web-source/editor/soff-bridge.html",
+      "baseSha256": null,
+      "bytes": 427,
+      "sha256": "9fb8d5c5fb25147a71e4d650622891d187978544aa8aa3e148f47ec156138ffe"
+    },
+    {
+      "path": "web-source/editor/soff/adapter.js",
+      "baseSha256": null,
+      "bytes": 4459,
+      "sha256": "bd4d65bfb7d9166b182f731be615d0d0dcba7e5445af47669884435beafb2430"
+    },
+    {
+      "path": "web-source/editor/soff/bridge.js",
+      "baseSha256": null,
+      "bytes": 8719,
+      "sha256": "b43c04d7f5293a99a75dacfbec751907650ec6ac5125a789d6cad86facb11f99"
     }
   ]
 }

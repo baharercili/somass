@@ -1,0 +1,6 @@
+.soff-catalog-tabs{display:flex;gap:8px;flex-wrap:wrap;padding:12px 24px 0}
+.soff-catalog-tabs+.catalog-status{margin:8px 24px 0}
+.soff-catalog-tabs+.catalog-status:empty{display:none}
+#soffProductsOpen{background:#526346;color:#fff;border-color:#526346}
+#soffProductsOpen:disabled{opacity:.65;cursor:progress}
+@media(max-width:600px){.soff-catalog-tabs{padding:10px 16px 0}.soff-catalog-tabs+.catalog-status{margin:8px 16px 0}}
