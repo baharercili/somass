@@ -27,7 +27,7 @@
    $d('paintFitWall').checked=base.fitWall!==false;
    reference.innerHTML='<option value="band">Duvar boya bitişi · '+fmt((model.spaceSettings.glazingHeightCm??262)+(model.spaceSettings.glazingTopBandCm??70))+' cm</option>'+refs.map(v=>'<option value="'+esc(v.id)+'">'+esc((v.paintCode?v.paintCode+' · ':'')+(v.paintName||v.label)+' · '+fmt(v.bottomCm)+'–'+fmt(v.heightCm)+' cm')+'</option>').join('');
    const closest=column&&C?.closestReference(model,column,A),selectedRef=refs.find(v=>v.wallId===wall?.wall.id);
-   reference.value=o?.columnPaintAlignment?.source==='paint'?o.columnPaintAlignment.paintId:closest?.id||selectedRef?.id||refs[0]?.id||'band';
+   reference.value=o?.columnPaintAlignment?.source==='band'?'band':o?.columnPaintAlignment?.source==='paint'?o.columnPaintAlignment.paintId:closest?.id||selectedRef?.id||refs[0]?.id||'band';
    if(!reference.value)reference.value='band';match.checked=o?.columnPaintAlignment?.matchFinish===true;
    const band=(model.spaceSettings.glazingHeightCm??262)+(model.spaceSettings.glazingTopBandCm??70);
    mode.value=o?.columnPaintAlignment?'wall-align':editing?(Math.abs(base.heightCm-model.spaceSettings.ceilingHeightCm)<.01?'ceiling':Math.abs(base.heightCm-band)<.01?'band':'custom'):target.value==='column'?'wall-align':wall?.wall.roomId?'ceiling':'band';
