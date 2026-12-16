@@ -4,8 +4,20 @@
     {
       "path": "editor/index.html",
       "baseSha256": "5bf00c242f53f533d4b04b32a2e8d38705baa516034c41e31313223f8479c5e2",
-      "bytes": 20053,
-      "sha256": "17d4ecca4c2a62803c8165a05f6074e47a4010e1c1900f78117d56770fd67578"
+      "bytes": 20048,
+      "sha256": "f1e4c28d8157cd8e702bcc09fad1e15863fd147ef51caa3f6d32f28b9bfe4ca0"
+    },
+    {
+      "path": "view/index.html",
+      "baseSha256": "c92a5e1504d15c82a2f3ed9022b39db3183f2fc4521b112fad8f1bee2d254b7b",
+      "bytes": 2112,
+      "sha256": "f1040c07c1d2fe740563fe9a630ab5ef500fa9d5e6e70a3b5044e819e967be2a"
+    },
+    {
+      "path": "customer-share.js",
+      "baseSha256": "9a29f2662855f7fc069102b26c44f355f1379b3ce7a03bfb8c5810b28d4d97bf",
+      "bytes": 7376,
+      "sha256": "cc3f6b2445ff32b9c12a15415e6a56beffc0cf9113f91983fea253269d0312e8"
     },
     {
       "path": "wall-cladding-core.js",

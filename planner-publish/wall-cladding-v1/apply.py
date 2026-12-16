@@ -5,7 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 
-ALLOWED = {'editor/index.html', 'wall-cladding-core.js', 'wall-cladding.js', 'wall-cladding.css', 'decor-elements.js', 'decor-controls.js'}
+ALLOWED = {'editor/index.html', 'view/index.html', 'customer-share.js', 'wall-cladding-core.js', 'wall-cladding.js', 'wall-cladding.css', 'decor-elements.js', 'decor-controls.js'}
 ROOT = Path(__file__).resolve().parent
 
 def sha(data):
