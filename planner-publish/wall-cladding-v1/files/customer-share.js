@@ -1,10 +1,10 @@
 /* Small read-only HTML for the current placement. Shared 3D assets load from the published project. */
 (function(g){
  'use strict';
- const DEFAULT_BASE='https://baharercili.github.io/somass/', RELEASE='full-editor-20261216-cladding3';
+ const DEFAULT_BASE='https://baharercili.github.io/somass/', RELEASE='full-editor-20261216-panels1';
  const text=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const safeJSON=value=>JSON.stringify(value).replace(/[<>&\u2028\u2029]/g,c=>({'<':'\\u003c','>':'\\u003e','&':'\\u0026','\u2028':'\\u2028','\u2029':'\\u2029'}[c]));
- const permitted=new Set(['../vendor/three.min.js','readonly-libraries.js','../wall-cladding-core.js?v=20261216-cladding3','../decor-elements.js?v=20261216-cladding2','../somass-catalog/catalog-data.js','../native-file-codec.js','../native-file-transport.js','../vendor/GLTFLoader.js','../zara-rugs.js','../catalog-models.js','../catalog-rendering.js','../catalog-colors.js','current-plan.js','readonly-bridge.js','../space-3d.js','readonly-start.js']);
+ const permitted=new Set(['../vendor/three.min.js','readonly-libraries.js','../design-materials.js?v=20261216-panels1','../wall-cladding-core.js?v=20261216-cladding3','../decor-elements.js?v=20261216-cladding2','../somass-catalog/catalog-data.js','../native-file-codec.js','../native-file-transport.js','../vendor/GLTFLoader.js','../zara-rugs.js','../catalog-models.js','../catalog-rendering.js','../catalog-colors.js','current-plan.js','readonly-bridge.js','../space-3d.js','readonly-start.js']);
  function publicBase(value){const url=new URL(value||DEFAULT_BASE);if(!['https:','http:'].includes(url.protocol))throw Error('Sunum varlıklarının adresi geçersiz.');url.hash='';url.search='';if(!url.pathname.endsWith('/'))url.pathname+='/';return url;}
  function assetURL(src,base){const url=new URL(src,base);url.searchParams.set('v',RELEASE);return url.href;}
  function snapshotOf(value){const copy=JSON.parse(JSON.stringify(value));if(!copy||copy.version!==1||!Array.isArray(copy.walls)||!copy.walls.length||!Array.isArray(copy.objects)||!Array.isArray(copy.openings))throw Error('Paylaşılacak plan bulunamadı.');return copy;}
@@ -16,7 +16,7 @@
    if(src==='../native-file-transport.js')return '';
    scripts++;return '<script src="'+text(assetURL(src,templateURL))+'"><\/script>';
   });
-  if(seeds!==1||scripts!==14||!html.includes('id="canvasWrap"')||!html.includes('readonly-bridge.js'))throw Error('Müşteri sunum şablonu tamamlanamadı.');
+  if(seeds!==1||scripts!==15||!html.includes('id="canvasWrap"')||!html.includes('readonly-bridge.js'))throw Error('Müşteri sunum şablonu tamamlanamadı.');
   html=html.replace(/<link\s+rel="stylesheet"\s+href="([^"]+)"\s*>/g,(_,href)=>'<link rel="stylesheet" href="'+text(assetURL(href,templateURL))+'">');
   html=html.replace(/<title>[\s\S]*?<\/title>/,'<title>SO.MASS · '+text(snapshot.name||'3B mağaza sunumu')+'</title>');
   html=html.replace(/<h1>[\s\S]*?<\/h1>/,'<h1>'+text(snapshot.name||'Mağaza sunumu')+'</h1>');

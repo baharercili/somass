@@ -4,20 +4,26 @@
     {
       "path": "editor/index.html",
       "baseSha256": "5bf00c242f53f533d4b04b32a2e8d38705baa516034c41e31313223f8479c5e2",
-      "bytes": 20048,
-      "sha256": "6c985dcb47e9bf7a85f308edd44f56de13c0d15c3edc35f34f7a6d1620529747"
+      "bytes": 20065,
+      "sha256": "bc404576a4dff5f84d840b28676407db92eaa180b8a4366f2adfe037d37d6d73"
     },
     {
       "path": "view/index.html",
       "baseSha256": "c92a5e1504d15c82a2f3ed9022b39db3183f2fc4521b112fad8f1bee2d254b7b",
-      "bytes": 2112,
-      "sha256": "08a1d99c35a5cebe7b7a4fbd3aaad20f6e005304eede8c79f1e1e987f14033d2"
+      "bytes": 2178,
+      "sha256": "02794538f10116ff2174126d5b3aa3531317bdf0c76b163fbb83ed2334b373d4"
     },
     {
       "path": "customer-share.js",
       "baseSha256": "9a29f2662855f7fc069102b26c44f355f1379b3ce7a03bfb8c5810b28d4d97bf",
-      "bytes": 7376,
-      "sha256": "b0c296ae6586efe1f15b31024e4960f1227ed5b7562358568872da6ca0c834c1"
+      "bytes": 7418,
+      "sha256": "3436deaf98b213d181016af50e53b43e8b13c6f393db0676c7be503f3a538d40"
+    },
+    {
+      "path": "design-materials.js",
+      "baseSha256": "1b69e87bf7ff0bd745a44211ef16759a5e9c9ddce72826b911c9d2d1dc685875",
+      "bytes": 7832,
+      "sha256": "14a239ac40c7bc34967bf07c307c966d588b53e9c92078ab9c70361c775eebe1"
     },
     {
       "path": "wall-cladding-core.js",
