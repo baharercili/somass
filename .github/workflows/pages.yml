@@ -323,6 +323,8 @@ jobs:
         run: python3 planner-publish/soff-v1/apply.py --site _source/_site
       - name: Add multi-selection and group movement to the showroom planner
         run: python3 planner-publish/multiselect-v1/apply.py --site _source/_site
+      - name: Add wall-aligned column paint controls
+        run: python3 planner-publish/column-paint-v1/apply.py --site _source/_site
       - name: Include Klog Møbler storefront
         run: cp -R klog-mobler _source/_site/klog-mobler
       - name: Upload the assembled website

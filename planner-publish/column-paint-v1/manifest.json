@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "editor/index.html",
+      "baseSha256": "0c6e98f6425f32c67248a5f1ac01fd47bfc3d3a0ea4e8fcf07bb0282bbc5aaec",
+      "bytes": 19839,
+      "sha256": "2e5e291148facf3d921982d54313ab5bd5a0b3a237f0057af3e1268c3248e352"
+    },
+    {
+      "path": "column-paint.js",
+      "baseSha256": null,
+      "bytes": 9311,
+      "sha256": "44f9698f098dcabab0ddbed2360daeb443484b0c80ce5cf8f49b1dd92b213c32"
+    },
+    {
+      "path": "column-paint.css",
+      "baseSha256": null,
+      "bytes": 489,
+      "sha256": "3d8f77d650da8d26e3adb66280f98e2190aeafebcf9cb122fe2ab0c6e2873f59"
+    },
+    {
+      "path": "decor-elements.js",
+      "baseSha256": "bcb351c4cd1339b2e669c46c4ff6c2e1237de1d97945c4d01315006126b0b552",
+      "bytes": 26081,
+      "sha256": "4c8d2cf4285580df159e68a43e8716a18584a8fe8a35b123f9d3db8f1a6629e0"
+    },
+    {
+      "path": "decor-controls.js",
+      "baseSha256": "bf029cd19420fb8bb6708418c2e9e14ee01680db7bb1d39fa6a85be8c7b80cd0",
+      "bytes": 13928,
+      "sha256": "493440494ecaf6d74290aecf68a52baceb95a8d3fcfdb0a8665c466e0c0fe78c"
+    },
+    {
+      "path": "design-extras.js",
+      "baseSha256": "e1b2f0a97c73303745fd39e24aa5b4183db9d8e132f6d009f02794a0ec145952",
+      "bytes": 14874,
+      "sha256": "3a0211c6d81b91a1178b6ffc19f6f698e2a82ec8771fa07b56aab102b4daefd7"
+    },
+    {
+      "path": "ui-paint.js",
+      "baseSha256": "1d17f7b670dc73836a4e5e9843a054dcc0f064eac20a56b4788ee149f3f6190c",
+      "bytes": 22109,
+      "sha256": "29f06aead1de4061968b741213b395950986f9dc0548caa48e96d08e7433fa0b"
+    }
+  ]
+}

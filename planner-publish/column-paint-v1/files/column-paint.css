@@ -1,0 +1,6 @@
+.column-paint-alignment{grid-column:1/-1;background:#f1f4e9;border:1px solid #d1dbc5;border-radius:8px;padding:12px;display:grid;gap:10px}
+.column-paint-alignment[hidden]{display:none}
+.column-paint-alignment label{display:flex;flex-direction:column;gap:6px}
+.column-paint-alignment .decor-check{flex-direction:row;align-items:center}
+.column-paint-alignment p{font-size:12px;line-height:1.5;color:#657458;margin:0}
+#uiPaintColumns{background:#eef2e7;border-color:#c5d0b8;font-weight:600}
