@@ -5,7 +5,7 @@
       "path": "editor/index.html",
       "baseSha256": "0c6e98f6425f32c67248a5f1ac01fd47bfc3d3a0ea4e8fcf07bb0282bbc5aaec",
       "bytes": 19839,
-      "sha256": "c461a13504ed29da86a718c8a6c1a27e3f9aa973535ab7a2b12c8c426277bcd3"
+      "sha256": "5bf00c242f53f533d4b04b32a2e8d38705baa516034c41e31313223f8479c5e2"
     },
     {
       "path": "column-paint.js",
@@ -34,8 +34,8 @@
     {
       "path": "design-extras.js",
       "baseSha256": "e1b2f0a97c73303745fd39e24aa5b4183db9d8e132f6d009f02794a0ec145952",
-      "bytes": 14922,
-      "sha256": "0db42ab460d10fd81a56f8c11c79e905940b78323568d8051cd23a16a2ad34fb"
+      "bytes": 15239,
+      "sha256": "e6393ce2eaa13f8df76cd66e5bc26d0a97fa8466bd8a353c54d8a0b55752e763"
     },
     {
       "path": "ui-paint.js",

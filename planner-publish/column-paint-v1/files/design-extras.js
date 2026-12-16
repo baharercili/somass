@@ -30,7 +30,8 @@
    reference.value=o?.columnPaintAlignment?.source==='band'?'band':o?.columnPaintAlignment?.source==='paint'?o.columnPaintAlignment.paintId:closest?.id||selectedRef?.id||refs[0]?.id||'band';
    if(!reference.value)reference.value='band';match.checked=o?.columnPaintAlignment?.matchFinish===true;
    const band=(model.spaceSettings.glazingHeightCm??262)+(model.spaceSettings.glazingTopBandCm??70);
-   mode.value=o?.columnPaintAlignment?'wall-align':editing?(Math.abs(base.heightCm-model.spaceSettings.ceilingHeightCm)<.01?'ceiling':Math.abs(base.heightCm-band)<.01?'band':'custom'):target.value==='column'?'wall-align':wall?.wall.roomId?'ceiling':'band';
+   const missingReference=o?.columnPaintAlignment?.source==='paint'&&!refs.some(v=>v.id===o.columnPaintAlignment.paintId);
+   mode.value=missingReference?'custom':o?.columnPaintAlignment?'wall-align':editing?(Math.abs(base.heightCm-model.spaceSettings.ceilingHeightCm)<.01?'ceiling':Math.abs(base.heightCm-band)<.01?'band':'custom'):target.value==='column'?'wall-align':wall?.wall.roomId?'ceiling':'band';
    if(target.value==='column'&&!editing)$d('designName').value='Kolon boyası';
    function syncHeight(){
     const col=target.value==='column',aligned=col&&mode.value==='wall-align',option=mode.querySelector('[value="wall-align"]');option.hidden=option.disabled=!col;
@@ -51,7 +52,7 @@
    target.onchange=()=>{if(target.value==='column')mode.value='wall-align';syncHeight();};mode.onchange=syncHeight;reference.onchange=syncHeight;match.onchange=syncHeight;$d('paintFitWall').onchange=syncHeight;
    $d('paintSearch').oninput=()=>{limit=36;colours();};$d('paintMore').onclick=()=>{limit+=72;colours();};$d('paintEffect').value=base.paintEffect;$d('designFace').value=o?.wallAnchor?.side||0;$d('paintEffect').onchange=()=>{$d('paintStrength').disabled=$d('paintEffect').value!=='limewash';};
    $d('paintResults').onclick=e=>{const b=e.target.closest('[data-paint]');if(b){paint=g.SOMASS_JOTUN.colours.find(c=>c.code===b.dataset.paint);match.checked=false;colours();syncHeight();}};
-   colours();syncHeight();
+   colours();syncHeight();if(missingReference)$d('designExtraError').textContent='Referans duvar boyası artık yok. Kayıtlı alt ve üst kotlar korundu; istersen yeni bir hiza seçebilirsin.';
   }
   if(kind==='indoor-plant')pane.querySelectorAll('[data-plant-key]').forEach(b=>b.onclick=()=>{const p=g.SOMASS_BOTANICAL.species.find(p=>p.key===b.dataset.plantKey);base.plantKey=p.key;pane.querySelectorAll('[data-plant-key]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$d('designWidth').value=$d('designDepth').value=p.width;$d('designHeight').value=p.height;$d('designName').value=p.name;});
   if(kind==='indoor-plant')requestAnimationFrame(()=>{pane.querySelectorAll('[data-plant-key]').forEach(b=>{const p=g.SOMASS_BOTANICAL.species.find(p=>p.key===b.dataset.plantKey),url=g.SOMASS_MODEL_PREVIEW.render('plant-'+p.key,T=>g.SOMASS_BOTANICAL.build(T,{id:'preview',plantKey:p.key,x:0,y:0,w:p.width,h:p.width,heightCm:p.height,color:'#c7bdad',rotation:0}));if(url)b.querySelector('span').outerHTML=`<img class="design-model-thumb" src="${url}" alt="${p.name} 3B model">`;});});
