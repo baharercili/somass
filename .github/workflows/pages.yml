@@ -325,6 +325,8 @@ jobs:
         run: python3 planner-publish/multiselect-v1/apply.py --site _source/_site
       - name: Add wall-aligned column paint controls
         run: python3 planner-publish/column-paint-v1/apply.py --site _source/_site
+      - name: Add connected wall cladding controls
+        run: python3 planner-publish/wall-cladding-v1/apply.py --site _source/_site
       - name: Include Klog Møbler storefront
         run: cp -R klog-mobler _source/_site/klog-mobler
       - name: Upload the assembled website
@@ -389,4 +391,3 @@ jobs:
                       time.sleep(4)
           print('Verified storefront, 15 models, 15 posters and 18 studio photos at ' + base)
           PY
-

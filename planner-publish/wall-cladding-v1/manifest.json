@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "editor/index.html",
+      "baseSha256": "5bf00c242f53f533d4b04b32a2e8d38705baa516034c41e31313223f8479c5e2",
+      "bytes": 20053,
+      "sha256": "17d4ecca4c2a62803c8165a05f6074e47a4010e1c1900f78117d56770fd67578"
+    },
+    {
+      "path": "wall-cladding-core.js",
+      "baseSha256": null,
+      "bytes": 13529,
+      "sha256": "94489d524af52b57288b34f83c74fc6f601652d5b45384fb1c69e4e2b0290b37"
+    },
+    {
+      "path": "wall-cladding.js",
+      "baseSha256": null,
+      "bytes": 16297,
+      "sha256": "3af19cad4ef75eb9ba983917f23bdbd40a417ae919a84939a0222895fabbb13d"
+    },
+    {
+      "path": "wall-cladding.css",
+      "baseSha256": null,
+      "bytes": 2947,
+      "sha256": "8ca7a52a2e4d43a4cd6b2372fe72b8477f4ae9c1bb48d0679505be157854f879"
+    },
+    {
+      "path": "decor-elements.js",
+      "baseSha256": "4c8d2cf4285580df159e68a43e8716a18584a8fe8a35b123f9d3db8f1a6629e0",
+      "bytes": 28238,
+      "sha256": "8cad9b7eb49498f28928b6ef0a1d8660bc7bb7a0137da82c83494026027e2580"
+    },
+    {
+      "path": "decor-controls.js",
+      "baseSha256": "493440494ecaf6d74290aecf68a52baceb95a8d3fcfdb0a8665c466e0c0fe78c",
+      "bytes": 14478,
+      "sha256": "79038f67fbeaf6f7a1e5f0409c807ac6b4a9050d40bd20d07e7b90ef1f45f4a1"
+    }
+  ]
+}
