@@ -87,5 +87,5 @@
   }
   group.userData.disposeDecor=()=>{for(const x of geometries)x.dispose();for(const m of materials)m.dispose();};return group;
  }
- const api={walls,wallBay,columns,columnFrame,kinds,titles,isElement,mounted,resizable,create,validate,resolve,attach,transform,update,sample,length,world,footprint,panelRects,panelPieces,panelJointCenters,svg,build,frame};if(typeof module!=='undefined'&&module.exports)module.exports=api;g.SOMASS_DECOR=api;
+ const api={walls,wallBay,columns,columnFrame,kinds,titles,isElement,mounted,resizable,create,validate,resolve,attach,transform,update,sample,length,world,footprint,panelRects,panelPieces,panelJointCenters,svg,build,frame,timberTexture:wood};if(typeof module!=='undefined'&&module.exports)module.exports=api;g.SOMASS_DECOR=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
