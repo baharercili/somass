@@ -14,6 +14,7 @@ on:
       - 'collections-web-manifest.json'
       - 'collections-publish/**'
       - 'klog-mobler/**'
+      - 'secim/**'
 
 permissions:
   contents: read
@@ -329,6 +330,11 @@ jobs:
         run: python3 planner-publish/wall-cladding-v1/apply.py --site _source/_site
       - name: Include Klog Møbler storefront
         run: cp -R klog-mobler _source/_site/klog-mobler
+      - name: Include SO-MASS dining room selections and product comparisons
+        run: |
+          test -f secim/index.html
+          test ! -e _source/_site/secim
+          cp -R secim _source/_site/secim
       - name: Upload the assembled website
         id: upload-pages
         uses: actions/upload-pages-artifact@v4
