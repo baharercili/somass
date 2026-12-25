@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="theme-color" content="#faf9f6">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; connect-src 'self' https://somass-secim.createandgotr.chatgpt.site; base-uri 'none'; form-action 'none'; object-src 'none'">
+<link rel="icon" href="./favicon.svg">
+<title>SO-MASS · Styling seçimi</title>
+<link rel="stylesheet" href="./style.css?v=33">
+<script src="./library.js?v=32" defer></script>
+<script src="./kapak.js?v=32" defer></script>
+<script src="./banner.js?v=32" defer></script>
+<script src="./gallery.js?v=32" defer></script>
+<script src="./download.js?v=32" defer></script>
+<script src="./revision.js?v=32" defer></script>
+<script src="./app.js?v=34" defer></script>
+</head>
+<body>
+<div id="app">
+ <div class="wrap">
+  <div class="top"><b class="brand">SO-MASS</b><span id="status" role="status">Görseller hazırlanıyor…</span></div>
+  <div class="title">
+   <nav aria-label="Görsel listeleri" class="lists">
+    <a id="normalList" href="./">Styling seçimi</a>
+    <a id="dayList" href="./?sekme=gun">Gün ışığı</a>
+    <a id="styledList" href="./?sekme=stil">Stilize</a>
+    <a id="wowList" href="./?sekme=wow">✦ WOW</a>
+    <a id="revisionList" href="./?sekme=revize">Revize edilecek</a>
+    <a id="droppedList" href="./?sekme=elenen">Elenenler</a>
+   </nav>
+   <h1 id="pageTitle">Styling seçimi</h1>
+
+   <p id="summary">Mekân fotoğrafları</p>
+   <p id="wowIntro">Instagram, ana sayfa ve blog için öne çıkan kareleri <strong>✦ WOW</strong> ile işaretle.</p>
+   <p>Kararlar ve notlar otomatik olarak ortak kayda aktarılır.</p>
+  </div>
+ </div>
+ <header hidden id="tools"><div class="wrap controls">
+  <div id="modes" class="pair" hidden><button id="pending" aria-pressed="true">Bekleyen</button><button id="keep" aria-pressed="false">Kalsın</button><button id="reviewWow" aria-pressed="false" hidden>WOW</button><button id="homes" aria-pressed="false">Gerçek ev</button><button id="covers" aria-pressed="false" hidden>Kapaklar</button><button id="banners" aria-pressed="false" hidden>Bannerlar</button></div>
+  <div id="auditModes" class="pair" role="group" aria-label="Denetim durumu" hidden></div>
+  <select id="family" aria-label="Koleksiyon"><option value="">Tüm koleksiyonlar</option></select>
+  <select id="model" aria-label="Lucea modeli" hidden><option value="">Tüm modeller</option></select>
+  <input type="search" id="q" placeholder="Ürün, renk veya kod" aria-label="Ürün, renk veya kod">
+  <div id="groupFilter" class="pair" role="group" aria-label="Gruplama" hidden>
+   <button id="roomToggle" type="button" data-group="room" aria-pressed="false" aria-controls="grid" title="Aynı mekânda çekilen kareleri göster">Gruplular</button>
+   <button id="copiesToggle" type="button" data-group="copies" aria-pressed="false" aria-controls="grid" title="Aynı fotoğrafın tekrarlanan kayıtlarını göster">Tekrarlar</button>
+  </div>
+  <select id="siteFilter" aria-label="Site durumu" hidden>
+   <option value="">Site durumu</option><option value="var">Sitede var</option><option value="yok">Sitede yok</option><option value="add">Eklensin</option><option value="none">İşaretlenmemiş</option>
+  </select>
+  <button id="withText" aria-pressed="false" hidden>Promptlu</button>
+  <button id="all" aria-pressed="false">Tümü</button><button id="notes" aria-pressed="false">Notlar</button><button id="undo" hidden disabled>Geri al</button>
+ </div></header>
+ <main class="wrap"><p class="warning" id="bannerWarning" role="status"></p><p class="warning" id="coverWarning" role="status"></p><p hidden id="syncPlace" role="status"></p><p class="warning" id="revAlert" role="status"></p><div id="alert" role="status" hidden><span id="failure"></span><button id="retry">Yeniden dene</button></div><div id="grid"></div><p hidden id="empty">Bu seçimde başka fotoğraf kalmadı.</p></main>
+ <footer><button id="more" hidden>Daha fazla göster</button></footer>
+ <dialog id="zoom" aria-labelledby="label">
+  <div class="nav"><button id="prev" aria-label="Önceki">‹</button><span id="pos"></span><button id="next" aria-label="Sonraki">›</button><button class="wow" id="wowZoom" aria-pressed="false" aria-keyshortcuts="W"><span aria-hidden="true">✦</span> WOW <span class="wowCount"></span></button><button id="close" aria-label="Kapat">✕</button></div>
+
+  <div id="canvasBox">
+   <img id="big" alt="" draggable="false">
+   <div id="regions" hidden role="group" aria-label="İşaretli bölgeler" aria-describedby="drawHint"></div>
+  </div>
+  <div id="auditInfo" hidden></div>
+  <section id="revisionBox" aria-label="Revize ve bölge notları">
+   <div class="revTools"><button class="classification"></button><button class="revFlag"></button><button class="markArea" aria-pressed="false">Bölge işaretle</button></div>
+   <p id="drawHint" role="status" hidden>Hatalı yere dokun veya sürükleyerek çevresini çiz.</p>
+   <div id="editor" hidden>
+    <label for="regionNote">Bölge notu</label>
+    <textarea id="regionNote" rows="2" maxlength="600" placeholder="Bu bölgede ne değişmeli?"></textarea>
+    <div class="editButtons"><button id="discardMark">Vazgeç</button><button id="saveMark" class="main">Bölgeyi kaydet</button></div>
+   </div>
+   <p class="warning" id="revError" role="status"></p>
+   <div id="markList"></div>
+  </section>
+  <a id="proofFull" class="proofLink" target="_blank" rel="noopener">Ürün kıyasını aç</a><div id="zoomFile" class="download"></div>
+  <strong id="label"></strong><p id="details"></p><div id="angles"></div><div id="modalStatus"></div><p id="coverModalError" class="warning" role="status"></p><p id="wowInfo" role="status"></p><div id="pick" class="pick"></div>
+  <section id="promptBox" hidden aria-label="Prompt">
+
+   <div class="promptHead"><label for="pBody">Prompt metni</label><button type="button" id="copyPrompt">Kopyala</button></div>
+   <div id="versions" aria-label="Prompt sürümleri"></div>
+   <textarea id="pBody" rows="7" maxlength="12000" placeholder="Bu görsel için bir prompt yaz…"></textarea>
+   <div class="promptBar"><button id="savePrompt" class="main">Ortak kayda ekle</button><button id="resetPrompt">Özgün metne dön</button><button id="removePrompt" hidden>Sürümümü kaldır</button></div>
+   <p id="pHint" role="status"></p>
+  </section>
+  <div class="annotate">
+   <label for="note">Hata notu</label>
+   <textarea id="note" rows="2" maxlength="600" placeholder="Örn. Sağ ön ayak kısa görünüyor."></textarea>
+   <div class="noteBar"><span id="hint" role="status">Notun herkes tarafından görülebilir.</span><button id="saveNote" class="main">Notu kaydet</button></div>
+  </div>
+  <div id="others"></div>
+ </dialog>
+</div>
+<dialog id="coverDialog" aria-labelledby="coverTitle">
+ <div class="coverHead"><img id="coverPhoto" alt=""><div><h2 id="coverTitle">Ürün kapağı seç</h2><p id="coverName"></p></div></div>
+ <p id="coverReplace" role="status"></p><p>Seçimin ortak galeriye kaydedilir. Mağazada otomatik yayımlanmaz.</p>
+ <p class="warning" id="coverError" role="status"></p>
+ <div class="coverActions"><button id="coverCancel" type="button">Vazgeç</button><button class="main" type="button" id="coverSave">Kapağı değiştir</button></div>
+</dialog>
+<dialog id="bannerDialog" aria-labelledby="bannerHeading">
+ <form id="bannerForm">
+  <header class="bannerHead">
+   <div><h2 id="bannerHeading">Banner bilgileri</h2><div id="bannerName"></div></div>
+   <button type="button" id="bannerClose" aria-label="Kapat">×</button>
+  </header>
+  <div class="bannerContent">
+   <div class="bannerView">
+    <div class="bannerSample" aria-label="Banner önizlemesi">
+     <img id="bannerImage" alt="">
+     <div class="bannerCopy">
+      <span id="sampleEyebrow"></span>
+      <strong id="sampleTitle"></strong>
+      <p id="sampleBody"></p>
+      <span id="sampleButton"></span>
+     </div>
+    </div>
+    <div class="sampleCaption">Önizleme</div>
+   </div>
+   <div class="bannerFields">
+    <label>Üst başlık<input name="eyebrow" maxlength="100" placeholder="Yeni koleksiyon"></label>
+    <label>Ana başlık<input name="title" maxlength="180" placeholder="Banner başlığı"></label>
+    <label>Açıklama<textarea name="body" maxlength="600" rows="3" placeholder="Kısa tanıtım metni"></textarea></label>
+    <div class="bannerOptions">
+     <label>Buton yazısı<input name="button" maxlength="60" placeholder="Koleksiyonu keşfet"></label>
+     <label>Renk<input name="color" type="color" value="#285544" aria-label="Buton rengi"></label>
+     <label>Sıra<input name="position" type="text" inputmode="numeric" maxlength="3" placeholder="1" pattern="[1-9][0-9]{0,2}" title="1 ile 999 arasında bir sayı gir"></label>
+    </div>
+    <label>Bağlantı<input name="href" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="1024" placeholder="/collections/luna veya https://…"></label>
+    <label>Görselin alternatif metni<input name="alt" maxlength="300" placeholder="Fotoğrafta ne görünüyor?"></label>
+   </div>
+  </div>
+  <p class="bannerHint">Alanlar isteğe bağlı. Taslak bağlantıyı açan herkese görünür. Mağazada otomatik yayımlanmaz.</p>
+  <p id="bannerError" class="warning" role="alert"></p>
+  <div class="bannerActions">
+   <button type="button" id="bannerRemove" hidden>Banner’dan çıkar</button>
+   <button type="button" id="bannerCancel">Vazgeç</button>
+   <button type="submit" id="bannerSave" class="main">Kaydet</button>
+  </div>
+ </form>
+</dialog>
+<template id="card"><article>
+ <div class="frame">
+ <button class="photo"><img loading="lazy" decoding="async" alt=""><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></button>
+ <button class="wow" aria-pressed="false"><span aria-hidden="true">✦</span> WOW <span class="wowCount"></span></button>
+ </div>
+ <div class="name"></div><div class="caption"><span></span><span></span></div><div class="download"></div><div class="pick"></div>
+ <div class="revTools"><button class="classification"></button><button class="revFlag"></button><button class="markArea"></button></div>
+ <button class="write"></button>
+</article></template>
+<noscript>Görselleri açmak için JavaScript’i etkinleştir.</noscript>
+</body></html>

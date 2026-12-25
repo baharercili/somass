@@ -1,0 +1,112 @@
+'use strict';
+// Grid cards keep their small thumbnails. Only an explicit open or save fetches the large file.
+const photos=(()=>{
+ const formats={'image/jpeg':'jpg','image/png':'png','image/webp':'webp','image/avif':'avif'};
+ const pending=new Set();
+ let active;
+ function dimensions(a){return a.w+' × '+a.h+' px'}
+ async function load(x,signal){
+  const a=x.asset;
+  const response=await fetch(a.url,{
+   credentials:'omit',signal,headers:{Accept:'image/webp,image/jpeg,image/png'}
+  });
+  if(!response.ok)throw Error();
+  const blob=await response.blob(),ext=formats[blob.type];
+  if(!ext||!blob.size)throw Error();
+  const url=URL.createObjectURL(blob);
+  try{
+   const probe=new Image();
+   probe.src=url;
+   await probe.decode();
+   if(probe.naturalWidth!==a.w||probe.naturalHeight!==a.h)throw Error();
+   return {url,ext}
+  }catch(error){URL.revokeObjectURL(url);throw error}
+ }
+ function control(box,x){
+  box.replaceChildren();
+  box.dataset.file=x.code;
+  const a=x.asset;
+  if(!a){
+   box.textContent='Tam boy dosya bulunamadı';
+   return
+  }
+  const size=document.createElement('span'),btn=document.createElement('button');
+  size.textContent=dimensions(a);
+  btn.type='button';btn.textContent='Tam boy indir';
+  btn.setAttribute('aria-label',x.code+' · Tam boy indir · '+size.textContent);
+  btn.onclick=()=>save(box,x);
+  box.append(btn,size);
+  if(pending.has(x.code))state(box,'busy')
+ }
+ function state(box,status){
+  const button=box.querySelector('button');
+  if(!button)return;
+  button.disabled=status==='busy';
+  button.textContent=status==='busy'?'Hazırlanıyor…':status==='error'?'Tekrar indir':'Tam boy indir';
+  const message=box.querySelector('small')||document.createElement('small');
+  message.setAttribute('role','status');
+  message.textContent=status==='error'?'Tam boy açılamadı. Küçük dosya kaydedilmedi.':'';
+  if(status==='error')box.append(message);else message.remove()
+ }
+ async function save(box,x){
+  if(pending.has(x.code))return;
+  pending.add(x.code);
+  state(box,'busy');
+  let release,failed=false;
+  try{
+   const shown=active?.x===x?active:null;
+   const file=shown?.file||await load(x,AbortSignal.timeout(60000));
+   if(shown?.file!==file)release=file.url;
+   const anchor=document.createElement('a');
+   anchor.href=file.url;
+   anchor.download='SO-MASS-'+x.code+'-'+x.asset.w+'x'+x.asset.h+'.'+file.ext;
+   document.body.append(anchor);anchor.click();anchor.remove()
+  }catch{failed=true}
+  finally{
+   if(release)setTimeout(()=>URL.revokeObjectURL(release),30000);
+   pending.delete(x.code);
+   if(box.id!=='zoomFile'||active?.x===x)state(box,failed?'error':'ready');
+   const gridControl=document.querySelector('#grid [data-file="'+x.code+'"]');
+   if(gridControl&&gridControl!==box)state(gridControl,'ready');
+   if(active?.x===x&&box!==$('zoomFile'))state($('zoomFile'),'ready')
+  }
+ }
+ function close(){
+  if(!active)return;
+  active.abort.abort();
+  if(active.file)URL.revokeObjectURL(active.file.url);
+  $('big').removeAttribute('src');
+  $('big').removeAttribute('aria-busy');
+  active=null
+ }
+ async function open(x){
+  close();
+  const img=$('big'),box=$('zoomFile');
+  const item=active={x,abort:new AbortController()};
+  control(box,x);
+  if(!x.asset){img.src=x.full||x.src;return}
+  const button=box.querySelector('button');
+  button.disabled=true;button.textContent='Tam boy yükleniyor…';
+  img.setAttribute('aria-busy','true');
+  img.removeAttribute('src');
+  const timeout=setTimeout(()=>item.abort.abort(),60000);
+  try{
+   const file=await load(x,item.abort.signal);
+   if(active!==item){URL.revokeObjectURL(file.url);return}
+   item.file=file;img.src=file.url
+  }catch{
+   if(active!==item)return;
+   img.src=x.src;
+   const text=document.createElement('small');
+   text.textContent='Tam boy açılamadı. Önizleme gösteriliyor.';
+   box.append(text)
+  }finally{
+   clearTimeout(timeout);
+   if(active===item){
+    img.removeAttribute('aria-busy');
+    if(!pending.has(x.code)){button.disabled=false;button.textContent='Tam boy indir'}
+   }
+  }
+ }
+ return {control,open,close}
+})();
