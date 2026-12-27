@@ -1,5 +1,183 @@
 [
  {
+  "code": "L0021",
+  "title": "Shizen · Viking · Avila",
+  "desc": "Nebbia 1351 · Stilize",
+  "scene": "Lacivert duvar ve pirinç sarkıt",
+  "family": [
+   "Shizen",
+   "Viking",
+   "Avila"
+  ],
+  "src": "kucuk/L0021.jpg",
+  "proof": "kiyas/L0021.jpg",
+  "series": "Stilize",
+  "tags": [
+   "Natürel meşe",
+   "6 sandalye",
+   "Stilize",
+   "Ek seçki",
+   "S01 - Shizen ve Viking - Nebbia 1351",
+   "Nebbia 1351",
+   "Soft Touch"
+  ],
+  "cover": "takim11",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0022",
+  "title": "Shizen · Viking · Avila",
+  "desc": "Gün ışığı",
+  "scene": "Avila yan paneli ve Viking sırtı",
+  "family": [
+   "Shizen",
+   "Viking",
+   "Avila"
+  ],
+  "src": "kucuk/L0022.jpg",
+  "proof": "kiyas/L0022.jpg",
+  "series": "Gün ışığı",
+  "tags": [
+   "Natürel meşe",
+   "6 sandalye",
+   "Gün ışığı",
+   "Ek seçki",
+   "Avila yan paneli ve Viking sırtı"
+  ],
+  "cover": "takim12",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0023",
+  "title": "Diamond · Ruben · Avila 198",
+  "desc": "Lichene 1024 · Gün ışığı",
+  "scene": "Cumbalı köşe",
+  "family": [
+   "Diamond",
+   "Ruben",
+   "Avila"
+  ],
+  "src": "kucuk/L0023.jpg",
+  "proof": "kiyas/L0023.jpg",
+  "series": "Gün ışığı",
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Gün ışığı",
+   "Ek seçki",
+   "G02 - Diamond ve Ruben - Avila 198 - Lichene 1024",
+   "Lichene 1024",
+   "Soft Touch"
+  ],
+  "cover": "takim13",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0024",
+  "title": "Shizen · Viking · Avila 150",
+  "desc": "Alloro 1030 · Stilize",
+  "scene": "Bordo kemer",
+  "family": [
+   "Shizen",
+   "Viking",
+   "Avila"
+  ],
+  "src": "kucuk/L0024.jpg",
+  "proof": "kiyas/L0024.jpg",
+  "series": "Stilize",
+  "tags": [
+   "Koyu meşe",
+   "6 sandalye",
+   "Stilize",
+   "Ek seçki",
+   "S03 - Shizen ve Viking - Avila 150 - Alloro 1030",
+   "Alloro 1030",
+   "Veronza"
+  ],
+  "cover": "takim14",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0025",
+  "title": "Shizen · Viking · Avila 150",
+  "desc": "Sabbia 1200 · Stilize",
+  "scene": "Kemerli duvar panoları",
+  "family": [
+   "Shizen",
+   "Viking",
+   "Avila"
+  ],
+  "src": "kucuk/L0025.jpg",
+  "proof": "kiyas/L0025.jpg",
+  "series": "Stilize",
+  "tags": [
+   "Koyu meşe",
+   "6 sandalye",
+   "Stilize",
+   "Ek seçki",
+   "S03 - Shizen ve Viking - Avila 150 - Sabbia 1200",
+   "Sabbia 1200",
+   "Soft Touch"
+  ],
+  "cover": "takim15",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0026",
+  "title": "Henlow ilaveli · Ligna · Avila 198",
+  "desc": "Rame 1012 · Stilize",
+  "scene": "Mavi duvar ve üçlü sarkıt",
+  "family": [
+   "Henlow",
+   "Ligna",
+   "Avila"
+  ],
+  "src": "kucuk/L0026.jpg",
+  "proof": "kiyas/L0026.jpg",
+  "series": "Stilize",
+  "tags": [
+   "Natürel meşe",
+   "6 sandalye",
+   "Stilize",
+   "Ek seçki",
+   "S05 - Henlow ilaveli ve Ligna - Avila 198 - Rame 1012",
+   "Rame 1012",
+   "Veronza"
+  ],
+  "cover": "takim16",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0027",
+  "title": "Shizen · Viking · Avila",
+  "desc": "Gün ışığı",
+  "scene": "Shizen masa çevresinde altı Viking",
+  "family": [
+   "Shizen",
+   "Viking",
+   "Avila"
+  ],
+  "src": "kucuk/L0027.jpg",
+  "proof": "kiyas/L0027.jpg",
+  "series": "Gün ışığı",
+  "tags": [
+   "Natürel meşe",
+   "6 sandalye",
+   "Gün ışığı",
+   "Ek seçki",
+   "Shizen masa çevresinde altı Viking"
+  ],
+  "cover": "takim17",
+  "archived": false,
+  "library": false
+ },
+ {
   "code": "L0011",
   "title": "Henlow 160 · Luna · Cut Out 158",
   "desc": "Rame 1012 · Gün ışığı",
