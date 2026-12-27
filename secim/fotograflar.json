@@ -1,5 +1,245 @@
 [
  {
+  "code": "L0028",
+  "title": "Henlow 160 · Luna · Cut Out 158",
+  "desc": "Lichene 1024 · Stilize",
+  "scene": "Amsterdam · Yeşil doğramalar",
+  "family": [
+   "Henlow",
+   "Luna",
+   "Cut Out"
+  ],
+  "src": "kucuk/L0028.jpg",
+  "proof": "kiyas/L0028.jpg",
+  "series": "Stilize",
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Lichene 1024",
+   "Stilize",
+   "Luma"
+  ],
+  "cover": "takim18",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0029",
+  "title": "Diamond 120 · Luna · Breeze",
+  "desc": "Sabbia 1200 · Stilize",
+  "scene": "Paris · Pudra mavisi",
+  "family": [
+   "Diamond",
+   "Luna",
+   "Breeze"
+  ],
+  "src": "kucuk/L0029.jpg",
+  "proof": "kiyas/L0029.jpg",
+  "series": "Stilize",
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Sabbia 1200",
+   "Stilize",
+   "Luma"
+  ],
+  "cover": "takim19",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0030",
+  "title": "Shizen · Luna · Fluted 160",
+  "desc": "Cacao 1035 · Stilize",
+  "scene": "Milano · Fıstık yeşili",
+  "family": [
+   "Shizen",
+   "Luna",
+   "Fluted"
+  ],
+  "src": "kucuk/L0030.jpg",
+  "proof": "kiyas/L0030.jpg",
+  "series": "Stilize",
+  "tags": [
+   "Natürel meşe",
+   "6 sandalye",
+   "Cacao 1035",
+   "Stilize",
+   "Luma"
+  ],
+  "cover": "takim20",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0031",
+  "title": "Shizen · Luna · Cut Out 185",
+  "desc": "Conchiglia 1008 · Stilize",
+  "scene": "Edinburgh · Ahşap pervazlar",
+  "family": [
+   "Shizen",
+   "Luna",
+   "Cut Out"
+  ],
+  "src": "kucuk/L0031.jpg",
+  "proof": "kiyas/L0031.jpg",
+  "series": "Stilize",
+  "tags": [
+   "Koyu meşe",
+   "6 sandalye",
+   "Conchiglia 1008",
+   "Stilize",
+   "Luma"
+  ],
+  "cover": "takim21",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0032",
+  "title": "Diamond 120 · Luna · Breeze",
+  "desc": "Pietra 1246 · Stilize",
+  "scene": "Barselona · Petrol yeşili seramik",
+  "family": [
+   "Diamond",
+   "Luna",
+   "Breeze"
+  ],
+  "src": "kucuk/L0032.jpg",
+  "proof": "kiyas/L0032.jpg",
+  "series": "Stilize",
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Pietra 1246",
+   "Stilize",
+   "Luma"
+  ],
+  "cover": "takim22",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0033",
+  "title": "Henlow 160 · Luna · Cut Out 158",
+  "desc": "Lichene 1024 · Gün ışığı",
+  "scene": "Kopenhag · Pencere önü",
+  "family": [
+   "Henlow",
+   "Luna",
+   "Cut Out"
+  ],
+  "src": "kucuk/L0033.jpg",
+  "proof": "kiyas/L0033.jpg",
+  "series": "Gün ışığı",
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Lichene 1024",
+   "Gün ışığı",
+   "Luma"
+  ],
+  "cover": "takim18",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0034",
+  "title": "Diamond 120 · Luna · Breeze",
+  "desc": "Sabbia 1200 · Gün ışığı",
+  "scene": "İstanbul · Leylaklar",
+  "family": [
+   "Diamond",
+   "Luna",
+   "Breeze"
+  ],
+  "src": "kucuk/L0034.jpg",
+  "proof": "kiyas/L0034.jpg",
+  "series": "Gün ışığı",
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Sabbia 1200",
+   "Gün ışığı",
+   "Luma"
+  ],
+  "cover": "takim19",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0035",
+  "title": "Shizen · Luna · Fluted 160",
+  "desc": "Cacao 1035 · Gün ışığı",
+  "scene": "Katalonya · Kireç sıva",
+  "family": [
+   "Shizen",
+   "Luna",
+   "Fluted"
+  ],
+  "src": "kucuk/L0035.jpg",
+  "proof": "kiyas/L0035.jpg",
+  "series": "Gün ışığı",
+  "tags": [
+   "Natürel meşe",
+   "6 sandalye",
+   "Cacao 1035",
+   "Gün ışığı",
+   "Luma"
+  ],
+  "cover": "takim20",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0036",
+  "title": "Shizen · Luna · Cut Out 185",
+  "desc": "Conchiglia 1008 · Gün ışığı",
+  "scene": "Viyana · Sabah ışığı",
+  "family": [
+   "Shizen",
+   "Luna",
+   "Cut Out"
+  ],
+  "src": "kucuk/L0036.jpg",
+  "proof": "kiyas/L0036.jpg",
+  "series": "Gün ışığı",
+  "tags": [
+   "Koyu meşe",
+   "6 sandalye",
+   "Conchiglia 1008",
+   "Gün ışığı",
+   "Luma"
+  ],
+  "cover": "takim21",
+  "archived": false,
+  "library": false
+ },
+ {
+  "code": "L0037",
+  "title": "Diamond 120 · Luna · Breeze",
+  "desc": "Pietra 1246 · Gün ışığı",
+  "scene": "Anvers · Köşe pencere",
+  "family": [
+   "Diamond",
+   "Luna",
+   "Breeze"
+  ],
+  "src": "kucuk/L0037.jpg",
+  "proof": "kiyas/L0037.jpg",
+  "series": "Gün ışığı",
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Pietra 1246",
+   "Gün ışığı",
+   "Luma"
+  ],
+  "cover": "takim22",
+  "archived": false,
+  "library": false
+ },
+ {
   "code": "L0021",
   "title": "Shizen · Viking · Avila",
   "desc": "Nebbia 1351 · Stilize",
