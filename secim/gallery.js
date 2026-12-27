@@ -11,6 +11,14 @@ const album=(()=>{
   if(text)el.textContent=text;
   return el
  };
+ const shoots=new Map();
+ function overviewLink(shoot){
+  const a=node('a','proofLink',shoot.name+' · Genel görünüm');
+  a.href=shoot.overview;
+  a.target='_blank';
+  a.rel='noopener';
+  return a
+ }
  function combine(styling,images,groups){
   const pool=new Map();
   for(const x of styling)pool.set(x.code,{...x,fromStyle:true,kind:'photo'});
@@ -26,6 +34,16 @@ const album=(()=>{
   }
   for(const codes of groups.copies){
    for(const code of codes)if(pool.has(code))pool.get(code).copy=codes[0]
+  }
+  shoots.clear();
+  for(const shoot of groups.shoots||[]){
+   shoots.set(shoot.name,shoot);
+   for(const code of shoot.codes){
+    const x=pool.get(code);
+    if(!x)continue;
+    x.shoot=shoot;
+    x.family=[...new Set([...x.family,shoot.name])]
+   }
   }
   return [...pool.values()]
  }
@@ -73,6 +91,8 @@ const album=(()=>{
   if(rooms)parts.push(rooms+' mekân grubu');
   if(items.length>n)parts.push((items.length-n)+' kopya birleştirildi');
   $('summary').textContent=parts.join(' · ');
+  const shoot=shoots.get($('family').value);
+  if(shoot)$('summary').append('  ·  ',overviewLink(shoot));
  }
  function face(list){
   return list.find(x=>x.code===selected.get(groupId(x)))||list.find(coverPicker.selected)||list[0]
@@ -167,6 +187,7 @@ const album=(()=>{
  function modal(x){
   const list=view.filter(y=>groupId(y)===groupId(x));
   $('angles').replaceChildren();
+  if(x.shoot)$('angles').append(overviewLink(x.shoot));
   if(list.includes(x)){
    selected.set(groupId(x),x.code);
    if(list.length>1){

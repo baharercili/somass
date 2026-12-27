@@ -1,1 +1,39 @@
-{"rooms": {}, "copies": [], "details": {}}
+{
+ "rooms": {},
+ "copies": [],
+ "details": {},
+ "shoots": [
+  {
+   "name": "Luna Seri 03",
+   "overview": "kiyas/luna-seri-03.jpg",
+   "codes": [
+    "L0001",
+    "L0002",
+    "L0003",
+    "L0004",
+    "L0005",
+    "L0006",
+    "L0007",
+    "L0008",
+    "L0009",
+    "L0010"
+   ]
+  },
+  {
+   "name": "Luna Seri 04",
+   "overview": "kiyas/luna-seri-04.jpg",
+   "codes": [
+    "L0011",
+    "L0012",
+    "L0013",
+    "L0014",
+    "L0015",
+    "L0016",
+    "L0017",
+    "L0018",
+    "L0019",
+    "L0020"
+   ]
+  }
+ ]
+}
