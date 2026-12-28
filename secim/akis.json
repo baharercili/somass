@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1604",
+   "title": "Henlow 160 · Luna · Cut Out 158",
+   "desc": "Biscotto 1133 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Cut",
+    "Seri 10"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Biscotto 1133",
+    "Gün ışığı"
+   ],
+   "cover": "seri10xaK",
+   "archived": false,
+   "library": false,
+   "scene": "Ahşap jaluzi, sonbahar dalı ve gün ışığı",
+   "src": "kucuk/L1604.jpg",
+   "proof": "kiyas/L1604.jpg",
+   "checks": [
+    "Luna · Biscotto 1133 döşemeli dört sandalye ikişerli yerleşmiş. Sağda alçak kuşağın altına inen döşeme, kıvrımlı oturum ve eğik arka ayaklar seçiliyor.",
+    "Henlow 160 · İnce sabit tabla, yumuşatılmış köşeler, koyu düz alt kayıt ve uzun incelen köşe ayakları görülüyor. Uzak ayaklar kısmen sandalyelerin arkasında.",
+    "Cut Out 158 · İki yarım daire tutamak, dört kanattaki dik ahşap damarları, düz sol yan panel ve alttaki kısa iç destekler ayrı ayrı görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1604.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1601",
    "title": "Diamond 120 · Luna · Cut Out 185",
    "desc": "Ecrù 1015 · Gün ışığı",
