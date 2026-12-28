@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1658",
+   "title": "Diamond 120 · Luna · Fluted 160",
+   "desc": "Mimosa 1017 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Fluted",
+    "Seri 12"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Mimosa 1017",
+    "Stilize"
+   ],
+   "cover": "seri12xTZ",
+   "archived": false,
+   "library": false,
+   "scene": "Fıstık yeşili çizgili duvar ve cumbadan gelen ışıkta koyu meşe takım",
+   "src": "kucuk/L1658.jpg",
+   "proof": "kiyas/L1658.jpg",
+   "checks": [
+    "Luna · Dört Mimosa 1017 sandalye var. Önde alçak arka kuşaklar, altlarındaki döşeme ve oturağa dönen sürekli kumaş yüzey seçiliyor.",
+    "Diamond 120 · Dairesel sabit tabla, kademeli kenar, kısa orta bağlantı ve farklı noktalara basan dört açılı destek görülüyor. Çay takımı tabla damarının bir kısmını örtüyor.",
+    "Fluted 160 · Dört geniş dalgalı kapak, düz sol yan yüz, gerideki alt kayıt ve iki levha ayak açıkça görülüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405814034705",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1658.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1655",
    "title": "Diamond 120 · Luna · Fluted 160",
    "desc": "Grafite 1289 · Stilize",
