@@ -1,6 +1,88 @@
 [
  {
   "photo": {
+   "code": "L1678",
+   "title": "Henlow 145 · Luna · Avila 150",
+   "desc": "Castagna 1041 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Avila",
+    "Seri 13"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Castagna 1041",
+    "Gün ışığı"
+   ],
+   "cover": "seri13EHi",
+   "archived": false,
+   "library": false,
+   "scene": "Cumbalı yemek odasında sedir, eski ahşap döşeme, yosun yeşili halı ve masada açık bir kitap.",
+   "src": "kucuk/L1678.jpg",
+   "proof": "kiyas/L1678.jpg",
+   "checks": [
+    "Luna · Castagna 1041 mikro bukle, dört sandalye, arka ahşap kayıtların altında kalan kumaş panel ve koyu meşe gövde.",
+    "Henlow 145 · Kapalı dikdörtgen tabla, tek enine birleşim, düz kayıt ve dört köşede aşağı doğru incelen ayaklar.",
+    "Avila 150 · Koyu meşe çerçeveli yan panel, üç çekmece, üç kapak, yatay gömme kanal ve kısa eğimli ayaklar."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813969169",
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1678.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
+   "code": "L1677",
+   "title": "Shizen ilaveli · Luna · Cut Out 158",
+   "desc": "Cacao 1035 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Shizen",
+    "Cut",
+    "Seri 13"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Cacao 1035",
+    "Gün ışığı"
+   ],
+   "cover": "seri13Dbs",
+   "archived": false,
+   "library": false,
+   "scene": "Boğaza bakan ahşap pencerelerden süzülen gün ışığı, keten tül ve çivit mavisi yolluk.",
+   "src": "kucuk/L1677.jpg",
+   "proof": "kiyas/L1677.jpg",
+   "checks": [
+    "Luna · Cacao 1035 mikro bukleli dört sandalye, ön ikide sırtın arka kaydı, döşeme devamı ve natürel ayaklar görünüyor.",
+    "Shizen ilaveli · Enine tek orta hat, kapalı tablanın ince kenarı, köşe dönüşü ve iki yöne açılan ayaklar kontrol edildi.",
+    "Cut Out 158 · Dört düz kapak üzerinde iki yarım daire oyuk, düz sol yan yüz, içe alınmış kısa yuvarlatılmış ayaklar."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811020049",
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/cut-out-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1677.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1672",
    "title": "Diamond 120 · Luna · Fluted 160",
    "desc": "Alloro 1030 · Stilize",
