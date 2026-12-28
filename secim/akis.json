@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1689",
+   "title": "Breeze raflı ünite",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Breeze",
+    "Seri 15"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Gün ışığı"
+   ],
+   "cover": "seri15L1689",
+   "archived": false,
+   "library": false,
+   "scene": "Keten perdeli pencereyle açık renk kanepenin arasında, eski parke üzerinde yandan aydınlanan raflı ünite.",
+   "src": "kucuk/L1689.jpg",
+   "proof": "kiyas/L1689.jpg",
+   "checks": [
+    "Breeze · Altı göz, açık ön yüz, yan yüzde köşelerle birlikte yedi dikme, kesintisiz çıtalar ve yere yakın gömme kaide."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/breeze-rafli-unite-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1689.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1690",
    "title": "X tabure",
    "desc": "Lale Masif Soluk Yeşil · Tekil ürün",
