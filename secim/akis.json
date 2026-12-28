@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1688",
+   "title": "Watkins dresuar - 90 cm",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Watkins",
+    "Seri 15"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Gün ışığı"
+   ],
+   "cover": "seri15L1688",
+   "archived": false,
+   "library": false,
+   "scene": "Keten perdeden gelen yumuşak yan ışık, kırık beyaz sıva, balıksırtı parke ve mavi yolluklu antre.",
+   "src": "kucuk/L1688.jpg",
+   "proof": "kiyas/L1688.jpg",
+   "checks": [
+    "Watkins 90 cm · Koyu meşe kavisli gövde, yan yüzde iki yatay birleşim, tek kulpsuz çekmece ve dışa açılan dört ince ayak."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-dresuar-90-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1688.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1684",
    "title": "Orden kiler dolabı",
    "desc": "Koyu Meşe · Tekil ürün",
