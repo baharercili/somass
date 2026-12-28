@@ -6,17 +6,17 @@
 <meta name="referrer" content="strict-origin">
 <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <meta name="theme-color" content="#faf9f6">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; connect-src 'self' https://somass-secim.createandgotr.chatgpt.site; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; connect-src 'self' https://somass-secim.createandgotr.chatgpt.site https://raw.githubusercontent.com/baharercili/somass/; base-uri 'none'; form-action 'none'; object-src 'none'">
 <link rel="icon" href="./favicon.svg">
 <title>SO-MASS · Styling seçimi</title>
-<link rel="stylesheet" href="./style.css?v=33">
-<script src="./library.js?v=32" defer></script>
-<script src="./kapak.js?v=32" defer></script>
-<script src="./banner.js?v=32" defer></script>
-<script src="./gallery.js?v=35" defer></script>
-<script src="./download.js?v=32" defer></script>
-<script src="./revision.js?v=32" defer></script>
-<script src="./app.js?v=35" defer></script>
+<link rel="stylesheet" href="./style.css?v=36">
+<script src="./library.js?v=36" defer></script>
+<script src="./kapak.js?v=36" defer></script>
+<script src="./banner.js?v=36" defer></script>
+<script src="./gallery.js?v=36" defer></script>
+<script src="./download.js?v=36" defer></script>
+<script src="./revision.js?v=36" defer></script>
+<script src="./app.js?v=36" defer></script>
 </head>
 <body>
 <div id="app">
@@ -29,9 +29,14 @@
     <a id="styledList" href="./?sekme=stil">Stilize</a>
     <a id="wowList" href="./?sekme=wow">✦ WOW</a>
     <a id="revisionList" href="./?sekme=revize">Revize edilecek</a>
-    <a id="droppedList" href="./?sekme=elenen">Elenenler</a>
+    <a id="droppedList" href="./?sekme=gitsinler">Gitsinler <span id="rejectedCount" hidden></span></a>
    </nav>
    <h1 id="pageTitle">Styling seçimi</h1>
+   <nav id="importNav" aria-label="Yemek odası takımları" hidden>
+    <strong>Yemek odası takımları</strong>
+    <a id="reviewedPhotos" href="./?koleksiyon=Yemek%20odas%C4%B1%20tak%C4%B1mlar%C4%B1">Seçimdekiler <span></span></a>
+    <a id="rejectedPhotos" href="./?sekme=gitsinler&amp;koleksiyon=Yemek%20odas%C4%B1%20tak%C4%B1mlar%C4%B1">Gitsinler <span></span></a>
+   </nav>
 
    <p id="summary">Mekân fotoğrafları</p>
    <p id="wowIntro">Instagram, ana sayfa ve blog için öne çıkan kareleri <strong>✦ WOW</strong> ile işaretle.</p>

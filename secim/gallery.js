@@ -47,7 +47,7 @@ const album=(()=>{
   }
   return [...pool.values()]
  }
- const accepted=x=>choices(x.code).some(r=>r.choice==='k');
+ const accepted=x=>stats(x).keep;
  function visible(x){
   if(revisionPage)return revisions.get(x).requested;
   if(dropped)return stats(x).blocked;

@@ -9,7 +9,7 @@ async function openLibrary(){
  const button=(name,action)=>{const b=document.createElement('button');b.type='button';b.textContent=name;b.onclick=action;return b};
  function init(){
   $('app').classList.add('library');
-  const title=section||(dropped?'Elenenler':'Styling seçimi');
+  const title=section||(dropped?'Gitsinler':'Styling seçimi');
   if(!wowPage&&!revisionPage){
    document.title='SO-MASS · '+title;
    $('pageTitle').textContent=title;
@@ -24,7 +24,7 @@ async function openLibrary(){
   $('siteFilter').hidden=inspiration;
   $('siteFilter').onchange=reset;
   const scope=$('groupFilter'),styling=!inspiration&&!wowPage&&!revisionPage;
-  if(dropped)$('wowIntro').textContent='Gitsin dediğin kareleri buradan geri alabilir veya Kalsın ile seçebilirsin.';const intro=$('wowIntro').textContent;
+  if(dropped)$('wowIntro').textContent='Kontrol klasöründe bulunmayan ve sonradan elenen kareler burada. “Kalsın” kareyi seçime taşır. “Bekleyenlere geri al” kararı kaldırır.';const intro=$('wowIntro').textContent;
   scope.hidden=!items.some(x=>x.room||x.copy);
   $('copiesToggle').hidden=inspiration;
   if(styling&&params.get('grup')==='mekan')grouping='room';

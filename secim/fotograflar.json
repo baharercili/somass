@@ -896,5 +896,4271 @@
   "cover": "takim5",
   "archived": false,
   "library": false
+ },
+ {
+  "code": "L0038",
+  "title": "02A · Shizen ve Viking",
+  "desc": "Genel görünüm · Nebbia 1351",
+  "scene": "",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0038.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "02A - Genel görünüm - Nebbia 1351.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0039",
+  "title": "02B · Shizen ve Viking",
+  "desc": "Karşı açı · Nebbia 1351",
+  "scene": "",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0039.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "02B - Karşı açı - Nebbia 1351.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0040",
+  "title": "02C · Shizen ve Viking",
+  "desc": "Yakın plan · Nebbia 1351",
+  "scene": "",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0040.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "02C - Yakın plan - Nebbia 1351.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0041",
+  "title": "03A · Henlow Elips ve Luna",
+  "desc": "Genel görünüm · Castagna 1041",
+  "scene": "",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0041.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "03A - Genel görünüm - Castagna 1041.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0042",
+  "title": "03B · Henlow Elips ve Luna",
+  "desc": "Karşı açı · Castagna 1041",
+  "scene": "",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0042.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "03B - Karşı açı - Castagna 1041.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0043",
+  "title": "04A · Diamond ve Ruben",
+  "desc": "Genel görünüm · Eucalipto 1355",
+  "scene": "",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond",
+   "Ruben"
+  ],
+  "src": "kucuk/L0043.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "04A - Genel görünüm - Eucalipto 1355.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0044",
+  "title": "04B · Diamond ve Ruben",
+  "desc": "Karşı açı · Eucalipto 1355",
+  "scene": "",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond",
+   "Ruben"
+  ],
+  "src": "kucuk/L0044.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "04B - Karşı açı - Eucalipto 1355.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0045",
+  "title": "04C · Diamond ve Ruben",
+  "desc": "Yakın plan · Eucalipto 1355",
+  "scene": "",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond",
+   "Ruben"
+  ],
+  "src": "kucuk/L0045.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "04C - Yakın plan - Eucalipto 1355.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0046",
+  "title": "05A · Henlow Elips ve Ruben",
+  "desc": "Genel görünüm · Moka 1219",
+  "scene": "Adaçayı panelli oda",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow",
+   "Ruben"
+  ],
+  "src": "kucuk/L0046.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "05A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0047",
+  "title": "05B · Henlow Elips ve Ruben",
+  "desc": "Karşı açı · Moka 1219",
+  "scene": "Adaçayı panelli oda",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow",
+   "Ruben"
+  ],
+  "src": "kucuk/L0047.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "05B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0048",
+  "title": "05C · Henlow Elips ve Ruben",
+  "desc": "Kumaş ve sandalye · Moka 1219",
+  "scene": "Adaçayı panelli oda",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow",
+   "Ruben"
+  ],
+  "src": "kucuk/L0048.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "05C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0049",
+  "title": "06A · Diamond Yuvarlak ve Luna",
+  "desc": "Genel görünüm · Conchiglia 1008",
+  "scene": "Sarı ipek perdeli salon",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Diamond"
+  ],
+  "src": "kucuk/L0049.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "06A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0050",
+  "title": "06B · Diamond Yuvarlak ve Luna",
+  "desc": "Karşı açı · Conchiglia 1008",
+  "scene": "Sarı ipek perdeli salon",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Diamond"
+  ],
+  "src": "kucuk/L0050.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "06B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0051",
+  "title": "06C · Diamond Yuvarlak ve Luna",
+  "desc": "Kumaş ve sandalye · Conchiglia 1008",
+  "scene": "Sarı ipek perdeli salon",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Diamond"
+  ],
+  "src": "kucuk/L0051.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "06C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0052",
+  "title": "07A · Shizen ve Viking",
+  "desc": "Genel görünüm · Lichene 1024",
+  "scene": "Kırmızı lake kapılı salon",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0052.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "07A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0053",
+  "title": "07B · Shizen ve Viking",
+  "desc": "Karşı açı · Lichene 1024",
+  "scene": "Kırmızı lake kapılı salon",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0053.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "07B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0054",
+  "title": "07C · Shizen ve Viking",
+  "desc": "Kumaş ve sandalye · Lichene 1024",
+  "scene": "Kırmızı lake kapılı salon",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0054.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "07C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0055",
+  "title": "08A · Henlow Elips ve Luna",
+  "desc": "Genel görünüm · Rame 1012",
+  "scene": "Göl manzaralı pencere",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0055.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "08A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0056",
+  "title": "08B · Henlow Elips ve Luna",
+  "desc": "Karşı açı · Rame 1012",
+  "scene": "Göl manzaralı pencere",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0056.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "08B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0057",
+  "title": "10A · Shizen ve Luna",
+  "desc": "Genel görünüm · Ecrù 1015",
+  "scene": "Çizgili storlu yemek odası",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Shizen"
+  ],
+  "src": "kucuk/L0057.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "10A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0058",
+  "title": "10B · Shizen ve Luna",
+  "desc": "Karşı açı · Ecrù 1015",
+  "scene": "Çizgili storlu yemek odası",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Shizen"
+  ],
+  "src": "kucuk/L0058.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "10B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0059",
+  "title": "10C · Shizen ve Luna",
+  "desc": "Kumaş ve sandalye · Ecrù 1015",
+  "scene": "Çizgili storlu yemek odası",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Shizen"
+  ],
+  "src": "kucuk/L0059.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "10C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0060",
+  "title": "13A · Shizen ve Viking",
+  "desc": "Genel görünüm · Eucalipto 1355 + Mimosa 1017",
+  "scene": "Koyu yeşil pervaz",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0060.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "13A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0061",
+  "title": "13B · Shizen ve Viking",
+  "desc": "Karşı açı · Eucalipto 1355 + Mimosa 1017",
+  "scene": "Koyu yeşil pervaz",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0061.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "13B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0062",
+  "title": "14A · Henlow Elips ve Luna",
+  "desc": "Genel görünüm · Cacao 1035 + Moka 1219",
+  "scene": "Pembe taşlı daire",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0062.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "14A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0063",
+  "title": "14B · Henlow Elips ve Luna",
+  "desc": "Karşı açı · Cacao 1035 + Moka 1219",
+  "scene": "Pembe taşlı daire",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0063.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "14B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0064",
+  "title": "14C · Henlow Elips ve Luna",
+  "desc": "Kumaş ve sandalye · Cacao 1035 + Moka 1219",
+  "scene": "Pembe taşlı daire",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0064.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "14C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0065",
+  "title": "16A · Shizen ve Luna",
+  "desc": "Genel görünüm · Castagna 1041",
+  "scene": "Yün halılı müzik odası",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Shizen"
+  ],
+  "src": "kucuk/L0065.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "16A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0066",
+  "title": "16B · Shizen ve Luna",
+  "desc": "Karşı açı · Castagna 1041",
+  "scene": "Yün halılı müzik odası",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Shizen"
+  ],
+  "src": "kucuk/L0066.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "16B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0067",
+  "title": "16C · Shizen ve Luna",
+  "desc": "Kumaş ve sandalye · Castagna 1041",
+  "scene": "Yün halılı müzik odası",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Shizen"
+  ],
+  "src": "kucuk/L0067.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "16C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0068",
+  "title": "17A · Diamond Yuvarlak ve Luna",
+  "desc": "Genel görünüm · Biscotto 1133",
+  "scene": "Bakır aplikli daire",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Diamond"
+  ],
+  "src": "kucuk/L0068.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "17A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0069",
+  "title": "17B · Diamond Yuvarlak ve Luna",
+  "desc": "Karşı açı · Biscotto 1133",
+  "scene": "Bakır aplikli daire",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Diamond"
+  ],
+  "src": "kucuk/L0069.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "17B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0070",
+  "title": "17C · Diamond Yuvarlak ve Luna",
+  "desc": "Kumaş ve sandalye · Biscotto 1133",
+  "scene": "Bakır aplikli daire",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Diamond"
+  ],
+  "src": "kucuk/L0070.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "17C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0071",
+  "title": "19A · Henlow Elips ve Luna",
+  "desc": "Genel görünüm · Pietra 1246 + Ecrù 1015",
+  "scene": "Galeri pencereli yemek odası",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0071.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "19A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0072",
+  "title": "19B · Henlow Elips ve Luna",
+  "desc": "Karşı açı · Pietra 1246 + Ecrù 1015",
+  "scene": "Galeri pencereli yemek odası",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0072.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "19B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0073",
+  "title": "19C · Henlow Elips ve Luna",
+  "desc": "Kumaş ve sandalye · Pietra 1246 + Ecrù 1015",
+  "scene": "Galeri pencereli yemek odası",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0073.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "19C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0074",
+  "title": "21A · Shizen ve Luna",
+  "desc": "Genel görünüm · Moka 1219",
+  "scene": "Sarı çizgili niş",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Shizen"
+  ],
+  "src": "kucuk/L0074.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "21A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0075",
+  "title": "21B · Shizen ve Luna",
+  "desc": "Karşı açı · Moka 1219",
+  "scene": "Sarı çizgili niş",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Shizen"
+  ],
+  "src": "kucuk/L0075.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "21B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0076",
+  "title": "21C · Shizen ve Luna",
+  "desc": "Kumaş ve sandalye · Moka 1219",
+  "scene": "Sarı çizgili niş",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Shizen"
+  ],
+  "src": "kucuk/L0076.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "21C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0077",
+  "title": "24A · Shizen ve Viking",
+  "desc": "Genel görünüm · Rame 1012 + Nebbia 1351",
+  "scene": "Gri keten cumbalı ev",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0077.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "24A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0078",
+  "title": "24B · Shizen ve Viking",
+  "desc": "Karşı açı · Rame 1012 + Nebbia 1351",
+  "scene": "Gri keten cumbalı ev",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0078.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "24B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0079",
+  "title": "24C · Shizen ve Viking",
+  "desc": "Kumaş ve sandalye · Rame 1012 + Nebbia 1351",
+  "scene": "Gri keten cumbalı ev",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0079.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "24C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0080",
+  "title": "25A · Henlow Elips ve Luna",
+  "desc": "Genel görünüm · Sabbia 1200",
+  "scene": "Saten boyalı tavan",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0080.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "25A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0081",
+  "title": "25B · Henlow Elips ve Luna",
+  "desc": "Karşı açı · Sabbia 1200",
+  "scene": "Saten boyalı tavan",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0081.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "25B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0082",
+  "title": "30A · Shizen ve Viking",
+  "desc": "Genel görünüm · Cacao 1035",
+  "scene": "Mercan pervazlı daire",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0082.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "30A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0083",
+  "title": "30B · Shizen ve Viking",
+  "desc": "Karşı açı · Cacao 1035",
+  "scene": "Mercan pervazlı daire",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0083.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "30B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0084",
+  "title": "30C · Shizen ve Viking",
+  "desc": "Kumaş ve sandalye · Cacao 1035",
+  "scene": "Mercan pervazlı daire",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0084.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "30C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0085",
+  "title": "31A · Henlow Elips ve Luna",
+  "desc": "Genel görünüm · Nebbia 1351",
+  "scene": "Keten paravanlı köşe",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0085.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "31A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0086",
+  "title": "31B · Henlow Elips ve Luna",
+  "desc": "Karşı açı · Nebbia 1351",
+  "scene": "Keten paravanlı köşe",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0086.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "31B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0087",
+  "title": "31C · Henlow Elips ve Luna",
+  "desc": "Kumaş ve sandalye · Nebbia 1351",
+  "scene": "Keten paravanlı köşe",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0087.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "31C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0088",
+  "title": "35A · Shizen ve Viking",
+  "desc": "Genel görünüm · Pietra 1246",
+  "scene": "Koyu vişne pencere",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0088.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "35A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0089",
+  "title": "35B · Shizen ve Viking",
+  "desc": "Karşı açı · Pietra 1246",
+  "scene": "Koyu vişne pencere",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0089.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "35B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0090",
+  "title": "36A · Henlow Elips ve Luna",
+  "desc": "Genel görünüm · Mimosa 1017",
+  "scene": "Alçı kabartmalı salon",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0090.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "36A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0091",
+  "title": "36B · Henlow Elips ve Luna",
+  "desc": "Karşı açı · Mimosa 1017",
+  "scene": "Alçı kabartmalı salon",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0091.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "36B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0092",
+  "title": "38A · Shizen ve Luna",
+  "desc": "Genel görünüm · Conchiglia 1008",
+  "scene": "Çay tonlu perdeler",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Shizen"
+  ],
+  "src": "kucuk/L0092.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "38A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0093",
+  "title": "38B · Shizen ve Luna",
+  "desc": "Karşı açı · Conchiglia 1008",
+  "scene": "Çay tonlu perdeler",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Shizen"
+  ],
+  "src": "kucuk/L0093.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "38B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0094",
+  "title": "40A · Diamond Yuvarlak ve Luna",
+  "desc": "Genel görünüm · Rame 1012",
+  "scene": "Lavanta gri duvar",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Diamond"
+  ],
+  "src": "kucuk/L0094.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "40A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0095",
+  "title": "40B · Diamond Yuvarlak ve Luna",
+  "desc": "Karşı açı · Rame 1012",
+  "scene": "Lavanta gri duvar",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Diamond"
+  ],
+  "src": "kucuk/L0095.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "40B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0096",
+  "title": "40C · Diamond Yuvarlak ve Luna",
+  "desc": "Kumaş ve sandalye · Rame 1012",
+  "scene": "Lavanta gri duvar",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Diamond"
+  ],
+  "src": "kucuk/L0096.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "40C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0097",
+  "title": "42A · Henlow Elips ve Luna",
+  "desc": "Genel görünüm · Ecrù 1015",
+  "scene": "Sedef renkli galeri",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0097.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "42A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0098",
+  "title": "42B · Henlow Elips ve Luna",
+  "desc": "Karşı açı · Ecrù 1015",
+  "scene": "Sedef renkli galeri",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0098.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "42B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0099",
+  "title": "42C · Henlow Elips ve Luna",
+  "desc": "Kumaş ve sandalye · Ecrù 1015",
+  "scene": "Sedef renkli galeri",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0099.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "42C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0100",
+  "title": "43A · Diamond Yuvarlak ve Ruben",
+  "desc": "Genel görünüm · Grafite 1289",
+  "scene": "Karamel storlu kış odası",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond",
+   "Ruben"
+  ],
+  "src": "kucuk/L0100.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "43A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0101",
+  "title": "43B · Diamond Yuvarlak ve Ruben",
+  "desc": "Karşı açı · Grafite 1289",
+  "scene": "Karamel storlu kış odası",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond",
+   "Ruben"
+  ],
+  "src": "kucuk/L0101.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "43B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0102",
+  "title": "46A · Diamond Yuvarlak ve Luna",
+  "desc": "Genel görünüm · Cacao 1035",
+  "scene": "Gül kurusu duvarlı oda",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Diamond"
+  ],
+  "src": "kucuk/L0102.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "46A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0103",
+  "title": "46B · Diamond Yuvarlak ve Luna",
+  "desc": "Karşı açı · Cacao 1035",
+  "scene": "Gül kurusu duvarlı oda",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Diamond"
+  ],
+  "src": "kucuk/L0103.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "46B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0104",
+  "title": "47A · Shizen ve Viking",
+  "desc": "Genel görünüm · Nebbia 1351",
+  "scene": "Yeşil mermer denizlik",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0104.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "47A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0105",
+  "title": "47B · Shizen ve Viking",
+  "desc": "Karşı açı · Nebbia 1351",
+  "scene": "Yeşil mermer denizlik",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0105.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "47B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0106",
+  "title": "47C · Shizen ve Viking",
+  "desc": "Kumaş ve sandalye · Nebbia 1351",
+  "scene": "Yeşil mermer denizlik",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0106.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "47C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0107",
+  "title": "48A · Henlow Elips ve Luna",
+  "desc": "Genel görünüm · Castagna 1041 + Lichene 1024",
+  "scene": "Cam kapılı şehir evi",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0107.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "48A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0108",
+  "title": "48B · Henlow Elips ve Luna",
+  "desc": "Karşı açı · Castagna 1041 + Lichene 1024",
+  "scene": "Cam kapılı şehir evi",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0108.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "48B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0109",
+  "title": "48C · Henlow Elips ve Luna",
+  "desc": "Kumaş ve sandalye · Castagna 1041 + Lichene 1024",
+  "scene": "Cam kapılı şehir evi",
+  "family": [
+   "Yemek odası takımları",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0109.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "48C - Kumaş ve sandalye.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0110",
+  "title": "52A · Moris Büyük",
+  "desc": "Genel görünüm · Oliva ve Biscotto",
+  "scene": "Koyu yeşil cumbalı salon",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0110.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "52A - Genel görünüm - Oliva ve Biscotto.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0111",
+  "title": "52B · Moris Büyük",
+  "desc": "Karşı açı · Oliva ve Biscotto",
+  "scene": "Koyu yeşil cumbalı salon",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0111.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "52B - Karşı açı - Oliva ve Biscotto.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0112",
+  "title": "52C · Moris Büyük",
+  "desc": "Yakın plan · Oliva ve Biscotto",
+  "scene": "Koyu yeşil cumbalı salon",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0112.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "52C - Yakın plan - Oliva ve Biscotto.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0113",
+  "title": "53A · Shizen İlaveli",
+  "desc": "Genel görünüm · Ardesia ve Nocciola",
+  "scene": "Safran çizgili yazlık",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen"
+  ],
+  "src": "kucuk/L0113.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "53A - Genel görünüm - Ardesia ve Nocciola.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0114",
+  "title": "53B · Shizen İlaveli",
+  "desc": "Karşı açı · Ardesia ve Nocciola",
+  "scene": "Safran çizgili yazlık",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen"
+  ],
+  "src": "kucuk/L0114.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "53B - Karşı açı - Ardesia ve Nocciola.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0115",
+  "title": "54A · Henlow Oval",
+  "desc": "Genel görünüm · Lichene ve Pesca",
+  "scene": "Lavanta art deco salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0115.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "54A - Genel görünüm - Lichene ve Pesca.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0116",
+  "title": "54B · Henlow Oval",
+  "desc": "Karşı açı · Lichene ve Pesca",
+  "scene": "Lavanta art deco salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0116.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "54B - Karşı açı - Lichene ve Pesca.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0117",
+  "title": "56A · Moris Büyük",
+  "desc": "Genel görünüm · Ombra ve Mimosa",
+  "scene": "Kireçtaşı kemerli galeri",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0117.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "56A - Genel görünüm - Ombra ve Mimosa.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0118",
+  "title": "56B · Moris Büyük",
+  "desc": "Karşı açı · Ombra ve Mimosa",
+  "scene": "Kireçtaşı kemerli galeri",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0118.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "56B - Karşı açı - Ombra ve Mimosa.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0119",
+  "title": "57A · Henlow Kare",
+  "desc": "Genel görünüm · Nebbia ve Bruno",
+  "scene": "Bordo tavanlı küçük salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0119.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "57A - Genel görünüm - Nebbia ve Bruno.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0120",
+  "title": "57B · Henlow Kare",
+  "desc": "Karşı açı · Nebbia ve Bruno",
+  "scene": "Bordo tavanlı küçük salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0120.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "57B - Karşı açı - Nebbia ve Bruno.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0121",
+  "title": "58A · Henlow İlaveli",
+  "desc": "Genel görünüm · Ecrù ve Bosco",
+  "scene": "Gül pencereli uzun salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0121.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "58A - Genel görünüm - Ecrù ve Bosco.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0122",
+  "title": "58B · Henlow İlaveli",
+  "desc": "Karşı açı · Ecrù ve Bosco",
+  "scene": "Gül pencereli uzun salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0122.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "58B - Karşı açı - Ecrù ve Bosco.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0123",
+  "title": "58C · Henlow İlaveli",
+  "desc": "Yakın plan · Ecrù ve Bosco",
+  "scene": "Gül pencereli uzun salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0123.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "58C - Yakın plan - Ecrù ve Bosco.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0124",
+  "title": "59A · Diamond İlaveli",
+  "desc": "Genel görünüm · Moka ve Ocra",
+  "scene": "Füme camlı şehir dairesi",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0124.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "59A - Genel görünüm - Moka ve Ocra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0125",
+  "title": "59B · Diamond İlaveli",
+  "desc": "Karşı açı · Moka ve Ocra",
+  "scene": "Füme camlı şehir dairesi",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0125.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "59B - Karşı açı - Moka ve Ocra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0126",
+  "title": "59C · Diamond İlaveli",
+  "desc": "Yakın plan · Moka ve Ocra",
+  "scene": "Füme camlı şehir dairesi",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0126.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "59C - Yakın plan - Moka ve Ocra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0127",
+  "title": "61A · Henlow Oval",
+  "desc": "Genel görünüm · Ecrù ve Oliva",
+  "scene": "Kireç badanalı merdiven evi",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0127.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "61A - Genel görünüm - Ecrù ve Oliva.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0128",
+  "title": "61B · Henlow Oval",
+  "desc": "Karşı açı · Ecrù ve Oliva",
+  "scene": "Kireç badanalı merdiven evi",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0128.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "61B - Karşı açı - Ecrù ve Oliva.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0129",
+  "title": "62A · Diamond İlaveli",
+  "desc": "Genel görünüm · Indaco ve Pietra",
+  "scene": "Boğaza bakan cumba",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0129.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "62A - Genel görünüm - Indaco ve Pietra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0130",
+  "title": "62B · Diamond İlaveli",
+  "desc": "Karşı açı · Indaco ve Pietra",
+  "scene": "Boğaza bakan cumba",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0130.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "62B - Karşı açı - Indaco ve Pietra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0131",
+  "title": "62C · Diamond İlaveli",
+  "desc": "Yakın plan · Indaco ve Pietra",
+  "scene": "Boğaza bakan cumba",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0131.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "62C - Yakın plan - Indaco ve Pietra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0132",
+  "title": "63A · Diamond Yuvarlak",
+  "desc": "Genel görünüm · Calce ve Rame",
+  "scene": "Kayısı rengi kahvaltı odası",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0132.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "63A - Genel görünüm - Calce ve Rame.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0133",
+  "title": "63B · Diamond Yuvarlak",
+  "desc": "Karşı açı · Calce ve Rame",
+  "scene": "Kayısı rengi kahvaltı odası",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0133.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "63B - Karşı açı - Calce ve Rame.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0134",
+  "title": "65A · Shizen İlaveli",
+  "desc": "Genel görünüm · Alloro ve Avorio",
+  "scene": "Mavi panjurlu taş ev",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen"
+  ],
+  "src": "kucuk/L0134.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "65A - Genel görünüm - Alloro ve Avorio.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0135",
+  "title": "65B · Shizen İlaveli",
+  "desc": "Karşı açı · Alloro ve Avorio",
+  "scene": "Mavi panjurlu taş ev",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen"
+  ],
+  "src": "kucuk/L0135.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "65B - Karşı açı - Alloro ve Avorio.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0136",
+  "title": "66A · Moris Büyük",
+  "desc": "Genel görünüm · Amarena ve Moka",
+  "scene": "Erik rengi müzik salonu",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0136.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "66A - Genel görünüm - Amarena ve Moka.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0137",
+  "title": "66B · Moris Büyük",
+  "desc": "Karşı açı · Amarena ve Moka",
+  "scene": "Erik rengi müzik salonu",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0137.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "66B - Karşı açı - Amarena ve Moka.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0138",
+  "title": "66C · Moris Büyük",
+  "desc": "Yakın plan · Amarena ve Moka",
+  "scene": "Erik rengi müzik salonu",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0138.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "66C - Yakın plan - Amarena ve Moka.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0139",
+  "title": "67A · Henlow Kare",
+  "desc": "Genel görünüm · Conchiglia ve Cotto",
+  "scene": "Keten perdeli fener oda",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0139.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "67A - Genel görünüm - Conchiglia ve Cotto.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0140",
+  "title": "67B · Henlow Kare",
+  "desc": "Karşı açı · Conchiglia ve Cotto",
+  "scene": "Keten perdeli fener oda",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0140.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "67B - Karşı açı - Conchiglia ve Cotto.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0141",
+  "title": "67C · Henlow Kare",
+  "desc": "Yakın plan · Conchiglia ve Cotto",
+  "scene": "Keten perdeli fener oda",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0141.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "67C - Yakın plan - Conchiglia ve Cotto.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0142",
+  "title": "68A · Henlow İlaveli",
+  "desc": "Genel görünüm · Lichene ve Ocra",
+  "scene": "Tarçın kemerli uzun salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0142.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "68A - Genel görünüm - Lichene ve Ocra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0143",
+  "title": "68B · Henlow İlaveli",
+  "desc": "Karşı açı · Lichene ve Ocra",
+  "scene": "Tarçın kemerli uzun salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0143.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "68B - Karşı açı - Lichene ve Ocra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0144",
+  "title": "68C · Henlow İlaveli",
+  "desc": "Yakın plan · Lichene ve Ocra",
+  "scene": "Tarçın kemerli uzun salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0144.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "68C - Yakın plan - Lichene ve Ocra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0145",
+  "title": "69A · Moris Büyük",
+  "desc": "Genel görünüm · Salvia ve Mimosa",
+  "scene": "Kobalt kapılı sanat evi",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0145.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "69A - Genel görünüm - Salvia ve Mimosa.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0146",
+  "title": "69B · Moris Büyük",
+  "desc": "Karşı açı · Salvia ve Mimosa",
+  "scene": "Kobalt kapılı sanat evi",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0146.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "69B - Karşı açı - Salvia ve Mimosa.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0147",
+  "title": "70A · Moris Büyük",
+  "desc": "Genel görünüm · Cacao ve Avena",
+  "scene": "Saz dokulu kıyı odası",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0147.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "70A - Genel görünüm - Cacao ve Avena.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0148",
+  "title": "70B · Moris Büyük",
+  "desc": "Karşı açı · Cacao ve Avena",
+  "scene": "Saz dokulu kıyı odası",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0148.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "70B - Karşı açı - Cacao ve Avena.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0149",
+  "title": "70C · Moris Büyük",
+  "desc": "Yakın plan · Cacao ve Avena",
+  "scene": "Saz dokulu kıyı odası",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0149.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "70C - Yakın plan - Cacao ve Avena.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0150",
+  "title": "71A · Henlow Elips",
+  "desc": "Genel görünüm · Sabbia ve Carminio",
+  "scene": "Yün duvar halılı akşam salonu",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0150.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "71A - Genel görünüm - Sabbia ve Carminio.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0151",
+  "title": "71B · Henlow Elips",
+  "desc": "Karşı açı · Sabbia ve Carminio",
+  "scene": "Yün duvar halılı akşam salonu",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0151.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "71B - Karşı açı - Sabbia ve Carminio.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0152",
+  "title": "71C · Henlow Elips",
+  "desc": "Yakın plan · Sabbia ve Carminio",
+  "scene": "Yün duvar halılı akşam salonu",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0152.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "71C - Yakın plan - Sabbia ve Carminio.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0153",
+  "title": "72A · Shizen İlaveli",
+  "desc": "Genel görünüm · Alloro ve Avorio",
+  "scene": "Adaçayı tonlu kahvaltı odası",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen"
+  ],
+  "src": "kucuk/L0153.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "72A - Genel görünüm - Alloro ve Avorio.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0154",
+  "title": "72B · Shizen İlaveli",
+  "desc": "Karşı açı · Alloro ve Avorio",
+  "scene": "Adaçayı tonlu kahvaltı odası",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen"
+  ],
+  "src": "kucuk/L0154.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "72B - Karşı açı - Alloro ve Avorio.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0155",
+  "title": "72 · Shizen İlaveli",
+  "desc": "Ek açı",
+  "scene": "Adaçayı tonlu kahvaltı odası",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen"
+  ],
+  "src": "kucuk/L0155.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Close-up_of_breakfast_room_table_1398bb81 (1).jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0156",
+  "title": "73A · Diamond İlaveli",
+  "desc": "Genel görünüm · Indaco ve Pietra",
+  "scene": "Mürekkep mavisi kitap odası",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0156.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "73A - Genel görünüm - Indaco ve Pietra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0157",
+  "title": "73B · Diamond İlaveli",
+  "desc": "Karşı açı · Indaco ve Pietra",
+  "scene": "Mürekkep mavisi kitap odası",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0157.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "73B - Karşı açı - Indaco ve Pietra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0158",
+  "title": "73C · Diamond İlaveli",
+  "desc": "Yakın plan · Indaco ve Pietra",
+  "scene": "Mürekkep mavisi kitap odası",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0158.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "73C - Yakın plan - Indaco ve Pietra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0159",
+  "title": "74A · Diamond Yuvarlak",
+  "desc": "Genel görünüm · Calce ve Rame",
+  "scene": "Krem ve vişne mutfak köşesi",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0159.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "74A - Genel görünüm - Calce ve Rame.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0160",
+  "title": "74B · Diamond Yuvarlak",
+  "desc": "Karşı açı · Calce ve Rame",
+  "scene": "Krem ve vişne mutfak köşesi",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0160.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "74B - Karşı açı - Calce ve Rame.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0161",
+  "title": "74C · Diamond Yuvarlak",
+  "desc": "Yakın plan · Calce ve Rame",
+  "scene": "Krem ve vişne mutfak köşesi",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0161.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "74C - Yakın plan - Calce ve Rame.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0162",
+  "title": "75A · Henlow İlaveli",
+  "desc": "Genel görünüm · Lichene ve Ocra",
+  "scene": "Kehribar aplikli uzun salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0162.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "75A - Genel görünüm - Lichene ve Ocra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0163",
+  "title": "75B · Henlow İlaveli",
+  "desc": "Karşı açı · Lichene ve Ocra",
+  "scene": "Kehribar aplikli uzun salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0163.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "75B - Karşı açı - Lichene ve Ocra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0164",
+  "title": "75C · Henlow İlaveli",
+  "desc": "Yakın plan · Lichene ve Ocra",
+  "scene": "Kehribar aplikli uzun salon",
+  "family": [
+   "Yemek odası takımları",
+   "Henlow"
+  ],
+  "src": "kucuk/L0164.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "75C - Yakın plan - Lichene ve Ocra.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0165",
+  "title": "76A · Moris Büyük",
+  "desc": "Genel görünüm · Salvia ve Mimosa",
+  "scene": "Alçı nişli müzik odası",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0165.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "76A - Genel görünüm - Salvia ve Mimosa.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0166",
+  "title": "76B · Moris Büyük",
+  "desc": "Karşı açı · Salvia ve Mimosa",
+  "scene": "Alçı nişli müzik odası",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0166.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "76B - Karşı açı - Salvia ve Mimosa.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0167",
+  "title": "76C · Moris Büyük",
+  "desc": "Yakın plan · Salvia ve Mimosa",
+  "scene": "Alçı nişli müzik odası",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0167.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "76C - Yakın plan - Salvia ve Mimosa.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0168",
+  "title": "77A · Moris Büyük",
+  "desc": "Genel görünüm · Cacao ve Avena",
+  "scene": "Benekli kâğıt duvarlı şehir evi",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0168.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "77A - Genel görünüm - Cacao ve Avena.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0169",
+  "title": "77B · Moris Büyük",
+  "desc": "Karşı açı · Cacao ve Avena",
+  "scene": "Benekli kâğıt duvarlı şehir evi",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0169.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "77B - Karşı açı - Cacao ve Avena.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0170",
+  "title": "78A · Diamond Yuvarlak",
+  "desc": "Genel görünüm · Calce ve Rame",
+  "scene": "Kiremit ve keten dikiş odası",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0170.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "78A - Genel görünüm - Calce ve Rame.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0171",
+  "title": "78B · Diamond Yuvarlak",
+  "desc": "Karşı açı · Calce ve Rame",
+  "scene": "Kiremit ve keten dikiş odası",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0171.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "78B - Karşı açı - Calce ve Rame.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0172",
+  "title": "78C · Diamond Yuvarlak",
+  "desc": "Yakın plan · Calce ve Rame",
+  "scene": "Kiremit ve keten dikiş odası",
+  "family": [
+   "Yemek odası takımları",
+   "Diamond"
+  ],
+  "src": "kucuk/L0172.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "78C - Yakın plan - Calce ve Rame.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0173",
+  "title": "79A · Moris Büyük",
+  "desc": "Genel görünüm · Amarena ve Moka",
+  "scene": "Zeytin lake yemek salonu",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0173.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "79A - Genel görünüm - Amarena ve Moka.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0174",
+  "title": "79C · Moris Büyük",
+  "desc": "Yakın plan · Amarena ve Moka",
+  "scene": "Zeytin lake yemek salonu",
+  "family": [
+   "Yemek odası takımları",
+   "Moris"
+  ],
+  "src": "kucuk/L0174.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "79C - Yakın plan - Amarena ve Moka.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0175",
+  "title": "80A · Shizen İlaveli",
+  "desc": "Genel görünüm · Alloro ve Avorio",
+  "scene": "Çizgili perdeli servis odası",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen"
+  ],
+  "src": "kucuk/L0175.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "80A - Genel görünüm - Alloro ve Avorio.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0176",
+  "title": "80B · Shizen İlaveli",
+  "desc": "Karşı açı · Alloro ve Avorio",
+  "scene": "Çizgili perdeli servis odası",
+  "family": [
+   "Yemek odası takımları",
+   "Shizen"
+  ],
+  "src": "kucuk/L0176.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "80B - Karşı açı - Alloro ve Avorio.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0177",
+  "title": "01 · Henlow Oval",
+  "desc": "Luna Salvia 1018 · Opal cam sarkıt",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Luna",
+   "Henlow"
+  ],
+  "src": "kucuk/L0177.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "01 - Henlow Oval - Luna Salvia 1018 - Opal cam sarkıt.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0178",
+  "title": "01 · Modesto Ombra",
+  "desc": "Luma Natürel Krem",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Modesto"
+  ],
+  "src": "kucuk/L0178.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "01 - Modesto Ombra - Luma Natürel Krem - 4x5.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0179",
+  "title": "01A · Genel görünüm",
+  "desc": "Karışık",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0179.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "01A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0180",
+  "title": "01B · Karşı açı",
+  "desc": "Karışık",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0180.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "01B - Karşı açı.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0181",
+  "title": "04 · Watkins Salvia 1018",
+  "desc": "Luma Natürel Krem",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Watkins"
+  ],
+  "src": "kucuk/L0181.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "04 - Watkins Salvia 1018 - Luma Natürel Krem - 4x5.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0182",
+  "title": "05 · Henlow Ligna Dokulu Kiremit",
+  "desc": "Vera Altın",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Henlow",
+   "Ligna"
+  ],
+  "src": "kucuk/L0182.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "05 - Henlow Ligna Dokulu Kiremit - Vera Altın - 4x5.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0183",
+  "title": "23A · Genel görünüm",
+  "desc": "Karışık",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0183.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "23A - Genel görünüm.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0184",
+  "title": "51A · Genel görünüm",
+  "desc": "Pietra ve Carminio",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0184.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "51A - Genel görünüm - Pietra ve Carminio.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0185",
+  "title": "60A · Genel görünüm",
+  "desc": "Siena ve Alloro",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0185.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "60A - Genel görünüm - Siena ve Alloro.png"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0186",
+  "title": "Karışık · 10",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0186.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Aegean_architectural_interior_ph…_5e4dbac1.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0187",
+  "title": "Karışık · 11",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0187.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Apartment_dining_room_interior_d…_34394ab6.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0188",
+  "title": "Karışık · 12",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0188.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Apartment_interior_design_photog…_f697007f.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0189",
+  "title": "Karışık · 13",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0189.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Architectural_apartment_interior…_00b1b7b0.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0190",
+  "title": "Karışık · 14",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0190.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Architectural_interior_photograp…_0735ecfa.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0191",
+  "title": "Karışık · 15",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0191.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Architectural_interior_photograp…_4559cd0e.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0192",
+  "title": "Karışık · 16",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0192.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Architectural_photograph_of_brea…_17507d70.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0193",
+  "title": "Karışık · 17",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0193.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Architectural_photograph_of_dini…_b0267c79.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0194",
+  "title": "Karışık · 18",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0194.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Architectural_photograph_of_furn…_bab951bc.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0195",
+  "title": "Karışık · 19",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0195.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Architectural_photograph_of_wall…_d4d32138.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0196",
+  "title": "Karışık · 20",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0196.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Architectural_photography_of_din…_19795c1d.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0197",
+  "title": "Karışık · 21",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0197.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Architectural_photography_of_din…_dac9239e.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0198",
+  "title": "Karışık · 22",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0198.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Art_collector_dining_room_photog…_7beb8ce3.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0199",
+  "title": "Karışık · 23",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0199.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Brutalist_dining_room_with_table_cade306d.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0200",
+  "title": "Karışık · 24",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0200.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Build_new_dining_room_29441c4c.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0201",
+  "title": "Karışık · 25",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0201.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Building_new_dining_room_interior_90d85e67.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0202",
+  "title": "Karışık · 26",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0202.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Chair_and_table_corner_framing_714658f4.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0203",
+  "title": "Karışık · 27",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0203.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Chair_geometry_and_room_design_ee24b50a.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0204",
+  "title": "Karışık · 28",
+  "desc": "Yatay kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0204.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "ChatGPT Görseli 23 Ara 2026 22_25_31.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0205",
+  "title": "Karışık · 29",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0205.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Dark_oak_bedroom_furniture_catalog_a66719e4.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0206",
+  "title": "Karışık · 30",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0206.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Designing_a_dining_room_interior_7e3f5330.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0207",
+  "title": "Karışık · 31",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0207.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Designing_new_dining_room_interior_66236e8c.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0208",
+  "title": "Karışık · 32",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0208.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Dikey_yemek_odası_fotoğrafı_üret_a9a6bded.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0209",
+  "title": "Karışık · 33",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0209.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Dining_hall_architectural_photog…_34139481.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0210",
+  "title": "Karışık · 34",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0210.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Dining_interior_design_layout_c3379817.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0211",
+  "title": "Karışık · 35",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0211.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Dining_interior_editorial_photog…_88821686.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0212",
+  "title": "Karışık · 36",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0212.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Dining_room_furniture_interior_p…_41c9e5d7.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0213",
+  "title": "Karışık · 37",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0213.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Dining_room_interior_design_b4b2e7e0.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0214",
+  "title": "Karışık · 38",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0214.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Dining_room_interior_design_phot…_c7be95cb.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0215",
+  "title": "Karışık · 39",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0215.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Dining_room_interior_photograph_01ad1e3d.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0216",
+  "title": "Karışık · 40",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0216.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Dining_room_interior_photograph_63c7fbe3.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0217",
+  "title": "Karışık · 41",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0217.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Dining_room_interior_photograph_c939910d.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0218",
+  "title": "Karışık · 42",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0218.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Dining_room_interior_photograph_d00826f0.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0219",
+  "title": "Karışık · 43",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0219.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Editing_dining_room_photograph_c…_83284466.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0220",
+  "title": "Karışık · 44",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0220.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Editorial_interior_photography_o…_836de8dc.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0221",
+  "title": "Karışık · 45",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0221.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Furnished_dining_room_interior_view_fe67338b.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0222",
+  "title": "Karışık · 46",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0222.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Image_edit_of_dining_room_35e6176d.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0223",
+  "title": "Karışık · 47",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0223.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Industrial_loft_interior_with_di…_6077a67f.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0224",
+  "title": "Karışık · 48",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0224.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Interior_dining_room_photograph_7082e9f2.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0225",
+  "title": "Karışık · 49",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0225.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Interior_photograph_of_converted…_98233c14.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0226",
+  "title": "Karışık · 50",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0226.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Interior_photograph_of_dining_room_0a88f2d7.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0227",
+  "title": "Karışık · 51",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0227.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Interior_photograph_of_dining_room_3fd760de.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0228",
+  "title": "Karışık · 52",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0228.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Interior_photograph_of_dining_room_87e6b45e.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0229",
+  "title": "Karışık · 53",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0229.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Interior_photograph_of_dining_room_ce7de187.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0230",
+  "title": "Karışık · 54",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0230.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Interior_photograph_of_modern_room_2a6567b5.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0231",
+  "title": "Karışık · 55",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0231.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Interior_room_furniture_design_l…_b419f2cf.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0232",
+  "title": "Karışık · 56",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0232.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Interior_room_furniture_layout_6a6cdaf4.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0233",
+  "title": "Karışık · 57",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0233.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Kamera_konsol_duvarına_bakıyor_d7c5e4c4.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0234",
+  "title": "Karışık · 58",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0234.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Kyoto-inspired_home_interior_pho…_c02dd0f0.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0235",
+  "title": "Karışık · 59",
+  "desc": "Yatay kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0235.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "LUNASET-07-ODA.jpg_de8ea7d1.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0236",
+  "title": "Karışık · 60",
+  "desc": "Yatay kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0236.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "LUNASET-08-ODA.jpg_0c516253.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0237",
+  "title": "Karışık · 61",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Luna"
+  ],
+  "src": "kucuk/L0237.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Luna_sandalye_yemek_odası_fotoğrafı_3940d99b.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0238",
+  "title": "Karışık · 62",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Luna"
+  ],
+  "src": "kucuk/L0238.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Luna_sandalye_yemek_odası_fotoğrafı_9287a563.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0239",
+  "title": "Karışık · 63",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0239.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Modern_courtyard_house_interior_…_d0aa889b kopyası.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0240",
+  "title": "Karışık · 64",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0240.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Modern_dining_interior_design_pr…_0e28a006.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0241",
+  "title": "Karışık · 65",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0241.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Modernist_dining_room_interior_d…_4a3ee8ec.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0242",
+  "title": "Karışık · 66",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Modesto"
+  ],
+  "src": "kucuk/L0242.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Modesto_bedroom_photography_inst…_1774280c.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0243",
+  "title": "Karışık · 67",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0243.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Nordic_dining_room_interior_design_6b0ac9ce.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0244",
+  "title": "Karışık · 68",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Modesto"
+  ],
+  "src": "kucuk/L0244.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Onayli-Oda-Modesto-45.jpg_90226ca9.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0245",
+  "title": "Karışık · 69",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Ruben"
+  ],
+  "src": "kucuk/L0245.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Onayli-Oda-Ruben-45.jpg_8cdc2927.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0246",
+  "title": "Karışık · 70",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Viking"
+  ],
+  "src": "kucuk/L0246.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Onayli-Oda-Viking-45.jpg_a1aea31b.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0247",
+  "title": "Karışık · 71",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0247.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Parisian_breakfast_room_dining_i…_9d051ce6.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0248",
+  "title": "Karışık · 72",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0248.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Photograph_of_furnished_room_6216aa72.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0249",
+  "title": "Karışık · 73",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0249.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Photograph_of_furnished_room_fur…_c57d759b.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0250",
+  "title": "Karışık · 74",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0250.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Photograph_of_furniture_in_room_468b0459.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0251",
+  "title": "Karışık · 75",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0251.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Photographing_dining_room_interi…_75a86b03.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0252",
+  "title": "Karışık · 76",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0252.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Photographing_furnished_room_fro…_e42f180c.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0253",
+  "title": "Karışık · 77",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0253.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Photographing_interior_room_with…_c5d6d60f.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0254",
+  "title": "Karışık · 78",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0254.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Replacing_chair_geometry_in_room_61007370.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0255",
+  "title": "Karışık · 79",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0255.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Reverse_angle_room_furniture_pho…_7bace385.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0256",
+  "title": "Karışık · 80",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0256.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Room_furniture_layout_and_design_a92f4cb0.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0257",
+  "title": "Karışık · 81",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0257.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Room_furniture_panorama_photogra…_c50f4184.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0258",
+  "title": "Karışık · 82",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0258.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "SO-MASS-SABIT-ODA-47.jpg_27f5d635.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0259",
+  "title": "Karışık · 83",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Ruben"
+  ],
+  "src": "kucuk/L0259.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "SO-MASS_Ruben_iç_mekan_fotoğrafı…_a30f503d.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0260",
+  "title": "Karışık · 84",
+  "desc": "Yatay kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Ruben"
+  ],
+  "src": "kucuk/L0260.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "SO-MASS_Takım_Stüdyosu_Ruben_Dia…_1226c7f2.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0261",
+  "title": "Karışık · 85",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0261.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Scandinavian_courtyard_dining_ro…_5d4dfb65.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0262",
+  "title": "Karışık · 86",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0262.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Vertical_bedroom_furniture_photo…_e9363aa2.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0263",
+  "title": "Karışık · 87",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0263.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Viennese_night-cherry_dining_sal…_e8a04ea1.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0264",
+  "title": "Karışık · 88",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Viking"
+  ],
+  "src": "kucuk/L0264.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Viking-Luma-portre-duzenleme.jpg_17469345.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0265",
+  "title": "Karışık · 89",
+  "desc": "Yatay kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Shizen",
+   "Viking"
+  ],
+  "src": "kucuk/L0265.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Viking_Shizen_dining_set_interior_2de087ea.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0266",
+  "title": "Karışık · 90",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık",
+   "Viking"
+  ],
+  "src": "kucuk/L0266.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Viking_dining_set_in_room_b42b30a1.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
+ },
+ {
+  "code": "L0267",
+  "title": "Karışık · 91",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0267.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Yemek_odası_fotoğrafı_düzenleme_24a15e86.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0268",
+  "title": "Karışık · 92",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0268.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Yemek_odası_mobilya_yerleşimi_813a03f1.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "g"
+ },
+ {
+  "code": "L0269",
+  "title": "Karışık · 93",
+  "desc": "Dikey kare",
+  "scene": "Karışık",
+  "family": [
+   "Yemek odası takımları",
+   "Karışık"
+  ],
+  "src": "kucuk/L0269.jpg",
+  "series": "Yemek odası takımları",
+  "tags": [
+   "Yeni_gerçekçi_fotoğraf_üret_874f635c.jpg"
+  ],
+  "archived": false,
+  "library": false,
+  "initialChoice": "k"
  }
 ]

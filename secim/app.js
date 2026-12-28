@@ -1,7 +1,7 @@
 'use strict';
 const api='https://somass-secim.createandgotr.chatgpt.site/api/';
 const params=new URLSearchParams(location.search);
-const tab=params.get('sekme'), dropped=tab==='elenen', section=tab==='stil'?'Stilize':tab==='gun'?'Gün ışığı':'';
+const tab=params.get('sekme'), dropped=tab==='elenen'||tab==='gitsinler', section=tab==='stil'?'Stilize':tab==='gun'?'Gün ışığı':'';
 const lucea=false,inspiration=false,auditPage=false,library=true;
 let synced=false;
 const wowPage=params.get('sekme')==='wow';
@@ -15,13 +15,30 @@ if(coverPicker.active())modes.push('covers','banners');
 
 const fold=s=>s.toLocaleLowerCase('tr').replaceAll('ı','i').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
 const key='somass-secim:1:', records=new Map(), shared=new Map(), historyStack=[];
-const label=c=>c==='k'?'Kalsın':c==='g'?'Gitsin':'Karar yok';
+const label=c=>c==='k'?'Kalsın':c==='g'?'Gitsin':c==='p'?'Bekleyen':'Karar yok';
 let data=[],view=[],mode='all',shown=48,current,token,person,storage=true,loading=false,sending=false,offline=false,failed=false,cursor={updated:0,id:0};
 const wowButtons={};
+// Folder decisions belong to the photo. A real decision supersedes the import
+// for everyone. Notes and WOW marks alone never change the folder decision.
 function stats(x){
  const all=choices(x.code);
- const keep=all.some(r=>r.choice==='k'),drop=all.some(r=>r.choice==='g');
- return {blocked:drop&&!keep,conflict:drop&&keep,wows:all.filter(r=>r.wow).length}
+ const initial=x.initialChoice&&!all.some(r=>r.choice)?x.initialChoice:'';
+ const keep=initial==='k'||all.some(r=>r.choice==='k'),drop=initial==='g'||all.some(r=>r.choice==='g');
+ return {initial,keep,blocked:drop&&!keep,conflict:drop&&keep,wows:all.filter(r=>r.wow).length}
+}
+function updateImportLinks(family){
+ const source=lib.items.filter(x=>x.initialChoice);
+ const visible=source.filter(x=>!stats(x).blocked).length;
+ const count=$('rejectedCount');
+ count.textContent=lib.items.filter(x=>stats(x).blocked).length;
+ count.hidden=false;
+ $('importNav').hidden=!source.length||!!section||wowPage||revisionPage||!!family&&family!=='Yemek odası takımları';
+ const links=[$('reviewedPhotos'),$('rejectedPhotos')];
+ links.forEach((link,i)=>{
+  link.querySelector('span').textContent=i?source.length-visible:visible;
+  if(family==='Yemek odası takımları'&&dropped===!!i)link.setAttribute('aria-current','page');
+  else link.removeAttribute('aria-current');
+ })
 }
 function wowCaption(el,x){
  const active=!!mine(x.code).wow,{wows,blocked}=stats(x);
@@ -61,7 +78,7 @@ function get(k){
 }
 function loadRecord(code){
  const r=get(code);
- if(r&&['','k','g'].includes(r.choice)&&typeof r.note==='string'&&Number.isSafeInteger(r.version))records.set(code,r)
+ if(r&&['','k','g','p'].includes(r.choice)&&typeof r.note==='string'&&Number.isSafeInteger(r.version))records.set(code,r)
 }
 const mine=code=>records.get(code)||{choice:'',note:'',version:0};
 const others=code=>[...(shared.get(code)?.values()||[])].filter(r=>r.person!==person);
@@ -168,7 +185,10 @@ function pick(el,x){
  el.replaceChildren();
  for(const v of ['k','g']){
   const b=document.createElement('button');b.className=v;b.textContent=(v==='k'?'✓ ':'✕ ')+label(v);
-  const active=mine(x.code).choice===v;b.setAttribute('aria-pressed',String(active));b.disabled=active;
+  const fallback=stats(x).initial;
+  const active=(mine(x.code).choice||fallback)===v;
+  if(active&&fallback)b.title=fallback==='g'?'Kontrol edilen klasörde yok':'Kontrol edilen klasörde var';
+  b.setAttribute('aria-pressed',String(active));b.disabled=active;
   b.onclick=()=>choose(x,v);el.append(b)
  }
 }
@@ -176,7 +196,7 @@ function cardFooter(card,x){
  const el=card.querySelector('.write'),code=x.code;
  const action=mine(code).note?'Notumu düzenle':'Hata notu ekle';
  const rows=choices(code),k=rows.filter(x=>x.choice==='k').length,g=rows.filter(x=>x.choice==='g').length,notes=rows.filter(x=>x.note).length;
- el.setAttribute('aria-label',code+' · '+k+' Kalsın · '+g+' Gitsin · '+notes+' not · '+action);
+ el.setAttribute('aria-label',code+' · '+(stats(x).initial?'Klasör seçimi '+label(stats(x).initial):k+' Kalsın · '+g+' Gitsin')+' · '+notes+' not · '+action);
  if(library&&x.kind!=='ref')return album.footer(card,x,{k,g,notes,action});
  for(const [cls,title] of [['yes',k?'✓ '+k:''],['no',g?'✕ '+g:''],['count',notes?notes+' not':'']]){
   if(!title)continue;const s=document.createElement('span');s.className=cls;s.textContent=title;el.append(s)
@@ -194,6 +214,7 @@ function draw(){
  if(!synced||revisionPage&&!revisions.ready)return;
  $('grid').removeAttribute('aria-busy');
  const q=fold($('q').value),f=$('family').value,model=$('model').value;
+ if(library)updateImportLinks(f);
  const matches=x=>(!hasText||x.text)&&(!f||(teams?x.series===f||x.palette===f:lucea?x.desc===f:x.family.includes(f)));
  const base=library?data.filter(album.visible):data.filter(x=>!stats(x).blocked);
  if(revisionPage){
@@ -208,7 +229,7 @@ function draw(){
    .sort((a,b)=>b.wows-a.wows||a.x.code.localeCompare(b.x.code)).map(r=>r.x);
  }
  if(library)all=album.bySite(all);
- const lists={all,homes:all.filter(x=>revisions.get(x).realHome),pending:all.filter(x=>wowPage?mine(x.code).wow:library?!album.accepted(x):!mine(x.code).choice),keep:all.filter(x=>library?album.accepted(x):mine(x.code).choice==='k'),notes:all.filter(x=>revisions.notes(x).length)};
+ const lists={all,homes:all.filter(x=>revisions.get(x).realHome),pending:all.filter(x=>wowPage?mine(x.code).wow:library?!stats(x).blocked&&!album.accepted(x):!mine(x.code).choice),keep:all.filter(x=>library?album.accepted(x):mine(x.code).choice==='k'),notes:all.filter(x=>revisions.notes(x).length)};
  if(coverPicker.active()){lists.covers=all.filter(coverPicker.selected);lists.banners=bannerPicker.list(all)}
  if(library)lists.reviewWow=all.filter(x=>stats(x).wows);
  if(library&&lib.grouping){
@@ -257,7 +278,11 @@ function draw(){
   photos.control(getPart('.download'),x);
   pick(getPart('.pick'),x);
   if(x.proof){const ref=document.createElement('a');ref.href=x.proof;ref.className='proofLink';ref.rel='noopener';ref.target='_blank';ref.textContent='Ürün kıyası';getPart('.download').append(ref)}
-  if(dropped){const back=document.createElement('button');back.textContent='Bekleyenlere geri al';back.className='restore';back.onclick=()=>{const r=mine(x.code);save(x.code,'',r.note);draw()};if(mine(x.code).choice==='g')getPart('.pick').after(back)}
+  if(dropped&&(mine(x.code).choice==='g'||stats(x).initial==='g')){
+   const back=document.createElement('button');back.textContent='Bekleyenlere geri al';back.className='restore';
+   back.onclick=()=>{const r=mine(x.code);save(x.code,x.initialChoice?'p':'',r.note);draw()};
+   getPart('.pick').after(back)
+  }
   revisions.card(el,x);
   cardFooter(el,x);getPart('.write').onclick=()=>zoom(x,true);
   cards.append(el)
@@ -275,6 +300,11 @@ function draw(){
 function showOthers(){
  const box=$('others');box.replaceChildren();
  const rows=others(current.code);
+ if(current.initialChoice){
+  const origin=document.createElement('p');
+  origin.textContent=current.initialChoice==='k'?'Klasör karşılaştırmasında eşleşti. İlk seçim Kalsın.':'Kontrol edilen klasörde eşleşmedi. İlk seçim Gitsin.';
+  box.append(origin)
+ }
  for(const r of rows){
   const p=document.createElement('p'),s=document.createElement('b');
   s.textContent='Katılımcı '+r.person+' · '+label(r.choice)+(r.wow?' · ✦ WOW':'');p.append(s,document.createTextNode(r.note));
@@ -362,7 +392,7 @@ window.addEventListener('storage',e=>{
  }
 });
 async function readGallery(file){
- const res=await fetch('./'+file+'.json?v=35',{cache:'no-cache'});
+ const res=await fetch('./'+file+'.json?v=36',{cache:'no-cache'});
  if(!res.ok)throw Error();
  return res.json()
 }
@@ -429,6 +459,7 @@ async function start(){
   $('wowIntro').textContent='WOW verdiğin çekimler burada toplanır.';
  }
  if(library)lib.init();
+ if(dropped){$('pending').hidden=true;$('keep').hidden=true}
  for(const id of ['tools','modes','undo'])$(id).hidden=false;
  $('grid').setAttribute('aria-busy','true');
  revisions.init();
