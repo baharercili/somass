@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1577",
+   "title": "Diamond 120 · Luna · Cut Out 185",
+   "desc": "Pietra 1246 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut",
+    "Seri 08"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Pietra 1246",
+    "Gün ışığı"
+   ],
+   "cover": "seri08cTd",
+   "archived": false,
+   "library": false,
+   "scene": "Kopenhag · Mavi doğramalar ve sabah ışığı",
+   "src": "kucuk/L1577.jpg",
+   "proof": "kiyas/L1577.jpg",
+   "checks": [
+    "Luna · Pietra 1246 kumaşlı dört sandalye. Öndeki iki sırtın alçak kuşağı, kuşak altındaki döşemesi ve açılı arka ayakları görülüyor.",
+    "Diamond 120 · Yuvarlak tablanın radyal damarları ve çeperindeki ince hat, kısa merkez bağlantısı ve ayrılan dört düz eğimli ayak kontrol edildi. Sağ ayağın bir bölümü sandalyenin arkasında.",
+    "Cut Out 185 · Dört düşey damarlı kapak, kapak çiftlerini birleştiren iki yarım daire, düz yan panel ve soldaki alçak destek görülüyor. Sağ alt köşe kısmen örtülü."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813674257",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1577.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1575",
    "title": "Henlow 145 · Luna · Cut Out 158",
    "desc": "Sabbia 1200 · Gün ışığı",
