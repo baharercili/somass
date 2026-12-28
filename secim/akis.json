@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1598",
+   "title": "Diamond 120 · Luna · Avila 198",
+   "desc": "Eucalipto 1355 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Avila",
+    "Seri 10"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Eucalipto 1355",
+    "Stilize"
+   ],
+   "cover": "seri10wUd",
+   "archived": false,
+   "library": false,
+   "scene": "Gül kurusu kemer, açık mavi doğrama ve mercan keten",
+   "src": "kucuk/L1598.jpg",
+   "proof": "kiyas/L1598.jpg",
+   "checks": [
+    "Luna · Dört koltuksuz sandalyede Eucalipto 1355 ince havlı döşeme var. Ön sağda kuşağın altında kalan sırt, solda döşemenin oturuma dönüşü ve eğimli arka ayak seçiliyor.",
+    "Diamond 120 · Yuvarlak tablada merkezden açılan damar, çevredeki kademe, kısa orta birleşim ve dört eğik ayak görülüyor. Sağ ön ayağın bir bölümü Luna arkasında kalıyor.",
+    "Avila 198 · Solda dik damarlı çerçeveli yan panel, dört çekmece altında dört kapak, aradaki yatay kanal ve kısa meşe ayaklar seçiliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810856209",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1598.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1585",
    "title": "Henlow 145 · Luna · Fluted 160",
    "desc": "Nocciola 1031 · Stilize",
