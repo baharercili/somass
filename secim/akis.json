@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1596",
+   "title": "Diamond 120 · Luna · Cut Out 185",
+   "desc": "Ecrù 1015 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut",
+    "Seri 10"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Ecrù 1015",
+    "Stilize"
+   ],
+   "cover": "seri10uTk",
+   "archived": false,
+   "library": false,
+   "scene": "Bordo lambri, gül kurusu fon ve kehribar cam",
+   "src": "kucuk/L1596.jpg",
+   "proof": "kiyas/L1596.jpg",
+   "checks": [
+    "Luna · Dört Ecrù 1015 sandalyenin kumaşı ince kırçıllı. İki ön sırtta dar ahşap kuşak, altında devam eden döşeme ve geriye açılan ayaklar seçiliyor.",
+    "Diamond 120 · Radyal damarlı dairesel tablanın altındaki ince basamak, kısa merkez bağlantısı ve dört ayrı çapraz ayak açıkça görülüyor.",
+    "Cut Out 185 · Dört dik damarlı kapak ve ikişer kapağa dağılan iki yarım daire tutamak doğru konumda. Sol yan ve alçak, içeri çekilmiş ayak görünüyor. Sağ alt köşeyi Luna kısmen örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405814001937",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1596.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1598",
    "title": "Diamond 120 · Luna · Avila 198",
    "desc": "Eucalipto 1355 · Stilize",
