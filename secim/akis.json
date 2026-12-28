@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1626",
+   "title": "Diamond 120 · Luna · Avila 198",
+   "desc": "L0068 · Biscotto",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Diamond",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "L0068",
+    "Biscotto"
+   ],
+   "cover": "rev0168",
+   "archived": false,
+   "library": false,
+   "scene": "Bakır aplikli odada gün ışığı",
+   "src": "kucuk/L1626.jpg",
+   "proof": "kiyas/L1626.jpg",
+   "catalog": [
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese",
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953"
+   ],
+   "checks": [
+    "Diamond 120 · Daire biçimli tabla, kademeli kenar, kısa merkez bağlantısı ve dört eğik ayak görülüyor. Öndeki sandalyenin ayağı soldaki ayakla kısmen örtüşüyor.",
+    "Luna · Dört Biscotto 1133 sandalyede kısa hav ve kavisli döşeme, öndeki iki sandalyede sırtın alt bölümündeki ahşap kuşak seçiliyor.",
+    "Avila 198 · Dört çekmece ile alttaki kanal, sağ yanın dikey damarı ve sağdaki kısa ayaklar görülebiliyor. Sol alt bölüm masa arkasında."
+   ]
+  },
+  "size": {
+   "url": "tam/L1626.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1624",
    "title": "Shizen · Luna · Avila 198",
    "desc": "L0057 · Ecrù",
