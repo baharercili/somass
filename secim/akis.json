@@ -1,6 +1,81 @@
 [
  {
   "photo": {
+   "code": "L1679",
+   "title": "Breeze askılık",
+   "desc": "Bordo ve mor · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Breeze",
+    "Seri 13"
+   ],
+   "tags": [
+    "Bordo ve mor",
+    "Tekil ürün"
+   ],
+   "cover": "seri13l",
+   "archived": false,
+   "library": false,
+   "scene": "Koyu yeşil giriş kapısının yanında mozaik taş döşemeli antre, yolluk ve keten çanta.",
+   "src": "kucuk/L1679.jpg",
+   "proof": "kiyas/L1679.jpg",
+   "checks": [
+    "Breeze askılık · Bordo mor gövde, dört ayrı ayak, alçak dairesel raf, dört kollu üst bağlantı, uç çentikleri ve askı pimleri."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/breeze-askilik-bordo-mor"
+   ]
+  },
+  "size": {
+   "url": "tam/L1679.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
+   "code": "L1675",
+   "title": "Henlow 160 · Luna · Cut Out 185",
+   "desc": "Nebbia 1351 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Cut",
+    "Seri 13"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Nebbia 1351",
+    "Gün ışığı"
+   ],
+   "cover": "seri13BjN",
+   "archived": false,
+   "library": false,
+   "scene": "Açık yeşil duvarlı salonda sabah ışığı, opal cam sarkıt, kitaplar ve kahve servisi.",
+   "src": "kucuk/L1675.jpg",
+   "proof": "kiyas/L1675.jpg",
+   "checks": [
+    "Luna · Nebbia 1351 mavi gri şönil, dört adet, arka ahşap kayıt ve altındaki kesintisiz döşeme görünüyor.",
+    "Henlow 160 · Natürel meşe sabit tabla, yumuşak köşeler, düz alt kayıt ve ince ayaklar.",
+    "Cut Out 185 · Dört kapak, üstte iki yarım daire oyuk, düz yan yüz ve içteki iki kısa yuvarlatılmış ayak görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810823441",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1675.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1676",
    "title": "Henlow 145 · Luna · Cut Out 158",
    "desc": "Mimosa 1017 · Gün ışığı",
