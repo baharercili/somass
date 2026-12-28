@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0281",
+   "title": "Diamond 180 · Luna · Cut Out 185",
+   "desc": "Moka 1219 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut Out",
+    "Seri 06"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Moka 1219",
+    "Gün ışığı"
+   ],
+   "cover": "seri06DWN",
+   "archived": false,
+   "library": false,
+   "scene": "Mayorka · Keten ve terakota",
+   "src": "kucuk/L0281.jpg",
+   "proof": "kiyas/L0281.jpg",
+   "checks": [
+    "Diamond 180 · Uzun tabla kenarı, açık aralık, ortadaki yatay taşıyıcı ve iki yana açılan ayaklar önden katalogla karşılaştırıldı. Arka ayaklar önlerle aynı hizada.",
+    "Luna · Moka 1219 döşemeli dört sandalyenin yan profili, sırt eğimi ve oturum bağlantısı kontrol edildi. Arka kuşak bu açıdan görünmüyor.",
+    "Cut Out 185 · Natürel meşe konsolun iki ucu, dört düz kapak, ikili yarım daire kulplar ve sol ayak görünüyor. Sağ alttaki ayak sandalye arkasında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810725137",
+    "https://so-mass.com/products/diamond-sabit-yemek-masasi-180-cm-naturel-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0281.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0276",
    "title": "Henlow 145 · Luna · Cut Out 158",
    "desc": "Alloro 1030 · Stilize",
