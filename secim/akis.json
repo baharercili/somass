@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1588",
+   "title": "Henlow 160 · Luna · Cut Out 185",
+   "desc": "Grafite 1289 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Cut",
+    "Seri 09"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Grafite 1289",
+    "Gün ışığı"
+   ],
+   "cover": "seri09vjN",
+   "archived": false,
+   "library": false,
+   "scene": "Paris · Avlu penceresi, katlama perde ve terrakota seramikler",
+   "src": "kucuk/L1588.jpg",
+   "proof": "kiyas/L1588.jpg",
+   "checks": [
+    "Luna · Dört sandalyedeki Grafite şönil koyu antrasit. Alçak ahşap kayıt ve altında devam eden döşeme sol önde, oturum kıvrımı sağda görülüyor. Karşıdaki bir oturum tabla arkasında.",
+    "Henlow 160 sabit · Eksiz tabla, yumuşatılmış köşeler, ince kenar altındaki ahşap kayıt ve incelen meşe ayaklar katalog açısıyla karşılaştırıldı.",
+    "Cut Out 185 · Düz sol yan yüz, dört dik damarlı kapak ve iki yarım daire oyuk seçiliyor. İki destek zeminde görülüyor, sağdaki kapakların altı kısmen kapalı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810790673",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1588.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1587",
    "title": "Diamond 120 · Luna · Avila 150",
    "desc": "Conchiglia 1008 · Gün ışığı",
