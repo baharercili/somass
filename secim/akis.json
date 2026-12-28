@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1585",
+   "title": "Henlow 145 · Luna · Fluted 160",
+   "desc": "Nocciola 1031 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Fluted",
+    "Seri 09"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Nocciola 1031",
+    "Stilize"
+   ],
+   "cover": "seri09xHZ",
+   "archived": false,
+   "library": false,
+   "scene": "Chelsea · Deniz yeşili perde, opal cam ve bordo seramik",
+   "src": "kucuk/L1585.jpg",
+   "proof": "kiyas/L1585.jpg",
+   "checks": [
+    "Luna · Dört sandalye uzun kenarlarda ikişer dizilmiş, iki kısa uç boş. Öndeki iki sandalyenin alçak ahşap sırt kaydı, altından devam eden Nocciola döşeme, ince bukle ve geriye açılan ayakları görülüyor.",
+    "Henlow 145 ilaveli · Kapalı tablanın tek ek çizgisi kısa kenara paralel. Yuvarlatılmış köşe, ince tabla, ahşap kayıt ve incelen ayaklar kontrol edildi. Uzak ayaklar kısmen sandalyelerin arkasında.",
+    "Fluted 160 · Üst kenar boyunca dört kapakta beşer düşey oluk, düz sol yan yüz ve içeri çekilmiş sol levha ayak görülüyor. Alt kaydın sağı ve sağ destek masa ve sandalyelerin arkasında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813903633",
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1585.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1595",
    "title": "Noah 6 çekmeceli şifonyer",
    "desc": "Koyu meşe · Tekil ürün",
