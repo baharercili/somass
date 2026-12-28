@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0280",
+   "title": "Diamond 180 · Luna · Fluted 160",
+   "desc": "Biscotto 1133 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Fluted",
+    "Seri 06"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Biscotto 1133",
+    "Gün ışığı"
+   ],
+   "cover": "seri06CVZ",
+   "archived": false,
+   "library": false,
+   "scene": "Kopenhag · Açık meşe döşeme",
+   "src": "kucuk/L0280.jpg",
+   "proof": "kiyas/L0280.jpg",
+   "checks": [
+    "Diamond 180 · Katalog ön görünüşündeki tabla kenarı, ortadaki boşluk, içeri alınmış yatay kayıt ve iki yana açılan ayakların eğimi eşleşiyor. Tam karşıdan arka ayaklar önlerle aynı hizada kalıyor.",
+    "Luna · Dört Biscotto 1133 sandalye, yandan kesintisiz döşeme, sırt eğimi ve ayak bağlantıları kontrol edildi. Sırtın arkası bu açıdan görünmüyor.",
+    "Fluted 160 · Üst kenar, geniş dalgalı kapaklar ve içeri çekilmiş sol panel ayak görünüyor. Sağ ayak sandalyenin arkasında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953",
+    "https://so-mass.com/products/diamond-sabit-yemek-masasi-180-cm-koyu-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0280.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0279",
    "title": "Diamond 120 · Luna · Fluted 160",
    "desc": "Rame 1012 · Gün ışığı",
