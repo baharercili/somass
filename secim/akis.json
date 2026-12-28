@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1611",
+   "title": "Henlow 160 · Luna · Cut Out 158",
+   "desc": "Alloro 1030 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Cut",
+    "Seri 11"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Alloro 1030",
+    "Stilize"
+   ],
+   "cover": "seri11vjs",
+   "archived": false,
+   "library": false,
+   "scene": "Sırlı krem karolar, gelincikler ve tarçın rengi doğrama",
+   "src": "kucuk/L1611.jpg",
+   "proof": "kiyas/L1611.jpg",
+   "checks": [
+    "Luna · İki yanda ikişer Alloro 1030 sandalye. Ön sıradaki ince zeytin yeşili bukle, alçak kuşak ve döşemeli alt sırt katalogdaki yapıyı izliyor.",
+    "Henlow 160 · İnce tek parça tabla, yumuşak köşe dönüşleri, kısa kayıt ve incelen yuvarlak ayaklar seçiliyor. Uzak ayakları sandalyeler kısmen kapatıyor.",
+    "Cut Out 158 · Dört dik damarlı kapak üzerinde iki tam yarım daire kulp, sade yan panel ve içeri çekilmiş yuvarlak uçlu sol ayak görünüyor. Sağ altta sandalye var."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810954513",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+    "https://so-mass.com/products/cut-out-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1611.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1614",
    "title": "Henlow 160 · Luna · Cut Out 185",
    "desc": "Pietra 1246 · Stilize",
