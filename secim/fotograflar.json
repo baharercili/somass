@@ -1,5 +1,453 @@
 [
  {
+  "code": "L0298",
+  "title": "Watkins 90 dresuar",
+  "desc": "Natürel meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "Seri 07"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Tekil ürün"
+  ],
+  "cover": "seri07O",
+  "archived": false,
+  "library": false,
+  "scene": "Kopenhag · Fitilli cam, bordo doğrama ve pirinç aplik",
+  "src": "kucuk/L0298.jpg",
+  "proof": "kiyas/L0298.jpg",
+  "checks": [
+   "Watkins 90 · Tek ve kulpsuz çekmece, üst tutma boşluğu, kavisli köşe dönüşleri, kesintisiz sol yan şerit ve dört açılı ahşap ayak karşılaştırıldı. Sağ yan ve kapalı çekmecenin içi görünmüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dresuar-90-cm-naturel-mese"
+  ]
+ },
+ {
+  "code": "L0296",
+  "title": "Linea orta sehpa",
+  "desc": "Natürel meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Linea",
+   "Seri 07"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Tekil ürün"
+  ],
+  "cover": "seri07L",
+  "archived": false,
+  "library": false,
+  "scene": "Lizbon · Bordo şömine, mavi keten ve kobalt seramik",
+  "src": "kucuk/L0296.jpg",
+  "proof": "kiyas/L0296.jpg",
+  "checks": [
+   "Linea · Beşinci ve sekizinci katalog açılarındaki ince, altı pahlı tabla, içeri çekilmiş kayıtlar ve dört incelen ayak karşılaştırıldı. Alçak açı nedeniyle tablanın üstten görülen eğrisinin tamamı bu karede ölçülemiyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/linea-orta-sehpa-naturel-mese"
+  ]
+ },
+ {
+  "code": "L0299",
+  "title": "Breeze kitaplık",
+  "desc": "Natürel meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Seri 07"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Tekil ürün"
+  ],
+  "cover": "seri07G",
+  "archived": false,
+  "library": false,
+  "scene": "Keten perdeler, kil rengi pencere ve doğal ahşap döşeme",
+  "src": "kucuk/L0299.jpg",
+  "proof": "kiyas/L0299.jpg",
+  "checks": [
+   "Breeze · Beş raf aralığı, görünen iki yüzdeki dörder boy çıtası, ortadaki çapraz kayıtlar ve kare altlık katalogla karşılaştırıldı. Kitaplar bazı iç bağlantıları örtüyor. Gizli tekerlekler görünmüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-kitaplik-naturel-mese"
+  ]
+ },
+ {
+  "code": "L0297",
+  "title": "Hiera 5 çekmeceli şifonyer",
+  "desc": "Koyu meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Hiera",
+   "Seri 07"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Tekil ürün"
+  ],
+  "cover": "seri07I",
+  "archived": false,
+  "library": false,
+  "scene": "Riga · Sis mavisi duvar, tül ve çivit kilim",
+  "src": "kucuk/L0297.jpg",
+  "proof": "kiyas/L0297.jpg",
+  "checks": [
+   "Hiera · Beş kulpsuz çekmece, girintili yatay tutma boşlukları, düz sol panel ve alçak iç baza katalogla karşılaştırıldı. Çekmeceler kapalı olduğu için içleri görünmüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-5-cekmeceli-sifonyer-koyu-mese"
+  ]
+ },
+ {
+  "code": "L0293",
+  "title": "Henlow 145 · Luna · Fluted 160",
+  "desc": "Biscotto 1133 · Gün ışığı",
+  "series": "Gün ışığı",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Fluted",
+   "Seri 07"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Biscotto 1133",
+   "Gün ışığı"
+  ],
+  "cover": "seri07CHZ",
+  "archived": false,
+  "library": false,
+  "scene": "Londra · Adaçayı yeşili niş, kırık beyaz keten ve mavi fincanlar",
+  "src": "kucuk/L0293.jpg",
+  "proof": "kiyas/L0293.jpg",
+  "checks": [
+   "Henlow 145 · Kapalı tablanın ortasından geçen birleşim, yuvarlatılmış köşe, kenar profili ve ince ayaklar katalogla karşılaştırıldı. Sağ ön ayak sandalyenin arkasında kalıyor.",
+   "Luna · İki karşılıklı çift halinde dört Biscotto 1133 sandalye var. İki ön sandalyenin ahşap sırt kuşağı, altta görünen kumaş ve arka ayakların eğimi karşılaştırıldı.",
+   "Fluted 160 · Koyu meşe düz yan yüzey, dalgalı ön yüz ve içerideki sol ayak seçiliyor. Sağ alt kısmı masa grubu kısmen örtüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953",
+   "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+  ]
+ },
+ {
+  "code": "L0295",
+  "title": "Diamond 120 · Luna · Cut Out 158",
+  "desc": "Alloro 1030 · Gün ışığı",
+  "series": "Gün ışığı",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Cut",
+   "Seri 07"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Alloro 1030",
+   "Gün ışığı"
+  ],
+  "cover": "seri07ETK",
+  "archived": false,
+  "library": false,
+  "scene": "Viyana · Krem silmeler, keten perde ve vişne tonlarında cam",
+  "src": "kucuk/L0295.jpg",
+  "proof": "kiyas/L0295.jpg",
+  "checks": [
+   "Diamond 120 · Dilimli meşe yüzey, yuvarlak kenardaki ince çizgi, kısa merkez birimi ve dört yöne açılan ayaklar kontrol edildi. Öndeki Luna bir ayağı kısmen örtüyor.",
+   "Luna · Dört Alloro 1030 sandalyede sol yan profil ve öndeki sırt kuşağı, altındaki döşeme ve açılı ayaklar katalogla karşılaştırıldı.",
+   "Cut Out 158 · Sol yan, düşey damar yönü, kapak çizgileri ve kısa iç ayaklar seçiliyor. Sağ yarım daire oyuğun bir kısmını keten örtüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813870865",
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+  ]
+ },
+ {
+  "code": "L0294",
+  "title": "Diamond 120 · Luna · Fluted 160",
+  "desc": "Moka 1219 · Gün ışığı",
+  "series": "Gün ışığı",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Fluted",
+   "Seri 07"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Moka 1219",
+   "Gün ışığı"
+  ],
+  "cover": "seri07DUF",
+  "archived": false,
+  "library": false,
+  "scene": "Anvers · Açık taş döşeme, duman mavisi duvar ve lacivert cam",
+  "src": "kucuk/L0294.jpg",
+  "proof": "kiyas/L0294.jpg",
+  "checks": [
+   "Diamond 120 · Yuvarlak tabla, radyal ahşap deseni, kenar çizgisi ve merkezden açılan ayaklar kontrol edildi. Sol ön ayağı sandalye kısmen örtüyor.",
+   "Luna · Dört Moka 1219 sandalye var. Önde alçak sırt kuşağı, altında kumaş devamı, sağdaki yandan görünüşte döşemenin oturuma doğru kesintisiz kıvrımı seçiliyor.",
+   "Fluted 160 · Dalgalı kapaklar ile iki kısa, içeri alınmış ayak kontrol edildi. Sağ panel dar açıdan görünüyor. Sol alt köşe kısmen masa arkasında."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810725137",
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+  ]
+ },
+ {
+  "code": "L0292",
+  "title": "Diamond 120 · Luna · Cut Out 185",
+  "desc": "Rame 1012 · Gün ışığı",
+  "series": "Gün ışığı",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Cut",
+   "Seri 07"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Rame 1012",
+   "Gün ışığı"
+  ],
+  "cover": "seri07BUN",
+  "archived": false,
+  "library": false,
+  "scene": "Bologna · Pişmiş toprak döşeme, incir dalı ve ham keten",
+  "src": "kucuk/L0292.jpg",
+  "proof": "kiyas/L0292.jpg",
+  "checks": [
+   "Diamond 120 · Tabla dilimleri ve çeper çizgisi görünüyor. Dört açılı ayak ortadaki kısa bağlantıda birleşiyor.",
+   "Luna · Dört Rame 1012 sandalye, ön ikisinde alçak ahşap kuşak, altına devam eden döşeme ve hafif açılı arka ayak kontrol edildi.",
+   "Cut Out 185 · Düz yan yüzey, kapak oranları, sol yarım daire oyuk ve yuvarlatılmış ayak katalogla karşılaştırıldı. Sağ oyuğun altını sandalye, sağ alt bölümü masa örtüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745",
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ]
+ },
+ {
+  "code": "L0291",
+  "title": "Diamond 120 · Luna · Fluted 160",
+  "desc": "Eucalipto 1355 · Gün ışığı",
+  "series": "Gün ışığı",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Fluted",
+   "Seri 07"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Eucalipto 1355",
+   "Gün ışığı"
+  ],
+  "cover": "seri07ATZ",
+  "archived": false,
+  "library": false,
+  "scene": "Lyon · Sabah ışığı, balıksırtı parke ve keten perde",
+  "src": "kucuk/L0291.jpg",
+  "proof": "kiyas/L0291.jpg",
+  "checks": [
+   "Diamond 120 · Dilimli üst yüzey, çevre çizgisi ve merkezden ayrılan dört ahşap ayağın yönü kontrol edildi. Sağ arkadaki ayak kısmen örtülü.",
+   "Luna · Dört Eucalipto 1355 sandalye var. Önde ahşap sırt kuşağının altında devam eden döşeme ve solda oturumun yan eğrisi görünüyor.",
+   "Fluted 160 · Sol panel, düşey dalgalar ve kısa iç ayaklar görünüyor. Pencere yönündeki ışık ve sandalye bazı kapak çizgilerini örtüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813772561",
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+  ]
+ },
+ {
+  "code": "L0287",
+  "title": "Diamond 120 · Luna · Cut Out 185",
+  "desc": "Rame 1012 · Stilize",
+  "series": "Stilize",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Cut",
+   "Seri 07"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Rame 1012",
+   "Stilize"
+  ],
+  "cover": "seri07BUN",
+  "archived": false,
+  "library": false,
+  "scene": "Porto · Mavi sıva, zeytin doğrama ve mürdüm cam",
+  "src": "kucuk/L0287.jpg",
+  "proof": "kiyas/L0287.jpg",
+  "checks": [
+   "Diamond 120 · Yuvarlak tablanın dilimli yüzeyi, ince çevre çizgisi, merkezden açılan dört ayak ve bağlantı yüksekliği karşılaştırıldı.",
+   "Luna · Dört Rame 1012 sandalyede sırtla oturumun kesintisiz eğrisi, önde açık meşe sırt kuşağı ve altındaki döşeme görünüyor.",
+   "Cut Out 185 · İkinci çekimde iki yarım daire oyuk, dört düz kapak, sol yan panel ve içeri alınmış ayak seçiliyor. Sağ ayak kısmen sandalye arkasında."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745",
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ]
+ },
+ {
+  "code": "L0290",
+  "title": "Diamond 120 · Luna · Cut Out 158",
+  "desc": "Alloro 1030 · Stilize",
+  "series": "Stilize",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Cut",
+   "Seri 07"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Alloro 1030",
+   "Stilize"
+  ],
+  "cover": "seri07ETK",
+  "archived": false,
+  "library": false,
+  "scene": "Stockholm · Zeytin yeşili duvar, açık meşe lambri ve amber cam",
+  "src": "kucuk/L0290.jpg",
+  "proof": "kiyas/L0290.jpg",
+  "checks": [
+   "Diamond 120 · Koyu yuvarlak tabla, dilimli ahşap yüzey, merkezdeki kısa bağlantı ve dört yana açılan ayaklar katalogla karşılaştırıldı.",
+   "Luna · Dört Alloro 1030 sandalye var. Öndeki iki sandalyede sırt eğimi, ahşap kuşağın altındaki döşeme ve oturum kenarı kontrol edildi.",
+   "Cut Out 158 · İki yarım daire oyuk, dört kapak çizgisi ve sağdaki kısa yuvarlak ayak seçiliyor. Yan panelin ucu kadraj dışında, sol alt bölümü sandalye örtüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813870865",
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+  ]
+ },
+ {
+  "code": "L0289",
+  "title": "Diamond 120 · Luna · Fluted 160",
+  "desc": "Moka 1219 · Stilize",
+  "series": "Stilize",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Fluted",
+   "Seri 07"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Moka 1219",
+   "Stilize"
+  ],
+  "cover": "seri07DUF",
+  "archived": false,
+  "library": false,
+  "scene": "Floransa · Taş döşeme, yeşil pencere nişi ve pilili sarkıt",
+  "src": "kucuk/L0289.jpg",
+  "proof": "kiyas/L0289.jpg",
+  "checks": [
+   "Diamond 120 · Dairesel tabla, dilimli damar yönleri, ince kenar çizgisi ve merkezden açılan ayaklar karşılaştırıldı. Arkadaki bağlantı kısmen örtülü.",
+   "Luna · Dört Moka 1219 sandalye var. Sağ öndeki sandalyenin sırt kuşağı ve altında devam eden kumaş, soldaki yan profil ve ahşap ayaklarla birlikte kontrol edildi.",
+   "Fluted 160 · Düşey dalgalar, düz sol yan panel ve kısa geniş ayak görünüyor. Sağ ayağı ve bazı kapak birleşimlerini oturma grubu örtüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810725137",
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+  ]
+ },
+ {
+  "code": "L0288",
+  "title": "Henlow 145 · Luna · Fluted 160",
+  "desc": "Biscotto 1133 · Stilize",
+  "series": "Stilize",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Fluted",
+   "Seri 07"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Biscotto 1133",
+   "Stilize"
+  ],
+  "cover": "seri07CHZ",
+  "archived": false,
+  "library": false,
+  "scene": "Kopenhag · Mavi lambri ve keten",
+  "src": "kucuk/L0288.jpg",
+  "proof": "kiyas/L0288.jpg",
+  "checks": [
+   "Henlow 145 · Kapalı tablanın ortadaki ek yeri, yuvarlatılmış köşesi, ince kenarı ve yuvarlak ayakların konumu kontrol edildi. Uzak köşedeki ayağı sandalye kısmen örtüyor.",
+   "Luna · Dört Biscotto 1133 sandalye var. Sağ öndeki alçak sırt kuşağı, altındaki döşeme ve soldaki sandalyenin yan bağlantısı kataloğa göre kontrol edildi.",
+   "Fluted 160 · Dalgalı kapaklar, düz yan panel ve iki kısa iç ayak karşılaştırıldı. Ön yüzün bir kısmı soldaki sandalyenin arkasında kalıyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953",
+   "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+  ]
+ },
+ {
+  "code": "L0286",
+  "title": "Diamond 120 · Luna · Fluted 160",
+  "desc": "Eucalipto 1355 · Stilize",
+  "series": "Stilize",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Fluted",
+   "Seri 07"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Eucalipto 1355",
+   "Stilize"
+  ],
+  "cover": "seri07ATZ",
+  "archived": false,
+  "library": false,
+  "scene": "Paris · Bordo doğrama ve amber keten",
+  "src": "kucuk/L0286.jpg",
+  "proof": "kiyas/L0286.jpg",
+  "checks": [
+   "Diamond 120 · Yuvarlak tablanın dilimli deseni, çevresindeki ince çizgi, ortadaki birleşim ve dört açılı ayağın konumu karşılaştırıldı.",
+   "Luna · Dört adet Eucalipto 1355 sandalye var. Ön soldaki sandalyede ahşap kuşağın altında kumaş devam ediyor. Sağdakinin yan profili ve ayak eğimi katalogla karşılaştırıldı.",
+   "Fluted 160 · Sol yan panel, geniş dalgaların düşey yönü, içeri alınmış ayaklar ve üst kenar görünüyor. Sandalyelerin örttüğü kapak birleşimleri tam seçilemiyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813772561",
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+  ]
+ },
+ {
   "code": "L0281",
   "title": "Diamond 180 · Luna · Cut Out 185",
   "desc": "Moka 1219 · Gün ışığı",
