@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0289",
+   "title": "Diamond 120 · Luna · Fluted 160",
+   "desc": "Moka 1219 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Fluted",
+    "Seri 07"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Moka 1219",
+    "Stilize"
+   ],
+   "cover": "seri07DUF",
+   "archived": false,
+   "library": false,
+   "scene": "Floransa · Taş döşeme, yeşil pencere nişi ve pilili sarkıt",
+   "src": "kucuk/L0289.jpg",
+   "proof": "kiyas/L0289.jpg",
+   "checks": [
+    "Diamond 120 · Dairesel tabla, dilimli damar yönleri, ince kenar çizgisi ve merkezden açılan ayaklar karşılaştırıldı. Arkadaki bağlantı kısmen örtülü.",
+    "Luna · Dört Moka 1219 sandalye var. Sağ öndeki sandalyenin sırt kuşağı ve altında devam eden kumaş, soldaki yan profil ve ahşap ayaklarla birlikte kontrol edildi.",
+    "Fluted 160 · Düşey dalgalar, düz sol yan panel ve kısa geniş ayak görünüyor. Sağ ayağı ve bazı kapak birleşimlerini oturma grubu örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810725137",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0289.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0288",
    "title": "Henlow 145 · Luna · Fluted 160",
    "desc": "Biscotto 1133 · Stilize",
