@@ -1,5 +1,453 @@
 [
  {
+  "code": "L1666",
+  "title": "Linea orta sehpa",
+  "desc": "Koyu meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Linea",
+   "Seri 12"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Tekil ürün"
+  ],
+  "cover": "seri12m",
+  "archived": false,
+  "library": false,
+  "scene": "Yıpranmış kırmızı kilim ve ahşap pencere önünde kitap molası",
+  "src": "kucuk/L1666.jpg",
+  "proof": "kiyas/L1666.jpg",
+  "checks": [
+   "Linea orta sehpa · Koyu meşe üstte asimetrik yumuşak kontur, ince pah, ön ayağın iki yanında buluşan alt kayıtlar ve incelen dört ayrı ayak ana katalog açısıyla uyumlu."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/linea-orta-sehpa-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1662",
+  "title": "Diamond 120 · Luna · Cut Out 158",
+  "desc": "Moka 1219 · Gün ışığı",
+  "series": "Gün ışığı",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Cut",
+   "Seri 12"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Moka 1219",
+   "Gün ışığı"
+  ],
+  "cover": "seri12CUs",
+  "archived": false,
+  "library": false,
+  "scene": "İki Fransız pencere önünde mozaik parke ve narlı sofra",
+  "src": "kucuk/L1662.jpg",
+  "proof": "kiyas/L1662.jpg",
+  "checks": [
+   "Luna · Dört natürel meşe sandalye, kısa havlı Moka 1219 döşeme. Öndeki iki sandalyede ahşap arka kuşak, kuşağın altında döşeme ve ince ayaklar seçiliyor.",
+   "Diamond 120 · Dairesel tabla, dört yöne değişen damar ve katmanlı kenar, altında kısa dik orta göbek ve aşağı açılan dört ayrı destek görülüyor. Ayak uçları zeminde ayrışıyor.",
+   "Cut Out 158 · Konsol tam kadrajda. Dört kapak üzerinde iki yarım daire oyuk, düz düşey damarlı sol yan yüz ve iki kısa yuvarlatılmış destek görülebiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810725137",
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/cut-out-konsol-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1668",
+  "title": "Noah 2 çekmeceli komodin",
+  "desc": "Natürel meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Noah",
+   "Seri 12"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Tekil ürün"
+  ],
+  "cover": "seri12o",
+  "archived": false,
+  "library": false,
+  "scene": "Gri mavi duvara vuran sabah ışığında açık kitap ve okuma apliği",
+  "src": "kucuk/L1668.jpg",
+  "proof": "kiyas/L1668.jpg",
+  "checks": [
+   "Noah · İki yatay damarlı eş çekmece, ortalanmış koyu yuvarlak kulplar, üstte yumuşatılmış ön kenar, düz sağ panel ve dört kısa silindir ayak net biçimde seçiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-cekmeceli-komodin-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1667",
+  "title": "Watkins 120 dresuar",
+  "desc": "Natürel meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "Seri 12"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Tekil ürün"
+  ],
+  "cover": "seri12n",
+  "archived": false,
+  "library": false,
+  "scene": "Bordo çerçeveli ayna, kobalt tabak ve kiremit renkli antre zemini",
+  "src": "kucuk/L1667.jpg",
+  "proof": "kiyas/L1667.jpg",
+  "checks": [
+   "Watkins 120 dresuar · Natürel meşe, sol yanın üst ve alt kavisleri, kulpsuz iki gömme çekmece, ince üst tutma kanalı ve dışa açılan dört ayak katalogdaki görünümle uyumlu."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dresuar-120-cm-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1665",
+  "title": "Watkins kitaplık",
+  "desc": "Koyu meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "Seri 12"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Tekil ürün"
+  ],
+  "cover": "seri12l",
+  "archived": false,
+  "library": false,
+  "scene": "Kiremit keten perde ve pirinç okuma apliği yanında kitap köşesi",
+  "src": "kucuk/L1665.jpg",
+  "proof": "kiyas/L1665.jpg",
+  "checks": [
+   "Watkins kitaplık · Koyu meşe gövdenin yuvarlatılmış dönüşleri ve sağ yan yüzü açık. Üç sırada sağ, sol, sağ düzenli bölücüler, altı açık göz, çift kapak ortasındaki tek oyuk ve iki kısa yuvarlatılmış ayak katalogla uyumlu."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-kitaplik-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1664",
+  "title": "Henlow 145 · Luna · Cut Out 185",
+  "desc": "Sabbia 1200 · Gün ışığı",
+  "series": "Gün ışığı",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Cut",
+   "Seri 12"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Sabbia 1200",
+   "Gün ışığı"
+  ],
+  "cover": "seri12EHk",
+  "archived": false,
+  "library": false,
+  "scene": "Cumbalı odada öğleden sonra ışığı ve ince bordürlü halı",
+  "src": "kucuk/L1664.jpg",
+  "proof": "kiyas/L1664.jpg",
+  "checks": [
+   "Luna · Dört koyu meşe sandalye, Sabbia 1200 kum rengi kısa hav. Ön ikilide ahşap sırt kuşağı ve altında devam eden döşeme görülüyor.",
+   "Henlow 145 · Kapalı ilaveli tabla, enine ince orta ek ön kenardan geriye uzanıyor. İnce kenar, alt kayıt ve incelen köşe ayakları uyumlu. Uzak sol ayağın bir bölümü sandalye arkasında.",
+   "Cut Out 185 · Geniş koyu meşe gövde, dört düz kapak, iki birleşime ortalanmış yarım daire tutamaklar, düz sol yan ve yuvarlatılmış kısa ayakların ikisi de açıkta."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813608721",
+   "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+   "https://so-mass.com/products/cut-out-genis-konsol-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1663",
+  "title": "Henlow 160 · Luna · Breeze",
+  "desc": "Nebbia 1351 · Gün ışığı",
+  "series": "Gün ışığı",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Breeze",
+   "Seri 12"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Nebbia 1351",
+   "Gün ışığı"
+  ],
+  "cover": "seri12Dar",
+  "archived": false,
+  "library": false,
+  "scene": "Zeytin ağacına bakan pencerede keten perde ve ahşap alınlık",
+  "src": "kucuk/L1663.jpg",
+  "proof": "kiyas/L1663.jpg",
+  "checks": [
+   "Luna · Dört adet Nebbia 1351, gri mavi kadife. Yakındaki iki sırtın ahşap kuşağı, altta devam eden döşeme ve yan kavisler açıkça görülüyor.",
+   "Henlow 160 · Sabit dikdörtgen üst, ince yuvarlatılmış kenar, koyu meşe kayıt ve aşağıya doğru daralan köşe ayakları. Yakın sandalyeler kayıtların bir kısmını örtüyor.",
+   "Breeze · İki sırada dörder açık göz, sol yandaki yedi dikme, iç bölücü çıtaları ve ince geri çekilmiş kaide görülüyor. Kitaplar bazı arka yüzleri kısmen örtüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813739793",
+   "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese",
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1661",
+  "title": "Diamond 120 · Luna · Cut Out 158",
+  "desc": "Cacao 1035 · Gün ışığı",
+  "series": "Gün ışığı",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Cut",
+   "Seri 12"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Cacao 1035",
+   "Gün ışığı"
+  ],
+  "cover": "seri12BTK",
+  "archived": false,
+  "library": false,
+  "scene": "Pileli sarkıt ve yarım tüllü pencereler önünde kahvaltı",
+  "src": "kucuk/L1661.jpg",
+  "proof": "kiyas/L1661.jpg",
+  "checks": [
+   "Luna · Dört koyu iskelet, Cacao 1035 ince bukle. Öndeki iki sandalyede kesintisiz döşeme, alçak sırt kaydı ve kavisli yan birleşim görünüyor.",
+   "Diamond 120 · Koyu yuvarlak tabla ve katmanlı kenar, kısa merkez bağlantısı ve dört ayrı eğik ayak katalogla uyumlu. Keten örtü solda tablanın küçük bir bölümünü kapatıyor.",
+   "Cut Out 158 · Çift yarım ay girinti, düşey damarlı dört kapak, düz sol yan ve kısa geniş sol ayak okunuyor. Sağ alt köşe sandalye arkasında."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813936401",
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1660",
+  "title": "Henlow 160 · Luna · Avila 198",
+  "desc": "Lichene 1024 · Gün ışığı",
+  "series": "Gün ışığı",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Avila",
+   "Seri 12"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Lichene 1024",
+   "Gün ışığı"
+  ],
+  "cover": "seri12Ajd",
+  "archived": false,
+  "library": false,
+  "scene": "Kırık beyaz duvar, cam sarkıt ve parkede sabah ışığı",
+  "src": "kucuk/L1660.jpg",
+  "proof": "kiyas/L1660.jpg",
+  "checks": [
+   "Luna · Dört adet natürel iskelet, Lichene 1024 zeytin kadifesi. Sağdaki sandalyelerde ince alt sırt kaydı ve altından devam eden kumaş seçiliyor.",
+   "Henlow 160 · Sabit, kesintisiz dikdörtgen tabla, yumuşatılmış kenar, köşe ayakları ve çevre kaydı uyumlu. Uzak ayaklar kısmen sandalyelerin arkasında.",
+   "Avila 198 · Dört çekmece ve dört düz kapak hizalı. Yatay tutamak kanalı, çerçeveli sol yan, alt kayıt ve dışa açılan kısa ayaklar görülüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810626833",
+   "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1657",
+  "title": "Shizen ilaveli · Luna · Cut Out 185",
+  "desc": "Nocciola 1031 · Stilize",
+  "series": "Stilize",
+  "family": [
+   "Luna",
+   "Shizen",
+   "Cut",
+   "Seri 12"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Nocciola 1031",
+   "Stilize"
+  ],
+  "cover": "seri12wbN",
+  "archived": false,
+  "library": false,
+  "scene": "Bordo pencere, kireç sıva ve taş zeminli odaya geniş geçitten bakış",
+  "src": "kucuk/L1657.jpg",
+  "proof": "kiyas/L1657.jpg",
+  "checks": [
+   "Luna · Nocciola 1031 fındık tonunda dört sandalye, uzun kenarlarda ikişer adet. Ön ikilide alçak ahşap kuşak, altında döşeme ve açılı arka ayaklar seçiliyor.",
+   "Shizen ilaveli · İnce eğimli tabla kenarı, kayıtla kavisli birleşim ve dışa açılan ayaklar görünüyor. Kapalı tablanın orta ek izi ön kenarda ince bir çizgi halinde, üstte kâse ve pencere yansımasıyla kısmen örtülü.",
+   "Cut Out 185 · Dört düz kapak, ikili birleşimleri ortalayan iki yarım daire tutamak, düz sol yan panel ve yuvarlatılmış iki kısa destek tamamen görünür."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810987281",
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1659",
+  "title": "Henlow 160 · Luna · Breeze",
+  "desc": "Castagna 1041 · Stilize",
+  "series": "Stilize",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Breeze",
+   "Seri 12"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Castagna 1041",
+   "Stilize"
+  ],
+  "cover": "seri12yjP",
+  "archived": false,
+  "library": false,
+  "scene": "Ahşap jaluzi, kil sıva ve zeytin yeşili seramikle çevrili yemek alanı",
+  "src": "kucuk/L1659.jpg",
+  "proof": "kiyas/L1659.jpg",
+  "checks": [
+   "Luna · Dört Castagna 1041 sandalye. Öndeki iki sırtta ahşap bağlantı, altında devam eden kestane renkli döşeme ve hafif açılan arka ayaklar görünüyor.",
+   "Henlow 160 · Tek parça sabit tablanın yuvarlatılmış köşeleri, ince kenarı, alt kayıt ve incelen ön ayaklar açık. Arka ayaklar kısmen sandalyelerin gerisinde.",
+   "Breeze · Perspektifte iki sırada dörder açık göz, çıtalı sol yan ve ara bölmeler ile geride kalan alçak kaide görülüyor. Arkalığın bir kısmı çıtaların ve kitapların arkasında."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811052817",
+   "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1658",
+  "title": "Diamond 120 · Luna · Fluted 160",
+  "desc": "Mimosa 1017 · Stilize",
+  "series": "Stilize",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Fluted",
+   "Seri 12"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Mimosa 1017",
+   "Stilize"
+  ],
+  "cover": "seri12xTZ",
+  "archived": false,
+  "library": false,
+  "scene": "Fıstık yeşili çizgili duvar ve cumbadan gelen ışıkta koyu meşe takım",
+  "src": "kucuk/L1658.jpg",
+  "proof": "kiyas/L1658.jpg",
+  "checks": [
+   "Luna · Dört Mimosa 1017 sandalye var. Önde alçak arka kuşaklar, altlarındaki döşeme ve oturağa dönen sürekli kumaş yüzey seçiliyor.",
+   "Diamond 120 · Dairesel sabit tabla, kademeli kenar, kısa orta bağlantı ve farklı noktalara basan dört açılı destek görülüyor. Çay takımı tabla damarının bir kısmını örtüyor.",
+   "Fluted 160 · Dört geniş dalgalı kapak, düz sol yan yüz, gerideki alt kayıt ve iki levha ayak açıkça görülüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405814034705",
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1655",
+  "title": "Diamond 120 · Luna · Fluted 160",
+  "desc": "Grafite 1289 · Stilize",
+  "series": "Stilize",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Fluted",
+   "Seri 12"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "4 sandalye",
+   "Grafite 1289",
+   "Stilize"
+  ],
+  "cover": "seri12uUF",
+  "archived": false,
+  "library": false,
+  "scene": "Duman mavisi duvar ve yüksek pencereler önünde meşe takım",
+  "src": "kucuk/L1655.jpg",
+  "proof": "kiyas/L1655.jpg",
+  "checks": [
+   "Luna · Dört sandalye. Ön iki sırtta alçak kuşak ve altında kalan Grafite 1289 şönil döşeme, oturakla birleşen yumuşak köşe ve incelen ayaklar görünüyor.",
+   "Diamond 120 · Yuvarlak tablanın katmanlı kenarı, altındaki kısa düşey gövde ve dışarı açılan dört destek görülüyor. Sol desteğin bir kısmı sandalye arkasında.",
+   "Fluted 160 · Düz sol yan panel, geniş dalgalı kapaklar, geride kalan iki levha ayak ve aralarındaki kayıt seçiliyor. Sağ kapağın dış kenarını sandalye kısmen örtüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810790673",
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1656",
+  "title": "Henlow 160 · Luna · Avila 150",
+  "desc": "Conchiglia 1008 · Stilize",
+  "series": "Stilize",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Avila",
+   "Seri 12"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "4 sandalye",
+   "Conchiglia 1008",
+   "Stilize"
+  ],
+  "cover": "seri12vai",
+  "archived": false,
+  "library": false,
+  "scene": "Zeytin yeşili duvar, ahşap lambri ve opal kâğıt sarkıtla ikindi ışığı",
+  "src": "kucuk/L1656.jpg",
+  "proof": "kiyas/L1656.jpg",
+  "checks": [
+   "Luna · Dört sandalye. Öndeki iki sırtta alçak ahşap kuşak, kuşağın altında devam eden döşeme ve Conchiglia 1008’in ince ilmekleri görünüyor.",
+   "Henlow 160 · Sabit dikdörtgen tabla, ince yuvarlatılmış kenar, alt kayıt ve köşedeki hafif incelen ayağı kontrol ettim. Uzak ayakların bir kısmı sandalyelerin arkasında.",
+   "Avila 150 · Üç kısa çekmece, üç düz kapak, yatay kulp kanalı, düşey damarlı çerçeveli sol yan yüz ve dışa açılan kısa ayaklar seçiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813805329",
+   "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese",
+   "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+  ]
+ },
+ {
   "code": "L1653",
   "title": "Henlow 160 · Luna · Avila 150",
   "desc": "L0218 · Alloro",
