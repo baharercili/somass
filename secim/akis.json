@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1631",
+   "title": "Shizen · Viking · Avila 198",
+   "desc": "L0060 · Eucalipto ve Mimosa",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Shizen",
+    "Viking",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0060",
+    "Eucalipto ve Mimosa"
+   ],
+   "cover": "rev0160",
+   "archived": false,
+   "library": false,
+   "scene": "Yeşil pervazlı cumbada kehribar cam ve keten örtü",
+   "src": "kucuk/L1631.jpg",
+   "proof": "kiyas/L1631.jpg",
+   "catalog": [
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761368849",
+    "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761630993"
+   ],
+   "checks": [
+    "Shizen · Tablanın kısa kenarı ayakların dışına taşıyor. İnce pah, köşedeki kavis ve ön kenarda ilave çizgisi görülebiliyor. Sol ayak sandalye sırtıyla örtüşüyor.",
+    "Avila 198 · Dört çekmece ve altına hizalanmış düz kapaklar, yatay kanal, çerçeveli sağ yan ve açılı kısa ayaklar görülüyor. Sol alt bölümü masa kısmen örtüyor.",
+    "Viking Eucalipto 1355 · İki uzun kenarda toplam dört yeşil şönil oturum var. Öndeki iki sırtta dört ince çıta ve alçak açık kayıt görülüyor.",
+    "Viking Mimosa 1017 · Başlardaki iki sarı oturumdan pencere tarafındaki daha aydınlık. Sağdaki sandalyenin kavisli üst sırtı ve dört çıtası seçiliyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1631.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1628",
    "title": "Shizen · Viking · Avila 150",
    "desc": "L0038 · Nebbia",
