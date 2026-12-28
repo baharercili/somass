@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1600",
+   "title": "Shizen ilaveli · Luna · Breeze",
+   "desc": "Moka 1219 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Shizen",
+    "Breeze",
+    "Seri 10"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Moka 1219",
+    "Stilize"
+   ],
+   "cover": "seri10ybP",
+   "archived": false,
+   "library": false,
+   "scene": "Zeytin yeşili duvar, vişne rengi sarkıt ve kemerli pencere",
+   "src": "kucuk/L1600.jpg",
+   "proof": "kiyas/L1600.jpg",
+   "checks": [
+    "Luna · Dört Moka 1219 sandalye, iki yanda ikişerli. Ön sağdaki iki sırtın alçak ahşap kuşağı ve altındaki döşeme görünüyor. Kumaş ince havlı.",
+    "Shizen ilaveli · Kapalı tablanın ortasında kısa kenara paralel ek, pahlı kenar, ince iç kayıt ve dışa açılan ayakların birleşimi görülüyor.",
+    "Breeze · Dört bölmeli iki sıra raf, çıtalı yanlar ve ara bölücüler, ahşap arkalık ve yere yakın taban var. Sağ alttaki son göz kısmen takımın arkasında kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810725137",
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1600.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1599",
    "title": "Henlow 160 · Luna · Cut Out 158",
    "desc": "Biscotto 1133 · Stilize",
