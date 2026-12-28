@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1643",
+   "title": "Henlow ilaveli 180 · Luna · Avila 198",
+   "desc": "L0163 · Lichene ve Ocra",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Henlow",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0163",
+    "Lichene ve Ocra"
+   ],
+   "cover": "rev01163",
+   "archived": false,
+   "library": false,
+   "scene": "Yeşil çift kanatlı kapı, kehribar aplikler ve kareli halı",
+   "src": "kucuk/L1643.jpg",
+   "proof": "kiyas/L1643.jpg",
+   "catalog": [
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-180-235-cm-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810626833",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810069777"
+   ],
+   "checks": [
+    "Henlow ilaveli · İnce dikdörtgen tablada merkez birleşimi, yuvarlatılmış köşeler ve içeri çekilmiş kayıt görünüyor. Ön ayaklar ve arka ayakların altı seçiliyor.",
+    "Avila 198 · Dört üst çekmece ve düz alt kapaklar aynı eksenlerde. Kanal ve kısa sağ ayak belirgin. Cepheye yakın açı nedeniyle yan yüz dar ve sol altı masayla örtülü.",
+    "Luna Lichene 1024 · Masanın uzun kenarlarında dört yeşil şönil sandalye var. İki öndeki sırtta ahşap kuşak ve altında devam eden döşeme görülüyor.",
+    "Luna Ocra 1012 · Masanın iki ucunda hardal kadife, yandan görülen oturum kıvrımı ve geriye açılan ayaklar seçiliyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1643.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1640",
    "title": "Henlow oval 200 · Luna · Avila 198",
    "desc": "L0151 · Sabbia ve Carminio",
