@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1621",
+   "title": "X tabure",
+   "desc": "Natürel meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "X",
+    "Seri 11"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri11m",
+   "archived": false,
+   "library": false,
+   "scene": "Adaçayı seramik, terrazzo ve pencere önünde fesleğen",
+   "src": "kucuk/L1621.jpg",
+   "proof": "kiyas/L1621.jpg",
+   "checks": [
+    "X tabure · Natürel meşe oturağın yuvarlak üst kenarı, altında kesişen ahşap kayıt, zemine doğru incelerek açılan dört ayak katalogla karşılaştırıldı. Dört temas noktası da görünür."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/x-tabure-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1621.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1617",
    "title": "Henlow 145 · Luna · Avila 150",
    "desc": "Nebbia 1351 · Gün ışığı",
