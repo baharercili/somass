@@ -1,6 +1,42 @@
 [
  {
   "photo": {
+   "code": "L0271",
+   "title": "Diamond 120 · Luna · Cut Out 158",
+   "desc": "Eucalipto 1355 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut Out",
+    "Seri 06"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Eucalipto 1355",
+    "Stilize"
+   ],
+   "cover": "seri06ATK",
+   "archived": false,
+   "library": false,
+   "scene": "Lizbon · Petrol mavisi",
+   "src": "kucuk/L0271.jpg",
+   "proof": "kiyas/L0271.jpg",
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813772561",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0271.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0270",
    "title": "Cut Out 158 konsol",
    "desc": "Tekil ürün",
