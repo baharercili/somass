@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1657",
+   "title": "Shizen ilaveli · Luna · Cut Out 185",
+   "desc": "Nocciola 1031 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Shizen",
+    "Cut",
+    "Seri 12"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Nocciola 1031",
+    "Stilize"
+   ],
+   "cover": "seri12wbN",
+   "archived": false,
+   "library": false,
+   "scene": "Bordo pencere, kireç sıva ve taş zeminli odaya geniş geçitten bakış",
+   "src": "kucuk/L1657.jpg",
+   "proof": "kiyas/L1657.jpg",
+   "checks": [
+    "Luna · Nocciola 1031 fındık tonunda dört sandalye, uzun kenarlarda ikişer adet. Ön ikilide alçak ahşap kuşak, altında döşeme ve açılı arka ayaklar seçiliyor.",
+    "Shizen ilaveli · İnce eğimli tabla kenarı, kayıtla kavisli birleşim ve dışa açılan ayaklar görünüyor. Kapalı tablanın orta ek izi ön kenarda ince bir çizgi halinde, üstte kâse ve pencere yansımasıyla kısmen örtülü.",
+    "Cut Out 185 · Dört düz kapak, ikili birleşimleri ortalayan iki yarım daire tutamak, düz sol yan panel ve yuvarlatılmış iki kısa destek tamamen görünür."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810987281",
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1657.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1659",
    "title": "Henlow 160 · Luna · Breeze",
    "desc": "Castagna 1041 · Stilize",
