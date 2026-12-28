@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1665",
+   "title": "Watkins kitaplık",
+   "desc": "Koyu meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Watkins",
+    "Seri 12"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri12l",
+   "archived": false,
+   "library": false,
+   "scene": "Kiremit keten perde ve pirinç okuma apliği yanında kitap köşesi",
+   "src": "kucuk/L1665.jpg",
+   "proof": "kiyas/L1665.jpg",
+   "checks": [
+    "Watkins kitaplık · Koyu meşe gövdenin yuvarlatılmış dönüşleri ve sağ yan yüzü açık. Üç sırada sağ, sol, sağ düzenli bölücüler, altı açık göz, çift kapak ortasındaki tek oyuk ve iki kısa yuvarlatılmış ayak katalogla uyumlu."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-kitaplik-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1665.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1664",
    "title": "Henlow 145 · Luna · Cut Out 185",
    "desc": "Sabbia 1200 · Gün ışığı",
