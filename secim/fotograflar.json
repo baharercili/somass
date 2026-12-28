@@ -1,5 +1,145 @@
 [
  {
+  "code": "L1697",
+  "title": "Breeze askılık",
+  "desc": "Soluk Yeşil · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Seri 16"
+  ],
+  "tags": [
+   "Soluk Yeşil",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri16L1697",
+  "archived": false,
+  "library": false,
+  "scene": "Pudra sıva, kiremit renkli ahşap pervaz, mavi yolluk ve keten perdeyle düzenlenen taş zeminli giriş.",
+  "src": "kucuk/L1697.jpg",
+  "proof": "kiyas/L1697.jpg",
+  "checks": [
+   "Breeze · Soluk yeşil dört ince ayak, dairesel alt raf, ortada kısa bağlantı, dışa açılan dört kollu tepe ve küçük askı pimleri."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-soluk-yesil"
+  ]
+ },
+ {
+  "code": "L1696",
+  "title": "Avila düz kitaplık",
+  "desc": "Koyu Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Avila",
+   "Seri 16"
+  ],
+  "tags": [
+   "Koyu Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri16L1696",
+  "archived": false,
+  "library": false,
+  "scene": "Tereyağı sarısı duvar, tarçın tonunda deri koltuk, damalı yolluk ve yeşil sırlı sürahiyle düzenlenmiş kitaplık köşesi.",
+  "src": "kucuk/L1696.jpg",
+  "proof": "kiyas/L1696.jpg",
+  "checks": [
+   "Avila düz kitaplık · Koyu meşe ince çerçeve, beş sıra, sağdan başlayarak dönüşümlü yerleşen arkalıklı gözler ve dışa açılan dört kısa ayak."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-duz-kitaplik-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1695",
+  "title": "Moris küçük bank 40x110 cm",
+  "desc": "Koyu Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Moris",
+   "Seri 16"
+  ],
+  "tags": [
+   "Koyu Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri16L1695",
+  "archived": false,
+  "library": false,
+  "scene": "Bordo lake kapı kasası, bronz aplik, hasır çanta ve iki renkli taş döşemeyle sıcak tonlu antre.",
+  "src": "kucuk/L1695.jpg",
+  "proof": "kiyas/L1695.jpg",
+  "checks": [
+   "Moris 40 × 110 cm · Yuvarlatılmış ince oturak, dört dik ayak, uzun kenarlardaki geçmeler ve ön ayak yüzlerindeki koyu oval detaylar."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moris-kucuk-bank-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1694",
+  "title": "Watkins TV ünitesi - 210 cm",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "Seri 16"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri16L1694",
+  "archived": false,
+  "library": false,
+  "scene": "Petrol mavisi sıvalı duvar, kehribar cam lamba, bordo çizgili halı ve terrazzo zeminli oturma odası.",
+  "src": "kucuk/L1694.jpg",
+  "proof": "kiyas/L1694.jpg",
+  "checks": [
+   "Watkins 210 cm · Natürel meşe gövde, iki kademeli sürgü kapağı, yatay damar, yuvarlatılmış yan bitişler ve içe alınmış iki geniş ayak."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-tv-unitesi-210-cm-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1693",
+  "title": "Modesto boy aynası",
+  "desc": "Koyu Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Seri 16"
+  ],
+  "tags": [
+   "Koyu Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri16L1693",
+  "archived": false,
+  "library": false,
+  "scene": "Soluk mürdüm duvarlı giyinme köşesinde zeytin yeşili perde, kadife koltuk ve aynada keten örtülü yatak yansıması.",
+  "src": "kucuk/L1693.jpg",
+  "proof": "kiyas/L1693.jpg",
+  "checks": [
+   "Modesto · Koyu meşe ince çerçeve, üst köşe geçmeleri, geriye eğimli gövde, arkada iki yatay kayıt ve alt raf."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-boy-aynasi-koyu-mese"
+  ]
+ },
+ {
   "code": "L1692",
   "title": "Noah 2 çekmeceli komodin",
   "desc": "Koyu Meşe · Tekil ürün",
