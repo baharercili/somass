@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1580",
+   "title": "Watkins 180 TV ünitesi",
+   "desc": "Natürel meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Watkins",
+    "Seri 08"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri08g",
+   "archived": false,
+   "library": false,
+   "scene": "Salon · Kiremit sıvalı kemer ve füme cam",
+   "src": "kucuk/L1580.jpg",
+   "proof": "kiyas/L1580.jpg",
+   "checks": [
+    "Watkins 180 · İki geniş sürgü kapağının ortada bindirmesi, yatay damar yönü, dikey damarlı düz sol yüz ve gövdenin yuvarlatılmış köşe dönüşleri kontrol edildi. İçeride kalan iki kısa levha ayağın uçları kavisli."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-tv-unitesi-180-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1580.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1579",
    "title": "Hiera komodin",
    "desc": "Koyu meşe · Tekil ürün",
