@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1630",
+   "title": "Shizen · Viking · Avila 150",
+   "desc": "L0053 · Lichene",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Shizen",
+    "Viking",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0053",
+    "Lichene"
+   ],
+   "cover": "rev0153",
+   "archived": false,
+   "library": false,
+   "scene": "Kırmızı lake kapının yanında konsol ve pirinç sarkıt",
+   "src": "kucuk/L1630.jpg",
+   "proof": "kiyas/L1630.jpg",
+   "catalog": [
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese",
+    "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761139473"
+   ],
+   "checks": [
+    "Shizen · Kısa kenarda taşan pahlı tabla, ilave birleşim çizgisi, ön köşede kayıtla ayak arasındaki kavis görülüyor. Arka ayakları sandalyeler kısmen örtüyor.",
+    "Avila 150 · Konsol kapının soluna alındı. Üç çekmece ve kapak, yatay kanal, ince çerçeveli sol yan panel ve kısa açılı ayaklar seçiliyor.",
+    "Viking · Altı Lichene 1024. Öndeki sırtlarda dört ince çubuk, kavisli üst parça ve oturumun altına inen açık ara kayıt görülebiliyor. Arka sırada tablanın altı kısmen kapalı."
+   ]
+  },
+  "size": {
+   "url": "tam/L1630.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1625",
    "title": "Shizen · Luna · Avila 198",
    "desc": "L0065 · Castagna",
