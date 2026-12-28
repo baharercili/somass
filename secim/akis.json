@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1574",
+   "title": "Diamond 120 · Luna · Cut Out 185",
+   "desc": "Nebbia 1351 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut",
+    "Seri 08"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Nebbia 1351",
+    "Gün ışığı"
+   ],
+   "cover": "seri08XUN",
+   "archived": false,
+   "library": false,
+   "scene": "Lyon · Açık pencere ve beyaz kâğıt sarkıt",
+   "src": "kucuk/L1574.jpg",
+   "proof": "kiyas/L1574.jpg",
+   "checks": [
+    "Luna · Dört Nebbia 1351 sandalye. Ön ikilide düşük sırt kuşağı, altındaki gri mavi döşeme, oturumun dönüşü ve hafif yatık ayaklar görülüyor.",
+    "Diamond 120 · Radyal damarlı yuvarlak tabla, kademeli çeper ve merkezden dağılan eğimli destekler kontrol edildi. Arkadaki destekler ön ayaklar ve sandalyelerle kısmen çakışıyor.",
+    "Cut Out 185 · Düz sol yan, düşey damarlı dört kapak ve iki yarım daire kulp seçiliyor. Peçete ilk kulbun bir kısmını, sandalye ise sağ desteği örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810823441",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1574.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1573",
    "title": "Diamond 120 · Luna · Fluted 160",
    "desc": "Lichene 1024 · Gün ışığı",
