@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1620",
+   "title": "Silva alçak camlı vitrin",
+   "desc": "Natürel meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Silva",
+    "Seri 11"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri11l",
+   "archived": false,
+   "library": false,
+   "scene": "Taş grisi niş, mürdüm lamba ve seramik sürahi",
+   "src": "kucuk/L1620.jpg",
+   "proof": "kiyas/L1620.jpg",
+   "checks": [
+    "Silva · Natürel meşe çerçeveli iki cam kapak, üst rafın üzerindeki silindirik ahşap kulplar, iki cam raf ve yan dikmelerin devamındaki yuvarlak ayaklar görülüyor. Cephe oranı katalogdaki alçak modele uyuyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1620.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1622",
    "title": "Hiera ayna",
    "desc": "Koyu meşe · Tekil ürün",
