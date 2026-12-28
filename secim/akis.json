@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1570",
+   "title": "Henlow 145 · Luna · Cut Out 158",
+   "desc": "Sabbia 1200 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Cut",
+    "Seri 08"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Sabbia 1200",
+    "Stilize"
+   ],
+   "cover": "seri08SHK",
+   "archived": false,
+   "library": false,
+   "scene": "Bordeaux · Kayısı sıva, bordo doğrama ve zeytin yeşili perde",
+   "src": "kucuk/L1570.jpg",
+   "proof": "kiyas/L1570.jpg",
+   "checks": [
+    "Luna · İki uzun kenarda ikişer Sabbia 1200 sandalye var. Sağdaki iki sandalyede sırt desteği, altından devam eden döşeme ve arka ayak eğimi seçiliyor.",
+    "Henlow 145 · Kapalı tabladaki birleşim kısa kenara paralel. İnce yuvarlatılmış kenar, alt kayıt ve öndeki ince ayaklar katalogdaki kapalı görünümle karşılaştırıldı. Uzak ayaklar kısmen örtülüyor.",
+    "Cut Out 158 · Düz sol yan, düşey damarlı dört kapak, iki oyma yarım daire ve içeri çekilmiş iki kısa destek görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813608721",
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1570.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1572",
    "title": "Diamond 120 · Luna · Cut Out 185",
    "desc": "Pietra 1246 · Stilize",
