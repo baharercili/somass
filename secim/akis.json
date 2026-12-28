@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1622",
+   "title": "Hiera ayna",
+   "desc": "Koyu meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Hiera",
+    "Seri 11"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri11n",
+   "archived": false,
+   "library": false,
+   "scene": "Kireçtaşı denizlik, bordo cam ve kemerli pencere yansıması",
+   "src": "kucuk/L1622.jpg",
+   "proof": "kiyas/L1622.jpg",
+   "checks": [
+    "Hiera ayna · Dikey modelin dört köşesi, koyu meşe çerçevenin ince profili ve iç kenarı cepheden görülüyor. Fotoğrafta dış genişliğin yüksekliğe oranı yaklaşık 0,73 ve katalogdaki dikey görünüşle uyumlu."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/hiera-ayna-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1622.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1623",
    "title": "Modesto 4 çekmeceli şifonyer",
    "desc": "Koyu meşe · Tekil ürün",
