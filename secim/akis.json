@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1614",
+   "title": "Henlow 160 · Luna · Cut Out 185",
+   "desc": "Pietra 1246 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Cut",
+    "Seri 11"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Pietra 1246",
+    "Stilize"
+   ],
+   "cover": "seri11yak",
+   "archived": false,
+   "library": false,
+   "scene": "Mineral mavi duvar, cam sarkıt ve yakut bardaklar",
+   "src": "kucuk/L1614.jpg",
+   "proof": "kiyas/L1614.jpg",
+   "checks": [
+    "Luna · Dört Pietra 1246 sandalyenin taş rengi ince havı, iki sağ sırttaki ahşap kuşak ve kuşağın altında kalan döşeme görülüyor.",
+    "Henlow 160 · Sabit ince tabla, yuvarlatılmış köşeler, alçak kayıt ve incelen ayaklar katalogla karşılaştırıldı. Uzak ayakların bir bölümü oturma grubunun gerisinde.",
+    "Cut Out 185 · İki yarım daire kulp, düşey damarlı dört kapak ve düz sol yan seçiliyor. İçeri alınmış yuvarlak uçlu sol ayak gölgede, sağ alt köşe sandalye arkasında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813674257",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1614.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1613",
    "title": "Shizen ilaveli · Luna · Fluted 160",
    "desc": "Sabbia 1200 · Stilize",
