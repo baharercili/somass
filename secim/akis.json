@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0286",
+   "title": "Diamond 120 · Luna · Fluted 160",
+   "desc": "Eucalipto 1355 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Fluted",
+    "Seri 07"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Eucalipto 1355",
+    "Stilize"
+   ],
+   "cover": "seri07ATZ",
+   "archived": false,
+   "library": false,
+   "scene": "Paris · Bordo doğrama ve amber keten",
+   "src": "kucuk/L0286.jpg",
+   "proof": "kiyas/L0286.jpg",
+   "checks": [
+    "Diamond 120 · Yuvarlak tablanın dilimli deseni, çevresindeki ince çizgi, ortadaki birleşim ve dört açılı ayağın konumu karşılaştırıldı.",
+    "Luna · Dört adet Eucalipto 1355 sandalye var. Ön soldaki sandalyede ahşap kuşağın altında kumaş devam ediyor. Sağdakinin yan profili ve ayak eğimi katalogla karşılaştırıldı.",
+    "Fluted 160 · Sol yan panel, geniş dalgaların düşey yönü, içeri alınmış ayaklar ve üst kenar görünüyor. Sandalyelerin örttüğü kapak birleşimleri tam seçilemiyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813772561",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0286.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0281",
    "title": "Diamond 180 · Luna · Cut Out 185",
    "desc": "Moka 1219 · Gün ışığı",
