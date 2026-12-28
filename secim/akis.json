@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1634",
+   "title": "Shizen · Viking · Avila 198",
+   "desc": "L0083 · Cacao",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Shizen",
+    "Viking",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0083",
+    "Cacao"
+   ],
+   "cover": "rev0182",
+   "archived": false,
+   "library": false,
+   "scene": "Mercan pervazlı odanın yüksek karşı açısı, pencere sağda",
+   "src": "kucuk/L1634.jpg",
+   "proof": "kiyas/L1634.jpg",
+   "catalog": [
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761532689"
+   ],
+   "checks": [
+    "Shizen · Üst açıdan ince kenar, ortadaki ilave çizgisi, meşe damarı ve köşedeki kayıt geçişi görülebiliyor. Uzak ayaklar tablanın altında kısmen örtülü.",
+    "Avila 198 · Dört çekmece, dört düz kapak, kesintisiz parmak kanalı, çerçeveli sol panel ve iki kısa ayak görünür. Önceki açıdan farklı olarak fincan ve amber şişeler konsol üzerinde.",
+    "Viking · Altı Cacao 1035. Yakın sırtta dört çıta ve alt boşluk, sağ yanda döşemenin köşe oyuntusu ve geriye açılan ayaklar seçiliyor. Uzak oturumlar kısmen kapalı."
+   ]
+  },
+  "size": {
+   "url": "tam/L1634.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1633",
    "title": "Shizen · Viking · Avila 198",
    "desc": "L0082 · Cacao",
