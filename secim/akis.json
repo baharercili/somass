@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1639",
+   "title": "Moris büyük · Luna · Avila 198",
+   "desc": "L0147 · Cacao ve Avena",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Moris",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0147",
+    "Cacao ve Avena"
+   ],
+   "cover": "rev01147",
+   "archived": false,
+   "library": false,
+   "scene": "Mavi lambri, keten dokulu duvar ve pilili sarkıt",
+   "src": "kucuk/L1639.jpg",
+   "proof": "kiyas/L1639.jpg",
+   "catalog": [
+    "https://so-mass.com/products/moris-sabit-buyuk-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811020049",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810561297"
+   ],
+   "checks": [
+    "Moris · Yakın ayağın oval uç kesiti tablayla aynı seviyede, dış yüzdeki ahşap geçme ve yuvarlatılmış köşe açıkça görülüyor. Karşı ayakları sandalyeler kısmen örtüyor.",
+    "Avila 198 · Dört çekmece ve alt kapak sırası, yatay tutamak kanalı ve sağda çerçeveli dik damarlı yan panel görülüyor. Sol alt bölüm masanın gerisinde.",
+    "Luna Cacao 1035 · Uzun kenarlarda dördü kahverengi ince dokulu. Yakın iki sırtın ahşap kaydı ve altındaki döşeme devamı seçiliyor.",
+    "Luna Avena 1035 · İki kısa uçta açık renk kadife, sağ uçta kesintisiz oturum ve sırt, kavisli ahşap bant görülüyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1639.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1646",
    "title": "Shizen · Luna ve Viking · Avila 198",
    "desc": "L0176 · Alloro ve Avorio",
