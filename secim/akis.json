@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0275",
+   "title": "Diamond 180 · Luna · Cut Out 185",
+   "desc": "Moka 1219 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut Out",
+    "Seri 06"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Moka 1219",
+    "Stilize"
+   ],
+   "cover": "seri06DWN",
+   "archived": false,
+   "library": false,
+   "scene": "Anvers · Kobalt pencere ve manolya",
+   "src": "kucuk/L0275.jpg",
+   "proof": "kiyas/L0275.jpg",
+   "checks": [
+    "Diamond 180 · Natürel meşe, çift çizgili tabla kenarı, aralıklı alt kayıt, iki dik bağlantı ve dışa açılan ayaklar katalog ön görünüşüyle karşılaştırıldı. Arka ayaklar aynı hizada kalıyor.",
+    "Luna · Dört Moka 1219 sandalyede yandan sırt eğimi, oturumdan sırta geçen döşeme ve arka ayak bağlantıları karşılaştırıldı. Sırt kuşağı açı nedeniyle görünmüyor.",
+    "Cut Out 185 · Konsolun dört düz kapak arasındaki üç düşey derzi, iki kapak üzerine yayılan yarım daire kulpları ve alçak sol ayağı görünüyor. Sağ ayağı sandalye kapatıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810725137",
+    "https://so-mass.com/products/diamond-sabit-yemek-masasi-180-cm-naturel-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0275.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0274",
    "title": "Diamond 180 · Luna · Fluted 160",
    "desc": "Biscotto 1133 · Stilize",
