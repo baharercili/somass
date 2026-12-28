@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1642",
+   "title": "Diamond 120 · Luna · Avila 150",
+   "desc": "L0159 · Calce ve Rame",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Diamond",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0159",
+    "Calce ve Rame"
+   ],
+   "cover": "rev01132",
+   "archived": false,
+   "library": false,
+   "scene": "Vişne rengi lambri, kareli perdeler ve mutfak vitrini",
+   "src": "kucuk/L1642.jpg",
+   "proof": "kiyas/L1642.jpg",
+   "catalog": [
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810594065",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745"
+   ],
+   "checks": [
+    "Diamond 120 · Dairesel tablanın kademeli kenarı, merkezden dönen damar yönü ve dört açılı ayağın göbeğe bağlandığı kısa boyun seçiliyor.",
+    "Avila 150 · Üç çekmece, hizalı kapaklar, parmak kanalı ve sağ ayak görünür. Öne yakın açıdan yan panelin çok azı görülüyor, sol altı masa arkasında.",
+    "Luna Calce 1036 · Önde solda ve karşısında iki açık kadife sandalye var. Sol öndeki kuşak ve geriye açılan arka ayak belirgin.",
+    "Luna Rame 1012 · İki kiremit bukle sandalyede ince doku, sağ öndeki sandalyede sırtın alt kuşağı ve oturum eğrisi seçiliyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1642.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1637",
    "title": "Diamond 120 · Luna · Avila 150",
    "desc": "L0132 · Calce ve Rame",
