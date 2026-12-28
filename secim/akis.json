@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0287",
+   "title": "Diamond 120 · Luna · Cut Out 185",
+   "desc": "Rame 1012 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut",
+    "Seri 07"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Rame 1012",
+    "Stilize"
+   ],
+   "cover": "seri07BUN",
+   "archived": false,
+   "library": false,
+   "scene": "Porto · Mavi sıva, zeytin doğrama ve mürdüm cam",
+   "src": "kucuk/L0287.jpg",
+   "proof": "kiyas/L0287.jpg",
+   "checks": [
+    "Diamond 120 · Yuvarlak tablanın dilimli yüzeyi, ince çevre çizgisi, merkezden açılan dört ayak ve bağlantı yüksekliği karşılaştırıldı.",
+    "Luna · Dört Rame 1012 sandalyede sırtla oturumun kesintisiz eğrisi, önde açık meşe sırt kuşağı ve altındaki döşeme görünüyor.",
+    "Cut Out 185 · İkinci çekimde iki yarım daire oyuk, dört düz kapak, sol yan panel ve içeri alınmış ayak seçiliyor. Sağ ayak kısmen sandalye arkasında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0287.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0290",
    "title": "Diamond 120 · Luna · Cut Out 158",
    "desc": "Alloro 1030 · Stilize",
