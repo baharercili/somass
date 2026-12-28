@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1629",
+   "title": "Diamond 120 · Ruben · Avila 150",
+   "desc": "L0043 · Eucalipto",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Diamond",
+    "Ruben",
+    "Avila"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "L0043",
+    "Eucalipto"
+   ],
+   "cover": "rev0143",
+   "archived": false,
+   "library": false,
+   "scene": "Ekose stor, adaçayı duvar ve armut kâsesi",
+   "src": "kucuk/L1629.jpg",
+   "proof": "kiyas/L1629.jpg",
+   "catalog": [
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese",
+    "https://so-mass.com/products/ruben-sandalye-koyu-mese?variant=50877329703185"
+   ],
+   "checks": [
+    "Diamond 120 · Dairesel kademeli kenar ve yön değiştiren ahşap damarları görünüyor. Kısa merkezde birleşen dört ayrı eğik ayak var.",
+    "Avila 150 · Üç çekmece, altlarındaki kanal, düz kapaklar, sağ yan çerçevesi ve kısa ayaklar seçiliyor. Sol alttaki parçalar kısmen kapalı.",
+    "Ruben · Dört sandalyenin yan dikmeleri ve geriye açılan ayakları, oturum ve sırt açısı ön ve yan katalog kareleriyle karşılaştırıldı. Katalogdaki yeşil iskelet görünümü ve ayrı Eucalipto 1355 numunesi kullanıldı. Tam arka görünüş katalogda yok."
+   ]
+  },
+  "size": {
+   "url": "tam/L1629.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1634",
    "title": "Shizen · Viking · Avila 198",
    "desc": "L0083 · Cacao",
