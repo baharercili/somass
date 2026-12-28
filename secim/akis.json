@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1690",
+   "title": "X tabure",
+   "desc": "Lale Masif Soluk Yeşil · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "X",
+    "Seri 15"
+   ],
+   "tags": [
+    "Lale Masif Soluk Yeşil",
+    "Tekil ürün",
+    "Gün ışığı"
+   ],
+   "cover": "seri15L1690",
+   "archived": false,
+   "library": false,
+   "scene": "İnce perde arkasından ışık alan pencere önü, ekose minder ve açık renk traverten döşeme.",
+   "src": "kucuk/L1690.jpg",
+   "proof": "kiyas/L1690.jpg",
+   "checks": [
+    "X tabure · Soluk yeşil yüzey, yuvarlatılmış ince daire oturak, altında çapraz birleşim ve dışa açılan dört ahşap ayak."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/x-tabure-lale-masif-soluk-yesil"
+   ]
+  },
+  "size": {
+   "url": "tam/L1690.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1688",
    "title": "Watkins dresuar - 90 cm",
    "desc": "Koyu Meşe · Tekil ürün",
