@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1568",
+   "title": "Diamond 120 · Luna · Fluted 160",
+   "desc": "Lichene 1024 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Fluted",
+    "Seri 08"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Lichene 1024",
+    "Stilize"
+   ],
+   "cover": "seri08QTZ",
+   "archived": false,
+   "library": false,
+   "scene": "Milano · Bordo sırlı karo ve keten",
+   "src": "kucuk/L1568.jpg",
+   "proof": "kiyas/L1568.jpg",
+   "checks": [
+    "Luna · Dört sandalyede ince sırt ve oturumun dönüşü, öndeki sandalyede altından döşeme görünen alçak sırt kuşağı ve açılı arka ayaklar seçiliyor. Lichene 1024 gölgede daha koyu görünüyor.",
+    "Diamond 120 · Yuvarlak dilimli tabla, çevre çizgisi ve kısa merkezi bağlantıdan ayrılan dört eğimli ayak görülüyor. Sağdaki ayağın bir bölümü sandalyenin arkasında.",
+    "Fluted 160 · Sol yan yüz düz, ön yüz boyunca yirmi geniş oyuk ve her iki uçta içeri alınmış kısa levha ayaklar görülüyor. Sağ kapağın küçük bir kısmı sandalye arkasında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813543185",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1568.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0298",
    "title": "Watkins 90 dresuar",
    "desc": "Natürel meşe · Tekil ürün",
