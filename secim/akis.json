@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1613",
+   "title": "Shizen ilaveli · Luna · Fluted 160",
+   "desc": "Sabbia 1200 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Shizen",
+    "Fluted",
+    "Seri 11"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Sabbia 1200",
+    "Stilize"
+   ],
+   "cover": "seri11xbF",
+   "archived": false,
+   "library": false,
+   "scene": "Pudra sıva, adaçayı tavan ve pişmiş toprak dama zemin",
+   "src": "kucuk/L1613.jpg",
+   "proof": "kiyas/L1613.jpg",
+   "checks": [
+    "Luna · Sabbia 1200 döşemeli dört sandalye uzun kenarlarda ikişerli. İki ön sandalyenin alçak kuşakları, altlarında devam eden kumaş ve açılı arka ayaklar seçiliyor.",
+    "Shizen ilaveli · Kapalı tablanın orta ek çizgisi, incelen kenarı, ayaklara kavisle bağlanan kayıt ve dışarı açılan ayaklar görülüyor.",
+    "Fluted 160 · Geniş düşey dalgalar, desensiz sol yan ve içerideki levha ayak görülüyor. Sağ alt bölümü ve sağ ayağı yemek takımı örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810692369",
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1613.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1612",
    "title": "Henlow 145 · Luna · Avila 150",
    "desc": "Nebbia 1351 · Stilize",
