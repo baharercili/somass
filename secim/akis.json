@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L0285",
+   "title": "Azora berjer",
+   "desc": "Koyu meşe · Durable Velvet Bosco 1020 · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Azora",
+    "Seri 06"
+   ],
+   "tags": [
+    "Koyu meşe · Durable Velvet Bosco 1020",
+    "Tekil ürün"
+   ],
+   "cover": "seri06Y",
+   "archived": false,
+   "library": false,
+   "scene": "İstanbul · Pencere önü",
+   "src": "kucuk/L0285.jpg",
+   "proof": "kiyas/L0285.jpg",
+   "checks": [
+    "Azora · İnce kavisli kolçak, açık yan profil, geriye açılan arka ayak, ön kayıt, minderler ve Bosco 1020 kadife tonu karşılaştırıldı. Arka çıtalar bu açıdan görünmüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/azora-berjer-koyu-mese?variant=68450742632721"
+   ]
+  },
+  "size": {
+   "url": "tam/L0285.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0284",
    "title": "Modesto tek çekmeceli komodin",
    "desc": "Natürel meşe · Tekil ürün",
