@@ -419,15 +419,59 @@ window.addEventListener('storage',e=>{
 // The local catalogue is always authoritative once a photograph ships with Pages.
 const streamRoot='https://raw.githubusercontent.com/baharercili/somass/secim-orijinaller/secim/';
 let streamPromise;
-function flowItems(){
- if(!streamPromise)streamPromise=fetch(streamRoot+'akis.json?t='+Math.floor(Date.now()/60000),{credentials:'omit',signal:AbortSignal.timeout(4700)})
+function flowItems(refresh=false){
+ if(refresh||!streamPromise)streamPromise=fetch(streamRoot+'akis.json?t='+Math.floor(Date.now()/60000),{credentials:'omit',cache:'no-cache',signal:AbortSignal.timeout(refresh?15000:5000)})
   .then(res=>res.ok?res.json():[]).then(rows=>rows.filter(({photo:p,size:s})=>
     /^L[0-9]{4}$/.test(p.code)&&Number(p.code.slice(1))>=270&&p.src==='kucuk/'+p.code+'.jpg'&&p.proof==='kiyas/'+p.code+'.jpg'&&s.url==='tam/'+p.code+'.jpg'&&Number.isSafeInteger(s.w)&&Number.isSafeInteger(s.h)&&Array.isArray(p.family)&&Array.isArray(p.tags)))
   .catch(()=>[]);
  return streamPromise
 }
+function indexPhoto(x){
+ x.search=fold([x.title,x.desc,x.code,...x.family,x.ref,x.series,x.palette,x.scene,x.summary,x.layout,x.vibe,x.tags?.join(' '),x.room,x.info?.name,x.info?.description,x.info?.styles?.join(' '),x.text&&lib?.texts[x.text]].join(' '));
+ if(!records.has(x.code))loadRecord(x.code)
+}
+function watchFlow(){
+ if(!library||inspiration||auditPage||!lib)return;
+ let busy=false,checked=0;
+ const editing=()=>document.hidden||document.querySelector('dialog[open]')||document.activeElement?.matches('input,textarea,select,[contenteditable="true"]');
+ const update=async()=>{
+  if(busy||editing()||Date.now()-checked<55000)return;
+  busy=true;
+  try{
+   const rows=await flowItems(true);
+   if(editing())return;
+   checked=Date.now();
+   const known=new Set(lib.items.map(x=>x.code)),added=[];
+   for(const {photo:p,size:s} of rows){
+    if(known.has(p.code))continue;
+    known.add(p.code);
+    const x={...p,fromStyle:true,kind:'photo',src:streamRoot+p.src,proof:streamRoot+p.proof,asset:{...s,url:streamRoot+s.url}};
+    indexPhoto(x);added.push(x)
+   }
+   if(!added.length)return;
+   lib.items.unshift(...added);
+   const visible=added.filter(x=>!section||x.series===section);
+   if(!visible.length)return;
+   const families=new Set([...$('family').options].map(o=>o.value));
+   for(const f of new Set(visible.flatMap(x=>x.family)))if(!families.has(f))$('family').add(new Option(f,f));
+   data.unshift(...visible);
+   const code=params.get('kod')?.toUpperCase();
+   if(code&&!$('q').value&&visible.some(x=>x.code===code))$('q').value=code;
+   const anchor=scrollY>250?[...$('grid').querySelectorAll('.photo')].find(el=>el.getBoundingClientRect().bottom>0):null;
+   const y=anchor?.getBoundingClientRect().top;
+   draw();
+   if(anchor){
+    const next=[...$('grid').querySelectorAll('.photo')].find(el=>el.getAttribute('aria-label')===anchor.getAttribute('aria-label'));
+    if(next)window.scrollBy(0,next.getBoundingClientRect().top-y)
+   }
+  }finally{busy=false}
+ };
+ setInterval(update,20000);
+ document.addEventListener('visibilitychange',update);
+ dlg.addEventListener('close',update)
+}
 async function readGallery(file){
- const res=await fetch('./'+file+'.json?v=38',{cache:'no-cache'});
+ const res=await fetch('./'+file+'.json?v=39',{cache:'no-cache'});
  if(!res.ok)throw Error();
  const base=await res.json();
  if(file==='fotograflar'||file==='boyutlar'){
@@ -475,7 +519,7 @@ async function start(){
  }
  const sizes=await files;
  for(const x of data)x.asset=sizes[x.code];
- for(const x of data){x.search=fold([x.title,x.desc,x.code,...x.family,x.ref,x.series,x.palette,x.scene,x.summary,x.layout,x.vibe,x.tags?.join(' '),x.room,x.info?.name,x.info?.description,x.info?.styles?.join(' '),x.text&&lib?.texts[x.text]].join(' '));loadRecord(x.code)}
+ for(const x of data)indexPhoto(x);
  if(lucea){
   shown=data.length;
   $('app').classList.add('lucea');
@@ -508,6 +552,6 @@ async function start(){
  for(const id of ['tools','modes','undo'])$(id).hidden=false;
  $('grid').setAttribute('aria-busy','true');
  revisions.init();
- draw();retry();setInterval(()=>{if(!document.hidden)retry()},20000)
+ draw();retry();watchFlow();setInterval(()=>{if(!document.hidden)retry()},20000)
 }
 start().catch(()=>{$('status').textContent='Liste yüklenemedi';$('alert').hidden=false;$('failure').textContent='Fotoğraflar açılamadı.'});
