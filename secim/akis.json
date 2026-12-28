@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1619",
+   "title": "Henlow 160 · Luna · Cut Out 185",
+   "desc": "Pietra 1246 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Cut",
+    "Seri 11"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Pietra 1246",
+    "Gün ışığı"
+   ],
+   "cover": "seri11yak",
+   "archived": false,
+   "library": false,
+   "scene": "Kemerli pencere, manolya ve seramik çay takımı",
+   "src": "kucuk/L1619.jpg",
+   "proof": "kiyas/L1619.jpg",
+   "checks": [
+    "Luna · İki uzun kenarda toplam dört Pietra 1246 sandalye var. Öndeki iki sırtın alçak ahşap kuşağı, döşeme altı ve hafif açılan ayaklar seçiliyor.",
+    "Henlow 160 · Tek parça ince tabla, küçük köşe dönüşü ve çerçeve kaydı görülüyor. Uzak köşedeki ayağı sağ sandalye kısmen örtüyor.",
+    "Cut Out 185 · Koyu meşe konsol tümüyle görünür. Dört düşey damarlı kapağın üstündeki iki yarım daire, düz sol yan ve içeri alınmış iki geniş ayak katalogla karşılaştırıldı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813674257",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1619.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1618",
    "title": "Shizen ilaveli · Luna · Fluted 160",
    "desc": "Sabbia 1200 · Gün ışığı",
