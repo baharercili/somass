@@ -1,6 +1,88 @@
 [
  {
   "photo": {
+   "code": "L1676",
+   "title": "Henlow 145 · Luna · Cut Out 158",
+   "desc": "Mimosa 1017 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Cut",
+    "Seri 13"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Mimosa 1017",
+    "Gün ışığı"
+   ],
+   "cover": "seri13CHK",
+   "archived": false,
+   "library": false,
+   "scene": "Krem seramikli açık mutfakta sabah ışığı, alüminyum sarkıt, sürahide sarı çiçekler ve açık gri dökme zemin.",
+   "src": "kucuk/L1676.jpg",
+   "proof": "kiyas/L1676.jpg",
+   "checks": [
+    "Luna · Mimosa 1017 sarı krem melanj bukleli dört sandalye. Ön ikide arka sırt kaydı ve kumaşın alt bölümü görünüyor.",
+    "Henlow 145 · Koyu meşe kapalı tabla, tek enine birleşim çizgisi, alt kayıt ve köşeden zemine daralan düz ayaklar.",
+    "Cut Out 158 · Dört kapak, ikili kapak birleşimlerinde iki yarım daire oyuk, düz yan panel ve iki kısa yuvarlatılmış destek."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405814034705",
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1676.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
+   "code": "L1674",
+   "title": "Shizen ilaveli · Luna · Breeze",
+   "desc": "Pietra 1246 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Shizen",
+    "Breeze",
+    "Seri 13"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Pietra 1246",
+    "Gün ışığı"
+   ],
+   "cover": "seri13Aqr",
+   "archived": false,
+   "library": false,
+   "scene": "Geniş tahta döşemeli bir dairede pencere ışığı, pliseli sarkıt ve eski bir baskı.",
+   "src": "kucuk/L1674.jpg",
+   "proof": "kiyas/L1674.jpg",
+   "checks": [
+    "Luna · Pietra 1246 şönil kumaşlı dört sandalye, koyu ahşap çerçeve ve arka kaydın altında kalan döşeme.",
+    "Shizen ilaveli · Ortada tek birleşimle kapalı tabla, ince yumuşatılmış kenar, dışa eğimli dört ayaklı iskelet.",
+    "Breeze · İki sıra ve dört sütunda sekiz açık göz, çıtalı yanlar ve bölmeler, alçak içeri çekilmiş baza."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813674257",
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-koyu-mese",
+    "https://so-mass.com/products/breeze-tv-konsol-unitesi-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1674.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1678",
    "title": "Henlow 145 · Luna · Avila 150",
    "desc": "Castagna 1041 · Gün ışığı",
