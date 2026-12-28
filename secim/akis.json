@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1686",
+   "title": "Capella ayna",
+   "desc": "Siyah Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Capella",
+    "Seri 14"
+   ],
+   "tags": [
+    "Siyah Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri14L1686",
+   "archived": false,
+   "library": false,
+   "scene": "Bordo sırlı seramik, açık renk sıva ve kobalt tabağın eşlik ettiği dar bir antre.",
+   "src": "kucuk/L1686.jpg",
+   "proof": "kiyas/L1686.jpg",
+   "checks": [
+    "Capella · Siyah meşe çemberin yan kalınlığı, iki yandaki metal bağlantılar, tek noktadan asılan doğal burgu halat ve ayna yansıması."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/capella-ayna-siyah-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1686.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1685",
    "title": "Troya kitaplık",
    "desc": "Lale Masif · Tekil ürün",
