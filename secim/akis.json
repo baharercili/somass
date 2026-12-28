@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1579",
+   "title": "Hiera komodin",
+   "desc": "Koyu meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Hiera",
+    "Seri 08"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri08f",
+   "archived": false,
+   "library": false,
+   "scene": "Yatak odası · Kırık beyaz keten ve mavi kilim",
+   "src": "kucuk/L1579.jpg",
+   "proof": "kiyas/L1579.jpg",
+   "checks": [
+    "Hiera · Koyu meşe gövde, üstteki tek açık bölme, alttaki tek çekmece ve çekmece üzerindeki kesintisiz tutma boşluğu kontrol edildi. Alt kaide gövdeden geride ve yere yakın."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/hiera-komodin-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1579.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1578",
    "title": "Moby çalışma masası",
    "desc": "Natürel meşe ve yeşil linolyum · Tekil ürün",
