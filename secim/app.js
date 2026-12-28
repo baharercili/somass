@@ -215,6 +215,14 @@ function draw(){
  $('grid').removeAttribute('aria-busy');
  const q=fold($('q').value),f=$('family').value,model=$('model').value;
  if(library)updateImportLinks(f);
+ if(!tab&&!revisionPage&&!wowPage){
+  const active=[...document.querySelectorAll('nav.lists a')].find(a=>new URL(a.href).searchParams.get('koleksiyon')===f)||$('normalList');
+  for(const a of document.querySelectorAll('nav.lists a')){
+   if(a===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
+  }
+  $('pageTitle').textContent=f||'Styling seçimi';
+  document.title='SO-MASS · '+$('pageTitle').textContent
+ }
  const matches=x=>(!hasText||x.text)&&(!f||(teams?x.series===f||x.palette===f:lucea?x.desc===f:x.family.includes(f)));
  const base=library?data.filter(album.visible):data.filter(x=>!stats(x).blocked);
  if(revisionPage){
@@ -275,6 +283,10 @@ function draw(){
    }
   }
   const wow=wowButtons[x.code]=getPart('.wow');wowCaption(wow,x);wow.onclick=()=>toggleWow(x);
+  if(x.sourceKind){
+   const stamp=document.createElement('small');stamp.className='sourceTag';stamp.textContent=x.sourceKind;
+   getPart('.name').prepend(stamp)
+  }
   photos.control(getPart('.download'),x);
   pick(getPart('.pick'),x);
   if(x.proof){const ref=document.createElement('a');ref.href=x.proof;ref.className='proofLink';ref.rel='noopener';ref.target='_blank';ref.textContent='Ürün kıyası';getPart('.download').append(ref)}
@@ -319,7 +331,19 @@ function zoom(x,focus=false,checked=false){
  $('details').textContent=[x.desc,x.info?.description,x.scene,x.palette,x.ref,x.code].filter(Boolean).join(' · ');$('note').value=mine(x.code).note;
  if(auditPage)cutouts.detail(x);
  else{pick($('pick'),x);noteStatus();showOthers();wowCaption($('wowZoom'),x)}
- $('proofFull').href=x.proof;$('proofFull').hidden=!x.proof;
+ $('proofFull').href=x.proof||'';$('proofFull').hidden=!x.proof;
+ const checks=$('productCheck');checks.replaceChildren();
+ checks.hidden=!(x.sourceKind||x.checks||x.catalog?.length);
+ if(!checks.hidden){
+  const heading=document.createElement('b');heading.textContent=x.sourceKind?'Kaynak görsel · '+x.sourceKind:x.checks?'Ürün kontrolü':'Katalog';checks.append(heading);
+  for(const line of x.checks||[]){const p=document.createElement('p');p.textContent=line;checks.append(p)}
+  for(const url of (x.catalog||[]).slice(0,6)){
+   if(!url.startsWith('https://so-mass.com/products/'))continue;
+   const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+   a.textContent=url.split('/products/')[1].split('?')[0].split('-').join(' ');
+   checks.append(a)
+  }
+ }
  if(!dlg.open)dlg.showModal();
  revisions.open(x,focus==='mark');
  dlg.scrollTop=0;
@@ -403,7 +427,7 @@ function flowItems(){
  return streamPromise
 }
 async function readGallery(file){
- const res=await fetch('./'+file+'.json?v=37',{cache:'no-cache'});
+ const res=await fetch('./'+file+'.json?v=38',{cache:'no-cache'});
  if(!res.ok)throw Error();
  const base=await res.json();
  if(file==='fotograflar'||file==='boyutlar'){
@@ -429,7 +453,8 @@ async function start(){
   return
  }
  const files=readGallery('boyutlar').catch(()=>({}));
- $(params.get('koleksiyon')==='Tekil ürünler'&&!tab?'soloList':dropped?'droppedList':tab==='gun'?'dayList':tab==='stil'?'styledList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
+ const sourcePages=new Map([['Tekil ürünler','soloList'],['SOFF onaylı','soffList'],['Fotoğraf arşivi','archiveList'],['Web styling','webList']]);
+ $(!tab&&sourcePages.has(params.get('koleksiyon'))?sourcePages.get(params.get('koleksiyon')):dropped?'droppedList':tab==='gun'?'dayList':tab==='stil'?'styledList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
  if(lucea){
   $('pageTitle').textContent='Lucea';
   document.title='Lucea · '+({renk:'Renkler',katalog:'Renk ve model kataloğu',takimlar:'Sehpa takımları'})[gallery];
@@ -468,7 +493,7 @@ async function start(){
  if(library&&!inspiration)restoreFamily();
  if(coverPicker.active()&&params.get('secim')==='kapak')mode='covers';
  if(coverPicker.active()&&params.get('secim')==='banner')mode='banners';
- const query=params.get('ara')?.trim();
+ const query=(params.get('ara')||params.get('q'))?.trim();
  if(query&&library&&!inspiration&&!wowPage&&!revisionPage)$('q').value=query;
  const code=(params.get('kod')||'').toUpperCase();
  if(/^[LPG][0-9]{4}$/.test(code)&&data.some(x=>x.code===code)){$('q').value=code;mode='all'}

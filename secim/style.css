@@ -651,3 +651,10 @@ dialog .nav{position:sticky;top:-16px;background:var(--bg);padding:8px 0;z-index
  #importNav strong{flex-basis:100%}
  #importNav a{flex:1 auto;justify-content:center;padding:6px 8px;min-height:42px}
 }
+
+#app .compactCard .sourceTag{display:block;font:600 11px/1.4 system-ui;letter-spacing:.06em;color:var(--forest);margin-bottom:4px;text-transform:uppercase}
+#productCheck{margin:14px 0 8px;padding:12px 14px;background:#edf0e9;border-radius:9px;color:#233d34;font:14px/1.45 system-ui}
+#productCheck p{margin:.4rem 0}
+#productCheck a{color:#2c5547;text-decoration:underline;text-underline-offset:3px;display:block;margin-top:6px;overflow-wrap:anywhere}
+#productCheck a::first-letter{text-transform:uppercase}
+@media(min-width:761px){#app .lists{row-gap:2px;column-gap:16px}}

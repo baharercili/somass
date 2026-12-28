@@ -9,14 +9,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: https://raw.githubusercontent.com/baharercili/somass/; connect-src 'self' https://somass-secim.createandgotr.chatgpt.site https://raw.githubusercontent.com/baharercili/somass/; base-uri 'none'; form-action 'none'; object-src 'none'">
 <link rel="icon" href="./favicon.svg">
 <title>SO-MASS · Styling seçimi</title>
-<link rel="stylesheet" href="./style.css?v=37">
-<script src="./library.js?v=37" defer></script>
-<script src="./kapak.js?v=37" defer></script>
-<script src="./banner.js?v=37" defer></script>
-<script src="./gallery.js?v=37" defer></script>
-<script src="./download.js?v=37" defer></script>
-<script src="./revision.js?v=37" defer></script>
-<script src="./app.js?v=37" defer></script>
+<link rel="stylesheet" href="./style.css?v=38">
+<script src="./library.js?v=38" defer></script>
+<script src="./kapak.js?v=38" defer></script>
+<script src="./banner.js?v=38" defer></script>
+<script src="./gallery.js?v=38" defer></script>
+<script src="./download.js?v=38" defer></script>
+<script src="./revision.js?v=38" defer></script>
+<script src="./app.js?v=38" defer></script>
 </head>
 <body>
 <div id="app">
@@ -26,6 +26,9 @@
    <nav aria-label="Görsel listeleri" class="lists">
     <a id="normalList" href="./">Styling seçimi</a>
     <a id="soloList" href="./?koleksiyon=Tekil%20%C3%BCr%C3%BCnler">Tekil ürünler</a>
+    <a id="soffList" href="./?koleksiyon=SOFF%20onayl%C4%B1">SOFF onaylı</a>
+    <a id="archiveList" href="./?koleksiyon=Foto%C4%9Fraf%20ar%C5%9Fivi">Fotoğraf arşivi</a>
+    <a id="webList" href="./?koleksiyon=Web%20styling">Web styling</a>
     <a id="dayList" href="./?sekme=gun">Gün ışığı</a>
     <a id="styledList" href="./?sekme=stil">Stilize</a>
     <a id="wowList" href="./?sekme=wow">✦ WOW</a>
@@ -96,7 +99,7 @@
    <textarea id="note" rows="2" maxlength="600" placeholder="Örn. Sağ ön ayak kısa görünüyor."></textarea>
    <div class="noteBar"><span id="hint" role="status">Notun herkes tarafından görülebilir.</span><button id="saveNote" class="main">Notu kaydet</button></div>
   </div>
-  <div id="others"></div>
+  <div id="productCheck" hidden></div><div id="others"></div>
  </dialog>
 </div>
 <dialog id="coverDialog" aria-labelledby="coverTitle">
