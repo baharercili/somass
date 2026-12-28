@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1685",
+   "title": "Troya kitaplık",
+   "desc": "Lale Masif · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Troya",
+    "Seri 14"
+   ],
+   "tags": [
+    "Lale Masif",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri14L1685",
+   "archived": false,
+   "library": false,
+   "scene": "Mürekkep mavisi sıva, keten perde, bordo cam ve eski ahşap parke.",
+   "src": "kucuk/L1685.jpg",
+   "proof": "kiyas/L1685.jpg",
+   "checks": [
+    "Troya · Dört eşit kat, yukarıdan aşağı sağ, sol, sağ, sol sırasıyla açık bölmeler, geniş gözlerin arka panelleri ve alçak, dışa açılan ayaklar."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/troya-kitaplik-lale-masif"
+   ]
+  },
+  "size": {
+   "url": "tam/L1685.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1683",
    "title": "Vasso camlı kahve masası",
    "desc": "Natürel Meşe · Tekil ürün",
