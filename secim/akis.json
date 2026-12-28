@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1669",
+   "title": "Shizen ilaveli · Luna · Fluted 160",
+   "desc": "Eucalipto 1355 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Shizen",
+    "Fluted",
+    "Seri 13"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Eucalipto 1355",
+    "Stilize"
+   ],
+   "cover": "seri13ubF",
+   "archived": false,
+   "library": false,
+   "scene": "Pudra mavisi seramikle çevrili pencere, kırmızı duvar lambası ve küçük desenli parke.",
+   "src": "kucuk/L1669.jpg",
+   "proof": "kiyas/L1669.jpg",
+   "checks": [
+    "Luna · Dört sandalyede Eucalipto 1355 şönil. İki arka görünüşte alt ahşap kayıt, kaydın altında kalan döşeme ve ince ayaklar görünüyor.",
+    "Shizen ilaveli · Kapalı tablanın ortasındaki tek enine hat, yuvarlatılmış ince kenar ve dışa eğimli ayaklar görünüyor.",
+    "Fluted 160 · Natürel meşe, dört kulpsuz kapak, geniş dikey kabartmalar, düz yan panel ve içeri çekilmiş iki tabla ayak."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810856209",
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1669.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1666",
    "title": "Linea orta sehpa",
    "desc": "Koyu meşe · Tekil ürün",
