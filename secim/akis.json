@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1697",
+   "title": "Breeze askılık",
+   "desc": "Soluk Yeşil · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Breeze",
+    "Seri 16"
+   ],
+   "tags": [
+    "Soluk Yeşil",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri16L1697",
+   "archived": false,
+   "library": false,
+   "scene": "Pudra sıva, kiremit renkli ahşap pervaz, mavi yolluk ve keten perdeyle düzenlenen taş zeminli giriş.",
+   "src": "kucuk/L1697.jpg",
+   "proof": "kiyas/L1697.jpg",
+   "checks": [
+    "Breeze · Soluk yeşil dört ince ayak, dairesel alt raf, ortada kısa bağlantı, dışa açılan dört kollu tepe ve küçük askı pimleri."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/breeze-askilik-soluk-yesil"
+   ]
+  },
+  "size": {
+   "url": "tam/L1697.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1696",
    "title": "Avila düz kitaplık",
    "desc": "Koyu Meşe · Tekil ürün",
