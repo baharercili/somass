@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1672",
+   "title": "Diamond 120 · Luna · Fluted 160",
+   "desc": "Alloro 1030 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Fluted",
+    "Seri 13"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Alloro 1030",
+    "Stilize"
+   ],
+   "cover": "seri13xTZ",
+   "archived": false,
+   "library": false,
+   "scene": "Kiremit rengi sürgü kapılar, traverten zemin ve doğal dokuma halı üzerinde akşamüstü ışığı.",
+   "src": "kucuk/L1672.jpg",
+   "proof": "kiyas/L1672.jpg",
+   "checks": [
+    "Luna · Dört Alloro 1030 mikro bukle sandalye, iki arka açıdan kesintisiz sırt döşemesi ve alçak ahşap kayıt.",
+    "Diamond 120 · Koyu meşe yuvarlak tabla, kademeli kenar ve kısa dik göbekten zemine açılan dört bağımsız eğik ayak.",
+    "Fluted 160 · Dört kulpsuz kapak, geniş düşey yivler, düz sol yan panel ve gövdeden içeride iki kısa dikme ayak."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813870865",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1672.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1671",
    "title": "Diamond 120 · Luna · Avila 150",
    "desc": "Ecrù 1015 · Stilize",
