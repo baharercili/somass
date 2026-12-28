@@ -1,6 +1,37 @@
 [
  {
   "photo": {
+   "code": "L0277",
+   "title": "Fluted 160 konsol",
+   "desc": "Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Fluted",
+    "Seri 06"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri06F",
+   "archived": false,
+   "library": false,
+   "scene": "Barselona · Mavi seramik geçiş",
+   "src": "kucuk/L0277.jpg",
+   "proof": "kiyas/L0277.jpg",
+   "catalog": [
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0277.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0272",
    "title": "Luna sandalye",
    "desc": "Rame 1012 · Tekil ürün",
