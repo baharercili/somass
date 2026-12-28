@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1569",
+   "title": "Diamond 120 · Luna · Cut Out 185",
+   "desc": "Nebbia 1351 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut",
+    "Seri 08"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Nebbia 1351",
+    "Stilize"
+   ],
+   "cover": "seri08XUN",
+   "archived": false,
+   "library": false,
+   "scene": "Anvers · Mavi cumba ve bal rengi cam",
+   "src": "kucuk/L1569.jpg",
+   "proof": "kiyas/L1569.jpg",
+   "checks": [
+    "Luna · Dört natürel meşe iskelet, Nebbia 1351’in gri mavi tonu ve oturumdan sırta dönen ince döşeme görülüyor. Ön sağdaki sandalyenin alçak sırt kuşağı altında döşeme devam ediyor.",
+    "Diamond 120 · Tabla dairesel, damarlar merkeze yöneliyor. Kısa merkez bağlantıdan çıkan dört eğimli ayaktan sağ arkadakinin alt kısmı sandalyenin arkasında kalıyor.",
+    "Cut Out 185 · Dört düz kapak, üstte ikişer kapağa yayılan iki yarım daire, düz sol yan panel ve iki kısa, uçları yuvarlatılmış destek görülüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810823441",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1569.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1568",
    "title": "Diamond 120 · Luna · Fluted 160",
    "desc": "Lichene 1024 · Stilize",
