@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1659",
+   "title": "Henlow 160 · Luna · Breeze",
+   "desc": "Castagna 1041 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Breeze",
+    "Seri 12"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Castagna 1041",
+    "Stilize"
+   ],
+   "cover": "seri12yjP",
+   "archived": false,
+   "library": false,
+   "scene": "Ahşap jaluzi, kil sıva ve zeytin yeşili seramikle çevrili yemek alanı",
+   "src": "kucuk/L1659.jpg",
+   "proof": "kiyas/L1659.jpg",
+   "checks": [
+    "Luna · Dört Castagna 1041 sandalye. Öndeki iki sırtta ahşap bağlantı, altında devam eden kestane renkli döşeme ve hafif açılan arka ayaklar görünüyor.",
+    "Henlow 160 · Tek parça sabit tablanın yuvarlatılmış köşeleri, ince kenarı, alt kayıt ve incelen ön ayaklar açık. Arka ayaklar kısmen sandalyelerin gerisinde.",
+    "Breeze · Perspektifte iki sırada dörder açık göz, çıtalı sol yan ve ara bölmeler ile geride kalan alçak kaide görülüyor. Arkalığın bir kısmı çıtaların ve kitapların arkasında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811052817",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+    "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1659.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1658",
    "title": "Diamond 120 · Luna · Fluted 160",
    "desc": "Mimosa 1017 · Stilize",
