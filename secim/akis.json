@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1572",
+   "title": "Diamond 120 · Luna · Cut Out 185",
+   "desc": "Pietra 1246 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut",
+    "Seri 08"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Pietra 1246",
+    "Stilize"
+   ],
+   "cover": "seri08cTd",
+   "archived": false,
+   "library": false,
+   "scene": "Berlin · Petrol mavisi lambri ve opal cam",
+   "src": "kucuk/L1572.jpg",
+   "proof": "kiyas/L1572.jpg",
+   "checks": [
+    "Luna · Pietra 1246 taş tonunda dört sandalye. Sırtın alçak ahşap kuşağı, altında kalan ince döşeme, kavisli oturum ve geriye açılan ayaklar öndeki iki sandalyede seçiliyor.",
+    "Diamond 120 · Tabla dilimli ve yuvarlak, kenar çizgisi ince. Kısa merkez bağlantının altında dışa doğru açılan dört ayak görülüyor.",
+    "Cut Out 185 · Düz sol yan panel, dikey damarlı kapaklar, iki yarım daire kulp ve içeri alınmış sol destek katalogla karşılaştırıldı. Sağ alttaki destek sandalyenin arkasında kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813674257",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1572.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1569",
    "title": "Diamond 120 · Luna · Cut Out 185",
    "desc": "Nebbia 1351 · Stilize",
