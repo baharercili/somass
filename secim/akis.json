@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1606",
+   "title": "Shizen kahve masası 72 × 120",
+   "desc": "Koyu meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Shizen",
+    "Seri 10"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri10l",
+   "archived": false,
+   "library": false,
+   "scene": "Adaçayı sıva, kiremit perde ve çivit tabak",
+   "src": "kucuk/L1606.jpg",
+   "proof": "kiyas/L1606.jpg",
+   "checks": [
+    "Shizen 72 × 120 · Yuvarlatılmış köşeler, incelen kenar ve ayaklar arasındaki dikdörtgen alt raf katalogla uyumlu. Açılı ayakların üçü tümüyle, dördüncünün de rafın üstündeki kısmı görülüyor. Koyu meşe gölgede daha koyu algılanıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1606.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1604",
    "title": "Henlow 160 · Luna · Cut Out 158",
    "desc": "Biscotto 1133 · Gün ışığı",
