@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1595",
+   "title": "Noah 6 çekmeceli şifonyer",
+   "desc": "Koyu meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Noah",
+    "Seri 09"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri09o",
+   "archived": false,
+   "library": false,
+   "scene": "Krem duvar panelleri, beyaz anemon ve pirinç aplikler",
+   "src": "kucuk/L1595.jpg",
+   "proof": "kiyas/L1595.jpg",
+   "checks": [
+    "Noah · İki sütunda üçer çekmece, altı deri halka kulp ve yuvarlak bağlantıları, profilli üst kenar, düz sağ yan ve ortadaki dahil beş silindirik ayak görülüyor. Yatay ön yüz damarları ile dik yan damarlar katalogdakiyle aynı yönde."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noah-6-cekmeceli-sifonyer-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1595.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1594",
    "title": "Watkins kitaplık",
    "desc": "Natürel meşe · Tekil ürün",
