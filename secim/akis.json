@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1687",
+   "title": "Hiera 6 çekmeceli şifonyer",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Hiera",
+    "Seri 14"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri14L1687",
+   "archived": false,
+   "library": false,
+   "scene": "Pudra sıvalı duvar, mürdüm bordür, keten perde ve opal aplikli yatak odası.",
+   "src": "kucuk/L1687.jpg",
+   "proof": "kiyas/L1687.jpg",
+   "checks": [
+    "Hiera · Üç sırada ikişer kulpsuz çekmece, yatay girintili tutuş boşlukları, koyu meşe yan panel ve yere yakın, geri çekilmiş baza."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/hiera-6-cekmeceli-sifonyer-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1687.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1686",
    "title": "Capella ayna",
    "desc": "Siyah Meşe · Tekil ürün",
