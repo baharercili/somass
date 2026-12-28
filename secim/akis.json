@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1662",
+   "title": "Diamond 120 · Luna · Cut Out 158",
+   "desc": "Moka 1219 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut",
+    "Seri 12"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Moka 1219",
+    "Gün ışığı"
+   ],
+   "cover": "seri12CUs",
+   "archived": false,
+   "library": false,
+   "scene": "İki Fransız pencere önünde mozaik parke ve narlı sofra",
+   "src": "kucuk/L1662.jpg",
+   "proof": "kiyas/L1662.jpg",
+   "checks": [
+    "Luna · Dört natürel meşe sandalye, kısa havlı Moka 1219 döşeme. Öndeki iki sandalyede ahşap arka kuşak, kuşağın altında döşeme ve ince ayaklar seçiliyor.",
+    "Diamond 120 · Dairesel tabla, dört yöne değişen damar ve katmanlı kenar, altında kısa dik orta göbek ve aşağı açılan dört ayrı destek görülüyor. Ayak uçları zeminde ayrışıyor.",
+    "Cut Out 158 · Konsol tam kadrajda. Dört kapak üzerinde iki yarım daire oyuk, düz düşey damarlı sol yan yüz ve iki kısa yuvarlatılmış destek görülebiliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810725137",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/cut-out-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1662.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1668",
    "title": "Noah 2 çekmeceli komodin",
    "desc": "Natürel meşe · Tekil ürün",
