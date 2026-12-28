@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1617",
+   "title": "Henlow 145 · Luna · Avila 150",
+   "desc": "Nebbia 1351 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Avila",
+    "Seri 11"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Nebbia 1351",
+    "Gün ışığı"
+   ],
+   "cover": "seri11wHi",
+   "archived": false,
+   "library": false,
+   "scene": "Pirinç sarkıt, gün ışığında mimoza ve keten fon",
+   "src": "kucuk/L1617.jpg",
+   "proof": "kiyas/L1617.jpg",
+   "checks": [
+    "Luna · Dört Nebbia 1351 sandalyede açık mavi gri ince havlı yüzey görülüyor. Öndeki iki sırt kuşağı, alt döşeme ve açılı arka ayaklar belirgin.",
+    "Henlow 145 · Kapalı tablanın ortasındaki enine birleşim, ince kenar ve köşelerdeki incelen ayaklar seçiliyor. Uzak sağ ayağı sandalye kısmen kapatıyor.",
+    "Avila 150 · Üç çekmece, altındaki kanal ve buna göre hizalanmış kapaklar, çerçeveli sol yan ve açılı sol ayaklar okunuyor. Sağ altta masa ile doğal örtüşme var."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813739793",
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1617.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1619",
    "title": "Henlow 160 · Luna · Cut Out 185",
    "desc": "Pietra 1246 · Gün ışığı",
