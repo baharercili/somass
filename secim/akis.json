@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0279",
+   "title": "Diamond 120 · Luna · Fluted 160",
+   "desc": "Rame 1012 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Fluted",
+    "Seri 06"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Rame 1012",
+    "Gün ışığı"
+   ],
+   "cover": "seri06BUF",
+   "archived": false,
+   "library": false,
+   "scene": "Lyon · Keten stor ve kış ışığı",
+   "src": "kucuk/L0279.jpg",
+   "proof": "kiyas/L0279.jpg",
+   "checks": [
+    "Diamond 120 · Yuvarlak tabla, dilimli ahşap deseni, merkez bağlantısı ve dört açılı ayak kontrol edildi. Sol ayağın alt bölümü sandalyenin arkasında.",
+    "Luna · Dört sandalye, alçak sırt kuşağı, kuşağın altında devam eden Rame 1012 döşeme ve ayak açıları kontrol edildi.",
+    "Fluted 160 · Dalgalı kapak dizilimi, düz sol yan ve içeri çekilmiş panel ayak karşılaştırıldı. Sağ alt kısım masa arkasında kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0279.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0285",
    "title": "Azora berjer",
    "desc": "Koyu meşe · Durable Velvet Bosco 1020 · Tekil ürün",
