@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0292",
+   "title": "Diamond 120 · Luna · Cut Out 185",
+   "desc": "Rame 1012 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut",
+    "Seri 07"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Rame 1012",
+    "Gün ışığı"
+   ],
+   "cover": "seri07BUN",
+   "archived": false,
+   "library": false,
+   "scene": "Bologna · Pişmiş toprak döşeme, incir dalı ve ham keten",
+   "src": "kucuk/L0292.jpg",
+   "proof": "kiyas/L0292.jpg",
+   "checks": [
+    "Diamond 120 · Tabla dilimleri ve çeper çizgisi görünüyor. Dört açılı ayak ortadaki kısa bağlantıda birleşiyor.",
+    "Luna · Dört Rame 1012 sandalye, ön ikisinde alçak ahşap kuşak, altına devam eden döşeme ve hafif açılı arka ayak kontrol edildi.",
+    "Cut Out 185 · Düz yan yüzey, kapak oranları, sol yarım daire oyuk ve yuvarlatılmış ayak katalogla karşılaştırıldı. Sağ oyuğun altını sandalye, sağ alt bölümü masa örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0292.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0291",
    "title": "Diamond 120 · Luna · Fluted 160",
    "desc": "Eucalipto 1355 · Gün ışığı",
