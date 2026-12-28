@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1582",
+   "title": "Diamond 120 · Luna · Avila 150",
+   "desc": "Conchiglia 1008 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Avila",
+    "Seri 09"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Conchiglia 1008",
+    "Stilize"
+   ],
+   "cover": "seri09uTi",
+   "archived": false,
+   "library": false,
+   "scene": "Viyana · Mürdüm duvar, katlı sarkıt ve tarçın rengi hol",
+   "src": "kucuk/L1582.jpg",
+   "proof": "kiyas/L1582.jpg",
+   "checks": [
+    "Luna · Dört Conchiglia 1008 sandalye var. Ön iki sandalyede sırtın alt kuşağı, altından devam eden döşeme, yandan oturuma dönüş ve geriye açılan ayaklar seçiliyor. Krem mikro bukle gölgede taş rengine dönüyor.",
+    "Diamond 120 · Radyal desenli dairesel tabla, çevresindeki ince kademe ve kısa merkez bağlantısından açılan dört eğimli ayak görülüyor.",
+    "Avila 150 · Üç çekmece, üç alt kapak, aralarında kesintisiz tutma kanalı, çerçeveli sol yan panel ve kısa açılı ayaklar kontrol edildi. Orta ve sağ kapağın bir kısmı sandalyeler arkasında kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813805329",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1582.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1581",
    "title": "Shizen bank",
    "desc": "Koyu meşe · Tekil ürün",
