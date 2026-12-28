@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0278",
+   "title": "Diamond 120 · Luna · Cut Out 158",
+   "desc": "Eucalipto 1355 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut Out",
+    "Seri 06"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Eucalipto 1355",
+    "Gün ışığı"
+   ],
+   "cover": "seri06ATK",
+   "archived": false,
+   "library": false,
+   "scene": "İstanbul · Cumbada sabah",
+   "src": "kucuk/L0278.jpg",
+   "proof": "kiyas/L0278.jpg",
+   "checks": [
+    "Diamond 120 · Dairesel tabla, merkezde birleşen dilimli ahşap desen, göbek ve dört ayağın açısı karşılaştırıldı. Sol arka bölüm kısmen örtülü.",
+    "Luna · Dört Eucalipto 1355 sandalye, oturumdan sırta devam eden döşeme, alçak arka kuşak ve onun altındaki kumaş görünüyor.",
+    "Cut Out 158 · Sol yan, çift yarım daire kulplar, dört düz kapak ve kısa sol ayak kontrol edildi. Sağ taban sandalye arkasında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813772561",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0278.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0280",
    "title": "Diamond 180 · Luna · Fluted 160",
    "desc": "Biscotto 1133 · Gün ışığı",
