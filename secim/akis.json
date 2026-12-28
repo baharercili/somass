@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1650",
+   "title": "Henlow kare 90 · Luna · Avila 150",
+   "desc": "L0192 · Ocra",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Henlow",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0192",
+    "Ocra"
+   ],
+   "cover": "rev01192",
+   "archived": false,
+   "library": false,
+   "scene": "Şeftali rengi seramikli kahvaltı köşesinde moka pot ve iki fincan",
+   "src": "kucuk/L1650.jpg",
+   "proof": "kiyas/L1650.jpg",
+   "catalog": [
+    "https://so-mass.com/products/henlow-sabit-kare-yemek-masasi-90-cm-naturel-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810069777"
+   ],
+   "checks": [
+    "Henlow kare 90 · Arşivdeki küçük kare masaya göre seçildi. Köşesi yuvarlatılmış kesintisiz tabla, iç kayıt ve ince ayaklar görünür. Sol ayağı kısmen sandalye örtüyor.",
+    "Avila 150 · Üç çekmece ve altlarında hizalı kapaklar, sağda çerçeveli dar yan panel ve iki kısa ayak görülüyor. Alt sol kapak kısmen kapalı.",
+    "Luna Ocra 1012 · Her kenarda bir sandalye. Dört kadife oturum, öndeki sandalyede kavisli ahşap kayıt ve altında devam eden döşeme görülüyor. Eski kartta kumaş belirtilmediği için hardal tonuna göre seçildi."
+   ]
+  },
+  "size": {
+   "url": "tam/L1650.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1649",
    "title": "Henlow 160 · Ligna · Avila 198",
    "desc": "L0182 · Kiremit",
