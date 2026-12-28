@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1576",
+   "title": "Shizen ilaveli · Luna · Fluted 160",
+   "desc": "Cacao 1035 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Shizen",
+    "Fluted",
+    "Seri 08"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Cacao 1035",
+    "Gün ışığı"
+   ],
+   "cover": "seri08abF",
+   "archived": false,
+   "library": false,
+   "scene": "Belçika kıyısı · Kireç sıva ve kiremit rengi stor",
+   "src": "kucuk/L1576.jpg",
+   "proof": "kiyas/L1576.jpg",
+   "checks": [
+    "Luna · Cacao 1035 koyu kahve kumaşlı dört natürel meşe sandalye. Sağdaki ikilide alçak sırt kuşağı, altındaki döşeme ve oturum kıvrımı seçiliyor. Bukle yüzeyi kartelayla karşılaştırıldı.",
+    "Shizen ilaveli · Kapalı tablada kısa kenar yönünde merkez birleşimi, ince pah, içeri çekilmiş alt kayıt ve açılı ayaklar görülüyor. Uzak ayaklar kısmen örtülü.",
+    "Fluted 160 · Sol yan panel düz. Üst sınırda dört kapak boyunca yirmi geniş oluk sayılıyor. Sol levha ayak ve ince alt kayıt görülüyor. Sağ ayakla kapakların alt kısmı kısmen örtülü."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811020049",
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1576.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1577",
    "title": "Diamond 120 · Luna · Cut Out 185",
    "desc": "Pietra 1246 · Gün ışığı",
