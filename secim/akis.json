@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0276",
+   "title": "Henlow 145 · Luna · Cut Out 158",
+   "desc": "Alloro 1030 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Cut Out",
+    "Seri 06"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Alloro 1030",
+    "Stilize"
+   ],
+   "cover": "seri06EHK",
+   "archived": false,
+   "library": false,
+   "scene": "Madrid · Bordo kapı ve pembe sıva",
+   "src": "kucuk/L0276.jpg",
+   "proof": "kiyas/L0276.jpg",
+   "checks": [
+    "Henlow 145 · Kapalı tablanın orta birleşimi, yuvarlatılmış köşeler ve ince yuvarlak ayaklar karşılaştırıldı. Arka ayaklar sandalye oturumlarıyla kısmen örtüşüyor.",
+    "Luna · Dört Alloro 1030 sandalye, sırt formu, tek parça döşeme, ayak eğimi ve kumaş dokusu incelendi. Kuşağın arka yüzü açı nedeniyle görünmüyor.",
+    "Cut Out 158 · Koyu meşe yan panel, dört düz kapak, iki yarım daire kulp ve içeri alınmış ayaklar katalogdaki çapraz açıyla karşılaştırıldı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813870865",
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0276.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0275",
    "title": "Diamond 180 · Luna · Cut Out 185",
    "desc": "Moka 1219 · Stilize",
