@@ -1,6 +1,42 @@
 [
  {
   "photo": {
+   "code": "L0273",
+   "title": "Diamond 120 · Luna · Fluted 160",
+   "desc": "Rame 1012 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Fluted",
+    "Seri 06"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Rame 1012",
+    "Stilize"
+   ],
+   "cover": "seri06BUF",
+   "archived": false,
+   "library": false,
+   "scene": "Torino · Zeytin pervaz",
+   "src": "kucuk/L0273.jpg",
+   "proof": "kiyas/L0273.jpg",
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0273.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0271",
    "title": "Diamond 120 · Luna · Cut Out 158",
    "desc": "Eucalipto 1355 · Stilize",
