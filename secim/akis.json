@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0288",
+   "title": "Henlow 145 · Luna · Fluted 160",
+   "desc": "Biscotto 1133 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Fluted",
+    "Seri 07"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Biscotto 1133",
+    "Stilize"
+   ],
+   "cover": "seri07CHZ",
+   "archived": false,
+   "library": false,
+   "scene": "Kopenhag · Mavi lambri ve keten",
+   "src": "kucuk/L0288.jpg",
+   "proof": "kiyas/L0288.jpg",
+   "checks": [
+    "Henlow 145 · Kapalı tablanın ortadaki ek yeri, yuvarlatılmış köşesi, ince kenarı ve yuvarlak ayakların konumu kontrol edildi. Uzak köşedeki ayağı sandalye kısmen örtüyor.",
+    "Luna · Dört Biscotto 1133 sandalye var. Sağ öndeki alçak sırt kuşağı, altındaki döşeme ve soldaki sandalyenin yan bağlantısı kataloğa göre kontrol edildi.",
+    "Fluted 160 · Dalgalı kapaklar, düz yan panel ve iki kısa iç ayak karşılaştırıldı. Ön yüzün bir kısmı soldaki sandalyenin arkasında kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953",
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0288.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0286",
    "title": "Diamond 120 · Luna · Fluted 160",
    "desc": "Eucalipto 1355 · Stilize",
