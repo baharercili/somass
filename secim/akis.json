@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L0299",
+   "title": "Breeze kitaplık",
+   "desc": "Natürel meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Breeze",
+    "Seri 07"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri07G",
+   "archived": false,
+   "library": false,
+   "scene": "Keten perdeler, kil rengi pencere ve doğal ahşap döşeme",
+   "src": "kucuk/L0299.jpg",
+   "proof": "kiyas/L0299.jpg",
+   "checks": [
+    "Breeze · Beş raf aralığı, görünen iki yüzdeki dörder boy çıtası, ortadaki çapraz kayıtlar ve kare altlık katalogla karşılaştırıldı. Kitaplar bazı iç bağlantıları örtüyor. Gizli tekerlekler görünmüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/breeze-kitaplik-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0299.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0297",
    "title": "Hiera 5 çekmeceli şifonyer",
    "desc": "Koyu meşe · Tekil ürün",
