@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1615",
+   "title": "Diamond 120 · Luna · Breeze",
+   "desc": "Rame 1012 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Breeze",
+    "Seri 11"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Rame 1012",
+    "Gün ışığı"
+   ],
+   "cover": "seri11uTr",
+   "archived": false,
+   "library": false,
+   "scene": "Keten stor, açık sıva ve akçaağaç dalı",
+   "src": "kucuk/L1615.jpg",
+   "proof": "kiyas/L1615.jpg",
+   "checks": [
+    "Luna · Dört Rame 1012 bakır tonlu sandalyenin alçak sırt kuşağı ve döşemesi ön ikilide açık. Bukle dokusu doğrudan ışık alan oturumda daha belirgin.",
+    "Diamond 120 · Dairesel tabla ve kademeli kenarın altında kısa merkez bağlantısı, dört ayrı eğik ayak ve iki yöne açılan uçlar görünür.",
+    "Breeze · İki sırada sekiz açık göz, çıtalı sol ve sağ yanlar, ara bölmeler ve geri çekilmiş kaide tam kadraj. Arka yüz gölgede kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813838097",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/breeze-tv-konsol-unitesi-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1615.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1610",
    "title": "Diamond 120 · Luna · Breeze",
    "desc": "Rame 1012 · Stilize",
