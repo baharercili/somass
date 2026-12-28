@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1695",
+   "title": "Moris küçük bank 40x110 cm",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Moris",
+    "Seri 16"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri16L1695",
+   "archived": false,
+   "library": false,
+   "scene": "Bordo lake kapı kasası, bronz aplik, hasır çanta ve iki renkli taş döşemeyle sıcak tonlu antre.",
+   "src": "kucuk/L1695.jpg",
+   "proof": "kiyas/L1695.jpg",
+   "checks": [
+    "Moris 40 × 110 cm · Yuvarlatılmış ince oturak, dört dik ayak, uzun kenarlardaki geçmeler ve ön ayak yüzlerindeki koyu oval detaylar."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moris-kucuk-bank-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1695.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1694",
    "title": "Watkins TV ünitesi - 210 cm",
    "desc": "Natürel Meşe · Tekil ürün",
