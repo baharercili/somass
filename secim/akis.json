@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1683",
+   "title": "Vasso camlı kahve masası",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Vasso",
+    "Seri 14"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri14L1683",
+   "archived": false,
+   "library": false,
+   "scene": "Kobalt sırlı şömine önü, tarçın kadife ve ince çizgili yün halı.",
+   "src": "kucuk/L1683.jpg",
+   "proof": "kiyas/L1683.jpg",
+   "checks": [
+    "Vasso · Kenarı yükseltilmiş meşe tabla, üç geniş ayak, dış yüzde geçme izleri ve üç kollu taşıyıcı üstünde yuvarlak cam alt raf."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/vasso-camli-kahve-masasi-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1683.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1680",
    "title": "Moby çalışma masası",
    "desc": "Natürel meşe ve siyah linolyum · Tekil ürün",
