@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1673",
+   "title": "Henlow 160 · Luna · Breeze",
+   "desc": "Rame 1012 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Breeze",
+    "Seri 13"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Rame 1012",
+    "Stilize"
+   ],
+   "cover": "seri13yjP",
+   "archived": false,
+   "library": false,
+   "scene": "Üst bant pencereli yemek odası, zeytin yeşili keten perde, mantar zemin ve lacivert dokuma halı.",
+   "src": "kucuk/L1673.jpg",
+   "proof": "kiyas/L1673.jpg",
+   "checks": [
+    "Luna · Rame 1012 mikro bukleli dört sandalye, iki alçak sırt kaydı ve kaydın altındaki kumaş paneller görünüyor.",
+    "Henlow 160 · Kesintisiz sabit tabla, ince köşe dönüşü, düz ahşap kayıt ve daralan natürel meşe ayaklar.",
+    "Breeze · Dört sütun ve iki sıra açık raf, yandaki yedi dikey çıta, çıtalı bölücüler ve yere oturan alçak baza."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+    "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1673.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1670",
    "title": "Henlow 160 · Luna · Avila 198",
    "desc": "Biscotto 1133 · Stilize",
