@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1655",
+   "title": "Diamond 120 · Luna · Fluted 160",
+   "desc": "Grafite 1289 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Fluted",
+    "Seri 12"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Grafite 1289",
+    "Stilize"
+   ],
+   "cover": "seri12uUF",
+   "archived": false,
+   "library": false,
+   "scene": "Duman mavisi duvar ve yüksek pencereler önünde meşe takım",
+   "src": "kucuk/L1655.jpg",
+   "proof": "kiyas/L1655.jpg",
+   "checks": [
+    "Luna · Dört sandalye. Ön iki sırtta alçak kuşak ve altında kalan Grafite 1289 şönil döşeme, oturakla birleşen yumuşak köşe ve incelen ayaklar görünüyor.",
+    "Diamond 120 · Yuvarlak tablanın katmanlı kenarı, altındaki kısa düşey gövde ve dışarı açılan dört destek görülüyor. Sol desteğin bir kısmı sandalye arkasında.",
+    "Fluted 160 · Düz sol yan panel, geniş dalgalı kapaklar, geride kalan iki levha ayak ve aralarındaki kayıt seçiliyor. Sağ kapağın dış kenarını sandalye kısmen örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810790673",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1655.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1656",
    "title": "Henlow 160 · Luna · Avila 150",
    "desc": "Conchiglia 1008 · Stilize",
