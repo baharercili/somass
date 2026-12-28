@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1616",
+   "title": "Henlow 160 · Luna · Cut Out 158",
+   "desc": "Alloro 1030 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Cut",
+    "Seri 11"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Alloro 1030",
+    "Gün ışığı"
+   ],
+   "cover": "seri11vjs",
+   "archived": false,
+   "library": false,
+   "scene": "Yarım keten perdeler, açık ahşap döşeme ve füme bardaklar",
+   "src": "kucuk/L1616.jpg",
+   "proof": "kiyas/L1616.jpg",
+   "checks": [
+    "Luna · Zeytin tonunda Alloro 1030 döşemeli dört sandalye iki uzun kenara yerleşiyor. Sağda alçak sırt kuşağı ve kumaşın kuşak altındaki devamı seçiliyor.",
+    "Henlow 160 · Sabit ve kesintisiz tabla, inceltilmiş kenar, küçük köşe yarıçapları, ince silindirik ayaklar ve tablanın altındaki kayıt görünür.",
+    "Cut Out 158 · İki yarım daire kulp dört eşit kapağa dağılıyor. Düz sol yan, içeri çekilmiş ayaklar ve alt kayıt açık. En sağdaki alt köşe masanın arkasında kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810954513",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+    "https://so-mass.com/products/cut-out-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1616.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1615",
    "title": "Diamond 120 · Luna · Breeze",
    "desc": "Rame 1012 · Gün ışığı",
