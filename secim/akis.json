@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1627",
+   "title": "Shizen · Luna · Avila 198",
+   "desc": "L0092 · Conchiglia",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Shizen",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0092",
+    "Conchiglia"
+   ],
+   "cover": "rev0192",
+   "archived": false,
+   "library": false,
+   "scene": "Çay tonlu tüller ve beyaz çıtalı tavan",
+   "src": "kucuk/L1627.jpg",
+   "proof": "kiyas/L1627.jpg",
+   "catalog": [
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810888977"
+   ],
+   "checks": [
+    "Shizen · İnce tabla ve yan kayıt altındaki kavis ile dışa açılan ayaklar net. Uzun kenarda ilave birleşimi seçiliyor.",
+    "Luna · Altı Conchiglia 1008. Ön ve sağdaki sırtlarda alt ahşap kuşak, devam eden döşeme ve geriye açılan ayaklar görülebiliyor.",
+    "Avila 198 · Dört çekmece, altındaki kanal, sağ yan çerçevesi ve sağdaki iki ayak seçiliyor. Sol alt bölümü masa örtüyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1627.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1626",
    "title": "Diamond 120 · Luna · Avila 198",
    "desc": "L0068 · Biscotto",
