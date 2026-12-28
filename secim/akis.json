@@ -1,6 +1,49 @@
 [
  {
   "photo": {
+   "code": "L1646",
+   "title": "Shizen · Luna ve Viking · Avila 198",
+   "desc": "L0176 · Alloro ve Avorio",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Shizen",
+    "Luna",
+    "Viking",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0176",
+    "Alloro ve Avorio"
+   ],
+   "cover": "rev01176",
+   "archived": false,
+   "library": false,
+   "scene": "Mavi servis nişi, hardal perde ve papatyalı masa",
+   "src": "kucuk/L1646.jpg",
+   "proof": "kiyas/L1646.jpg",
+   "catalog": [
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810954513",
+    "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440760451345"
+   ],
+   "checks": [
+    "Shizen · İlave birleşimi, pahlı ince tabla, iki uçtaki taşma ve kavisle dışa açılan ayaklar görünür.",
+    "Avila 198 · Üstte dört çekmece ve yatay kanal, kapakların üst kısmı ve sol yan seçiliyor. Alt bölümü ve ayakları yemek masası örttüğü için bu açıdan kontrol edilemiyor.",
+    "Luna Alloro 1030 · Dört yeşil ince bukle yan sandalyenin öndeki ikisinde oturumdan devam eden sırt, kavisli ahşap destek ve altında döşeme görülüyor.",
+    "Viking Avorio 1006 · İki başta fildişi kadife oturum, kavisli ahşap tepe ve ince çıtalar seçiliyor. Yandaki açı nedeniyle bazı çıtalar üst üste görünüyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1646.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1643",
    "title": "Henlow ilaveli 180 · Luna · Avila 198",
    "desc": "L0163 · Lichene ve Ocra",
