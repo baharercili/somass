@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1602",
+   "title": "Henlow 160 · Luna · Fluted 160",
+   "desc": "Lichene 1024 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Fluted",
+    "Seri 10"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Lichene 1024",
+    "Gün ışığı"
+   ],
+   "cover": "seri10vjF",
+   "archived": false,
+   "library": false,
+   "scene": "Keten storlu cumba, kireç sıva ve açık meşe döşeme",
+   "src": "kucuk/L1602.jpg",
+   "proof": "kiyas/L1602.jpg",
+   "checks": [
+    "Luna · Dört Lichene 1024 sandalye iki uzun kenarda. Sağ yanda dar sırt kaydı, altında döşeme, oturum kıvrımı ve geriye yatan ayaklar okunuyor.",
+    "Henlow 160 · Tek parça sabit dikdörtgen tabla, yumuşatılmış köşeler ve ince kayıt açık. İki ön ayak net, uzak ayaklar sandalyelerin gerisinde.",
+    "Fluted 160 · Beşerli gruplar halinde yirmi geniş oluk, kulpsuz ön yüz, düz sol yan ile arkaya çekilmiş iki geniş destek görülüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810626833",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1602.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1600",
    "title": "Shizen ilaveli · Luna · Breeze",
    "desc": "Moka 1219 · Stilize",
