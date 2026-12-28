@@ -1,6 +1,49 @@
 [
  {
   "photo": {
+   "code": "L1641",
+   "title": "Diamond ilaveli 180 · Luna ve Viking · Avila 198",
+   "desc": "L0156 · Indaco ve Pietra",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Diamond",
+    "Luna",
+    "Viking",
+    "Avila"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "L0156",
+    "Indaco ve Pietra"
+   ],
+   "cover": "rev01129",
+   "archived": false,
+   "library": false,
+   "scene": "Lacivert lambri, kumaş sarkıt ve iki nişli odada akşam ışığı",
+   "src": "kucuk/L1641.jpg",
+   "proof": "kiyas/L1641.jpg",
+   "catalog": [
+    "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-koyu-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese",
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813313809",
+    "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese?variant=68441087344913"
+   ],
+   "checks": [
+    "Diamond ilaveli 180 · Kademeli dikdörtgen kenar, iki uçta aşağı inen destekler ve uzun yatay bağlantı görünüyor. Sağ arka ayak sandalye arkasında, ilave çizgisi akşam ışığında belirsiz.",
+    "Avila 198 · Dört çekmecenin ayrımı, kapaklar arasındaki yatay kanal, düşey damarlı sağ panel ve kısa ayaklar seçiliyor. Sol tarafı sandalye örtüyor.",
+    "Luna Indaco 1025 · İki yanda toplam dört lacivert kadife. Öndeki iki sandalyede arkaya kavis veren ahşap bant ve onun altında devam eden döşeme görünür.",
+    "Viking Pietra 1246 · Başlarda iki açık taş rengi oturum ve ahşap yay sırt var. Soldaki eğik çubuklar dar açıdan birbirine yakın, karşı uç kısmen kapalı."
+   ]
+  },
+  "size": {
+   "url": "tam/L1641.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1636",
    "title": "Diamond ilaveli 180 · Luna ve Viking · Avila 198",
    "desc": "L0129 · Indaco ve Pietra",
