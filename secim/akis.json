@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1586",
+   "title": "Shizen ilaveli · Luna · Cut Out 158",
+   "desc": "Mimosa 1017 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Shizen",
+    "Cut",
+    "Seri 09"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Mimosa 1017",
+    "Stilize"
+   ],
+   "cover": "seri09ybk",
+   "archived": false,
+   "library": false,
+   "scene": "Gent · Kobalt çini kemer ve manolya dalları",
+   "src": "kucuk/L1586.jpg",
+   "proof": "kiyas/L1586.jpg",
+   "checks": [
+    "Luna · Dört sandalyede açık sarı kırçıllı Mimosa, tek parça kavisli döşeme ve incelen ayaklar görülüyor. Sağdaki iki sandalyenin ahşap sırt kayıtları yandan seçiliyor.",
+    "Shizen · İnce pahlı tabla, ortada kısa kenara paralel ek çizgisi, içteki kayıt ve açılı ön ayaklar görülüyor. Uzak ayakların bir bölümü sandalyelerle örtüşüyor.",
+    "Cut Out 158 · Dört kapak boyunca dik damar, iki çift kapakta yarım daire tutamak, düz yan tabla ve iki kısa yuvarlatılmış destek seçiliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811118353",
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/cut-out-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1586.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1584",
    "title": "Diamond 120 · Luna · Breeze",
    "desc": "Castagna 1041 · Stilize",
