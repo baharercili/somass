@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1693",
+   "title": "Modesto boy aynası",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Modesto",
+    "Seri 16"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri16L1693",
+   "archived": false,
+   "library": false,
+   "scene": "Soluk mürdüm duvarlı giyinme köşesinde zeytin yeşili perde, kadife koltuk ve aynada keten örtülü yatak yansıması.",
+   "src": "kucuk/L1693.jpg",
+   "proof": "kiyas/L1693.jpg",
+   "checks": [
+    "Modesto · Koyu meşe ince çerçeve, üst köşe geçmeleri, geriye eğimli gövde, arkada iki yatay kayıt ve alt raf."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/modesto-boy-aynasi-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1693.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1692",
    "title": "Noah 2 çekmeceli komodin",
    "desc": "Koyu Meşe · Tekil ürün",
