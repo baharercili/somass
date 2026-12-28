@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1670",
+   "title": "Henlow 160 · Luna · Avila 198",
+   "desc": "Biscotto 1133 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Avila",
+    "Seri 13"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Biscotto 1133",
+    "Stilize"
+   ],
+   "cover": "seri13vag",
+   "archived": false,
+   "library": false,
+   "scene": "Bordo ahşap geçitli, yüksek tavanlı salonda eski tahta döşeme, keten perdeler ve opal lamba.",
+   "src": "kucuk/L1670.jpg",
+   "proof": "kiyas/L1670.jpg",
+   "checks": [
+    "Luna · Dört adet Biscotto 1133 şönil, iki arka açıdan görünen ahşap sırt kaydı ve altındaki döşemeli panel.",
+    "Henlow 160 · Koyu meşe sabit ince tabla, hafif yumuşayan köşe, düz alt kayıt ve aşağı doğru daralan ayaklar.",
+    "Avila 198 · Dört çekmece ve dört kapak, yatay tutma kanalı, çerçeveli yan panel, kısa ayaklar ve ortadaki destek görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1670.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1669",
    "title": "Shizen ilaveli · Luna · Fluted 160",
    "desc": "Eucalipto 1355 · Stilize",
