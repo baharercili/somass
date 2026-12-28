@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1624",
+   "title": "Shizen · Luna · Avila 198",
+   "desc": "L0057 · Ecrù",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Shizen",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0057",
+    "Ecrù"
+   ],
+   "cover": "rev0157",
+   "archived": false,
+   "library": false,
+   "scene": "Çizgili stor, pudra tavan ve koyu tahta döşeme",
+   "src": "kucuk/L1624.jpg",
+   "proof": "kiyas/L1624.jpg",
+   "catalog": [
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811085585"
+   ],
+   "checks": [
+    "Shizen · İnce pahlı tabla, kısa kenarda içeri çekilen kayıt ve dışa açılan ayaklar görülebiliyor.",
+    "Luna · Altı Ecrù 1015. Öndeki sandalyelerde sırt kuşağı ve altındaki döşeme açıkça görülüyor. Pencereden gelen ışık sol taraftaki dokuyu açıyor.",
+    "Avila 198 · Dört çekmece, tek yatay kanal, çerçeveli sağ yan panel ve kısa eğimli ayaklar görünür. Sol altta sandalye ve masa kısmen örtüşüyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1624.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1620",
    "title": "Silva alçak camlı vitrin",
    "desc": "Natürel meşe · Tekil ürün",
