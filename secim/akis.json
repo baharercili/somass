@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1648",
+   "title": "Shizen · Viking · Avila 198",
+   "desc": "L0180 · Ecrù",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Shizen",
+    "Viking",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0180",
+    "Ecrù"
+   ],
+   "cover": "rev01179",
+   "archived": false,
+   "library": false,
+   "scene": "Camlı kapı ve kemer yönüne bakan karşı açı, ışık sağdan",
+   "src": "kucuk/L1648.jpg",
+   "proof": "kiyas/L1648.jpg",
+   "catalog": [
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761598225"
+   ],
+   "checks": [
+    "Shizen · Arşivde model etiketi yoktu. Kısa kenarda iki ayağın açısı, yuvarlatılmış birleşimler ve ince pahlı tabla seçiliyor. Orta ilave çizgisi bu açıdan belirgin değil.",
+    "Avila 198 · Dört çekmece, tek yatay kanal ve dik damarlı sol panel çerçevesi görünür. Uzak ayaklar sandalyelerin arkasında.",
+    "Viking · Dördü uzun kenarlarda, ikisi başlarda. Öndeki sırtın dört ara çubuğu, kavisli başlığı ve alt kaydı seçiliyor. L0179 ile aynı Ecru 1015 döşeme seçildi."
+   ]
+  },
+  "size": {
+   "url": "tam/L1648.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1647",
    "title": "Shizen · Viking · Avila 198",
    "desc": "L0179 · Ecrù",
