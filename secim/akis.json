@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0294",
+   "title": "Diamond 120 · Luna · Fluted 160",
+   "desc": "Moka 1219 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Fluted",
+    "Seri 07"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Moka 1219",
+    "Gün ışığı"
+   ],
+   "cover": "seri07DUF",
+   "archived": false,
+   "library": false,
+   "scene": "Anvers · Açık taş döşeme, duman mavisi duvar ve lacivert cam",
+   "src": "kucuk/L0294.jpg",
+   "proof": "kiyas/L0294.jpg",
+   "checks": [
+    "Diamond 120 · Yuvarlak tabla, radyal ahşap deseni, kenar çizgisi ve merkezden açılan ayaklar kontrol edildi. Sol ön ayağı sandalye kısmen örtüyor.",
+    "Luna · Dört Moka 1219 sandalye var. Önde alçak sırt kuşağı, altında kumaş devamı, sağdaki yandan görünüşte döşemenin oturuma doğru kesintisiz kıvrımı seçiliyor.",
+    "Fluted 160 · Dalgalı kapaklar ile iki kısa, içeri alınmış ayak kontrol edildi. Sağ panel dar açıdan görünüyor. Sol alt köşe kısmen masa arkasında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810725137",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0294.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0292",
    "title": "Diamond 120 · Luna · Cut Out 185",
    "desc": "Rame 1012 · Gün ışığı",
