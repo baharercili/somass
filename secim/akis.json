@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1590",
+   "title": "Henlow 145 · Luna · Fluted 160",
+   "desc": "Nocciola 1031 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Fluted",
+    "Seri 09"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Nocciola 1031",
+    "Gün ışığı"
+   ],
+   "cover": "seri09xHZ",
+   "archived": false,
+   "library": false,
+   "scene": "Kuzey İtalya · Cumbadan gün ışığı ve koyu parke",
+   "src": "kucuk/L1590.jpg",
+   "proof": "kiyas/L1590.jpg",
+   "checks": [
+    "Luna · Dört adet Nocciola döşemeli sandalye var. Sağdaki iki sırtta alçak kayıt, altından devam eden kumaş ve ahşap arka ayak kavsi seçiliyor. Pencere tarafındaki döşeme daha açık görünüyor.",
+    "Henlow 145 ilaveli · Kapalı tablanın iki yarısı kısa kenara paralel birleşiyor. İnce kenar, yumuşak köşeler ve ön kayıt seçiliyor. Uzak ayaklar kısmen örtülü.",
+    "Fluted 160 · Ön yüzün üstünde yirmi düşey oluk, düz sol yan, alt kayıt ve içe çekilmiş sol levha ayak seçiliyor. Sağ alt köşe ve destek sandalyenin arkasında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813903633",
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1590.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1589",
    "title": "Diamond 120 · Luna · Breeze",
    "desc": "Castagna 1041 · Gün ışığı",
