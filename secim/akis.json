@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1632",
+   "title": "Shizen · Viking · Avila 198",
+   "desc": "L0077 · Rame ve Nebbia",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Shizen",
+    "Viking",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0077",
+    "Rame ve Nebbia"
+   ],
+   "cover": "rev0177",
+   "archived": false,
+   "library": false,
+   "scene": "Bal rengi sarkıt, gri keten perde ve kobalt cam",
+   "src": "kucuk/L1632.jpg",
+   "proof": "kiyas/L1632.jpg",
+   "catalog": [
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761434385",
+    "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761336081"
+   ],
+   "checks": [
+    "Shizen · İnce tabladaki ilave çizgisi ve taşıntı, kayıttan ayağa geçişte kavis, karşı köşede dışa açılan ayak seçiliyor.",
+    "Avila 198 · Dört çekmecenin birleşim yerleri, üst kanal, sağ yan çerçevesi ve sağdaki iki kısa açılı ayak görünür. Sol altı sandalyelerle örtüşüyor.",
+    "Viking Rame 1012 · Dört yan sandalyede kiremit tonlu ince bukle kullanıldı. Öndeki iki sandalyenin sırtında dört ahşap çıta ve alçak kayıt görülüyor. En arkadaki oturum büyük ölçüde örtülü.",
+    "Viking Nebbia 1351 · İki başta mavi gri şönil görülüyor. Sol başta kavisli üst parça, dört ince çıta ve köşeleri ahşaba oturan minder belirgin."
+   ]
+  },
+  "size": {
+   "url": "tam/L1632.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1631",
    "title": "Shizen · Viking · Avila 198",
    "desc": "L0060 · Eucalipto ve Mimosa",
