@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1696",
+   "title": "Avila düz kitaplık",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Avila",
+    "Seri 16"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri16L1696",
+   "archived": false,
+   "library": false,
+   "scene": "Tereyağı sarısı duvar, tarçın tonunda deri koltuk, damalı yolluk ve yeşil sırlı sürahiyle düzenlenmiş kitaplık köşesi.",
+   "src": "kucuk/L1696.jpg",
+   "proof": "kiyas/L1696.jpg",
+   "checks": [
+    "Avila düz kitaplık · Koyu meşe ince çerçeve, beş sıra, sağdan başlayarak dönüşümlü yerleşen arkalıklı gözler ve dışa açılan dört kısa ayak."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/avila-duz-kitaplik-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1696.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1695",
    "title": "Moris küçük bank 40x110 cm",
    "desc": "Koyu Meşe · Tekil ürün",
