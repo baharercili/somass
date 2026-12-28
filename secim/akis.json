@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1637",
+   "title": "Diamond 120 · Luna · Avila 150",
+   "desc": "L0132 · Calce ve Rame",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Diamond",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0132",
+    "Calce ve Rame"
+   ],
+   "cover": "rev01132",
+   "archived": false,
+   "library": false,
+   "scene": "Kayısı tonlu duvarlar ve bordo terrazzo",
+   "src": "kucuk/L1637.jpg",
+   "proof": "kiyas/L1637.jpg",
+   "catalog": [
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810594065",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745"
+   ],
+   "checks": [
+    "Diamond 120 · Dairesel tablada yön değiştiren meşe damarları ve kademeli kenar var. Kısa orta bağlantıdan çıkan dört ayrı ayak da seçiliyor.",
+    "Avila 150 · Üç çekmece, yatay parmak kanalı, çerçeveli sol yan ve kısa açılı ayaklar görünür. Sağ alt bölüm masa arkasında kalıyor.",
+    "Luna Calce 1036 · Açık renkli iki kadife sandalye karşılıklı. Ön solda alçak ahşap kuşak ve altında devam eden döşeme seçiliyor.",
+    "Luna Rame 1012 · Karşılıklı iki kiremit rengi sandalyenin ince bukle dokusu, sağ önde sırt kuşağı ve döşemenin oturuma geçişi görülüyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1637.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1627",
    "title": "Shizen · Luna · Avila 198",
    "desc": "L0092 · Conchiglia",
