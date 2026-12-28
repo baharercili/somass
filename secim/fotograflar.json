@@ -1,5 +1,341 @@
 [
  {
+  "code": "L1654",
+  "title": "Diamond 120 · Ruben · Avila 198",
+  "desc": "L0260 · Bej",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Diamond",
+   "Ruben",
+   "Avila"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "L0260",
+   "Bej"
+  ],
+  "cover": "rev01260",
+  "archived": false,
+  "library": false,
+  "scene": "Yuvarlak ayna, pirinç aplikler ve marküteri parke",
+  "src": "kucuk/L1654.jpg",
+  "proof": "kiyas/L1654.jpg",
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese",
+   "https://so-mass.com/products/ruben-sandalye-koyu-mese?variant=50877329670417"
+  ],
+  "checks": [
+   "Diamond 120 · Dairesel tabla ve çevresindeki kademe, orta gövde ve dört eğik ayak kontrol edildi. Arkadaki ayak ön ayakla kısmen örtüşüyor.",
+   "Avila 198 · Dört çekmece, gömme kanal, sağ yanda çerçeve içinde dikey damar ve geriye açılan kısa ayaklar belirgin. Sol altı masa ve sandalye örtüyor.",
+   "Ruben · Dört bej sandalyede sırtın yanındaki ahşap dikmeler, geriye açılan ayaklar ve döşeme geçişi ön ve yan açılardan karşılaştırıldı. Tam arka görünüş için katalog fotoğrafı yok. Eski yatay sahne dikey kadraja uyarlandı."
+  ]
+ },
+ {
+  "code": "L1629",
+  "title": "Diamond 120 · Ruben · Avila 150",
+  "desc": "L0043 · Eucalipto",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Diamond",
+   "Ruben",
+   "Avila"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "L0043",
+   "Eucalipto"
+  ],
+  "cover": "rev0143",
+  "archived": false,
+  "library": false,
+  "scene": "Ekose stor, adaçayı duvar ve armut kâsesi",
+  "src": "kucuk/L1629.jpg",
+  "proof": "kiyas/L1629.jpg",
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+   "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese",
+   "https://so-mass.com/products/ruben-sandalye-koyu-mese?variant=50877329703185"
+  ],
+  "checks": [
+   "Diamond 120 · Dairesel kademeli kenar ve yön değiştiren ahşap damarları görünüyor. Kısa merkezde birleşen dört ayrı eğik ayak var.",
+   "Avila 150 · Üç çekmece, altlarındaki kanal, düz kapaklar, sağ yan çerçevesi ve kısa ayaklar seçiliyor. Sol alttaki parçalar kısmen kapalı.",
+   "Ruben · Dört sandalyenin yan dikmeleri ve geriye açılan ayakları, oturum ve sırt açısı ön ve yan katalog kareleriyle karşılaştırıldı. Katalogdaki yeşil iskelet görünümü ve ayrı Eucalipto 1355 numunesi kullanıldı. Tam arka görünüş katalogda yok."
+  ]
+ },
+ {
+  "code": "L1634",
+  "title": "Shizen · Viking · Avila 198",
+  "desc": "L0083 · Cacao",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Shizen",
+   "Viking",
+   "Avila"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "L0083",
+   "Cacao"
+  ],
+  "cover": "rev0182",
+  "archived": false,
+  "library": false,
+  "scene": "Mercan pervazlı odanın yüksek karşı açısı, pencere sağda",
+  "src": "kucuk/L1634.jpg",
+  "proof": "kiyas/L1634.jpg",
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761532689"
+  ],
+  "checks": [
+   "Shizen · Üst açıdan ince kenar, ortadaki ilave çizgisi, meşe damarı ve köşedeki kayıt geçişi görülebiliyor. Uzak ayaklar tablanın altında kısmen örtülü.",
+   "Avila 198 · Dört çekmece, dört düz kapak, kesintisiz parmak kanalı, çerçeveli sol panel ve iki kısa ayak görünür. Önceki açıdan farklı olarak fincan ve amber şişeler konsol üzerinde.",
+   "Viking · Altı Cacao 1035. Yakın sırtta dört çıta ve alt boşluk, sağ yanda döşemenin köşe oyuntusu ve geriye açılan ayaklar seçiliyor. Uzak oturumlar kısmen kapalı."
+  ]
+ },
+ {
+  "code": "L1633",
+  "title": "Shizen · Viking · Avila 198",
+  "desc": "L0082 · Cacao",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Shizen",
+   "Viking",
+   "Avila"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "L0082",
+   "Cacao"
+  ],
+  "cover": "rev0182",
+  "archived": false,
+  "library": false,
+  "scene": "Mercan pervazlar ve gri sıvalı odada pencere solda",
+  "src": "kucuk/L1633.jpg",
+  "proof": "kiyas/L1633.jpg",
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761532689"
+  ],
+  "checks": [
+   "Shizen · İnce pahlı tabla, kenarda ilave izi, ahşap kayıt ve ayak başındaki kavis görünüyor. Arka köşelerin altında sandalyelerle kısmi örtüşme var.",
+   "Avila 198 · Dört çekmece, alt kanal ve hizalı düz kapaklar var. Sağ panelde düşey damar, ince çevre çerçevesi ve iki kısa ayak görülebiliyor.",
+   "Viking · Altı Cacao 1035. Öndeki üç sırtın dört ince çıtası, oturumun altındaki açık kayıt ve minderin ahşap köşelere oturuşu net. Gün ışığı soldaki ince bukle dokusunu açıyor."
+  ]
+ },
+ {
+  "code": "L1632",
+  "title": "Shizen · Viking · Avila 198",
+  "desc": "L0077 · Rame ve Nebbia",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Shizen",
+   "Viking",
+   "Avila"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "L0077",
+   "Rame ve Nebbia"
+  ],
+  "cover": "rev0177",
+  "archived": false,
+  "library": false,
+  "scene": "Bal rengi sarkıt, gri keten perde ve kobalt cam",
+  "src": "kucuk/L1632.jpg",
+  "proof": "kiyas/L1632.jpg",
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761434385",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761336081"
+  ],
+  "checks": [
+   "Shizen · İnce tabladaki ilave çizgisi ve taşıntı, kayıttan ayağa geçişte kavis, karşı köşede dışa açılan ayak seçiliyor.",
+   "Avila 198 · Dört çekmecenin birleşim yerleri, üst kanal, sağ yan çerçevesi ve sağdaki iki kısa açılı ayak görünür. Sol altı sandalyelerle örtüşüyor.",
+   "Viking Rame 1012 · Dört yan sandalyede kiremit tonlu ince bukle kullanıldı. Öndeki iki sandalyenin sırtında dört ahşap çıta ve alçak kayıt görülüyor. En arkadaki oturum büyük ölçüde örtülü.",
+   "Viking Nebbia 1351 · İki başta mavi gri şönil görülüyor. Sol başta kavisli üst parça, dört ince çıta ve köşeleri ahşaba oturan minder belirgin."
+  ]
+ },
+ {
+  "code": "L1631",
+  "title": "Shizen · Viking · Avila 198",
+  "desc": "L0060 · Eucalipto ve Mimosa",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Shizen",
+   "Viking",
+   "Avila"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "L0060",
+   "Eucalipto ve Mimosa"
+  ],
+  "cover": "rev0160",
+  "archived": false,
+  "library": false,
+  "scene": "Yeşil pervazlı cumbada kehribar cam ve keten örtü",
+  "src": "kucuk/L1631.jpg",
+  "proof": "kiyas/L1631.jpg",
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761368849",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761630993"
+  ],
+  "checks": [
+   "Shizen · Tablanın kısa kenarı ayakların dışına taşıyor. İnce pah, köşedeki kavis ve ön kenarda ilave çizgisi görülebiliyor. Sol ayak sandalye sırtıyla örtüşüyor.",
+   "Avila 198 · Dört çekmece ve altına hizalanmış düz kapaklar, yatay kanal, çerçeveli sağ yan ve açılı kısa ayaklar görülüyor. Sol alt bölümü masa kısmen örtüyor.",
+   "Viking Eucalipto 1355 · İki uzun kenarda toplam dört yeşil şönil oturum var. Öndeki iki sırtta dört ince çıta ve alçak açık kayıt görülüyor.",
+   "Viking Mimosa 1017 · Başlardaki iki sarı oturumdan pencere tarafındaki daha aydınlık. Sağdaki sandalyenin kavisli üst sırtı ve dört çıtası seçiliyor."
+  ]
+ },
+ {
+  "code": "L1628",
+  "title": "Shizen · Viking · Avila 150",
+  "desc": "L0038 · Nebbia",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Shizen",
+   "Viking",
+   "Avila"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "L0038",
+   "Nebbia"
+  ],
+  "cover": "rev0138",
+  "archived": false,
+  "library": false,
+  "scene": "Kobalt bardaklar, cumbadan süzülen gün ışığı ve iki kahve fincanı",
+  "src": "kucuk/L1628.jpg",
+  "proof": "kiyas/L1628.jpg",
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761336081"
+  ],
+  "checks": [
+   "Shizen · Pahlı ince tabla, ayakla kayıt arasında yumuşak geçiş ve hafif dışa açılan ayaklar ön köşede seçiliyor. Orta birleşim çizgisi ışıkta silik.",
+   "Avila 150 · Üç düz çekmece ve altındaki kanal, üç kapak çizgisi, sol yanın çerçevesi ve kısa ayaklar seçiliyor. Sağ alt köşe sandalyeye denk geliyor.",
+   "Viking · Altı Nebbia 1351. Öndeki sandalyede dört ince çıta, üstte kavisli ahşap, altta boşluklu kayıt ve döşemenin köşe kesimi görülüyor. Gri şönil ışık alan tarafta daha açık."
+  ]
+ },
+ {
+  "code": "L1630",
+  "title": "Shizen · Viking · Avila 150",
+  "desc": "L0053 · Lichene",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Shizen",
+   "Viking",
+   "Avila"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "L0053",
+   "Lichene"
+  ],
+  "cover": "rev0153",
+  "archived": false,
+  "library": false,
+  "scene": "Kırmızı lake kapının yanında konsol ve pirinç sarkıt",
+  "src": "kucuk/L1630.jpg",
+  "proof": "kiyas/L1630.jpg",
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761139473"
+  ],
+  "checks": [
+   "Shizen · Kısa kenarda taşan pahlı tabla, ilave birleşim çizgisi, ön köşede kayıtla ayak arasındaki kavis görülüyor. Arka ayakları sandalyeler kısmen örtüyor.",
+   "Avila 150 · Konsol kapının soluna alındı. Üç çekmece ve kapak, yatay kanal, ince çerçeveli sol yan panel ve kısa açılı ayaklar seçiliyor.",
+   "Viking · Altı Lichene 1024. Öndeki sırtlarda dört ince çubuk, kavisli üst parça ve oturumun altına inen açık ara kayıt görülebiliyor. Arka sırada tablanın altı kısmen kapalı."
+  ]
+ },
+ {
+  "code": "L1625",
+  "title": "Shizen · Luna · Avila 198",
+  "desc": "L0065 · Castagna",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Shizen",
+   "Luna",
+   "Avila"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "L0065",
+   "Castagna"
+  ],
+  "cover": "rev0165",
+  "archived": false,
+  "library": false,
+  "scene": "Mavi cumbalı oda ve kasasına oturan kapalı erik rengi kapı",
+  "src": "kucuk/L1625.jpg",
+  "proof": "kiyas/L1625.jpg",
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811052817"
+  ],
+  "checks": [
+   "Shizen · İnce pahlı tablanın kısa kenarlarındaki taşma, kavisli köşe birleşimi ve dışa açılan arka ayak görülüyor. Sol tarafı iki sandalye örtüyor.",
+   "Avila 198 · Üstte dört çekmece, altta aynı hizada kapak çizgileri, gömme kanal, sağda dikey damarlı çerçeveli panel ve kısa ayaklar seçiliyor.",
+   "Luna Castagna 1041 · Altı sandalye, önde alçak ahşap kuşak ve altındaki döşeme, yandan kavisli oturum ve ince kahverengi bukle dokusu görülüyor."
+  ]
+ },
+ {
+  "code": "L1645",
+  "title": "Diamond 120 · Luna · Avila 150",
+  "desc": "L0170 · Calce ve Rame",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Diamond",
+   "Luna",
+   "Avila"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "L0170",
+   "Calce ve Rame"
+  ],
+  "cover": "rev01132",
+  "archived": false,
+  "library": false,
+  "scene": "Keten dokulu duvar, turuncu abajur ve ahşap kepenk",
+  "src": "kucuk/L1645.jpg",
+  "proof": "kiyas/L1645.jpg",
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810594065",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745"
+  ],
+  "checks": [
+   "Diamond 120 · Kademeli yuvarlak tabla, kısa merkez bloğu ve dört çapraz ayak seçiliyor. Arkadaki ayaklardan biri öndeki sandalyenin arkasında kısmen örtülü.",
+   "Avila 150 · Üç çekmece, kapakların düşey çizgileri, kanal, sağ yan panel ve kısa ayaklar görülüyor. Sol alt köşeyi masa örtüyor.",
+   "Luna Calce 1036 · Ön soldaki ve arkadaki açık kadife sandalyelerde yuvarlatılmış sırt köşeleri, yakında ahşap destek ve altındaki döşeme belirgin.",
+   "Luna Rame 1012 · Kiremit rengi iki ince bukle sandalyede doku ve oturumun sırta kavisli geçişi seçiliyor. Sağdaki sandalye gölgede kalıyor."
+  ]
+ },
+ {
   "code": "L1642",
   "title": "Diamond 120 · Luna · Avila 150",
   "desc": "L0159 · Calce ve Rame",
