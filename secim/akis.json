@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L0297",
+   "title": "Hiera 5 çekmeceli şifonyer",
+   "desc": "Koyu meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Hiera",
+    "Seri 07"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri07I",
+   "archived": false,
+   "library": false,
+   "scene": "Riga · Sis mavisi duvar, tül ve çivit kilim",
+   "src": "kucuk/L0297.jpg",
+   "proof": "kiyas/L0297.jpg",
+   "checks": [
+    "Hiera · Beş kulpsuz çekmece, girintili yatay tutma boşlukları, düz sol panel ve alçak iç baza katalogla karşılaştırıldı. Çekmeceler kapalı olduğu için içleri görünmüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/hiera-5-cekmeceli-sifonyer-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0297.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0293",
    "title": "Henlow 145 · Luna · Fluted 160",
    "desc": "Biscotto 1133 · Gün ışığı",
