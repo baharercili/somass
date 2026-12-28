@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L0283",
+   "title": "Shizen yan sehpa",
+   "desc": "Natürel meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Shizen",
+    "Seri 06"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri06J",
+   "archived": false,
+   "library": false,
+   "scene": "İzmir · Sabah ışığı",
+   "src": "kucuk/L0283.jpg",
+   "proof": "kiyas/L0283.jpg",
+   "checks": [
+    "Shizen · Yuvarlatılmış köşeler, alta doğru daralan tabla kenarı, dört eğimli ayak, kavisli üst bağlantılar ve alt raf karşılaştırıldı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/shizen-yan-sehpa-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0283.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0277",
    "title": "Fluted 160 konsol",
    "desc": "Tekil ürün",
