@@ -1,6 +1,38 @@
 [
  {
   "photo": {
+   "code": "L0272",
+   "title": "Luna sandalye",
+   "desc": "Rame 1012 · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Luna",
+    "Seri 06"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Tekil ürün",
+    "Rame 1012"
+   ],
+   "cover": "seri06B",
+   "archived": false,
+   "library": false,
+   "scene": "Torino · Zeytin lambri",
+   "src": "kucuk/L0272.jpg",
+   "proof": "kiyas/L0272.jpg",
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745"
+   ]
+  },
+  "size": {
+   "url": "tam/L0272.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0273",
    "title": "Diamond 120 · Luna · Fluted 160",
    "desc": "Rame 1012 · Stilize",
