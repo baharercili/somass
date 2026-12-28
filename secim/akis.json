@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1608",
+   "title": "Avila çıtalı kitaplık",
+   "desc": "Natürel meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Avila",
+    "Seri 10"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri10n",
+   "archived": false,
+   "library": false,
+   "scene": "Tarçın kadife perdeler, açık döşeme ve küçük pirinç sürahi",
+   "src": "kucuk/L1608.jpg",
+   "proof": "kiyas/L1608.jpg",
+   "checks": [
+    "Avila çıtalı kitaplık · Beş katta bölücüler ve arka çıtalar yukarıdan başlayarak sağ, sol, sağ, sol, sağ sırasıyla yerleşiyor. Açık yanlar, alt çerçeve ve dört kısa eğik ayak görünüyor. Sağdaki çıtaların bir bölümünü perspektif gereği bölücüler örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/avila-citali-kitaplik-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1608.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1607",
    "title": "Modesto iki çekmeceli komodin",
    "desc": "Natürel meşe · Tekil ürün",
