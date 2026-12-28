@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1597",
+   "title": "Henlow 160 · Luna · Fluted 160",
+   "desc": "Lichene 1024 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Fluted",
+    "Seri 10"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Lichene 1024",
+    "Stilize"
+   ],
+   "cover": "seri10vjF",
+   "archived": false,
+   "library": false,
+   "scene": "Fıstık yeşili şerit, ahşap paneller ve mürdüm aydınlatma",
+   "src": "kucuk/L1597.jpg",
+   "proof": "kiyas/L1597.jpg",
+   "checks": [
+    "Luna · Uzun kenarlarda ikişer Lichene 1024 sandalye, ince havlı zeytin tonları, kuşağın altına uzanan sırt ve geriye açılan ayaklar görülüyor.",
+    "Henlow 160 · Sabit, eksiz ince tabla, küçük köşe yuvarlatmaları, içteki düz kayıt ve köşelere yakın incelen ayaklar katalogla uyumlu. Uzak köşe kısmen örtülü.",
+    "Fluted 160 · Dört kapakta beşerli geniş dikey olukların ritmi, düz sol yan, içteki geniş ayak ve taban kaydı seçiliyor. Sağ alt kısmı masa örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810626833",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1597.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1596",
    "title": "Diamond 120 · Luna · Cut Out 185",
    "desc": "Ecrù 1015 · Stilize",
