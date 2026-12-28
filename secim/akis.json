@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1593",
+   "title": "Modesto parmaklıklı karyola 160 × 200",
+   "desc": "Koyu meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Modesto",
+    "Seri 09"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri09m",
+   "archived": false,
+   "library": false,
+   "scene": "Kum rengi yatak odası · Zeytin yeşili örtü ve tarçın perde",
+   "src": "kucuk/L1593.jpg",
+   "proof": "kiyas/L1593.jpg",
+   "checks": [
+    "Modesto 160 × 200 · Başlığın yuvarlatılmış köşeleri ve dokuz çift oluşturan 18 ince parmaklık sayıldı. Düz ayak ucu, köşe dikmesindeki çift geçme izi ve kısa ayaklar seçiliyor. Yan kaydın bir kısmı örtü altında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/modesto-parmaklikli-karyola-koyu-mese-160x200-cm"
+   ]
+  },
+  "size": {
+   "url": "tam/L1593.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1592",
    "title": "Laodikya zigon sehpa",
    "desc": "Natürel meşe · Tekil ürün",
