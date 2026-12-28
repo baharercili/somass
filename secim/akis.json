@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1603",
+   "title": "Diamond 120 · Luna · Avila 198",
+   "desc": "Eucalipto 1355 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Avila",
+    "Seri 10"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Eucalipto 1355",
+    "Gün ışığı"
+   ],
+   "cover": "seri10wUd",
+   "archived": false,
+   "library": false,
+   "scene": "Çift pencere, tül keten ve çivit seramik",
+   "src": "kucuk/L1603.jpg",
+   "proof": "kiyas/L1603.jpg",
+   "checks": [
+    "Luna · Dört Eucalipto 1355 sandalye var. Öndeki iki sandalyede alçak yatay sırt kaydı, altında devam eden kumaş ve meşe iskeletin oturuma bağlantısı görülebiliyor.",
+    "Diamond 120 · Radyal desenli yuvarlak tabla, iki kademeli çevre, kısa merkezden dört yöne açılan ahşap ayaklar görülüyor. İki yandaki ayaklar ön sandalyelerle kısmen örtüşüyor.",
+    "Avila 198 · Dört üst çekmece ile aynı hizada alt kapaklar, kesintisiz tutma kanalı, sağ tarafta çerçeveli yan panel ve kısa açılı ayaklar seçiliyor. Sol alt bölüm sandalye gerisinde."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810856209",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1603.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1602",
    "title": "Henlow 160 · Luna · Fluted 160",
    "desc": "Lichene 1024 · Gün ışığı",
