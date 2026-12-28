@@ -1,5 +1,174 @@
 [
  {
+  "code": "L1642",
+  "title": "Diamond 120 · Luna · Avila 150",
+  "desc": "L0159 · Calce ve Rame",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Diamond",
+   "Luna",
+   "Avila"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "L0159",
+   "Calce ve Rame"
+  ],
+  "cover": "rev01132",
+  "archived": false,
+  "library": false,
+  "scene": "Vişne rengi lambri, kareli perdeler ve mutfak vitrini",
+  "src": "kucuk/L1642.jpg",
+  "proof": "kiyas/L1642.jpg",
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810594065",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745"
+  ],
+  "checks": [
+   "Diamond 120 · Dairesel tablanın kademeli kenarı, merkezden dönen damar yönü ve dört açılı ayağın göbeğe bağlandığı kısa boyun seçiliyor.",
+   "Avila 150 · Üç çekmece, hizalı kapaklar, parmak kanalı ve sağ ayak görünür. Öne yakın açıdan yan panelin çok azı görülüyor, sol altı masa arkasında.",
+   "Luna Calce 1036 · Önde solda ve karşısında iki açık kadife sandalye var. Sol öndeki kuşak ve geriye açılan arka ayak belirgin.",
+   "Luna Rame 1012 · İki kiremit bukle sandalyede ince doku, sağ öndeki sandalyede sırtın alt kuşağı ve oturum eğrisi seçiliyor."
+  ]
+ },
+ {
+  "code": "L1637",
+  "title": "Diamond 120 · Luna · Avila 150",
+  "desc": "L0132 · Calce ve Rame",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Diamond",
+   "Luna",
+   "Avila"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "L0132",
+   "Calce ve Rame"
+  ],
+  "cover": "rev01132",
+  "archived": false,
+  "library": false,
+  "scene": "Kayısı tonlu duvarlar ve bordo terrazzo",
+  "src": "kucuk/L1637.jpg",
+  "proof": "kiyas/L1637.jpg",
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810594065",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745"
+  ],
+  "checks": [
+   "Diamond 120 · Dairesel tablada yön değiştiren meşe damarları ve kademeli kenar var. Kısa orta bağlantıdan çıkan dört ayrı ayak da seçiliyor.",
+   "Avila 150 · Üç çekmece, yatay parmak kanalı, çerçeveli sol yan ve kısa açılı ayaklar görünür. Sağ alt bölüm masa arkasında kalıyor.",
+   "Luna Calce 1036 · Açık renkli iki kadife sandalye karşılıklı. Ön solda alçak ahşap kuşak ve altında devam eden döşeme seçiliyor.",
+   "Luna Rame 1012 · Karşılıklı iki kiremit rengi sandalyenin ince bukle dokusu, sağ önde sırt kuşağı ve döşemenin oturuma geçişi görülüyor."
+  ]
+ },
+ {
+  "code": "L1627",
+  "title": "Shizen · Luna · Avila 198",
+  "desc": "L0092 · Conchiglia",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Shizen",
+   "Luna",
+   "Avila"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "L0092",
+   "Conchiglia"
+  ],
+  "cover": "rev0192",
+  "archived": false,
+  "library": false,
+  "scene": "Çay tonlu tüller ve beyaz çıtalı tavan",
+  "src": "kucuk/L1627.jpg",
+  "proof": "kiyas/L1627.jpg",
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810888977"
+  ],
+  "checks": [
+   "Shizen · İnce tabla ve yan kayıt altındaki kavis ile dışa açılan ayaklar net. Uzun kenarda ilave birleşimi seçiliyor.",
+   "Luna · Altı Conchiglia 1008. Ön ve sağdaki sırtlarda alt ahşap kuşak, devam eden döşeme ve geriye açılan ayaklar görülebiliyor.",
+   "Avila 198 · Dört çekmece, altındaki kanal, sağ yan çerçevesi ve sağdaki iki ayak seçiliyor. Sol alt bölümü masa örtüyor."
+  ]
+ },
+ {
+  "code": "L1626",
+  "title": "Diamond 120 · Luna · Avila 198",
+  "desc": "L0068 · Biscotto",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Diamond",
+   "Luna",
+   "Avila"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "L0068",
+   "Biscotto"
+  ],
+  "cover": "rev0168",
+  "archived": false,
+  "library": false,
+  "scene": "Bakır aplikli odada gün ışığı",
+  "src": "kucuk/L1626.jpg",
+  "proof": "kiyas/L1626.jpg",
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese",
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953"
+  ],
+  "checks": [
+   "Diamond 120 · Daire biçimli tabla, kademeli kenar, kısa merkez bağlantısı ve dört eğik ayak görülüyor. Öndeki sandalyenin ayağı soldaki ayakla kısmen örtüşüyor.",
+   "Luna · Dört Biscotto 1133 sandalyede kısa hav ve kavisli döşeme, öndeki iki sandalyede sırtın alt bölümündeki ahşap kuşak seçiliyor.",
+   "Avila 198 · Dört çekmece ile alttaki kanal, sağ yanın dikey damarı ve sağdaki kısa ayaklar görülebiliyor. Sol alt bölüm masa arkasında."
+  ]
+ },
+ {
+  "code": "L1624",
+  "title": "Shizen · Luna · Avila 198",
+  "desc": "L0057 · Ecrù",
+  "series": "Yeniden çekim",
+  "family": [
+   "Yeniden çekimler",
+   "Shizen",
+   "Luna",
+   "Avila"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "L0057",
+   "Ecrù"
+  ],
+  "cover": "rev0157",
+  "archived": false,
+  "library": false,
+  "scene": "Çizgili stor, pudra tavan ve koyu tahta döşeme",
+  "src": "kucuk/L1624.jpg",
+  "proof": "kiyas/L1624.jpg",
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811085585"
+  ],
+  "checks": [
+   "Shizen · İnce pahlı tabla, kısa kenarda içeri çekilen kayıt ve dışa açılan ayaklar görülebiliyor.",
+   "Luna · Altı Ecrù 1015. Öndeki sandalyelerde sırt kuşağı ve altındaki döşeme açıkça görülüyor. Pencereden gelen ışık sol taraftaki dokuyu açıyor.",
+   "Avila 198 · Dört çekmece, tek yatay kanal, çerçeveli sağ yan panel ve kısa eğimli ayaklar görünür. Sol altta sandalye ve masa kısmen örtüşüyor."
+  ]
+ },
+ {
   "code": "L1620",
   "title": "Silva alçak camlı vitrin",
   "desc": "Natürel meşe · Tekil ürün",
