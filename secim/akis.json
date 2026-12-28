@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1578",
+   "title": "Moby çalışma masası",
+   "desc": "Natürel meşe ve yeşil linolyum · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Moby",
+    "Seri 08"
+   ],
+   "tags": [
+    "Natürel meşe ve yeşil linolyum",
+    "Tekil ürün"
+   ],
+   "cover": "seri08e",
+   "archived": false,
+   "library": false,
+   "scene": "Çalışma odası · Petrol mavisi doğrama ve kehribar cam",
+   "src": "kucuk/L1578.jpg",
+   "proof": "kiyas/L1578.jpg",
+   "checks": [
+    "Moby · Mat yeşil linolyum, ince natürel meşe kenar ve yumuşak köşe dönüşleri katalogla karşılaştırıldı. Kulp eklenmemiş iki ayrı sığ çekmece, geniş orta açıklık ve dört açılı ince ayak görülüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-yesil-linolyum"
+   ]
+  },
+  "size": {
+   "url": "tam/L1578.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1576",
    "title": "Shizen ilaveli · Luna · Fluted 160",
    "desc": "Cacao 1035 · Gün ışığı",
