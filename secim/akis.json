@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1652",
+   "title": "Moris büyük · Luna · Avila 198",
+   "desc": "L0215 · Ocra",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Moris",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0215",
+    "Ocra"
+   ],
+   "cover": "rev01215",
+   "archived": false,
+   "library": false,
+   "scene": "Kobalt boyalı köşe, çatı penceresi ve kiremit zemin",
+   "src": "kucuk/L1652.jpg",
+   "proof": "kiyas/L1652.jpg",
+   "catalog": [
+    "https://so-mass.com/products/moris-sabit-buyuk-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810069777"
+   ],
+   "checks": [
+    "Moris · Eski görseldeki dik ayaklara göre bu model seçildi. Tablayla aynı hizada biten ayak başı, geçme izi ve dışarı taşan yumuşak köşe yakın planda seçiliyor. Uzaktaki ayak başları tam görünmüyor.",
+    "Avila 198 · Konsolun tamamı açıkta. Üstte dört çekmece, altta aynı hizada dört düz kapak, yatay kanal, çerçeveli dik damarlı sağ yan panel ve kısa ayaklar görülüyor.",
+    "Luna Ocra 1012 · Hardal tonuna göre seçilen altı kadife sandalye. Yakın üç sandalyede kavisli ahşap sırt bandı, altta süren döşeme ve ince ayaklar görülüyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1652.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1651",
    "title": "Shizen · Luna · Avila 198",
    "desc": "L0200 · Alloro",
