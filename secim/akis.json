@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1605",
+   "title": "Shizen ilaveli · Luna · Breeze",
+   "desc": "Moka 1219 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Shizen",
+    "Breeze",
+    "Seri 10"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Moka 1219",
+    "Gün ışığı"
+   ],
+   "cover": "seri10ybP",
+   "archived": false,
+   "library": false,
+   "scene": "Adaçayı doğramalar, açık balıksırtı parke ve anemonlar",
+   "src": "kucuk/L1605.jpg",
+   "proof": "kiyas/L1605.jpg",
+   "checks": [
+    "Luna · Dört Moka 1219 döşemeli sandalye. Ön sırada iki alçak ahşap kuşak, alttaki döşeme, oturumun sırta kesintisiz dönüşü ve geriye açılan ayaklar görülüyor.",
+    "Shizen ilaveli · İnce, pahlı ve köşeleri yumuşak kapalı tabla ortadan enine birleşiyor. İç kayıt ve açılı ayakların tablaya geçişi sol uçta net, sağ uç kısmen sandalye arkasında.",
+    "Breeze · Üst sırada dört göz, yatay ara raf, ince çıtalı sol yan ve bölücüler ile taban seçiliyor. Sağ alt gözler takımın arkasında kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810725137",
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1605.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1603",
    "title": "Diamond 120 · Luna · Avila 198",
    "desc": "Eucalipto 1355 · Gün ışığı",
