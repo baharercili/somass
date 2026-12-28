@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1654",
+   "title": "Diamond 120 · Ruben · Avila 198",
+   "desc": "L0260 · Bej",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Diamond",
+    "Ruben",
+    "Avila"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "L0260",
+    "Bej"
+   ],
+   "cover": "rev01260",
+   "archived": false,
+   "library": false,
+   "scene": "Yuvarlak ayna, pirinç aplikler ve marküteri parke",
+   "src": "kucuk/L1654.jpg",
+   "proof": "kiyas/L1654.jpg",
+   "catalog": [
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese",
+    "https://so-mass.com/products/ruben-sandalye-koyu-mese?variant=50877329670417"
+   ],
+   "checks": [
+    "Diamond 120 · Dairesel tabla ve çevresindeki kademe, orta gövde ve dört eğik ayak kontrol edildi. Arkadaki ayak ön ayakla kısmen örtüşüyor.",
+    "Avila 198 · Dört çekmece, gömme kanal, sağ yanda çerçeve içinde dikey damar ve geriye açılan kısa ayaklar belirgin. Sol altı masa ve sandalye örtüyor.",
+    "Ruben · Dört bej sandalyede sırtın yanındaki ahşap dikmeler, geriye açılan ayaklar ve döşeme geçişi ön ve yan açılardan karşılaştırıldı. Tam arka görünüş için katalog fotoğrafı yok. Eski yatay sahne dikey kadraja uyarlandı."
+   ]
+  },
+  "size": {
+   "url": "tam/L1654.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1629",
    "title": "Diamond 120 · Ruben · Avila 150",
    "desc": "L0043 · Eucalipto",
