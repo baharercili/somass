@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1656",
+   "title": "Henlow 160 · Luna · Avila 150",
+   "desc": "Conchiglia 1008 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Avila",
+    "Seri 12"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Conchiglia 1008",
+    "Stilize"
+   ],
+   "cover": "seri12vai",
+   "archived": false,
+   "library": false,
+   "scene": "Zeytin yeşili duvar, ahşap lambri ve opal kâğıt sarkıtla ikindi ışığı",
+   "src": "kucuk/L1656.jpg",
+   "proof": "kiyas/L1656.jpg",
+   "checks": [
+    "Luna · Dört sandalye. Öndeki iki sırtta alçak ahşap kuşak, kuşağın altında devam eden döşeme ve Conchiglia 1008’in ince ilmekleri görünüyor.",
+    "Henlow 160 · Sabit dikdörtgen tabla, ince yuvarlatılmış kenar, alt kayıt ve köşedeki hafif incelen ayağı kontrol ettim. Uzak ayakların bir kısmı sandalyelerin arkasında.",
+    "Avila 150 · Üç kısa çekmece, üç düz kapak, yatay kulp kanalı, düşey damarlı çerçeveli sol yan yüz ve dışa açılan kısa ayaklar seçiliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813805329",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1656.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1653",
    "title": "Henlow 160 · Luna · Avila 150",
    "desc": "L0218 · Alloro",
