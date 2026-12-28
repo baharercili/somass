@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1618",
+   "title": "Shizen ilaveli · Luna · Fluted 160",
+   "desc": "Sabbia 1200 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Shizen",
+    "Fluted",
+    "Seri 11"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Sabbia 1200",
+    "Gün ışığı"
+   ],
+   "cover": "seri11xbF",
+   "archived": false,
+   "library": false,
+   "scene": "Cumbalı pencere, pilili sarkıt ve incir ağacı",
+   "src": "kucuk/L1618.jpg",
+   "proof": "kiyas/L1618.jpg",
+   "checks": [
+    "Luna · Dört Sabbia 1200 sandalyede kum rengi ince hav, oturumdan sırta uzanan kavis ve sağ ikilide alçak sırt bağlantıları seçiliyor.",
+    "Shizen ilaveli · İki parçanın enine birleşimi kapalı tablaya ortalanmış. Eğimli alt kenar, yumuşak köşeler ve kayıtla birleşen açılı ayaklar açık.",
+    "Fluted 160 · Geniş dalgalı ön yüz, düz yan panel ve içeri alınmış iki levha ayak görünür. Sağ uçtaki bölümün bir kısmını sandalye kapatıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810692369",
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1618.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1616",
    "title": "Henlow 160 · Luna · Cut Out 158",
    "desc": "Alloro 1030 · Gün ışığı",
