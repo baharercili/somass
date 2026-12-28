@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1592",
+   "title": "Laodikya zigon sehpa",
+   "desc": "Natürel meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Laodikya",
+    "Seri 09"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri09l",
+   "archived": false,
+   "library": false,
+   "scene": "Pişmiş toprak sıva, keten ve pencere önü",
+   "src": "kucuk/L1592.jpg",
+   "proof": "kiyas/L1592.jpg",
+   "checks": [
+    "Laodikya · Natürel meşede üç kademeli iç içe yerleşim, tabla uçlarındaki dar çıtalar, alttan kavisli uç profili, bağlantı noktalı yan kayıtlar ve incelerek açılan ayaklar katalogdaki çapraz açıyla karşılaştırıldı. İç ayaklar kısmen üst üste geliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/laodikya-zigon-sehpa-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1592.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1591",
    "title": "Shizen ilaveli · Luna · Cut Out 158",
    "desc": "Mimosa 1017 · Gün ışığı",
