@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1571",
+   "title": "Shizen ilaveli · Luna · Fluted 160",
+   "desc": "Cacao 1035 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Shizen",
+    "Fluted",
+    "Seri 08"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Cacao 1035",
+    "Stilize"
+   ],
+   "cover": "seri08abF",
+   "archived": false,
+   "library": false,
+   "scene": "Porto · Çizgili duvar, terrazzo ve kobalt cam",
+   "src": "kucuk/L1571.jpg",
+   "proof": "kiyas/L1571.jpg",
+   "checks": [
+    "Luna · İki yanda ikişer sandalye, ön sağda alçak sırt kuşağı ve içten devam eden döşeme görülüyor. Cacao 1035 koyu kahverengi mikro bukle. Tek tek lifler bu mesafede ayırt edilmiyor.",
+    "Shizen ilaveli · Kapalı tabla ortadan enine birleşiyor. İnce pahlı kenarı, yuvarlatılmış köşeleri, içeri alınmış alt kaydı ve dışa açılan ayakları kontrol edildi. Sağ uzak ayak kısmen örtülü.",
+    "Fluted 160 · Düz yan panel, dört kapakta toplam yirmi geniş oluk, içeri çekilmiş iki levha ayak ve aradaki kayıt görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811020049",
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1571.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1570",
    "title": "Henlow 145 · Luna · Cut Out 158",
    "desc": "Sabbia 1200 · Stilize",
