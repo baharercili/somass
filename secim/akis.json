@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1647",
+   "title": "Shizen · Viking · Avila 198",
+   "desc": "L0179 · Ecrù",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Shizen",
+    "Viking",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0179",
+    "Ecrù"
+   ],
+   "cover": "rev01179",
+   "archived": false,
+   "library": false,
+   "scene": "Krem kemerli odada soldan gün ışığı ve kehribar cam vazo",
+   "src": "kucuk/L1647.jpg",
+   "proof": "kiyas/L1647.jpg",
+   "catalog": [
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761598225"
+   ],
+   "checks": [
+    "Shizen · Eski karede model adı yok. İnce pahlı tabla, ilave çizgisi ve kayıttan dışa açılan ayağa geçiş sağ önde görülebiliyor.",
+    "Avila 198 · Dört sığ çekmece, yatay kanal ve sağ yan panel kontrol edildi. Masa sol alt kapakların bir kısmını örtüyor.",
+    "Viking · Altı sandalye, öndeki iki sırtta kavisli başlık, dört ara çubuk ve oturumun altındaki yatay kayıt seçiliyor. Eski karede kumaş kodu yoktu, bu iki açı için Ecru 1015 seçildi."
+   ]
+  },
+  "size": {
+   "url": "tam/L1647.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1641",
    "title": "Diamond ilaveli 180 · Luna ve Viking · Avila 198",
    "desc": "L0156 · Indaco ve Pietra",
