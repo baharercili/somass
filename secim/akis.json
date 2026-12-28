@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1638",
+   "title": "Moris büyük · Luna · Avila 198",
+   "desc": "L0137 · Amarena ve Moka",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Moris",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "L0137",
+    "Amarena ve Moka"
+   ],
+   "cover": "rev01137",
+   "archived": false,
+   "library": false,
+   "scene": "Erik rengi duvar ve çift küreli sarkıt altında koyu meşe takım",
+   "src": "kucuk/L1638.jpg",
+   "proof": "kiyas/L1638.jpg",
+   "catalog": [
+    "https://so-mass.com/products/moris-sabit-buyuk-yemek-masasi-koyu-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese",
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813248273",
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813641489"
+   ],
+   "checks": [
+    "Moris · Ön ayak başı üst yüzeyle aynı hizada ve düşey geçme izi görünür. Kalın düz ayaklar ve yuvarlatılmış tabla köşesi seçiliyor. Kamera eski kareden daha aşağıda.",
+    "Avila 198 · Dört sığ çekmece, yatay kanal, sol yan panel ve kısa açılı ayaklar görülüyor. Alt sağ kapakların bir bölümü masanın arkasında kalıyor.",
+    "Luna Amarena 1023 · Dört vişne kadife sandalye uzun kenarlarda. Yakın ikisinde alt sırtı saran ahşap bant ve altındaki döşeme görünüyor.",
+    "Luna Moka 1219 · Karşılıklı iki uçta koyu kahve döşeme var. Soldaki sandalyenin ahşap iskeleti ve oturuma inen sırt döşemesi görülüyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1638.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1639",
    "title": "Moris büyük · Luna · Avila 198",
    "desc": "L0147 · Cacao ve Avena",
