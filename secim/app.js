@@ -391,10 +391,30 @@ window.addEventListener('storage',e=>{
   wowCaption($('wowZoom'),current);pick($('pick'),current);
  }
 });
+// Newly checked photographs are available as soon as their assets are uploaded.
+// The local catalogue is always authoritative once a photograph ships with Pages.
+const streamRoot='https://raw.githubusercontent.com/baharercili/somass/secim-orijinaller/secim/';
+let streamPromise;
+function flowItems(){
+ if(!streamPromise)streamPromise=fetch(streamRoot+'akis.json?t='+Math.floor(Date.now()/60000),{credentials:'omit',signal:AbortSignal.timeout(4700)})
+  .then(res=>res.ok?res.json():[]).then(rows=>rows.filter(({photo:p,size:s})=>
+    /^L[0-9]{4}$/.test(p.code)&&Number(p.code.slice(1))>=270&&p.src==='kucuk/'+p.code+'.jpg'&&p.proof==='kiyas/'+p.code+'.jpg'&&s.url==='tam/'+p.code+'.jpg'&&Number.isSafeInteger(s.w)&&Number.isSafeInteger(s.h)&&Array.isArray(p.family)&&Array.isArray(p.tags)))
+  .catch(()=>[]);
+ return streamPromise
+}
 async function readGallery(file){
- const res=await fetch('./'+file+'.json?v=36',{cache:'no-cache'});
+ const res=await fetch('./'+file+'.json?v=37',{cache:'no-cache'});
  if(!res.ok)throw Error();
- return res.json()
+ const base=await res.json();
+ if(file==='fotograflar'||file==='boyutlar'){
+  const recent=await flowItems();
+  if(file==='fotograflar'){
+   const known=new Set(base.map(x=>x.code));
+   return recent.filter(({photo:p})=>!known.has(p.code)).map(({photo:p})=>({...p,src:streamRoot+p.src,proof:streamRoot+p.proof})).concat(base)
+  }
+  for(const {photo:p,size:s} of recent)if(!base[p.code])base[p.code]={...s,url:streamRoot+s.url}
+ }
+ return base
 }
 async function start(){
 
@@ -409,7 +429,7 @@ async function start(){
   return
  }
  const files=readGallery('boyutlar').catch(()=>({}));
- $(dropped?'droppedList':tab==='gun'?'dayList':tab==='stil'?'styledList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
+ $(params.get('koleksiyon')==='Tekil ürünler'&&!tab?'soloList':dropped?'droppedList':tab==='gun'?'dayList':tab==='stil'?'styledList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
  if(lucea){
   $('pageTitle').textContent='Lucea';
   document.title='Lucea · '+({renk:'Renkler',katalog:'Renk ve model kataloğu',takimlar:'Sehpa takımları'})[gallery];
