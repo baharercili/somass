@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1694",
+   "title": "Watkins TV ünitesi - 210 cm",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Watkins",
+    "Seri 16"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri16L1694",
+   "archived": false,
+   "library": false,
+   "scene": "Petrol mavisi sıvalı duvar, kehribar cam lamba, bordo çizgili halı ve terrazzo zeminli oturma odası.",
+   "src": "kucuk/L1694.jpg",
+   "proof": "kiyas/L1694.jpg",
+   "checks": [
+    "Watkins 210 cm · Natürel meşe gövde, iki kademeli sürgü kapağı, yatay damar, yuvarlatılmış yan bitişler ve içe alınmış iki geniş ayak."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-tv-unitesi-210-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1694.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1693",
    "title": "Modesto boy aynası",
    "desc": "Koyu Meşe · Tekil ürün",
