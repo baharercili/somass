@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1645",
+   "title": "Diamond 120 · Luna · Avila 150",
+   "desc": "L0170 · Calce ve Rame",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Diamond",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0170",
+    "Calce ve Rame"
+   ],
+   "cover": "rev01132",
+   "archived": false,
+   "library": false,
+   "scene": "Keten dokulu duvar, turuncu abajur ve ahşap kepenk",
+   "src": "kucuk/L1645.jpg",
+   "proof": "kiyas/L1645.jpg",
+   "catalog": [
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810594065",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810921745"
+   ],
+   "checks": [
+    "Diamond 120 · Kademeli yuvarlak tabla, kısa merkez bloğu ve dört çapraz ayak seçiliyor. Arkadaki ayaklardan biri öndeki sandalyenin arkasında kısmen örtülü.",
+    "Avila 150 · Üç çekmece, kapakların düşey çizgileri, kanal, sağ yan panel ve kısa ayaklar görülüyor. Sol alt köşeyi masa örtüyor.",
+    "Luna Calce 1036 · Ön soldaki ve arkadaki açık kadife sandalyelerde yuvarlatılmış sırt köşeleri, yakında ahşap destek ve altındaki döşeme belirgin.",
+    "Luna Rame 1012 · Kiremit rengi iki ince bukle sandalyede doku ve oturumun sırta kavisli geçişi seçiliyor. Sağdaki sandalye gölgede kalıyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1645.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1642",
    "title": "Diamond 120 · Luna · Avila 150",
    "desc": "L0159 · Calce ve Rame",
