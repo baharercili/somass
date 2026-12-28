@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1671",
+   "title": "Diamond 120 · Luna · Avila 150",
+   "desc": "Ecrù 1015 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Avila",
+    "Seri 13"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Ecrù 1015",
+    "Stilize"
+   ],
+   "cover": "seri13wUc",
+   "archived": false,
+   "library": false,
+   "scene": "Yeşil tavanlı salonda kâğıt sarkıt, tarçın kareli yün halı ve pencereli oturma bölümü.",
+   "src": "kucuk/L1671.jpg",
+   "proof": "kiyas/L1671.jpg",
+   "checks": [
+    "Luna · Dört Ecrù 1015 melanj bukle sandalye, ince dokuma ölçeği, alçak ahşap sırt kaydı ve alt döşeme kontrol edildi.",
+    "Diamond 120 · Yuvarlak tabla, çift kademeli kenar ve kısa dik göbekten zemine doğru açılan dört ayrı eğik ayak görünüyor.",
+    "Avila 150 · Üç çekmece ve üç düz kapak, arada gömme kanal, çerçeveli sol yan yüz ve dışa açılan kısa ayaklar."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811085585",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1671.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1673",
    "title": "Henlow 160 · Luna · Breeze",
    "desc": "Rame 1012 · Stilize",
