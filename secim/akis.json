@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1640",
+   "title": "Henlow oval 200 · Luna · Avila 198",
+   "desc": "L0151 · Sabbia ve Carminio",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Henlow",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "L0151",
+    "Sabbia ve Carminio"
+   ],
+   "cover": "rev01151",
+   "archived": false,
+   "library": false,
+   "scene": "Duvar halısı, yeşil masa lambası ve akşam ışığı",
+   "src": "kucuk/L1640.jpg",
+   "proof": "kiyas/L1640.jpg",
+   "catalog": [
+    "https://so-mass.com/products/henlow-oval-yemek-masasi-200-cm-koyu-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese",
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813608721",
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813281041"
+   ],
+   "checks": [
+    "Henlow oval 200 · Tabla ince, parçasız ve uzun kenarlarda da kavisli. İçe alınmış kayıt ön sağ ayakta seçiliyor. Bazı ayakların üst kısımlarını sandalyeler örtüyor.",
+    "Avila 198 · Dört çekmece, tek yatay kanal, sağ yan çerçevesi ve kısa ayakları görülüyor. Önceki karedeki kapı bu kadrajda görünmüyor.",
+    "Luna Sabbia 1200 · Dört yan sandalyede kum rengi şönil, öndeki iki sandalyede ahşap kuşak ve altına devam eden sırt döşemesi seçiliyor.",
+    "Luna Carminio 1024 · İki başta koyu kırmızı kadife. Sağ başta oturumun sırta dönüşü, ayak açısı ve yan kayıt görülüyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1640.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1635",
    "title": "Henlow oval 200 · Luna · Avila 198",
    "desc": "L0116 · Lichene ve Pesca",
