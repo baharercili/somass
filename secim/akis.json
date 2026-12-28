@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1625",
+   "title": "Shizen · Luna · Avila 198",
+   "desc": "L0065 · Castagna",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Shizen",
+    "Luna",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0065",
+    "Castagna"
+   ],
+   "cover": "rev0165",
+   "archived": false,
+   "library": false,
+   "scene": "Mavi cumbalı oda ve kasasına oturan kapalı erik rengi kapı",
+   "src": "kucuk/L1625.jpg",
+   "proof": "kiyas/L1625.jpg",
+   "catalog": [
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811052817"
+   ],
+   "checks": [
+    "Shizen · İnce pahlı tablanın kısa kenarlarındaki taşma, kavisli köşe birleşimi ve dışa açılan arka ayak görülüyor. Sol tarafı iki sandalye örtüyor.",
+    "Avila 198 · Üstte dört çekmece, altta aynı hizada kapak çizgileri, gömme kanal, sağda dikey damarlı çerçeveli panel ve kısa ayaklar seçiliyor.",
+    "Luna Castagna 1041 · Altı sandalye, önde alçak ahşap kuşak ve altındaki döşeme, yandan kavisli oturum ve ince kahverengi bukle dokusu görülüyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1625.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1645",
    "title": "Diamond 120 · Luna · Avila 150",
    "desc": "L0170 · Calce ve Rame",
