@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0295",
+   "title": "Diamond 120 · Luna · Cut Out 158",
+   "desc": "Alloro 1030 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut",
+    "Seri 07"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Alloro 1030",
+    "Gün ışığı"
+   ],
+   "cover": "seri07ETK",
+   "archived": false,
+   "library": false,
+   "scene": "Viyana · Krem silmeler, keten perde ve vişne tonlarında cam",
+   "src": "kucuk/L0295.jpg",
+   "proof": "kiyas/L0295.jpg",
+   "checks": [
+    "Diamond 120 · Dilimli meşe yüzey, yuvarlak kenardaki ince çizgi, kısa merkez birimi ve dört yöne açılan ayaklar kontrol edildi. Öndeki Luna bir ayağı kısmen örtüyor.",
+    "Luna · Dört Alloro 1030 sandalyede sol yan profil ve öndeki sırt kuşağı, altındaki döşeme ve açılı ayaklar katalogla karşılaştırıldı.",
+    "Cut Out 158 · Sol yan, düşey damar yönü, kapak çizgileri ve kısa iç ayaklar seçiliyor. Sağ yarım daire oyuğun bir kısmını keten örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813870865",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0295.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0294",
    "title": "Diamond 120 · Luna · Fluted 160",
    "desc": "Moka 1219 · Gün ışığı",
