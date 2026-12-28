@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0282",
+   "title": "Henlow 145 · Luna · Cut Out 158",
+   "desc": "Alloro 1030 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Cut Out",
+    "Seri 06"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Alloro 1030",
+    "Gün ışığı"
+   ],
+   "cover": "seri06EHK",
+   "archived": false,
+   "library": false,
+   "scene": "Brüksel · Pencere ışığı",
+   "src": "kucuk/L0282.jpg",
+   "proof": "kiyas/L0282.jpg",
+   "checks": [
+    "Henlow 145 · Kapalı tablanın birleşimi uzun kenarın ortasında. İnce yuvarlatılmış tabla kenarı, alt kayıt ve dört ayağın konumu kontrol edildi.",
+    "Luna · Dört Alloro 1030 sandalye, oturum sırt geçişi, yandan ahşap iskelet ve arka ayak eğimi kontrol edildi. Arka kuşak bu açıdan görünmüyor.",
+    "Cut Out 158 · Yan panel, dört düz kapak, iki yarım daire kulp ve alçak ahşap ayaklar karşılaştırıldı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813870865",
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0282.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0278",
    "title": "Diamond 120 · Luna · Cut Out 158",
    "desc": "Eucalipto 1355 · Gün ışığı",
