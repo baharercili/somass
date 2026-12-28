@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1587",
+   "title": "Diamond 120 · Luna · Avila 150",
+   "desc": "Conchiglia 1008 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Avila",
+    "Seri 09"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Conchiglia 1008",
+    "Gün ışığı"
+   ],
+   "cover": "seri09uTi",
+   "archived": false,
+   "library": false,
+   "scene": "Bath · Çift giyotin pencere ve keten perdeler",
+   "src": "kucuk/L1587.jpg",
+   "proof": "kiyas/L1587.jpg",
+   "checks": [
+    "Luna · Öndeki sandalyede alçak sırt kaydı, devam eden alt döşeme ve sağ profilde oturumdan sırta dönen kavis görülüyor. Dört sandalyede açık Conchiglia dokusu ince.",
+    "Diamond 120 · Radyal desenli yuvarlak tabla, çevre kademesi ve kısa orta göbekten açılan ayaklar seçiliyor. Sol ayakların orta kısmı öndeki sandalyenin arkasında.",
+    "Avila 150 · Üç çekmece ve üç kapak, aradaki tutma kanalı, dik damarlı çerçeveli sol yan panel ve kısa konik ayaklar açıkça görülüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813805329",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1587.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1586",
    "title": "Shizen ilaveli · Luna · Cut Out 158",
    "desc": "Mimosa 1017 · Stilize",
