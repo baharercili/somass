@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1601",
+   "title": "Diamond 120 · Luna · Cut Out 185",
+   "desc": "Ecrù 1015 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut",
+    "Seri 10"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Ecrù 1015",
+    "Gün ışığı"
+   ],
+   "cover": "seri10uTk",
+   "archived": false,
+   "library": false,
+   "scene": "Açık renk cumba, katlı kâğıt aydınlatma ve çiçekli dal",
+   "src": "kucuk/L1601.jpg",
+   "proof": "kiyas/L1601.jpg",
+   "checks": [
+    "Luna · İki önde iki arkada toplam dört Ecrù 1015 sandalye. İnce kırçıllı doğal doku, iki arka sırt kuşağı ve alttan devam eden döşeme açık.",
+    "Diamond 120 · Radyal damarlı yuvarlak tabla, çevresindeki ince kademe, kısa merkez ve farklı yönlere eğilen dört ayak görülüyor. Sol ayak kısmen sandalye arkasında.",
+    "Cut Out 185 · Dört kapakta dik ahşap damarları, üst kenara açılan iki yarım daire, düz sol yan ve iki alçak iç destek seçiliyor. Sağ uç kısmen örtülü."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405814001937",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-genis-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1601.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1605",
    "title": "Shizen ilaveli · Luna · Breeze",
    "desc": "Moka 1219 · Gün ışığı",
