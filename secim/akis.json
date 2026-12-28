@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1599",
+   "title": "Henlow 160 · Luna · Cut Out 158",
+   "desc": "Biscotto 1133 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Cut",
+    "Seri 10"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Biscotto 1133",
+    "Stilize"
+   ],
+   "cover": "seri10xaK",
+   "archived": false,
+   "library": false,
+   "scene": "Petrol mavisi sıva, doğal taş ve kâğıt küre",
+   "src": "kucuk/L1599.jpg",
+   "proof": "kiyas/L1599.jpg",
+   "checks": [
+    "Luna · Dört Biscotto 1133 sandalye uzun kenarlarda. İki ön sandalyede kuşağın altına inen kumaş, kesintisiz oturum ve dışa uzanan arka ayaklar net.",
+    "Henlow 160 · Koyu meşe sabit tablanın eksiz yüzeyi, ince kenarı, altında düz kaydı ve daralan köşe ayakları seçiliyor. Uzak sol ayak kısmen örtülü.",
+    "Cut Out 158 · Dört dik damarlı kapak, her kapak çiftinin üstünde yarım daire şeklinde oyuk ve içe alınmış kısa destekler görülüyor. Düz sol yan açık."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953",
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1599.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1597",
    "title": "Henlow 160 · Luna · Fluted 160",
    "desc": "Lichene 1024 · Stilize",
