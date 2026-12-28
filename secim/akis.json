@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0290",
+   "title": "Diamond 120 · Luna · Cut Out 158",
+   "desc": "Alloro 1030 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Cut",
+    "Seri 07"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Alloro 1030",
+    "Stilize"
+   ],
+   "cover": "seri07ETK",
+   "archived": false,
+   "library": false,
+   "scene": "Stockholm · Zeytin yeşili duvar, açık meşe lambri ve amber cam",
+   "src": "kucuk/L0290.jpg",
+   "proof": "kiyas/L0290.jpg",
+   "checks": [
+    "Diamond 120 · Koyu yuvarlak tabla, dilimli ahşap yüzey, merkezdeki kısa bağlantı ve dört yana açılan ayaklar katalogla karşılaştırıldı.",
+    "Luna · Dört Alloro 1030 sandalye var. Öndeki iki sandalyede sırt eğimi, ahşap kuşağın altındaki döşeme ve oturum kenarı kontrol edildi.",
+    "Cut Out 158 · İki yarım daire oyuk, dört kapak çizgisi ve sağdaki kısa yuvarlak ayak seçiliyor. Yan panelin ucu kadraj dışında, sol alt bölümü sandalye örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813870865",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0290.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0289",
    "title": "Diamond 120 · Luna · Fluted 160",
    "desc": "Moka 1219 · Stilize",
