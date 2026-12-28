@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L0293",
+   "title": "Henlow 145 · Luna · Fluted 160",
+   "desc": "Biscotto 1133 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Fluted",
+    "Seri 07"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Biscotto 1133",
+    "Gün ışığı"
+   ],
+   "cover": "seri07CHZ",
+   "archived": false,
+   "library": false,
+   "scene": "Londra · Adaçayı yeşili niş, kırık beyaz keten ve mavi fincanlar",
+   "src": "kucuk/L0293.jpg",
+   "proof": "kiyas/L0293.jpg",
+   "checks": [
+    "Henlow 145 · Kapalı tablanın ortasından geçen birleşim, yuvarlatılmış köşe, kenar profili ve ince ayaklar katalogla karşılaştırıldı. Sağ ön ayak sandalyenin arkasında kalıyor.",
+    "Luna · İki karşılıklı çift halinde dört Biscotto 1133 sandalye var. İki ön sandalyenin ahşap sırt kuşağı, altta görünen kumaş ve arka ayakların eğimi karşılaştırıldı.",
+    "Fluted 160 · Koyu meşe düz yan yüzey, dalgalı ön yüz ve içerideki sol ayak seçiliyor. Sağ alt kısmı masa grubu kısmen örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953",
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+    "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0293.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0295",
    "title": "Diamond 120 · Luna · Cut Out 158",
    "desc": "Alloro 1030 · Gün ışığı",
