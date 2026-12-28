@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1649",
+   "title": "Henlow 160 · Ligna · Avila 198",
+   "desc": "L0182 · Kiremit",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Henlow",
+    "Ligna",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0182",
+    "Kiremit"
+   ],
+   "cover": "rev01182",
+   "archived": false,
+   "library": false,
+   "scene": "Tül perdeli cumbada beyaz küre sarkıt ve kırmızı masa lambası",
+   "src": "kucuk/L1649.jpg",
+   "proof": "kiyas/L1649.jpg",
+   "catalog": [
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+    "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+    "https://so-mass.com/products/ligna-sandalye-naturel-mese?variant=67719529103633"
+   ],
+   "checks": [
+    "Henlow 160 · Sabit, kesintisiz dikdörtgen tabla, köşelerde küçük yuvarlama ve içeri alınmış kayıt görülüyor. Yakın iki ayak aşağı doğru inceliyor.",
+    "Avila 198 · Dört çekmece, kesintisiz kanal, sol yan panelin ince çerçevesi ve kısa ayaklar kontrol edildi. Sağ alt kısmı masa kısmen kapatıyor.",
+    "Ligna · Eski karedeki modele sadık kalındı. Kiremit dokulu dört oturumda iki uzun yana ikişer sandalye yerleşiyor. Yakın sırtlarda üçer kavisli yatay çıta ve dikmeler görülüyor."
+   ]
+  },
+  "size": {
+   "url": "tam/L1649.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1648",
    "title": "Shizen · Viking · Avila 198",
    "desc": "L0180 · Ecrù",
