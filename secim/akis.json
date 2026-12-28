@@ -1,6 +1,46 @@
 [
  {
   "photo": {
+   "code": "L1628",
+   "title": "Shizen · Viking · Avila 150",
+   "desc": "L0038 · Nebbia",
+   "series": "Yeniden çekim",
+   "family": [
+    "Yeniden çekimler",
+    "Shizen",
+    "Viking",
+    "Avila"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "L0038",
+    "Nebbia"
+   ],
+   "cover": "rev0138",
+   "archived": false,
+   "library": false,
+   "scene": "Kobalt bardaklar, cumbadan süzülen gün ışığı ve iki kahve fincanı",
+   "src": "kucuk/L1628.jpg",
+   "proof": "kiyas/L1628.jpg",
+   "catalog": [
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese",
+    "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761336081"
+   ],
+   "checks": [
+    "Shizen · Pahlı ince tabla, ayakla kayıt arasında yumuşak geçiş ve hafif dışa açılan ayaklar ön köşede seçiliyor. Orta birleşim çizgisi ışıkta silik.",
+    "Avila 150 · Üç düz çekmece ve altındaki kanal, üç kapak çizgisi, sol yanın çerçevesi ve kısa ayaklar seçiliyor. Sağ alt köşe sandalyeye denk geliyor.",
+    "Viking · Altı Nebbia 1351. Öndeki sandalyede dört ince çıta, üstte kavisli ahşap, altta boşluklu kayıt ve döşemenin köşe kesimi görülüyor. Gri şönil ışık alan tarafta daha açık."
+   ]
+  },
+  "size": {
+   "url": "tam/L1628.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1630",
    "title": "Shizen · Viking · Avila 150",
    "desc": "L0053 · Lichene",
