@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1680",
+   "title": "Moby çalışma masası",
+   "desc": "Natürel meşe ve siyah linolyum · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Moby",
+    "Seri 13"
+   ],
+   "tags": [
+    "Natürel meşe ve siyah linolyum",
+    "Tekil ürün"
+   ],
+   "cover": "seri13m",
+   "archived": false,
+   "library": false,
+   "scene": "Petrol mavisi sıva, fitilli cam, pirinç aplik ve tarçın rengi kadife perdeyle stilize çalışma köşesi.",
+   "src": "kucuk/L1680.jpg",
+   "proof": "kiyas/L1680.jpg",
+   "checks": [
+    "Moby · Mat siyah linolyum tabla ve natürel meşe kenar, iki ayrı kulpsuz çekmece, aradaki diz boşluğu ve dışa açılan dört ayak."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-siyah-linolyum"
+   ]
+  },
+  "size": {
+   "url": "tam/L1680.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1682",
    "title": "Modesto boy aynası",
    "desc": "Natürel meşe · Tekil ürün",
