@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L1594",
+   "title": "Watkins kitaplık",
+   "desc": "Natürel meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Watkins",
+    "Seri 09"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri09n",
+   "archived": false,
+   "library": false,
+   "scene": "Eğrelti yeşili duvar, pirinç aplik ve taş döşeme",
+   "src": "kucuk/L1594.jpg",
+   "proof": "kiyas/L1594.jpg",
+   "checks": [
+    "Watkins · Üç açık raftaki dikmeler yukarıdan aşağıya sağ, sol ve sağda. Yuvarlatılmış gövde köşeleri, açık sırt, iki kapak üstündeki ortak oyuk ve iki yuvarlatılmış destek arasındaki kayıt görülüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-kitaplik-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1594.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1593",
    "title": "Modesto parmaklıklı karyola 160 × 200",
    "desc": "Koyu meşe · Tekil ürün",
