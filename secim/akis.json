@@ -1,6 +1,40 @@
 [
  {
   "photo": {
+   "code": "L0298",
+   "title": "Watkins 90 dresuar",
+   "desc": "Natürel meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Watkins",
+    "Seri 07"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri07O",
+   "archived": false,
+   "library": false,
+   "scene": "Kopenhag · Fitilli cam, bordo doğrama ve pirinç aplik",
+   "src": "kucuk/L0298.jpg",
+   "proof": "kiyas/L0298.jpg",
+   "checks": [
+    "Watkins 90 · Tek ve kulpsuz çekmece, üst tutma boşluğu, kavisli köşe dönüşleri, kesintisiz sol yan şerit ve dört açılı ahşap ayak karşılaştırıldı. Sağ yan ve kapalı çekmecenin içi görünmüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-dresuar-90-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L0298.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L0296",
    "title": "Linea orta sehpa",
    "desc": "Natürel meşe · Tekil ürün",
