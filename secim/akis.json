@@ -1,6 +1,74 @@
 [
  {
   "photo": {
+   "code": "L1682",
+   "title": "Modesto boy aynası",
+   "desc": "Natürel meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Modesto",
+    "Seri 13"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri13o",
+   "archived": false,
+   "library": false,
+   "scene": "Sabah ışığında pudra tonlu yatak odası, pencere önünde kitaplar ve aynada keten dokular.",
+   "src": "kucuk/L1682.jpg",
+   "proof": "kiyas/L1682.jpg",
+   "checks": [
+    "Modesto · Eğik natürel meşe çerçeve, köşe birleşimleri, arkadaki taşıyıcı, iki bağlantı ve alttaki yükseltilmiş raf birlikte görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/modesto-boy-aynasi-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1682.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
+   "code": "L1681",
+   "title": "Laodikya kanepe sehpası",
+   "desc": "Koyu meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Laodikya",
+    "Seri 13"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "Tekil ürün"
+   ],
+   "cover": "seri13n",
+   "archived": false,
+   "library": false,
+   "scene": "Zeytin yeşili kanepenin önünde, eski tahta döşemeye süzülen öğleden sonra ışığı.",
+   "src": "kucuk/L1681.jpg",
+   "proof": "kiyas/L1681.jpg",
+   "checks": [
+    "Laodikya · Koyu meşe tabla ve kenar çıtaları, iki eğimli dikme, tek ara kayıt ve öne uzanan iki üçgen destek referansla karşılaştırıldı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/laodikya-kanepe-sehpa-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1681.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1679",
    "title": "Breeze askılık",
    "desc": "Bordo ve mor · Tekil ürün",
