@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1584",
+   "title": "Diamond 120 · Luna · Breeze",
+   "desc": "Castagna 1041 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Diamond",
+    "Breeze",
+    "Seri 09"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Castagna 1041",
+    "Stilize"
+   ],
+   "cover": "seri09wUP",
+   "archived": false,
+   "library": false,
+   "scene": "Barselona · Terakota dama zemin ve yosun yeşili pencere",
+   "src": "kucuk/L1584.jpg",
+   "proof": "kiyas/L1584.jpg",
+   "checks": [
+    "Luna · Dört sandalyede kestane döşeme, kavisli oturum ve ince ahşap iskelet görülüyor. Öndeki iki sırtta kayıt altındaki döşeme açıkta.",
+    "Diamond 120 · Yuvarlak tablada radyal damar ve çift kademeli kenar seçiliyor. Kısa merkezden açılan dört ayaktan arkadaki kısmen öndekiyle örtüşüyor.",
+    "Breeze · İki sırada dörder açık göz, ahşap arkalık, çıtalı yanlar ve ara bölmeler ile zemine oturan alçak baza görülüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811052817",
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1584.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1583",
    "title": "Henlow 160 · Luna · Cut Out 185",
    "desc": "Grafite 1289 · Stilize",
