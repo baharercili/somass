@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1684",
+   "title": "Orden kiler dolabı",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Orden",
+    "Seri 14"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri14L1684",
+   "archived": false,
+   "library": false,
+   "scene": "Adaçayı sıva, kalaylı bakır, kırık beyaz seramik ve doğal taş zeminde bağımsız kiler dolabı.",
+   "src": "kucuk/L1684.jpg",
+   "proof": "kiyas/L1684.jpg",
+   "checks": [
+    "Orden · İki kapak, her kapakta yedi dikey dilim, ortada iki küçük koyu kulp, beyaz çerçeve, koyu meşe üst şerit ve kısa ayaklar. Kapaklar kapalı, iç düzen görünmüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/orden-kiler-dolabi-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1684.jpg",
+   "w": 895,
+   "h": 1120
+  }
+ },
+ {
+  "photo": {
    "code": "L1687",
    "title": "Hiera 6 çekmeceli şifonyer",
    "desc": "Koyu Meşe · Tekil ürün",
