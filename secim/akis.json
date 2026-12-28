@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1612",
+   "title": "Henlow 145 · Luna · Avila 150",
+   "desc": "Nebbia 1351 · Stilize",
+   "series": "Stilize",
+   "family": [
+    "Luna",
+    "Henlow",
+    "Avila",
+    "Seri 11"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "4 sandalye",
+    "Nebbia 1351",
+    "Stilize"
+   ],
+   "cover": "seri11wHi",
+   "archived": false,
+   "library": false,
+   "scene": "Mürdüm lambri, füme stor ve opal kâğıt sarkıt",
+   "src": "kucuk/L1612.jpg",
+   "proof": "kiyas/L1612.jpg",
+   "checks": [
+    "Luna · Dört Nebbia 1351 sandalyede ince mavi gri hav ve kesintisiz oturum var. Sağdaki iki sandalyede alçak sırt kuşağının altındaki döşeme görünüyor.",
+    "Henlow 145 · İnce tabla, hafif yuvarlatılmış köşeler ve incelen ayaklar seçiliyor. Ortadaki enine ek iki kenarda görülüyor, orta bölümü kâse ve peçete örtüyor.",
+    "Avila 150 · Üç çekmece ve üç düz kapak aynı hizada. Yatay kulp kanalı, çerçeveli sol yan, alttaki kayıt ve dışa açılan ayaklar görünür."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813739793",
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese",
+    "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1612.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1609",
    "title": "Watkins TV ünitesi 210",
    "desc": "Koyu meşe · Tekil ürün",
