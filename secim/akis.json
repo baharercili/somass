@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1591",
+   "title": "Shizen ilaveli · Luna · Cut Out 158",
+   "desc": "Mimosa 1017 · Gün ışığı",
+   "series": "Gün ışığı",
+   "family": [
+    "Luna",
+    "Shizen",
+    "Cut",
+    "Seri 09"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "4 sandalye",
+    "Mimosa 1017",
+    "Gün ışığı"
+   ],
+   "cover": "seri09ybk",
+   "archived": false,
+   "library": false,
+   "scene": "Stockholm · Yüksek pencereler ve bal rengi döşeme",
+   "src": "kucuk/L1591.jpg",
+   "proof": "kiyas/L1591.jpg",
+   "checks": [
+    "Luna · Dört adet açık meşe iskeletli sandalye, sarı ve krem kırçıllı Mimosa kumaş. İki sırtın da alçak kayıtları, alt döşemeleri ve kesintisiz oturum kıvrımları açık.",
+    "Shizen · Tablanın ortasındaki ince enine ek çizgisi, pahlı kenar, yumuşak köşe ve ayakların üstte kayıtla buluştuğu yerler seçiliyor. Arkadaki ayaklar kısmen örtülü.",
+    "Cut Out 158 · Dört düz kapak, çift yarım ay, sol yan yüz ve yuvarlatılmış ön destek görülüyor. Sağ desteğin bir bölümü sandalyenin arkasında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811118353",
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/cut-out-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1591.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1590",
    "title": "Henlow 145 · Luna · Fluted 160",
    "desc": "Nocciola 1031 · Gün ışığı",
