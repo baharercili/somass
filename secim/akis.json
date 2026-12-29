@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1739",
+   "title": "Henlow 160 · Luna · Cut Out 158",
+   "desc": "Natürel meşe · Amarena 1023 · Özel kombin · Yemek odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yemek odası",
+    "Henlow",
+    "Luna",
+    "Cut",
+    "Seri 25"
+   ],
+   "tags": [
+    "Natürel meşe · Amarena 1023 · Özel kombin",
+    "Yemek odası",
+    "Stilize"
+   ],
+   "cover": "seri25L1739",
+   "archived": false,
+   "library": false,
+   "scene": "Keten perdeli yemek köşesinde zeytin renkli denizlik ve balıksırtı parke.",
+   "src": "kucuk/L1739.jpg",
+   "proof": "kiyas/L1739.jpg",
+   "checks": [
+    "Henlow 160 sabit masanın yuvarlatılmış ince tablasını, kuşağını ve incelen ayaklarını kontrol ettim. Sol ön ayağı sandalye örtüyor.",
+    "Dört Luna sayıldı. İki sırtın alt kaydı ve yan kavisiyle Amarena 1023 kadifenin kısa havı, renk numunesi ve katalogla karşılaştırıldı.",
+    "Cut Out 158 konsolun dört dik damarlı kapağı, iki yarım daire oyuğu, sol yan paneli ve görünen ayağı çapraz katalog açısıyla uyumlu."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810331921",
+    "https://so-mass.com/products/cut-out-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1739.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1740",
    "title": "Laodikya üçlü zigon sehpa",
    "desc": "Natürel meşe · Üç boy · Sehpa takımı",
