@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1720",
+   "title": "Noir geniş kitaplık",
+   "desc": "Siyah · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Noir",
+    "Seri 21"
+   ],
+   "tags": [
+    "Siyah",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri21L1720",
+   "archived": false,
+   "library": false,
+   "scene": "Açık mavi zeminde siyah Noir kitaplık. Sarı geçitten odanın üst kotu görünüyor. Raflarda leylak tonunda dosyalar ve kiremit rengi bir kutu var.",
+   "src": "kucuk/L1720.jpg",
+   "proof": "kiyas/L1720.jpg",
+   "checks": [
+    "Üç katalog açısını kullanarak beş yuvarlak uçlu rafı, dört açık bölmeyi, öndeki iki dikmenin yuvarlatılmış uçlarını, arka taşıyıcıların yerini ve siyah yüzeyin dokusunu kontrol ettim."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noir-genis-kitaplik-siyah"
+   ]
+  },
+  "size": {
+   "url": "tam/L1720.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1718",
    "title": "Orden kiler dolabı",
    "desc": "Natürel Meşe · Tekil ürün",
