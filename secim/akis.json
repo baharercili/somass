@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1712",
+   "title": "Folde katlanır masa",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Folde",
+    "Seri 19"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri19L1712",
+   "archived": false,
+   "library": false,
+   "scene": "Terrazzo pencere önü, fıstık yeşili dolaplar ve krem karo zeminle aydınlık bir kahvaltı köşesinde kapalı Folde.",
+   "src": "kucuk/L1712.jpg",
+   "proof": "kiyas/L1712.jpg",
+   "checks": [
+    "On üç katalog açısında kapalı haldeki kare çift katlı tablayı, hafif yuvarlatılmış kenarı, beyaz kuşağı ve dört ayağın torna profilini karşılaştırdım. Ayakların zemine temasları ayrı ayrı görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/folde-katlanir-masa-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1712.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1711",
    "title": "Avila TV ünitesi - 150 cm",
    "desc": "Siyah Meşe · Tekil ürün",
