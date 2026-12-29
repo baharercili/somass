@@ -1,5 +1,166 @@
 [
  {
+  "code": "L1752",
+  "title": "Diamond 120 · Luna · Fluted 160",
+  "desc": "Natürel meşe · Bosco 1020 · Özel kombin · Yemek odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Luna",
+   "Fluted",
+   "Seri 26"
+  ],
+  "tags": [
+   "Natürel meşe · Bosco 1020 · Özel kombin",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "cover": "seri26L1752",
+  "archived": false,
+  "library": false,
+  "scene": "Tarçın rengi perde, koyu mavi geçiş ve gün ışığı alan meşe parkeli yemek odası.",
+  "src": "kucuk/L1752.jpg",
+  "proof": "kiyas/L1752.jpg",
+  "checks": [
+   "Diamond · Yuvarlak tablayı, iki katmanlı kenarı ve merkezden dört yana açılan ayakları karşılaştırdım. Tabaklar damar yönünün bir kısmını örtüyor.",
+   "Luna · Öndeki sandalyenin açık meşe sırt kaydını ve kavisini, yan profili ve Bosco 1020 kadife rengini kontrol ettim.",
+   "Fluted · Geniş dikey yivler ile sağdaki içerlek ahşap ayağı karşılaştırdım. Sol uç ve alt bölümün bir kısmı sandalyelerin arkasında kalıyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810266385",
+   "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1751",
+  "title": "Shizen orta ve yan sehpa",
+  "desc": "Koyu meşe · 120 × 72 ve 40 × 40 cm · Özel kombin · Sehpa takımı",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Sehpa takımı",
+   "Shizen",
+   "Seri 26"
+  ],
+  "tags": [
+   "Koyu meşe · 120 × 72 ve 40 × 40 cm · Özel kombin",
+   "Sehpa takımı",
+   "Stilize"
+  ],
+  "cover": "seri26L1751",
+  "archived": false,
+  "library": false,
+  "scene": "Yivli cam bölme, kırık beyaz koltuk ve kırmızı camla çevrili oturma alanı.",
+  "src": "kucuk/L1751.jpg",
+  "proof": "kiyas/L1751.jpg",
+  "checks": [
+   "Shizen orta sehpa · Dikdörtgen tablanın incelen kenarı, alçak rafı ve dışa açılan ayakları karşılaştırdım.",
+   "Shizen yan sehpa · Üstteki yuvarlatılmış köşeleri, dört ayak ile alttaki kare rafı kontrol ettim. Önde yer aldığı için daha büyük görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-koyu-mese",
+   "https://so-mass.com/products/shizen-yan-sehpa-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1750",
+  "title": "Hiera karyola ve iki komodin",
+  "desc": "Koyu meşe · 160 × 200 cm · Yatak odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Hiera",
+   "Seri 26"
+  ],
+  "tags": [
+   "Koyu meşe · 160 × 200 cm",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "cover": "seri26L1750",
+  "archived": false,
+  "library": false,
+  "scene": "Amber üst pencere, kiremit tonlu örtü ve sol yandan ışık alan Hiera yatak odası.",
+  "src": "kucuk/L1750.jpg",
+  "proof": "kiyas/L1750.jpg",
+  "checks": [
+   "Hiera karyola · Tam cepheden koyu meşe başlığı, ayak ucundaki içerlek paneli ve dış dikmeleri karşılaştırdım.",
+   "Hiera komodin · İki komodinin açık üst gözü, alttaki tek çekmecesi ve koyu meşe yan çerçevesi görülebiliyor. İç kenarlar yatakla kısmen örtüşüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-karyola-koyu-mese",
+   "https://so-mass.com/products/hiera-komodin-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1749",
+  "title": "Breeze askılık ve Moris bank",
+  "desc": "Çimento gri · Koyu meşe · Özel kombin · Antre",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Antre",
+   "Breeze",
+   "Moris",
+   "Seri 26"
+  ],
+  "tags": [
+   "Çimento gri · Koyu meşe · Özel kombin",
+   "Antre",
+   "Stilize"
+  ],
+  "cover": "seri26L1749",
+  "archived": false,
+  "library": false,
+  "scene": "Zeytin sırlı duvar karoları ve üst pencereden ışık alan taş döşeli antre.",
+  "src": "kucuk/L1749.jpg",
+  "proof": "kiyas/L1749.jpg",
+  "checks": [
+   "Breeze · Açılan dört dikme, uçların çentikleri, mandallar ve alçak dairesel raf katalog açılarında kontrol edildi.",
+   "Moris · 150 cm koyu meşe bankın dört ayağı, oturma yüzeyine geçen köşe birleşimleri ve tabla oranı katalogla uyumlu."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-cimento-gri",
+   "https://so-mass.com/products/moris-buyuk-bank-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1748",
+  "title": "Moby çalışma masası ve Luna",
+  "desc": "Yeşil linolyum · Cotto 1017 · Özel kombin · Çalışma alanı",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Çalışma alanı",
+   "Moby",
+   "Luna",
+   "Seri 26"
+  ],
+  "tags": [
+   "Yeşil linolyum · Cotto 1017 · Özel kombin",
+   "Çalışma alanı",
+   "Stilize"
+  ],
+  "cover": "seri26L1748",
+  "archived": false,
+  "library": false,
+  "scene": "Kiremit zeminli çalışma köşesinde iç camdan süzülen ışık ve lacivert kalemlik.",
+  "src": "kucuk/L1748.jpg",
+  "proof": "kiyas/L1748.jpg",
+  "checks": [
+   "Moby · Yeşil linolyumun meşe kenarı, iki çekmece, aradaki boşluk ve açılan ayaklar görünür.",
+   "Luna · Sırt kuşağını, döşemeyi, yana açılan iskeleti ve kadifenin Cotto 1017 numunesini karşılaştırdım. Işıkta oturum daha açık."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-yesil-linolyum",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810168081"
+  ]
+ },
+ {
   "code": "L1747",
   "title": "Vasso ahşap kahve masası · Alçak cephe",
   "desc": "Koyu Meşe · L1737 ek açısı · Ek açılar",

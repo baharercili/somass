@@ -230,7 +230,7 @@ function draw(){
   $('summary').textContent=base.length+' fotoğraf · '+n+' işaretli bölge';
  }
  if(lucea)$('summary').textContent=base.length+' fotoğraf · Aynı fotoğrafın tüm galerilerde tek kaydı var.';
- const room=library&&!inspiration&&!wowPage&&!revisionPage&&album.searchRoom(base,q);
+ const room=library&&lib.grouping!=='frames'&&album.searchRoom(base,q);
  let all=base.filter(x=>matches(x)&&(!model||x.model===model)&&(!q||(room&&room===x.room)||x.search.includes(q)||revisions.notes(x).some(n=>fold(n).includes(q))));
  if(wowPage){
   all=all.map(x=>({x,...stats(x)})).filter(r=>r.wows&&!r.blocked&&!r.x.review)
@@ -246,7 +246,11 @@ function draw(){
   if(lists.covers)lists.covers=lists.all.filter(coverPicker.selected)
  }
  if(library&&!wowPage&&!revisionPage)album.summary(lib.grouping||q||f?lists[mode]:base);
- const grouped=library?album.group(lists[mode]):lists[mode].map(x=>[x]);
+ const grouped=library&&lib.grouping!=='frames'?album.group(lists[mode]):lists[mode].map(x=>[x]);
+ if(library){
+  const rooms=grouped.filter(a=>a.length>1).length;
+  $('viewCount').textContent=lists[mode].length+' kare'+(rooms?' · '+rooms+' çok açılı mekân':'');
+ }
  view=grouped.flat();
  for(const k of modes){
   $(k).setAttribute('aria-pressed',String(k===mode));
@@ -297,15 +301,16 @@ function draw(){
   }
   revisions.card(el,x);
   cardFooter(el,x);getPart('.write').onclick=()=>zoom(x,true);
+  if(library)album.exhibit(el,x,list);
   cards.append(el)
  }
  $('grid').replaceChildren(cards);
  if(library)$('empty').textContent='Bu filtrelere uygun kayıt bulunamadı.';
  if(dropped&&!base.length)$('empty').textContent='Henüz elenen kare yok.';
- if(revisionPage&&!base.length)$('empty').textContent='Henüz revize edilecek fotoğraf yok. Fotoğraf kartındaki “Revize edilecek” düğmesine dokun veya bir bölgeye not ekle.';
+ if(revisionPage&&!base.length)$('empty').textContent='Henüz revize edilecek fotoğraf yok. Fotoğrafı açıp “Revize edilecek” düğmesine dokun veya bir bölgeye not ekle.';
  if(wowPage)$('empty').textContent=q||f||mode!=='all'?'Bu filtreye uygun WOW seçimi yok.':'Henüz öncelikli kare yok. Styling seçiminde fotoğrafın sol üstündeki ✦ WOW düğmesine dokun.';
- if(mode==='banners'&&!view.length)$('empty').textContent=bannerPicker.ready()?'Bu görünümde banner yok. Fotoğrafın altındaki “Banner” düğmesiyle ekleyebilirsin.':'Bannerlar yükleniyor…';
- else if(mode==='covers'&&!view.length)$('empty').textContent=coverPicker.ready()?'Bu görünümde seçilmiş kapak yok. Fotoğrafın altındaki “Kapak yap” düğmesini kullanabilirsin.':'Kapaklar yükleniyor…';
+ if(mode==='banners'&&!view.length)$('empty').textContent=bannerPicker.ready()?'Bu görünümde banner yok. Fotoğrafı açıp “Banner” düğmesiyle ekleyebilirsin.':'Bannerlar yükleniyor…';
+ else if(mode==='covers'&&!view.length)$('empty').textContent=coverPicker.ready()?'Bu görünümde seçilmiş kapak yok. Fotoğrafı açıp “Kapak yap” düğmesini kullanabilirsin.':'Kapaklar yükleniyor…';
  else if(lucea)$('empty').textContent='Bu filtrelere uygun kayıt bulunamadı.';
  $('empty').hidden=view.length>0;$('more').hidden=grouped.length<=shown
 }
@@ -450,6 +455,8 @@ function watchFlow(){
    }
    if(!added.length)return;
    lib.items.unshift(...added);
+   album.linkRooms(lib.items);
+   if(added.some(x=>x.room))$('groupFilter').hidden=false;
    const visible=added.filter(x=>!section||x.series===section);
    if(!visible.length)return;
    const families=new Set([...$('family').options].map(o=>o.value));
@@ -471,7 +478,7 @@ function watchFlow(){
  dlg.addEventListener('close',update)
 }
 async function readGallery(file){
- const res=await fetch('./'+file+'.json?v=64',{cache:'no-cache'});
+ const res=await fetch('./'+file+'.json?v=65',{cache:'no-cache'});
  if(!res.ok)throw Error();
  const base=await res.json();
  if(file==='fotograflar'||file==='boyutlar'){

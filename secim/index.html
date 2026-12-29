@@ -9,14 +9,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: https://raw.githubusercontent.com/baharercili/somass/; connect-src 'self' https://somass-secim.createandgotr.chatgpt.site https://raw.githubusercontent.com/baharercili/somass/; base-uri 'none'; form-action 'none'; object-src 'none'">
 <link rel="icon" href="./favicon.svg">
 <title>SO-MASS · Styling seçimi</title>
-<link rel="stylesheet" href="./style.css?v=38">
-<script src="./library.js?v=38" defer></script>
+<link rel="stylesheet" href="./style.css?v=65">
+<script src="./library.js?v=65" defer></script>
 <script src="./kapak.js?v=38" defer></script>
 <script src="./banner.js?v=38" defer></script>
-<script src="./gallery.js?v=38" defer></script>
+<script src="./gallery.js?v=65" defer></script>
 <script src="./download.js?v=38" defer></script>
 <script src="./revision.js?v=38" defer></script>
-<script src="./app.js?v=64" defer></script>
+<script src="./app.js?v=65" defer></script>
 </head>
 <body>
 <div id="app">
@@ -35,16 +35,18 @@
     <a id="revisionList" href="./?sekme=revize">Revize edilecek</a>
     <a id="droppedList" href="./?sekme=gitsinler">Gitsinler <span id="rejectedCount" hidden></span></a>
    </nav>
-   <h1 id="pageTitle">Styling seçimi</h1>
+   <div class="headingBar">
+    <h1 id="pageTitle">Styling seçimi</h1>
+    <button id="toggleTools" aria-expanded="false" aria-controls="tools importNav"><svg viewBox="0 0 20 20" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M2 5h6m4 0h6M2 15h2m4 0h10"/><circle cx="10" cy="5" r="2"/><circle cx="6" cy="15" r="2"/></svg><span>Ara ve filtrele</span></button>
    <nav id="importNav" aria-label="Yemek odası takımları" hidden>
     <strong>Yemek odası takımları</strong>
     <a id="reviewedPhotos" href="./?koleksiyon=Yemek%20odas%C4%B1%20tak%C4%B1mlar%C4%B1">Seçimdekiler <span></span></a>
     <a id="rejectedPhotos" href="./?sekme=gitsinler&amp;koleksiyon=Yemek%20odas%C4%B1%20tak%C4%B1mlar%C4%B1">Gitsinler <span></span></a>
    </nav>
-
+   </div>
    <p id="summary">Mekân fotoğrafları</p>
    <p id="wowIntro">Instagram, ana sayfa ve blog için öne çıkan kareleri <strong>✦ WOW</strong> ile işaretle.</p>
-   <p>Kararlar ve notlar otomatik olarak ortak kayda aktarılır.</p>
+
   </div>
  </div>
  <header hidden id="tools"><div class="wrap controls">
@@ -53,17 +55,22 @@
   <select id="family" aria-label="Koleksiyon"><option value="">Tüm koleksiyonlar</option></select>
   <select id="model" aria-label="Lucea modeli" hidden><option value="">Tüm modeller</option></select>
   <input type="search" id="q" placeholder="Ürün, renk veya kod" aria-label="Ürün, renk veya kod">
-  <div id="groupFilter" class="pair" role="group" aria-label="Gruplama" hidden>
-   <button id="roomToggle" type="button" data-group="room" aria-pressed="false" aria-controls="grid" title="Aynı mekânda çekilen kareleri göster">Gruplular</button>
-   <button id="copiesToggle" type="button" data-group="copies" aria-pressed="false" aria-controls="grid" title="Aynı fotoğrafın tekrarlanan kayıtlarını göster">Tekrarlar</button>
-  </div>
   <select id="siteFilter" aria-label="Site durumu" hidden>
    <option value="">Site durumu</option><option value="var">Sitede var</option><option value="yok">Sitede yok</option><option value="add">Eklensin</option><option value="none">İşaretlenmemiş</option>
   </select>
   <button id="withText" aria-pressed="false" hidden>Promptlu</button>
   <button id="all" aria-pressed="false">Tümü</button><button id="notes" aria-pressed="false">Notlar</button><button id="undo" hidden disabled>Geri al</button>
  </div></header>
- <main class="wrap"><p class="warning" id="bannerWarning" role="status"></p><p class="warning" id="coverWarning" role="status"></p><p hidden id="syncPlace" role="status"></p><p class="warning" id="revAlert" role="status"></p><div id="alert" role="status" hidden><span id="failure"></span><button id="retry">Yeniden dene</button></div><div id="grid"></div><p hidden id="empty">Bu seçimde başka fotoğraf kalmadı.</p></main>
+ <main class="wrap"><p class="warning" id="bannerWarning" role="status"></p><p class="warning" id="coverWarning" role="status"></p><p hidden id="syncPlace" role="status"></p><p class="warning" id="revAlert" role="status"></p><div id="alert" role="status" hidden><span id="failure"></span><button id="retry">Yeniden dene</button></div><div class="viewBar">
+  <div id="groupFilter" class="pair" role="group" aria-label="Galeri görünümü" hidden>
+   <button type="button" data-group="" aria-pressed="true" aria-controls="grid">Mekânlar</button>
+   <button type="button" data-group="frames" aria-pressed="false" aria-controls="grid">Tüm kareler</button>
+   <button id="roomToggle" type="button" data-group="room" aria-pressed="false" aria-controls="grid" title="Birden fazla kare içeren mekânları göster">Çok açılı</button>
+   <button id="copiesToggle" type="button" data-group="copies" aria-pressed="false" hidden>Tekrarlar</button>
+  </div>
+  <span id="viewCount" role="status"></span>
+ </div>
+ <div id="grid"></div><p hidden id="empty">Bu seçimde başka fotoğraf kalmadı.</p></main>
  <footer><button id="more" hidden>Daha fazla göster</button></footer>
  <dialog id="zoom" aria-labelledby="label">
   <div class="nav"><button id="prev" aria-label="Önceki">‹</button><span id="pos"></span><button id="next" aria-label="Sonraki">›</button><button class="wow" id="wowZoom" aria-pressed="false" aria-keyshortcuts="W"><span aria-hidden="true">✦</span> WOW <span class="wowCount"></span></button><button id="close" aria-label="Kapat">✕</button></div>
@@ -72,7 +79,9 @@
    <img id="big" alt="" draggable="false">
    <div id="regions" hidden role="group" aria-label="İşaretli bölgeler" aria-describedby="drawHint"></div>
   </div>
+  <div id="angles"></div>
   <div id="auditInfo" hidden></div>
+  <div id="pick" class="pick"></div>
   <section id="revisionBox" aria-label="Revize ve bölge notları">
    <div class="revTools"><button class="classification"></button><button class="revFlag"></button><button class="markArea" aria-pressed="false">Bölge işaretle</button></div>
    <p id="drawHint" role="status" hidden>Hatalı yere dokun veya sürükleyerek çevresini çiz.</p>
@@ -85,7 +94,7 @@
    <div id="markList"></div>
   </section>
   <a id="proofFull" class="proofLink" target="_blank" rel="noopener">Ürün kıyasını aç</a><div id="zoomFile" class="download"></div>
-  <strong id="label"></strong><p id="details"></p><div id="angles"></div><div id="modalStatus"></div><p id="coverModalError" class="warning" role="status"></p><p id="wowInfo" role="status"></p><div id="pick" class="pick"></div>
+  <strong id="label"></strong><p id="details"></p><div id="modalStatus"></div><p id="coverModalError" class="warning" role="status"></p><p id="wowInfo" role="status"></p>
   <section id="promptBox" hidden aria-label="Prompt">
 
    <div class="promptHead"><label for="pBody">Prompt metni</label><button type="button" id="copyPrompt">Kopyala</button></div>

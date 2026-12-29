@@ -23,28 +23,38 @@ async function openLibrary(){
   $('withText').hidden=!items.some(x=>x.text);
   $('siteFilter').hidden=inspiration;
   $('siteFilter').onchange=reset;
+  const toggle=$('toggleTools');
+  if(dropped)$('app').classList.add('dropHelp');
+  function filters(open){
+   toggle.setAttribute('aria-expanded',String(open));
+   toggle.querySelector('span').textContent=open?'Filtreleri gizle':'Ara ve filtrele';
+  }
+  filters(Boolean($('q').value||params.has('secim')));
+  toggle.onclick=()=>filters(toggle.getAttribute('aria-expanded')!=='true');
   const scope=$('groupFilter'),styling=!inspiration&&!wowPage&&!revisionPage;
   if(dropped)$('wowIntro').textContent='Kontrol klasöründe bulunmayan ve sonradan elenen kareler burada. “Kalsın” kareyi seçime taşır. “Bekleyenlere geri al” kararı kaldırır.';const intro=$('wowIntro').textContent;
   scope.hidden=!items.some(x=>x.room||x.copy);
-  $('copiesToggle').hidden=inspiration;
-  if(styling&&params.get('grup')==='mekan')grouping='room';
+  $('copiesToggle').hidden=inspiration||!items.some(x=>x.copy);
+  const views={room:'mekan',frames:'kareler',copies:'tekrarlar'};
+  grouping=Object.keys(views).find(k=>views[k]===params.get('grup')&&!scope.querySelector('[data-group="'+k+'"]').hidden)||'';
   function showGroup(){
    for(const b of scope.children)b.setAttribute('aria-pressed',String(b.dataset.group===grouping));
-   if(styling)$('wowIntro').textContent=grouping==='room'
-    ?'Diğer açılara geçmek için fotoğrafın altındaki küçük karelere dokun. Her karenin seçimi ve notları ayrı kaydedilir.'
-    :intro
+   if(styling&&!dropped)$('wowIntro').textContent='Fotoğrafı açarak seçim yapabilir, bölge işaretleyebilir ve not bırakabilirsin. Her kare ayrı kaydedilir.';
+   for(const link of document.querySelectorAll('.lists a, #importNav a')){
+    const u=new URL(link.href);
+    if(grouping)u.searchParams.set('grup',views[grouping]);else u.searchParams.delete('grup');
+    link.href=u.href;
+   }
   }
   showGroup();
   for(const btn of scope.children)btn.onclick=()=>{
-   grouping=grouping===btn.dataset.group?'':btn.dataset.group;
-   if(styling){
-    const url=new URL(location.href);
-    if(grouping==='room')url.searchParams.set('grup','mekan');
-    else url.searchParams.delete('grup');
-    history.replaceState(null,'',url)
-   }
-   showGroup();
-   reset()
+   if(grouping===btn.dataset.group)return;
+   grouping=btn.dataset.group;
+   const url=new URL(location.href);
+   if(grouping)url.searchParams.set('grup',views[grouping]);else url.searchParams.delete('grup');
+   history.replaceState(null,'',url);
+   showGroup();shown=48;draw();
+   if(scope.getBoundingClientRect().top<0)scope.scrollIntoView({block:'center'})
   };
   $('withText').onclick=()=>{hasText=!hasText;$('withText').setAttribute('aria-pressed',String(hasText));reset()};
   $('removePrompt').onclick=()=>{if(window.confirm('Paylaştığın prompt sürümü kaldırılsın mı? Özgün metin ve diğer sürümler korunur.'))submit('')};

@@ -658,3 +658,117 @@ dialog .nav{position:sticky;top:-16px;background:var(--bg);padding:8px 0;z-index
 #productCheck a{color:#2c5547;text-decoration:underline;text-underline-offset:3px;display:block;margin-top:6px;overflow-wrap:anywhere}
 #productCheck a::first-letter{text-transform:uppercase}
 @media(min-width:761px){#app .lists{row-gap:2px;column-gap:16px}}
+
+/* SO-MASS · Fotoğraf galerisi */
+#app.library .title {padding-bottom:12px}
+#app.library .title h1{font:400 clamp(31px,3vw,47px)/1.1 Georgia,serif;letter-spacing:-.034em;margin:18px 0 8px}
+#app.library .title #summary {font-size:14px;color:var(--muted)}
+#app.library .title #wowIntro{font-size:14px;margin-bottom:4px}
+#app.library .lists{display:flex;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin;gap:20px;justify-content:flex-start;align-items:stretch;padding:0}
+#app.library .lists a{flex:none;padding:8px 0;border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;font-size:14px;min-height:38px}
+#app.library .lists a[aria-current=page]{color:var(--forest);border-color:currentColor;font-weight:700}
+.viewBar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:16px 0 10px}
+#viewCount{font-size:13px;color:#5f6058;font-variant-numeric:tabular-nums}
+#app.library #groupFilter{display:flex;gap:4px;width:auto;max-width:100%;background:transparent;border:none;padding:0}
+#app.library #groupFilter button{flex:none;background:transparent;color:#4b554e;border:0;border-radius:5px;min-height:38px;padding:7px 13px;font-size:14px}
+#app.library #groupFilter button[aria-pressed=true]{color:white;background:#25493d}
+#app.library #grid{margin-top:0;display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px;--height:clamp(266px,27vw,400px)}
+#app.library #grid article.exposure{position:relative;min-width:0;flex:var(--ratio) 1 calc(var(--height)*var(--ratio));margin:0;border:0;padding:0;box-shadow:none;background:none}
+#app.library #grid:after{content:'';flex:999 0 0}
+#app.library #grid .frame{isolation:isolate;width:100%}
+#app.library #grid .photo{display:block;aspect-ratio:var(--ratio);max-height:none;margin:0;padding:0;border-radius:2px;border:0;background:#ebe9e4;cursor:zoom-in}
+#app.library #grid .photo img{object-fit:contain;border:0;border-radius:0;max-height:none}
+#app.library #grid .frame button:focus-visible{outline:3px solid white;box-shadow:0 0 0 5px #224139}
+#app.library #grid .frame .photo:focus-visible{outline-offset:-5px}
+#app.library #grid .frame :is(.roomCount,.switchAngle,.wow,.imageTools button),#grid .decisionBadge{
+ display:inline-flex;align-items:center;justify-content:center;position:absolute;z-index:1;min-height:34px;min-width:34px;line-height:1.1;
+ border:0;border-radius:50%;font-size:14px;font-weight:550;color:white;box-shadow:0 1px 5px #0001;
+ background:rgba(21,26,22,.68);padding:0 8px;cursor:pointer;transition:opacity .16s,background .18s
+}
+#app.library #grid .frame .roomCount{right:9px;top:9px;gap:7px;padding:0 10px;border-radius:20px;font-variant-numeric:tabular-nums;font-size:13px}
+#grid .roomCount::before{content:'';display:block;width:9px;height:11px;border:1px solid;border-radius:2px;box-shadow:-3px 3px 0 -2px #343932,-4px 4px 0 -2px white;transform:translateY(-1px)}
+#app.library #grid .frame .wow{left:9px;top:9px;font-size:17px;gap:0;padding:5px 9px;border-radius:20px}
+#app.library #grid .frame .wowCount:not(:empty){margin-left:3px;font-size:12px}
+#app.library #grid .frame .wow[aria-pressed=true]{color:#342807;background:#ffe0a1}
+#app.library #grid .frame .switchAngle{top:calc(50% - 19px);font:400 26px/1 system-ui;height:38px;width:38px;padding:0 0 5px}
+#grid .prevAngle{left:9px}
+#grid .nextAngle{right:9px}
+#grid .imageTools{position:absolute;inset:auto 9px 9px;display:flex;align-items:center;justify-content:space-between;gap:2px;pointer-events:none}
+#app.library #grid .frame .imageTools button{position:relative;pointer-events:auto;font-size:21px;padding:0 7px;min-width:36px;min-height:36px}
+#app.library #grid .imageTools button.openNotes{border-radius:24px;letter-spacing:.04em;padding:0 10px;font-size:12px}
+#app.library #grid .imageTools .pick{margin:0;display:flex;gap:5px}
+#app.library #grid .imageTools .k:is(:hover,[aria-pressed=true]){background:#275c43}
+#app.library #grid .imageTools .g:is(:hover,[aria-pressed=true]){background:#812b37}
+#grid .decisionBadge{pointer-events:none;bottom:10px;left:9px;max-width:calc(100% - 18px);border-radius:18px;font-size:12px;color:#fff;min-height:28px;background:#14372fd9}
+#grid .frame:is(:hover,:focus-within) .decisionBadge{display:none}
+#grid .imageTools{opacity:0;visibility:hidden}
+#grid .frame:is(:hover,:focus-within) .imageTools{opacity:1;visibility:visible}
+@media(hover:hover){
+ #grid .frame:not(:hover,:focus-within) :is(.switchAngle,.wow:not(.popular):not([aria-pressed=true])){opacity:0}
+ #app.library #grid .frame :is(.switchAngle,.roomCount,.wow,.openNotes):hover{background:#182520}
+}
+#app.library #grid .restore{margin-top:3px}
+#app.library #angles:empty{display:none}
+#zoom #angles .room{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px;justify-content:center;padding:4px 0 8px}
+#zoom #angles .roomTitle{padding:0;text-align:center}
+#zoom #angles .thumbs{max-width:100%;overflow-x:auto}
+#zoom #angles .thumb{border-radius:3px;width:54px;height:58px}
+#zoom #angles .thumb img{border-radius:1px}
+#zoom:has(.thumbs) #big{max-height:57dvh}
+#zoom #pick{margin:6px 0}
+@media(max-width:760px){
+ #app.library .title h1{margin:10px 0;font-size:30px}
+ #app.library .title #wowIntro{font-size:13px}
+ #app.library #tools{position:static}
+ #app.library #grid{gap:6px;--height:26vw}
+ #app.library #grid article.exposure{flex-basis:calc(var(--ratio)*51vw);max-width:100%}
+ #app.library #grid article.exposure:last-child{max-width:clamp(47%,calc(var(--ratio)*61vw),100%)}
+ #app.library #grid .frame .roomCount{right:5px;top:5px;font-size:12px;padding:0 8px;min-height:30px}
+ #app.library #grid .frame .wow{left:5px;top:5px}
+ #app.library #grid .frame .switchAngle{width:32px;min-width:32px;height:35px}
+ #grid .prevAngle{left:4px}#grid .nextAngle{right:4px}
+ #app.library #groupFilter button{padding-inline:9px;font-size:13px}
+ #app.library .viewBar{margin:8px 0;gap:6px}
+ #viewCount{font-size:12px}
+}
+@media(hover:none){
+ #grid .frame .imageTools{display:none}
+ #grid .frame:is(:hover,:focus-within) .decisionBadge{display:inline-flex}
+}
+@media(max-width:390px){
+ #app.library #grid article.exposure{flex-basis:46%}
+ #app.library #groupFilter button{padding-inline:7px}
+}
+#app.library:not(.wowPage):not(.revisionPage) .title #summary:not(:has(a)),
+#app.library:not(.wowPage):not(.revisionPage):not(.dropHelp) #wowIntro{display:none}
+#app.library .headingBar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:16px 0 3px}
+#app.library .headingBar h1,#app.library .headingBar #importNav{margin:0}
+#app.library .headingBar #importNav{margin-left:auto}
+#app.library .title{padding:12px 0 8px}
+#app.library #toggleTools{display:none}
+#app.library #grid .imageTools button.openNotes{border-radius:20px;font-size:12px;padding:0 10px}
+#app.library #grid .frame button.wow{right:auto}
+#app.library #grid .frame .decisionBadge{cursor:default}
+#app.library #grid .roomCount{text-shadow:0 1px 4px #0003}
+@media(max-width:1010px){
+ #app.library #toggleTools{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:4px 9px;font-size:13px;min-height:37px;background:none;border-radius:22px}
+ #app.library #toggleTools[aria-expanded=true]{background:#eae8e1}
+ #app.library #toggleTools svg{width:16px;height:16px}
+ #app.library #toggleTools[aria-expanded=false]:not([hidden]) ~ #importNav,#app.library:not(:has(#toggleTools[aria-expanded=true])) #tools{display:none}
+ #app.library #importNav{order:3;flex-basis:100%}
+ #app.library .headingBar{margin-top:12px}
+ #app.library .headingBar h1{flex:1;font-size:clamp(24px,5vw,32px)}
+ #app.library #groupFilter{flex:0 0 auto}
+ #app.library #viewCount{order:2}
+ #app.library .title{padding-top:6px}
+ #app.library #tools .controls{padding-block:3px 10px}
+}
+@media(max-width:760px){
+ #app.library #tools .controls{display:grid;grid-template-columns:1fr 1fr 1fr}
+ #app.library #tools #modes,#app.library #tools #q{grid-column:1/-1}
+ #app.library #tools #family{grid-column:span 2}
+ #app.library #tools .controls :is(select,input){width:100%;min-width:0}
+ #app.library #grid article.exposure{flex-basis:min(calc(var(--ratio)*51vw),100%);max-width:100%}
+ #app.library #grid article.exposure:last-child{max-width:100%}
+}
+@media(max-width:390px){#app.library #grid article.exposure{flex-basis:min(calc(var(--ratio)*50vw),100%)}}

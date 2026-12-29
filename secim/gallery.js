@@ -19,6 +19,18 @@ const album=(()=>{
   a.rel='noopener';
   return a
  }
+ // A verified new angle may arrive in the feed before the next static publication.
+ function linkRooms(items){
+  const pool=new Map(items.map(x=>[x.code,x]));
+  for(const x of items){
+   const main=pool.get(x.roomParent);
+   if(!main||x===main||x.room)continue;
+   main.room=main.room||'Mekân '+main.code;
+   main.roomIndex??=0;
+   x.room=main.room;
+   x.roomIndex=Number(x.code.slice(1))+100;
+  }
+ }
  function combine(styling,images,groups){
   const pool=new Map();
   for(const x of styling)pool.set(x.code,{...x,fromStyle:true,kind:'photo'});
@@ -30,7 +42,7 @@ const album=(()=>{
     family:[...new Set([...x.family,...(first?.family||[])])]})
   }
   for(const [room,codes] of Object.entries(groups.rooms)){
-   for(const code of codes)if(pool.has(code))pool.get(code).room=room
+   for(const code of codes)if(pool.has(code)){const x=pool.get(code);x.room=room;x.roomIndex=codes.indexOf(code)}
   }
   for(const codes of groups.copies){
    for(const code of codes)if(pool.has(code))pool.get(code).copy=codes[0]
@@ -45,6 +57,7 @@ const album=(()=>{
     x.family=[...new Set([...x.family,shoot.name])]
    }
   }
+  linkRooms([...pool.values()]);
   return [...pool.values()]
  }
  const accepted=x=>stats(x).keep;
@@ -61,7 +74,7 @@ const album=(()=>{
    if(!map.has(id))map.set(id,[]);
    map.get(id).push(x)
   }
-  return [...map.values()]
+  return [...map.values()].map(row=>row.sort((a,b)=>(a.roomIndex??0)-(b.roomIndex??0)))
  }
  const count=items=>new Set(items.map(keyOf)).size;
  let lastCode;
@@ -80,7 +93,7 @@ const album=(()=>{
   })
  }
  function filter(items,kind){
-  if(!kind)return items;
+  if(!kind||kind==='frames')return items;
   const property=kind==='room'?'room':'copy';
   const multiple=new Set(group(items).filter(a=>a.length>1).map(a=>a[0][property]));
   return items.filter(x=>x[property]&&multiple.has(x[property]))
@@ -100,7 +113,7 @@ const album=(()=>{
  function strip(x,list,modal){
   const div=node('div','room');
   if(list.length<2)return div;
-  const title=x.room?x.room+' · '+list.length+' kare':'Aynı fotoğraf · '+list.length+' kayıt';
+  const title=x.room?x.room+'  ·  '+(list.indexOf(x)+1)+' / '+list.length:'Aynı fotoğraf · '+list.length+' kayıt';
   const bar=node('div','thumbs');
   bar.setAttribute('role','group');bar.setAttribute('aria-label',title);
   for(const y of list){
@@ -143,8 +156,7 @@ const album=(()=>{
  }
  function decorate(el,x,list){
   el.dataset.code=x.code;
-  const row=strip(x,list,false);
-  if(row.childElementCount)el.querySelector('.frame').after(row);
+
   if(x.kind!=='ref')el.querySelector('.pick').after(siteActions(x))
  }
  const icons={
@@ -185,9 +197,9 @@ const album=(()=>{
   tool(write,'write',mine(x.code).note?'Notum':notes?'Notlar':'Not ekle',notes)
  }
  function modal(x){
-  const list=view.filter(y=>groupId(y)===groupId(x));
+  const list=view.filter(y=>groupId(y)===groupId(x)).sort((a,b)=>(a.roomIndex??0)-(b.roomIndex??0));
   $('angles').replaceChildren();
-  if(x.shoot)$('angles').append(overviewLink(x.shoot));
+  
   if(list.includes(x)){
    selected.set(groupId(x),x.code);
    if(list.length>1){
@@ -197,6 +209,7 @@ const album=(()=>{
    }
   }
   $('modalStatus').replaceChildren();
+  if(x.shoot)$('modalStatus').append(overviewLink(x.shoot));
   if(x.kind!=='ref'){
    const msg=node('p','warning',saveError||syncError);
    msg.setAttribute('role','status');
@@ -256,5 +269,63 @@ const album=(()=>{
   }catch{saveError=x.code+' için kayıt doğrulanamadı. Durumu yenileyip tekrar dene.'}
   finally{busy.delete(code);repaint()}
  }
- return {combine,visible,accepted,group,bySite,filter,searchRoom,face,count,summary,decorate,footer,modal,sync}
+ // Present a single contact sheet image. All decisions still target the active photograph.
+ function exhibit(el,x,list){
+  const frame=el.querySelector('.frame'),photo=frame.querySelector('.photo');
+  el.className='exposure';
+  const thumb=photo.querySelector('img');
+  const aspect=x.asset?.w>0&&x.asset?.h>0?x.asset.w/x.asset.h:.8;
+  el.style.setProperty('--ratio',aspect);
+  photo.querySelector('.expand')?.remove();
+  photo.title=x.code+' · '+x.title;
+  thumb.alt=x.title+' · '+x.code;
+  const w=frame.querySelector('.wow');
+  for(const t of [...w.childNodes])if(t.nodeType===3)t.remove();
+  const vote=el.querySelector('.pick');
+  for(const b of vote.children){
+   const keep=b.classList.contains('k'),action=keep?'Kalsın':'Gitsin';
+   b.title=action;b.setAttribute('aria-label',x.code+' · '+action);b.textContent=keep?'✓':'×';
+  }
+  const info=node('div','imageTools');
+  const open=node('button','openNotes',x.code);
+  open.title='Seçim, revize, indirme ve ürün bilgileri';
+  open.setAttribute('aria-label',x.code+' · '+open.title);open.onclick=()=>zoom(x);
+  info.append(open,vote);
+  const tags=[],r=revisions.get(x),v=stats(x);
+  if(v.conflict)tags.push('Oylar farklı');
+  else if(v.keep)tags.push('✓');
+  else if(v.blocked)tags.push('×');
+  if(r.requested)tags.push('Revize');
+  const notes=revisions.notes(x).length;
+  if(notes)tags.push(notes+' not');
+  if(tags.length)frame.append(node('span','decisionBadge',tags.join(' · ')));
+  if(list.length>1){
+   const i=list.indexOf(x);
+   const counter=node('button','roomCount',(i+1)+' / '+list.length);
+   counter.title=x.room+' · Tüm açıları aç';
+   counter.setAttribute('aria-label',x.room+' · '+list.length+' kareyi aç');
+   counter.onclick=()=>zoom(x);frame.append(counter);
+   for(const step of [-1,1]){
+    const btn=node('button','switchAngle '+(step<0?'prevAngle':'nextAngle'),step<0?'‹':'›');
+    btn.title=step<0?'Aynı mekânda önceki kare':'Aynı mekânda sonraki kare';
+    btn.setAttribute('aria-label',btn.title);
+    btn.onclick=()=>{
+     const y=list[(i+step+list.length)%list.length],top=frame.getBoundingClientRect().top;
+     selected.set(groupId(x),y.code);draw();
+     const next=$('grid').querySelector('article[data-code="'+y.code+'"]');
+     if(!next)return;
+     const drift=next.getBoundingClientRect().top-top;
+     if(Math.abs(drift)>1)window.scrollBy(0,drift);
+     next.querySelector(step<0?'.prevAngle':'.nextAngle').focus({preventScroll:true})
+    };
+    frame.append(btn)
+   }
+  }
+  frame.append(info);
+  const restore=el.querySelector('.restore');
+  el.replaceChildren(frame);
+  if(restore)el.append(restore);
+ }
+
+ return {linkRooms,exhibit,combine,visible,accepted,group,bySite,filter,searchRoom,face,count,summary,decorate,footer,modal,sync}
 })();
