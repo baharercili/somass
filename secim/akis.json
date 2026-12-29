@@ -1,6 +1,44 @@
 [
  {
   "photo": {
+   "code": "L1760",
+   "title": "Watkins şifonyer ve komodin",
+   "desc": "Koyu meşe · 4 çekmece · Özel kombin · Yatak odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yatak odası",
+    "Watkins",
+    "Seri 28"
+   ],
+   "tags": [
+    "Koyu meşe · 4 çekmece",
+    "Yatak odası",
+    "Stilize"
+   ],
+   "cover": "seri28L1760",
+   "archived": false,
+   "library": false,
+   "scene": "Kırık beyaz lambri, keten yatak örtüsü ve pencere önünde yumuşak ışık.",
+   "src": "kucuk/L1760.jpg",
+   "proof": "kiyas/L1760.jpg",
+   "checks": [
+    "Watkins şifonyer · Dört kesintisiz çekmece, kulpsuz girintiler, yuvarlatılmış dış kenar ve içerlek kaide sol çaprazdan görülüyor.",
+    "Watkins komodin · Tek açık üst göz, tek alt çekmece ve koyu meşe kaidenin sol bölümü görünür. Örtü sağ alt köşeyi kısmen kapatıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-koyu-mese",
+    "https://so-mass.com/products/watkins-komodin-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1760.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1759",
    "title": "Orden kiler dolabı ve X tabure",
    "desc": "Natürel meşe · Orta koyu yeşil · Özel kombin · Mutfak",
