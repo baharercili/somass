@@ -1,5 +1,167 @@
 [
  {
+  "code": "L1762",
+  "title": "Diamond 180 · Luna · Cut Out 158",
+  "desc": "Koyu meşe · Durable Velvet Amarena 1023 · Özel kombin · Yemek odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Luna",
+   "Cut",
+   "Seri 28"
+  ],
+  "tags": [
+   "Koyu meşe · Durable Velvet Amarena 1023",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "cover": "seri28L1762",
+  "archived": false,
+  "library": false,
+  "scene": "Yemek alanı sağdaki aydınlık mutfağa açılıyor. Zeytin yeşili perde ve bronz sarkıt vişne tonlu kadifeyi tamamlıyor. Lale dolu cam vazo konsolun solunda.",
+  "src": "kucuk/L1762.jpg",
+  "proof": "kiyas/L1762.jpg",
+  "checks": [
+   "Diamond 180 · Dikdörtgen tablanın katmanlı kenarı, içerideki boyuna kayıt ve iki yana açılan ayaklar çaprazdan seçiliyor. Uzak ayakları sandalyeler kısmen örtüyor.",
+   "Luna · Dört sandalyede Amarena 1023 vişne tonu, oturuma kesintisiz dönen sırt ve koyu meşe iskelet görülüyor. Sağdaki iki sandalyede arka kayıt açıkça seçiliyor.",
+   "Cut Out 158 · Sol yan panel, dört dik kapak, ikili kapakların üstündeki iki yarım daire ve alçak ayaklar görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-sabit-yemek-masasi-180-cm-koyu-mese",
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813248273",
+   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1761",
+  "title": "Watkins TV ünitesi ve Baylor camlı sehpa",
+  "desc": "Natürel meşe · 210 cm ve Ø90 cm · Özel kombin · Yaşam odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam odası",
+   "Watkins",
+   "Baylor",
+   "Seri 28"
+  ],
+  "tags": [
+   "Natürel meşe · 210 cm ve Ø90 cm",
+   "Yaşam odası",
+   "Stilize"
+  ],
+  "cover": "seri28L1761",
+  "archived": false,
+  "library": false,
+  "scene": "Mavi duvarlı salonda kızıl kadife kanepe ve koridorun sıcak ışığı. Camdaki pencere yansıması ve üç ayağın gölgesi doğal.",
+  "src": "kucuk/L1761.jpg",
+  "proof": "kiyas/L1761.jpg",
+  "checks": [
+   "Watkins 210 · Ortada buluşan iki sürgü, köşelerin yumuşak dönüşü ve iki kısa geniş ayak korunmuş.",
+   "Baylor 90 · Dairesel camın yeşil kenarı, üç üst dayanağı ve merkezde kesişen üç parça seçiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-tv-unitesi-210-cm-naturel-mese",
+   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1760",
+  "title": "Watkins şifonyer ve komodin",
+  "desc": "Koyu meşe · 4 çekmece · Özel kombin · Yatak odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Watkins",
+   "Seri 28"
+  ],
+  "tags": [
+   "Koyu meşe · 4 çekmece",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "cover": "seri28L1760",
+  "archived": false,
+  "library": false,
+  "scene": "Kırık beyaz lambri, keten yatak örtüsü ve pencere önünde yumuşak ışık.",
+  "src": "kucuk/L1760.jpg",
+  "proof": "kiyas/L1760.jpg",
+  "checks": [
+   "Watkins şifonyer · Dört kesintisiz çekmece, kulpsuz girintiler, yuvarlatılmış dış kenar ve içerlek kaide sol çaprazdan görülüyor.",
+   "Watkins komodin · Tek açık üst göz, tek alt çekmece ve koyu meşe kaidenin sol bölümü görünür. Örtü sağ alt köşeyi kısmen kapatıyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-koyu-mese",
+   "https://so-mass.com/products/watkins-komodin-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1759",
+  "title": "Orden kiler dolabı ve X tabure",
+  "desc": "Natürel meşe · Orta koyu yeşil · Özel kombin · Mutfak",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Mutfak",
+   "Orden",
+   "X",
+   "Seri 28"
+  ],
+  "tags": [
+   "Natürel meşe · Orta koyu yeşil",
+   "Mutfak",
+   "Stilize"
+  ],
+  "cover": "seri28L1759",
+  "archived": false,
+  "library": false,
+  "scene": "Mavi lambri, çizgili minder ve dokulu camla çevrili mutfak köşesi.",
+  "src": "kucuk/L1759.jpg",
+  "proof": "kiyas/L1759.jpg",
+  "checks": [
+   "Orden 120 · İki yivli beyaz kapak, küçük ahşap kulplar, içeri oturan sol yan panel, ayaklara uzanan dikmeler ve üst meşe şerit görülüyor.",
+   "X tabure · Tek yuvarlak yeşil oturum, altındaki kısa kayıt ve dışa açılan dört yeşil ayak mutfak köşesinde ayrı ayrı seçiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese",
+   "https://so-mass.com/products/x-tabure-lale-masif-orta-koyu-yesil"
+  ]
+ },
+ {
+  "code": "L1758",
+  "title": "Avila düz kitaplık ve Moris küçük bank",
+  "desc": "Koyu meşe · Özel kombin · Kitaplık ve bank",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Kitaplık ve bank",
+   "Avila",
+   "Moris",
+   "Seri 28"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Kitaplık ve bank",
+   "Stilize"
+  ],
+  "cover": "seri28L1758",
+  "archived": false,
+  "library": false,
+  "scene": "Petrol mavisi okuma köşesi, ahşap jaluzi ve safran renkli keten.",
+  "src": "kucuk/L1758.jpg",
+  "proof": "kiyas/L1758.jpg",
+  "checks": [
+   "Avila 98 · Beş katta on göz, küçük arkalıklar üstten sağ, sol, sağ, sol, sağ sırasını koruyor. İnce çerçeve ve kısa eğimli ayaklar görülüyor.",
+   "Moris 110 · Pencere boyunca duran bankın yuvarlatılmış oturumu, uzun kenara gömülü oval ayak uçları ve koyu tapaları önden görülebiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-duz-kitaplik-koyu-mese",
+   "https://so-mass.com/products/moris-kucuk-bank-koyu-mese"
+  ]
+ },
+ {
   "code": "L1757",
   "title": "Fluted konsol · Sol çapraz",
   "desc": "Natürel meşe · 160 cm · L1752 ek açısı",
