@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1704",
+   "title": "X tabure",
+   "desc": "Lale Masif Bordo/Mor · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "X",
+    "Seri 18"
+   ],
+   "tags": [
+    "Lale Masif Bordo/Mor",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri18L1704",
+   "archived": false,
+   "library": false,
+   "scene": "Fıstık yeşili perde, dairesel desenli terrazzo ve kıvrımlı kâğıt lambanın önünde bordo X tabure.",
+   "src": "kucuk/L1704.jpg",
+   "proof": "kiyas/L1704.jpg",
+   "checks": [
+    "Yedi katalog fotoğrafındaki bordo mor yüzeyi, dairesel oturağın kenar profilini, oturak altındaki bağlantıyı ve ayrı ayrı görülen dört dışa açılı ayağı kontrol ettim."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/x-tabure-lale-masif-bordo-mor"
+   ]
+  },
+  "size": {
+   "url": "tam/L1704.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1703",
    "title": "Baylor camlı kahve masası ⌀90",
    "desc": "Natürel Meşe · Tekil ürün",
