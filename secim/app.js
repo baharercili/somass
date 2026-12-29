@@ -164,6 +164,7 @@ function noteStatus(){
 function save(code,choice,note,remember=true,wow=!!mine(code).wow){
  const before=mine(code);
  if(before.choice===choice&&before.note===note&&!!before.wow===wow)return;
+ gridFeedback.hide();
  if(remember)historyStack.push({code,choice:before.choice,note:before.note,wow:!!before.wow});
  const row={choice,note,wow,version:Math.max(Date.now(),before.version+1),dirty:true};
  records.set(code,row);persist(code,row);syncStatus();send()
@@ -176,6 +177,7 @@ function choose(x,choice){
  const note=dlg.open?$('note').value.trim():me.note;
  save(x.code,choice,note);
  draw();
+ if(!dlg.open&&!view.includes(x))gridFeedback.show(x,choice);
  if(dlg.open){
   if(!view.length)dlg.close();
   else if(viewer.enabled()&&view.includes(x)){
@@ -340,6 +342,7 @@ function showOthers(){
 }
 function zoom(x,focus=false,checked=false){
  if(!checked&&current&&(!revisions.canLeave()||library&&!lib.allowLeave()))return;
+ gridFeedback.hide();
  current=x;$('pos').textContent=(view.indexOf(x)+1)+' / '+view.length;
  if(library){lib.open(x);album.modal(x)}else if(lucea)coverPicker.modal(x);
  photos.open(x);$('big').alt=lucea?x.title+' · '+x.desc:x.title;$('label').textContent=x.title;
@@ -487,6 +490,28 @@ const viewer=(()=>{
  phone.addEventListener('change',layout);
  layout();
  return {enabled,show,reset,panel,refresh,notice,dismiss}
+})();
+// Undo applies only to the latest local choice, even if another person votes.
+const gridFeedback=(()=>{
+ const box=$('gridUndo'), message=box.querySelector('span'), button=box.querySelector('button');
+ const compact=matchMedia('(max-width:760px),(hover:none) and (pointer:coarse)');
+ let timeout,previous;
+ const hide=()=>{clearTimeout(timeout);box.hidden=true;previous=null};
+ function show(x,choice){
+  if(!compact.matches||!historyStack.length)return;
+  const prior=historyStack[historyStack.length-1];
+  if(prior.code!==x.code)return;
+  previous={prior,saved:mine(x.code)};
+  box.hidden=false;
+  message.textContent=x.code+' · '+label(choice);
+  timeout=setTimeout(hide,5200)
+ }
+ button.onclick=()=>{
+  const entry=previous;
+  hide();
+  if(entry&&historyStack[historyStack.length-1]===entry.prior&&mine(entry.prior.code)===entry.saved)$('undo').click()
+ };
+ return {hide,show}
 })();
 $('undo').onclick=()=>{const prev=historyStack.pop();if(!prev)return;save(prev.code,prev.choice,prev.note,false,prev.wow);draw()};
 const reset=()=>{shown=lucea?data.length:48;draw();window.scrollTo(0,0)};

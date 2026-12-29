@@ -872,3 +872,40 @@ dialog .nav{position:sticky;top:-16px;background:var(--bg);padding:8px 0;z-index
  #app #zoom #mobileActions{padding-top:5px}
  #app #zoom #mobileActions button{min-height:44px;gap:1px}
 }
+
+/* Keep both decisions visible without covering the furniture or opening the viewer. */
+#gridUndo{display:none}
+#grid .mobileLabel{display:none}
+@media(max-width:760px),(hover:none) and (pointer:coarse){
+ #app.library #grid{row-gap:10px}
+ #app.library #grid article.exposure{min-width:min(136px,100%)}
+ #app.library #grid .frame{margin-bottom:48px;overflow:visible}
+ #app.library #grid .frame .imageTools{
+  display:flex;opacity:1;visibility:visible;inset:calc(100% + 4px) 0 auto;
+  width:100%;justify-content:center
+ }
+ #app.library #grid .frame .imageTools .openNotes{display:none}
+ #app.library #grid .frame .imageTools .pick{display:flex;width:100%;gap:4px}
+ #app.library #grid .frame .imageTools .pick button{
+  display:flex;flex:1 1 0;align-items:center;justify-content:center;
+  padding:0;gap:4px;min-height:44px;min-width:0;line-height:1;font-size:16px;
+  font-weight:600;box-shadow:none;border-radius:8px;
+  background:#ecf1ec;color:#214f3f;border:1px solid #d3e0d6;
+  -webkit-tap-highlight-color:transparent;touch-action:manipulation
+ }
+ #app.library #grid .frame .imageTools .pick .g{background:#f7eeed;border-color:#ead8d7;color:#873742}
+ #app.library #grid .frame .imageTools .pick button[aria-pressed=true]{color:white;opacity:1;background:#215742;border-color:#215742}
+ #app.library #grid .frame .imageTools .pick .g[aria-pressed=true]{background:#8a3342;border-color:#8a3342}
+ #app.library #grid .frame .imageTools .pick :enabled:active{transform:scale(.96)}
+ #app.library #grid .mobileLabel{display:inline;font-size:clamp(12px,3vw,14px);font-weight:600}
+ #app.library #grid .frame .decisionBadge{display:inline-flex;bottom:6px;left:6px;max-width:calc(100% - 12px);line-height:1.25;padding:5px 9px}
+ #app.library #grid .frame .decisionBadge.repeatChoice{display:none}
+ #app.library #grid .frame .decisionBadge.conflicting{background:#533e20e8}
+ #app.library #grid .frame .decisionBadge.rejected{background:#692531ed}
+ #app.library #gridUndo{
+  display:flex;position:fixed;z-index:80;top:calc(env(safe-area-inset-top) + 10px);left:50%;transform:translateX(-50%);
+  align-items:center;gap:12px;padding:3px 4px 3px 16px;box-shadow:0 5px 18px #14251f26;
+  color:#fff;background:#172720f5;border-radius:28px;font-size:14px;max-width:95vw;white-space:nowrap;
+ }
+ #app.library #gridUndo button{background:#f6f5ef;color:#1a4336;font-size:14px;font-weight:600;padding:0 15px;border:0;min-height:44px;touch-action:manipulation;border-radius:24px}
+}

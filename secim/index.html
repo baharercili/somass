@@ -9,14 +9,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: https://raw.githubusercontent.com/baharercili/somass/; connect-src 'self' https://somass-secim.createandgotr.chatgpt.site https://raw.githubusercontent.com/baharercili/somass/; base-uri 'none'; form-action 'none'; object-src 'none'">
 <link rel="icon" href="./favicon.svg">
 <title>SO-MASS · Styling seçimi</title>
-<link rel="stylesheet" href="./style.css?v=66.1">
+<link rel="stylesheet" href="./style.css?v=66.2">
 <script src="./library.js?v=66" defer></script>
 <script src="./kapak.js?v=38" defer></script>
 <script src="./banner.js?v=38" defer></script>
-<script src="./gallery.js?v=66" defer></script>
+<script src="./gallery.js?v=66.2" defer></script>
 <script src="./download.js?v=66.1" defer></script>
 <script src="./revision.js?v=66.1" defer></script>
-<script src="./app.js?v=66.1" defer></script>
+<script src="./app.js?v=66.2" defer></script>
 </head>
 <body>
 <div id="app">
@@ -72,6 +72,7 @@
  </div>
  <div id="grid"></div><p hidden id="empty">Bu seçimde başka fotoğraf kalmadı.</p></main>
  <footer><button id="more" hidden>Daha fazla göster</button></footer>
+ <div id="gridUndo" hidden><span role="status"></span><button type="button">Geri al</button></div>
  <dialog id="zoom" aria-labelledby="label">
   <div class="nav"><span id="frameCode" class="phoneOnly"></span><button id="prev" aria-label="Önceki">‹</button><span id="pos"></span><button id="next" aria-label="Sonraki">›</button><button class="wow" id="wowZoom" aria-pressed="false" aria-keyshortcuts="W"><span aria-hidden="true">✦</span> WOW <span class="wowCount"></span></button><button id="close" aria-label="Kapat">✕</button></div>
 

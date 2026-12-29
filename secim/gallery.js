@@ -285,6 +285,7 @@ const album=(()=>{
   for(const b of vote.children){
    const keep=b.classList.contains('k'),action=keep?'Kalsın':'Gitsin';
    b.title=action;b.setAttribute('aria-label',x.code+' · '+action);b.textContent=keep?'✓':'×';
+   b.append(node('span','mobileLabel',action));
   }
   const info=node('div','imageTools');
   const open=node('button','openNotes',x.code);
@@ -298,7 +299,13 @@ const album=(()=>{
   if(r.requested)tags.push('Revize');
   const notes=revisions.notes(x).length;
   if(notes)tags.push(notes+' not');
-  if(tags.length)frame.append(node('span','decisionBadge',tags.join(' · ')));
+  if(tags.length){
+   const badge=node('span','decisionBadge',tags.join(' · '));
+   if(v.conflict)badge.classList.add('conflicting');
+   else if(v.blocked)badge.classList.add('rejected');
+   if(!v.conflict&&!notes&&!r.requested&&vote.querySelector('[aria-pressed=true]'))badge.classList.add('repeatChoice');
+   frame.append(badge)
+  }
   if(list.length>1){
    const i=list.indexOf(x);
    const counter=node('button','roomCount',(i+1)+' / '+list.length);
