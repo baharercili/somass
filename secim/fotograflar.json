@@ -1,5 +1,145 @@
 [
  {
+  "code": "L1727",
+  "title": "Baylor camlı kahve masası ⌀90",
+  "desc": "Koyu Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Baylor",
+   "Seri 22"
+  ],
+  "tags": [
+   "Koyu Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri22L1727",
+  "archived": false,
+  "library": false,
+  "scene": "Çam yeşili kadifenin yanında mat taş eşikten gelen ışığı yansıtan cam yüzey.",
+  "src": "kucuk/L1727.jpg",
+  "proof": "kiyas/L1727.jpg",
+  "checks": [
+   "Çerçevesiz yuvarlak tabla, alttan görülen üç saydam tampon, koyu meşe parçaların ortada birbirine geçişi ve üç kesik uç katalogla karşılaştırıldı. Pencere yansıması ile ahşap zemine düşen gölgeler aynı yönde."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1726",
+  "title": "Noah 6 çekmeceli şifonyer",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Noah",
+   "Seri 22"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri22L1726",
+  "archived": false,
+  "library": false,
+  "scene": "Giyinme odasında soluk pembe taş, ince tülün arkasında mandalina tonunda bir gömlek ve natürel meşe.",
+  "src": "kucuk/L1726.jpg",
+  "proof": "kiyas/L1726.jpg",
+  "checks": [
+   "İki sütunda altı çekmece, daha sığ üst sıra, altı koyu düğme ve ortadaki destek dahil beş silindirik ayak seçiliyor. Yatay ön damarlar ile dikey yan yüzey uyumlu. Perspektif hesaba katıldığında en ve derinliğin oranı yaklaşık 3,03. Katalogda bu oran 145/48, yani 3,02."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-6-cekmeceli-sifonyer-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1725",
+  "title": "Breeze askılık",
+  "desc": "Orta Koyu Yeşil · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Seri 22"
+  ],
+  "tags": [
+   "Orta Koyu Yeşil",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri22L1725",
+  "archived": false,
+  "library": false,
+  "scene": "Oluklu camla aydınlanan kayısı rengi antrede yeşil askılık ve geride kobalt kapı kolu.",
+  "src": "kucuk/L1725.jpg",
+  "proof": "kiyas/L1725.jpg",
+  "checks": [
+   "Dört dikme üstte dört kola ayrılıyor. Dış uçlardaki çentikler, küçük askı pimleri, kısa boyun ve alttaki tek yuvarlak raf katalogdaki açıyla örtüşüyor. Dört ayak terrazzo zemine ayrı ayrı oturuyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-orta-koyu-yesil"
+  ]
+ },
+ {
+  "code": "L1724",
+  "title": "Laodikya kanepe sehpa",
+  "desc": "Beyaz · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Laodikya",
+   "Seri 22"
+  ],
+  "tags": [
+   "Beyaz",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri22L1724",
+  "archived": false,
+  "library": false,
+  "scene": "Ahşap cumbada toprak tonlu kadife kanepenin yanında yarım kalmış bir mektup.",
+  "src": "kucuk/L1724.jpg",
+  "proof": "kiyas/L1724.jpg",
+  "checks": [
+   "Katalogdaki ince üst tabla ve uç birleşimleri, iki siyah bağlantılı yatay kayıt, hafif eğimli dikmeler ve iki yönde incelen üçgen ayaklar görünüyor. Dört temas noktası ve pencere yönündeki beyaz yüzey geçişi doğal."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/laodikya-kanepe-sehpa-beyaz"
+  ]
+ },
+ {
+  "code": "L1723",
+  "title": "Watkins dresuar - 120 cm",
+  "desc": "Koyu Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "Seri 22"
+  ],
+  "tags": [
+   "Koyu Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri22L1723",
+  "archived": false,
+  "library": false,
+  "scene": "Bordo pervazlı sahanlıkta açık taş basamaklar ve fırçalanmış metal anahtar tabağı.",
+  "src": "kucuk/L1723.jpg",
+  "proof": "kiyas/L1723.jpg",
+  "checks": [
+   "Katalogdaki iki eşit çekmece, ortadaki çizgi ve yuvarlatılmış kasanın sol yandaki birleşimi seçiliyor. Dört ayak ayrı ve uçlara doğru inceliyor. Yandan gelen ışık koyu meşe damarını ve zemine temasları koruyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dresuar-120-cm-koyu-mese"
+  ]
+ },
+ {
   "code": "L1722",
   "title": "X tabure",
   "desc": "Lale Masif Turkuaz · Tekil ürün",
