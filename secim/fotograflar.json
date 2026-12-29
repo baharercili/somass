@@ -1,5 +1,145 @@
 [
  {
+  "code": "L1712",
+  "title": "Folde katlanır masa",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Folde",
+   "Seri 19"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri19L1712",
+  "archived": false,
+  "library": false,
+  "scene": "Terrazzo pencere önü, fıstık yeşili dolaplar ve krem karo zeminle aydınlık bir kahvaltı köşesinde kapalı Folde.",
+  "src": "kucuk/L1712.jpg",
+  "proof": "kiyas/L1712.jpg",
+  "checks": [
+   "On üç katalog açısında kapalı haldeki kare çift katlı tablayı, hafif yuvarlatılmış kenarı, beyaz kuşağı ve dört ayağın torna profilini karşılaştırdım. Ayakların zemine temasları ayrı ayrı görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/folde-katlanir-masa-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1711",
+  "title": "Avila TV ünitesi - 150 cm",
+  "desc": "Siyah Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Avila",
+   "Seri 19"
+  ],
+  "tags": [
+   "Siyah Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri19L1711",
+  "archived": false,
+  "library": false,
+  "scene": "Eğik pencere ışığının düştüğü siyah meşe Avila TV ünitesi, koyu perde ve sarı yeşil cam tabak.",
+  "src": "kucuk/L1711.jpg",
+  "proof": "kiyas/L1711.jpg",
+  "checks": [
+   "Dokuz katalog fotoğrafından ön ve yan yüzleri kontrol ettim. İki dış kapak, açık orta raf, alt çekmece, köşe dönüşleri ve dört kısa ayak tam kadrajda."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-150-cm-siyah-mese"
+  ]
+ },
+ {
+  "code": "L1710",
+  "title": "Breeze askılık",
+  "desc": "Turkuaz · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Seri 19"
+  ],
+  "tags": [
+   "Turkuaz",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri19L1710",
+  "archived": false,
+  "library": false,
+  "scene": "Şeftali rengi duvarlı antrede turkuaz Breeze askılık, kırmızı küpeşte ve krom ayaklı lacivert oturma yeri.",
+  "src": "kucuk/L1710.jpg",
+  "proof": "kiyas/L1710.jpg",
+  "checks": [
+   "Yedi katalog açısıyla dört ayağı, aralarındaki yuvarlak rafı, üst bağlantıyı, yivli dört ucu ve küçük askı pimlerini kontrol ettim. Terrazzo üzerindeki ayak temasları ayrı ayrı görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-turkuaz"
+  ]
+ },
+ {
+  "code": "L1709",
+  "title": "Modesto 5 çekmeceli şifonyer",
+  "desc": "Koyu Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Seri 19"
+  ],
+  "tags": [
+   "Koyu Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri19L1709",
+  "archived": false,
+  "library": false,
+  "scene": "Kavisli açık sarı bir giyinme köşesinde, lila keten ve bal rengi parke yanında Modesto şifonyer.",
+  "src": "kucuk/L1709.jpg",
+  "proof": "kiyas/L1709.jpg",
+  "checks": [
+   "Sekiz katalog açısıyla beş çekmeceyi ve kulp boşluklarını, gömme yan paneli, üstteki birleşimleri ve zemine inen kare ayakları karşılaştırdım."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1708",
+  "title": "Vasso ahşap kahve masası",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Vasso",
+   "Seri 19"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri19L1708",
+  "archived": false,
+  "library": false,
+  "scene": "Kahverengi kanepenin önünde, kırmızı dama bordürlü mavi halının üzerinde natürel meşe Vasso.",
+  "src": "kucuk/L1708.jpg",
+  "proof": "kiyas/L1708.jpg",
+  "checks": [
+   "Dokuz katalog fotoğrafındaki ince tabla dudağı, küçük alt raf, üç yassı ayak ve öndeki zıvana izi ile karşılaştırdım. Sağ pencerenin gölgesini ve halıdaki ayak temasını kontrol ettim."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-naturel-mese"
+  ]
+ },
+ {
   "code": "L1707",
   "title": "Noah 2 kapaklı gardırop",
   "desc": "Natürel Meşe · Tekil ürün",
