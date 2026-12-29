@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1705",
+   "title": "Breeze kitaplık",
+   "desc": "Siyah Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Breeze",
+    "Seri 18"
+   ],
+   "tags": [
+    "Siyah Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri18L1705",
+   "archived": false,
+   "library": false,
+   "scene": "Ahşap kirişli salonda pudra mavisi kanepenin ve açık renk halının yanında Breeze siyah meşe kitaplık.",
+   "src": "kucuk/L1705.jpg",
+   "proof": "kiyas/L1705.jpg",
+   "checks": [
+    "Katalogdaki beş açık bölmeyi, dört ara rafı, köşelerdeki dörderli düşey çıta gruplarını, orta kayıtların kesişimini ve zemine yakın siyah kaideyi kontrol ettim."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/breeze-kitaplik-siyah"
+   ]
+  },
+  "size": {
+   "url": "tam/L1705.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1704",
    "title": "X tabure",
    "desc": "Lale Masif Bordo/Mor · Tekil ürün",
