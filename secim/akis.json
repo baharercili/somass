@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1749",
+   "title": "Breeze askılık ve Moris bank",
+   "desc": "Çimento gri · Koyu meşe · Özel kombin · Antre",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Antre",
+    "Breeze",
+    "Moris",
+    "Seri 26"
+   ],
+   "tags": [
+    "Çimento gri · Koyu meşe · Özel kombin",
+    "Antre",
+    "Stilize"
+   ],
+   "cover": "seri26L1749",
+   "archived": false,
+   "library": false,
+   "scene": "Zeytin sırlı duvar karoları ve üst pencereden ışık alan taş döşeli antre.",
+   "src": "kucuk/L1749.jpg",
+   "proof": "kiyas/L1749.jpg",
+   "checks": [
+    "Breeze · Açılan dört dikme, uçların çentikleri, mandallar ve alçak dairesel raf katalog açılarında kontrol edildi.",
+    "Moris · 150 cm koyu meşe bankın dört ayağı, oturma yüzeyine geçen köşe birleşimleri ve tabla oranı katalogla uyumlu."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/breeze-askilik-cimento-gri",
+    "https://so-mass.com/products/moris-buyuk-bank-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1749.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1748",
    "title": "Moby çalışma masası ve Luna",
    "desc": "Yeşil linolyum · Cotto 1017 · Özel kombin · Çalışma alanı",
