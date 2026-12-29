@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1761",
+   "title": "Watkins TV ünitesi ve Baylor camlı sehpa",
+   "desc": "Natürel meşe · 210 cm ve Ø90 cm · Özel kombin · Yaşam odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yaşam odası",
+    "Watkins",
+    "Baylor",
+    "Seri 28"
+   ],
+   "tags": [
+    "Natürel meşe · 210 cm ve Ø90 cm",
+    "Yaşam odası",
+    "Stilize"
+   ],
+   "cover": "seri28L1761",
+   "archived": false,
+   "library": false,
+   "scene": "Mavi duvarlı salonda kızıl kadife kanepe ve koridorun sıcak ışığı. Camdaki pencere yansıması ve üç ayağın gölgesi doğal.",
+   "src": "kucuk/L1761.jpg",
+   "proof": "kiyas/L1761.jpg",
+   "checks": [
+    "Watkins 210 · Ortada buluşan iki sürgü, köşelerin yumuşak dönüşü ve iki kısa geniş ayak korunmuş.",
+    "Baylor 90 · Dairesel camın yeşil kenarı, üç üst dayanağı ve merkezde kesişen üç parça seçiliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-tv-unitesi-210-cm-naturel-mese",
+    "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1761.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1760",
    "title": "Watkins şifonyer ve komodin",
    "desc": "Koyu meşe · 4 çekmece · Özel kombin · Yatak odası",
