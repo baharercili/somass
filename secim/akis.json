@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1763",
+   "title": "Avila düz kitaplık · Sol çapraz",
+   "desc": "Koyu meşe · 98 cm · L1758 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Avila",
+    "Seri 29"
+   ],
+   "tags": [
+    "Koyu meşe · 98 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri29L1763",
+   "roomParent": "L1758",
+   "archived": false,
+   "library": false,
+   "scene": "L1758’deki petrol mavisi okuma köşesi soldan görülüyor. Üçüncü raftaki kehribar lamba, kitaplar ve pencere önündeki safran örtü yerini koruyor.",
+   "src": "kucuk/L1763.jpg",
+   "proof": "kiyas/L1763.jpg",
+   "checks": [
+    "Avila düz kitaplık · Sol yandaki açık iskelet, beş sıra, on göz ve sağdan başlayıp dönüşümlü ilerleyen arkalıklar katalogla örtüşüyor. Dört kısa ayağın zeminle birleşimi de görülebiliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/avila-duz-kitaplik-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1763.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1762",
    "title": "Diamond 180 · Luna · Cut Out 158",
    "desc": "Koyu meşe · Durable Velvet Amarena 1023 · Özel kombin · Yemek odası",
