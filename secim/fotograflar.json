@@ -1,5 +1,145 @@
 [
  {
+  "code": "L1707",
+  "title": "Noah 2 kapaklı gardırop",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Noah",
+   "Seri 18"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri18L1707",
+  "archived": false,
+  "library": false,
+  "scene": "Tavandan inen tül ve vizon perdeyle süzülen yan ışıkta, keten yatağın karşısında natürel meşe Noah gardırop.",
+  "src": "kucuk/L1707.jpg",
+  "proof": "kiyas/L1707.jpg",
+  "checks": [
+   "Katalogdaki sağ yan görünümle iki kapının boyunu, tek yatay çekmeceyi, dört kulpun aralıklarını, ahşap damar yönünü ve silindirik ayakları karşılaştırdım."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-kapakli-gardirop-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1706",
+  "title": "Watkins ayna",
+  "desc": "Koyu Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "Seri 18"
+  ],
+  "tags": [
+   "Koyu Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri18L1706",
+  "archived": false,
+  "library": false,
+  "scene": "Vişne rengi parlak dolabın üzerinde Watkins ayna, sağda mavi koltuk ve camda kâğıt sarkıtın yansıması.",
+  "src": "kucuk/L1706.jpg",
+  "proof": "kiyas/L1706.jpg",
+  "checks": [
+   "Yatay katalog açısıyla dış oranı, koyu meşe profilini, dört yuvarlak köşenin ek yerlerini, derin alt kenarını ve sağdan gelen ışığın camdaki yansımasını karşılaştırdım."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-ayna-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1705",
+  "title": "Breeze kitaplık",
+  "desc": "Siyah Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Seri 18"
+  ],
+  "tags": [
+   "Siyah Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri18L1705",
+  "archived": false,
+  "library": false,
+  "scene": "Ahşap kirişli salonda pudra mavisi kanepenin ve açık renk halının yanında Breeze siyah meşe kitaplık.",
+  "src": "kucuk/L1705.jpg",
+  "proof": "kiyas/L1705.jpg",
+  "checks": [
+   "Katalogdaki beş açık bölmeyi, dört ara rafı, köşelerdeki dörderli düşey çıta gruplarını, orta kayıtların kesişimini ve zemine yakın siyah kaideyi kontrol ettim."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-kitaplik-siyah"
+  ]
+ },
+ {
+  "code": "L1704",
+  "title": "X tabure",
+  "desc": "Lale Masif Bordo/Mor · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "X",
+   "Seri 18"
+  ],
+  "tags": [
+   "Lale Masif Bordo/Mor",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri18L1704",
+  "archived": false,
+  "library": false,
+  "scene": "Fıstık yeşili perde, dairesel desenli terrazzo ve kıvrımlı kâğıt lambanın önünde bordo X tabure.",
+  "src": "kucuk/L1704.jpg",
+  "proof": "kiyas/L1704.jpg",
+  "checks": [
+   "Yedi katalog fotoğrafındaki bordo mor yüzeyi, dairesel oturağın kenar profilini, oturak altındaki bağlantıyı ve ayrı ayrı görülen dört dışa açılı ayağı kontrol ettim."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-bordo-mor"
+  ]
+ },
+ {
+  "code": "L1703",
+  "title": "Baylor camlı kahve masası ⌀90",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Baylor",
+   "Seri 18"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri18L1703",
+  "archived": false,
+  "library": false,
+  "scene": "Zeytin yeşili kanepe, leylak duvar ve çizgili açık halının önünde cam tablalı Baylor.",
+  "src": "kucuk/L1703.jpg",
+  "proof": "kiyas/L1703.jpg",
+  "checks": [
+   "Dokuz katalog açısındaki üç meşe desteğin orta birleşimi, camı taşıyan üç nokta ve yuvarlak tablanın ince yeşil kenarı kontrol edildi."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
+  ]
+ },
+ {
   "code": "L1702",
   "title": "Curve raf - 45 cm",
   "desc": "Çimento Gri · Tekil ürün",
