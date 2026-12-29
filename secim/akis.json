@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1727",
+   "title": "Baylor camlı kahve masası ⌀90",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Baylor",
+    "Seri 22"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri22L1727",
+   "archived": false,
+   "library": false,
+   "scene": "Çam yeşili kadifenin yanında mat taş eşikten gelen ışığı yansıtan cam yüzey.",
+   "src": "kucuk/L1727.jpg",
+   "proof": "kiyas/L1727.jpg",
+   "checks": [
+    "Çerçevesiz yuvarlak tabla, alttan görülen üç saydam tampon, koyu meşe parçaların ortada birbirine geçişi ve üç kesik uç katalogla karşılaştırıldı. Pencere yansıması ile ahşap zemine düşen gölgeler aynı yönde."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/baylor-camli-kahve-masasi-90-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1727.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1726",
    "title": "Noah 6 çekmeceli şifonyer",
    "desc": "Natürel Meşe · Tekil ürün",
