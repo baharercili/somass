@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1715",
+   "title": "Shizen yan sehpa",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Shizen",
+    "Seri 20"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri20L1715",
+   "archived": false,
+   "library": false,
+   "scene": "Kiremit rengi fitilli koltuğun yanında, zeytin yeşili perde ve yaprak gölgesiyle okuma köşesi.",
+   "src": "kucuk/L1715.jpg",
+   "proof": "kiyas/L1715.jpg",
+   "checks": [
+    "Dört katalog açısındaki koyu meşe, yuvarlatılmış kare tabla ve incelen kenar, ayakların kemerli üst bağlantıları, altta dört ayak arasına oturan raf ve zemin boşluğu karşılaştırıldı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/shizen-yan-sehpa-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1715.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1714",
    "title": "Capella ayna",
    "desc": "Natürel Meşe · Tekil ürün",
