@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1732",
+   "title": "Shizen küçük kahve masası 72x120 cm",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Shizen",
+    "Seri 23"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri23L1732",
+   "archived": false,
+   "library": false,
+   "scene": "Kireç taşı basamaklarla ayrılan okuma köşesinde vişne tonlu döşeme ve yaprak yeşili kese.",
+   "src": "kucuk/L1732.jpg",
+   "proof": "kiyas/L1732.jpg",
+   "checks": [
+    "Üst tablanın yuvarlatılmış alt kenarı, ayakların kavisli üst birleşimi ve tek alt raf katalogla uyumlu. Perspektifte üç ayak seçiliyor. Uzak köşenin izdüşümü alt rafın arkasına denk geliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1732.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1730",
    "title": "Breeze raflı ünite",
    "desc": "Siyah Meşe · Tekil ürün",
