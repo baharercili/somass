@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1755",
+   "title": "Hiera komodin · Sol çapraz",
+   "desc": "Koyu meşe · 45 cm · L1750 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Hiera",
+    "Seri 27"
+   ],
+   "tags": [
+    "Koyu meşe · 45 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri27L1755",
+   "roomParent": "L1750",
+   "archived": false,
+   "library": false,
+   "scene": "L1750’deki yatak odasında perde yanından sol komodine bakış. Turuncu lambanın altındaki açık göz önde.",
+   "src": "kucuk/L1755.jpg",
+   "proof": "kiyas/L1755.jpg",
+   "checks": [
+    "Hiera · Koyu meşe yan paneli, açık üst gözü, tek çekmecenin girintili tutma yerini ve gerideki kaideyi altı kaynak fotoğrafla karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/hiera-komodin-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1755.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1754",
    "title": "Moris büyük bank · Sol çapraz",
    "desc": "Koyu meşe · 150 cm · L1749 ek açısı",
