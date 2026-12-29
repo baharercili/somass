@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1719",
+   "title": "Hiera karyola 160x200 cm",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Hiera",
+    "Seri 21"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri21L1719",
+   "archived": false,
+   "library": false,
+   "scene": "Koyu meşe Hiera, jaluziden süzülen ışık altında açık mavi nevresim ve safran örtüyle. Giyinme nişindeki leylak tonuna yeşil gömlek eşlik ediyor.",
+   "src": "kucuk/L1719.jpg",
+   "proof": "kiyas/L1719.jpg",
+   "checks": [
+    "Yedi katalog görünümünü esas aldım. Karşı köşeden görünen kesintisiz başlık, düz yan kayıt, ayak ucundaki içe oturan panel, iki köşe dikmesi ve döşeme boşluğu Hiera ile uyumlu."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/hiera-karyola-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1719.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1717",
    "title": "Moris büyük bank 40x150 cm",
    "desc": "Natürel Meşe · Tekil ürün",
