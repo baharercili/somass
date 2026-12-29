@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1706",
+   "title": "Watkins ayna",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Watkins",
+    "Seri 18"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri18L1706",
+   "archived": false,
+   "library": false,
+   "scene": "Vişne rengi parlak dolabın üzerinde Watkins ayna, sağda mavi koltuk ve camda kâğıt sarkıtın yansıması.",
+   "src": "kucuk/L1706.jpg",
+   "proof": "kiyas/L1706.jpg",
+   "checks": [
+    "Yatay katalog açısıyla dış oranı, koyu meşe profilini, dört yuvarlak köşenin ek yerlerini, derin alt kenarını ve sağdan gelen ışığın camdaki yansımasını karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-ayna-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1706.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1705",
    "title": "Breeze kitaplık",
    "desc": "Siyah Meşe · Tekil ürün",
