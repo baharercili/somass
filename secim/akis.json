@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1711",
+   "title": "Avila TV ünitesi - 150 cm",
+   "desc": "Siyah Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Avila",
+    "Seri 19"
+   ],
+   "tags": [
+    "Siyah Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri19L1711",
+   "archived": false,
+   "library": false,
+   "scene": "Eğik pencere ışığının düştüğü siyah meşe Avila TV ünitesi, koyu perde ve sarı yeşil cam tabak.",
+   "src": "kucuk/L1711.jpg",
+   "proof": "kiyas/L1711.jpg",
+   "checks": [
+    "Dokuz katalog fotoğrafından ön ve yan yüzleri kontrol ettim. İki dış kapak, açık orta raf, alt çekmece, köşe dönüşleri ve dört kısa ayak tam kadrajda."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/avila-tv-unitesi-150-cm-siyah-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1711.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1710",
    "title": "Breeze askılık",
    "desc": "Turkuaz · Tekil ürün",
