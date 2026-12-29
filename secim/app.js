@@ -16,7 +16,8 @@ if(coverPicker.active())modes.push('covers','banners');
 const fold=s=>s.toLocaleLowerCase('tr').replaceAll('ı','i').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
 const key='somass-secim:1:', records=new Map(), shared=new Map(), historyStack=[];
 const label=c=>c==='k'?'Kalsın':c==='g'?'Gitsin':c==='p'?'Bekleyen':'Karar yok';
-let data=[],view=[],mode='all',shown=48,current,token,person,storage=true,loading=false,sending=false,offline=false,failed=false,cursor={updated:0,id:0};
+const pageSize=()=>matchMedia('(max-width:760px)').matches?20:40;
+let data=[],view=[],mode='all',shown=pageSize(),current,token,person,storage=true,loading=false,sending=false,offline=false,failed=false,cursor={updated:0,id:0};
 const wowButtons={};
 // Folder decisions belong to the photo. A real decision supersedes the import
 // for everyone. Notes and WOW marks alone never change the folder decision.
@@ -219,6 +220,131 @@ function restoreFamily(){
  const requested=params.get('koleksiyon');
  if(requested&&[...$('family').options].some(x=>x.value===requested))$('family').value=requested;
 }
+// Keep the complete order for filtering and the viewer. Only mount successive
+// batches in the gallery. Reuse unchanged frames across votes and sync events.
+const pager=(()=>{
+ const grid=$('grid'),more=$('more');
+ let groups=[],mounted=0,queued=0;
+ const canObserve=typeof IntersectionObserver==='function';
+ function load(img){
+  const src=img.dataset.preview;
+  if(!src||!img.isConnected)return;
+  thumbnails?.unobserve(img);
+  img.src=src;
+  delete img.dataset.preview
+ }
+ const thumbnails=canObserve?new IntersectionObserver(entries=>{
+  for(const entry of entries)if(entry.isIntersecting)load(entry.target)
+ },{rootMargin:'420px 0px 640px 0px'}):null;
+ const end=canObserve?new IntersectionObserver(entries=>{
+  if(!entries.some(e=>e.isIntersecting)||queued)return;
+  queued=requestAnimationFrame(()=>{
+   queued=0;
+   if(!more.hidden&&!dlg.open&&more.getBoundingClientRect().top<=innerHeight+920)next()
+  })
+ },{rootMargin:'0px 0px 900px 0px'}):null;
+ const snapshots=new WeakMap();
+ function signature(x){
+  const v=stats(x),me=mine(x.code);
+  return [v.initial,v.keep,v.blocked,v.conflict,v.wows,me.choice,!!me.wow,
+   revisions.get(x).requested,revisions.notes(x).length].join('|')
+ }
+ function mount(append){
+  const limit=Math.min(groups.length,shown);
+  const cards=[],fresh=[];
+  const existing=new Map();
+  if(!append){
+   for(const card of grid.children)existing.set(card.dataset.code,card);
+   for(const code in wowButtons)delete wowButtons[code]
+  }
+  for(let i=append?mounted:0;i<limit;i++){
+   const list=groups[i],x=library?album.face(list):list[0];
+   const old=existing.get(x.code),snapshot=snapshots.get(old);
+   const state=library?signature(x):'';
+   if(library&&snapshot&&snapshot.state===state&&snapshot.list.length===list.length&&
+    list.every((item,index)=>item===snapshot.list[index])){
+    existing.delete(x.code);
+    cards.push(old);
+    wowButtons[x.code]=old.querySelector('.wow');
+    continue
+   }
+   const card=makeFrame(list,x);
+   snapshots.set(card,{list,state});
+   cards.push(card);
+   fresh.push(card.querySelector('.photo img'))
+  }
+  if(append||!grid.childElementCount){
+   const frag=document.createDocumentFragment();
+   for(const card of cards)frag.append(card);
+   grid.append(frag)
+  }else{
+   for(const card of existing.values()){
+    thumbnails?.unobserve(card.querySelector('.photo img'));
+    card.remove()
+   }
+   let cursor=grid.firstElementChild;
+   for(const card of cards){
+    if(card===cursor)cursor=cursor.nextElementSibling;
+    else grid.insertBefore(card,cursor)
+   }
+  }
+  mounted=limit;
+  for(const img of fresh){
+   if(thumbnails)thumbnails.observe(img);
+   else load(img)
+  }
+  end?.unobserve(more);
+  more.hidden=mounted>=groups.length;
+  if(!more.hidden&&!dlg.open)end?.observe(more)
+ }
+ function next(){
+  if(mounted>=groups.length||dlg.open)return;
+  shown+=pageSize();
+  mount(true)
+ }
+ function render(lists){
+  groups=lists;
+  mount(false)
+ }
+ return {render,next}
+})();
+
+function makeFrame(list,x){
+  const el=$('card').content.firstElementChild.cloneNode(true),getPart=s=>el.querySelector(s),img=getPart('img');
+  img.dataset.preview=x.src;img.alt=lucea?x.title+' · '+x.desc:x.title;
+  const photo=getPart('.photo');photo.onclick=()=>zoom(x);photo.setAttribute('aria-label',img.alt+' · '+x.code+' · Büyüt');
+  getPart('.name').textContent=x.title;getPart('.caption span').textContent=x.desc;getPart('.caption span:last-child').textContent=x.code;
+  if(library){lib.card(el,x);album.decorate(el,x,list)}
+  if(lucea){
+   getPart('.name').textContent=x.model;
+   if(coverPicker.eligible(x))getPart('.pick').after(bannerPicker.actions(x));
+   if(teams){
+    const series=document.createElement('div');series.className='series';
+    series.textContent=[x.series+' seri',x.palette,x.ref].filter(Boolean).join(' · ');
+    getPart('.name').append(series)
+   }
+   if(x.cover){
+    const tag=document.createElement('span');tag.className='original';tag.textContent='Orijinal renk';photo.append(tag)
+   }
+  }
+  const wow=wowButtons[x.code]=getPart('.wow');wowCaption(wow,x);wow.onclick=()=>toggleWow(x);
+  if(x.sourceKind){
+   const stamp=document.createElement('small');stamp.className='sourceTag';stamp.textContent=x.sourceKind;
+   getPart('.name').prepend(stamp)
+  }
+  photos.control(getPart('.download'),x);
+  pick(getPart('.pick'),x);
+  if(x.proof){const ref=document.createElement('a');ref.href=x.proof;ref.className='proofLink';ref.rel='noopener';ref.target='_blank';ref.textContent='Ürün kıyası';getPart('.download').append(ref)}
+  if(dropped&&(mine(x.code).choice==='g'||stats(x).initial==='g')){
+   const back=document.createElement('button');back.textContent='Bekleyenlere geri al';back.className='restore';
+   back.onclick=()=>{const r=mine(x.code);save(x.code,x.initialChoice?'p':'',r.note);draw()};
+   getPart('.pick').after(back)
+  }
+  revisions.card(el,x);
+  cardFooter(el,x);getPart('.write').onclick=()=>zoom(x,true);
+  if(library)album.exhibit(el,x,list);
+  return el
+}
 function draw(){
 
  if(auditPage)return cutouts.draw();
@@ -276,46 +402,7 @@ function draw(){
  $('covers').hidden=!coverPicker.active();$('covers').disabled=!coverPicker.ready();
  $('banners').hidden=!coverPicker.active();$('banners').disabled=!bannerPicker.ready();
  $('undo').disabled=!historyStack.length;
- const cards=document.createDocumentFragment();
- for(const code in wowButtons)delete wowButtons[code];
- for(const list of grouped.slice(0,shown)){
-  const x=library?album.face(list):list[0];
-  const el=$('card').content.firstElementChild.cloneNode(true),getPart=s=>el.querySelector(s),img=getPart('img');
-  img.src=x.src;img.alt=lucea?x.title+' · '+x.desc:x.title;
-  const photo=getPart('.photo');photo.onclick=()=>zoom(x);photo.setAttribute('aria-label',img.alt+' · '+x.code+' · Büyüt');
-  getPart('.name').textContent=x.title;getPart('.caption span').textContent=x.desc;getPart('.caption span:last-child').textContent=x.code;
-  if(library){lib.card(el,x);album.decorate(el,x,list)}
-  if(lucea){
-   getPart('.name').textContent=x.model;
-   if(coverPicker.eligible(x))getPart('.pick').after(bannerPicker.actions(x));
-   if(teams){
-    const series=document.createElement('div');series.className='series';
-    series.textContent=[x.series+' seri',x.palette,x.ref].filter(Boolean).join(' · ');
-    getPart('.name').append(series)
-   }
-   if(x.cover){
-    const tag=document.createElement('span');tag.className='original';tag.textContent='Orijinal renk';photo.append(tag)
-   }
-  }
-  const wow=wowButtons[x.code]=getPart('.wow');wowCaption(wow,x);wow.onclick=()=>toggleWow(x);
-  if(x.sourceKind){
-   const stamp=document.createElement('small');stamp.className='sourceTag';stamp.textContent=x.sourceKind;
-   getPart('.name').prepend(stamp)
-  }
-  photos.control(getPart('.download'),x);
-  pick(getPart('.pick'),x);
-  if(x.proof){const ref=document.createElement('a');ref.href=x.proof;ref.className='proofLink';ref.rel='noopener';ref.target='_blank';ref.textContent='Ürün kıyası';getPart('.download').append(ref)}
-  if(dropped&&(mine(x.code).choice==='g'||stats(x).initial==='g')){
-   const back=document.createElement('button');back.textContent='Bekleyenlere geri al';back.className='restore';
-   back.onclick=()=>{const r=mine(x.code);save(x.code,x.initialChoice?'p':'',r.note);draw()};
-   getPart('.pick').after(back)
-  }
-  revisions.card(el,x);
-  cardFooter(el,x);getPart('.write').onclick=()=>zoom(x,true);
-  if(library)album.exhibit(el,x,list);
-  cards.append(el)
- }
- $('grid').replaceChildren(cards);
+ pager.render(grouped);
  if(library)$('empty').textContent='Bu filtrelere uygun kayıt bulunamadı.';
  if(dropped&&!base.length)$('empty').textContent='Henüz elenen kare yok.';
  if(revisionPage&&!base.length)$('empty').textContent='Henüz revize edilecek fotoğraf yok. Fotoğrafı açıp “Revize edilecek” düğmesine dokun veya bir bölgeye not ekle.';
@@ -323,7 +410,7 @@ function draw(){
  if(mode==='banners'&&!view.length)$('empty').textContent=bannerPicker.ready()?'Bu görünümde banner yok. Fotoğrafı açıp “Banner” düğmesiyle ekleyebilirsin.':'Bannerlar yükleniyor…';
  else if(mode==='covers'&&!view.length)$('empty').textContent=coverPicker.ready()?'Bu görünümde seçilmiş kapak yok. Fotoğrafı açıp “Kapak yap” düğmesini kullanabilirsin.':'Kapaklar yükleniyor…';
  else if(lucea)$('empty').textContent='Bu filtrelere uygun kayıt bulunamadı.';
- $('empty').hidden=view.length>0;$('more').hidden=grouped.length<=shown
+ $('empty').hidden=view.length>0
 }
 function showOthers(){
  viewer.refresh();
@@ -514,7 +601,7 @@ const gridFeedback=(()=>{
  return {hide,show}
 })();
 $('undo').onclick=()=>{const prev=historyStack.pop();if(!prev)return;save(prev.code,prev.choice,prev.note,false,prev.wow);draw()};
-const reset=()=>{shown=lucea?data.length:48;draw();window.scrollTo(0,0)};
+const reset=()=>{shown=lucea?data.length:pageSize();draw();window.scrollTo(0,0)};
 for(const k of modes)$(k).onclick=()=>{mode=k;reset()};
 $('family').onchange=reset;$('model').onchange=reset;$('q').oninput=()=>{
  if(params.has('ara')){
@@ -525,7 +612,7 @@ $('family').onchange=reset;$('model').onchange=reset;$('q').oninput=()=>{
  }
  reset()
 };
-$('more').onclick=()=>{shown+=48;draw()};
+$('more').onclick=pager.next;
 function retry(){bannerPicker.sync();if(auditPage){coverPicker.sync();return revisions.sync()}if(params.get('sekme')==='eksik')return;refresh();send();revisions.sync();if(library)album.sync();coverPicker.sync()}
 $('retry').onclick=()=>{if(!data.length)location.reload();else retry()};
 window.addEventListener('online',retry);

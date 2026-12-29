@@ -909,3 +909,6 @@ dialog .nav{position:sticky;top:-16px;background:var(--bg);padding:8px 0;z-index
  }
  #app.library #gridUndo button{background:#f6f5ef;color:#1a4336;font-size:14px;font-weight:600;padding:0 15px;border:0;min-height:44px;touch-action:manipulation;border-radius:24px}
 }
+
+#grid .photo img:not([src]){opacity:0}
+#grid .photo img{content-visibility:auto}
