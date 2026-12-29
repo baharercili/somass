@@ -1,6 +1,42 @@
 [
  {
   "photo": {
+   "code": "L1744",
+   "title": "Noah 2 kapaklı gardırop · Ön görünüş",
+   "desc": "Koyu Meşe · L1734 ek açısı · Ek açılar",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Noah",
+    "Seri 25"
+   ],
+   "tags": [
+    "Koyu Meşe · L1734 ek açısı",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri25L1744",
+   "archived": false,
+   "library": false,
+   "scene": "L1734’teki giyinme bölümünde Noah gardırobun tam cephe görünüşü.",
+   "src": "kucuk/L1744.jpg",
+   "proof": "kiyas/L1744.jpg",
+   "checks": [
+    "Önden yaklaşık 445 × 870 piksel görünen dolabın oranı 95 × 185 cm katalog cephesiyle uyumlu. İki kapak, bir çekmece, dört deri kulp ve iki ön ayak görünür."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noah-2-kapakli-gardirop-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1744.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1743",
    "title": "Luna sandalye · Ön çapraz",
    "desc": "Natürel Meşe · Durable Velvet Indaco 1025 · L1733 ek açısı · Ek açılar",
