@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1722",
+   "title": "X tabure",
+   "desc": "Lale Masif Turkuaz · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "X",
+    "Seri 21"
+   ],
+   "tags": [
+    "Lale Masif Turkuaz",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri21L1722",
+   "archived": false,
+   "library": false,
+   "scene": "Kiremit rengi vestiyerle cam raf arasındaki giyinme köşesinde turkuaz X tabure. Açık renk taş zemin üzerinde yumuşak ayak gölgeleri var.",
+   "src": "kucuk/L1722.jpg",
+   "proof": "kiyas/L1722.jpg",
+   "checks": [
+    "Yedi katalog fotoğrafındaki yuvarlak oturağı, ince kenarın üst kavsini, oturak altındaki çapraz birleşimi, dört açılı ayağın kesitini ve turkuaz yüzeyin ışık altındaki tonunu karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/x-tabure-lale-masif-turkuaz"
+   ]
+  },
+  "size": {
+   "url": "tam/L1722.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1721",
    "title": "Troya sabit yemek masası",
    "desc": "Lale Masif · Tekil ürün",
