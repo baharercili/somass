@@ -1,5 +1,145 @@
 [
  {
+  "code": "L1737",
+  "title": "Vasso ahşap kahve masası",
+  "desc": "Koyu Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Vasso",
+   "Seri 24"
+  ],
+  "tags": [
+   "Koyu Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri24L1737",
+  "archived": false,
+  "library": false,
+  "scene": "Avlu ışığının vurduğu kireç taşında keten döşeme ve bakır kırmızısı pencere sediri.",
+  "src": "kucuk/L1737.jpg",
+  "proof": "kiyas/L1737.jpg",
+  "checks": [
+   "İnce kenarlı ahşap tabla, daha dar yuvarlak alt raf ve üç yassı ayağı inceledim. Ön ayaktaki koyu geçme ve sağ iç bağlantı, çapraz katalog açısıyla uyumlu."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1736",
+  "title": "Modesto 5 çekmeceli şifonyer",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Seri 24"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri24L1736",
+  "archived": false,
+  "library": false,
+  "scene": "Keten dolabının yanında açık mavi çarşaflar, vişne rengi geçiş ve taş eşik.",
+  "src": "kucuk/L1736.jpg",
+  "proof": "kiyas/L1736.jpg",
+  "checks": [
+   "Beş çekmeceyi, gizli tutma boşluklarını, iki üst köşedeki çift geçme izini ve çerçeveli sol panelin kısa ayaklara bağlandığı noktaları karşılaştırdım."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1735",
+  "title": "X tabure",
+  "desc": "Lale Masif Orta Pembe/Kırmızı · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "X",
+   "Seri 24"
+  ],
+  "tags": [
+   "Lale Masif Orta Pembe/Kırmızı",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri24L1735",
+  "archived": false,
+  "library": false,
+  "scene": "Mat yeşil duvar karoları ve terakota zeminle çevrili küçük bir kış bahçesi.",
+  "src": "kucuk/L1735.jpg",
+  "proof": "kiyas/L1735.jpg",
+  "checks": [
+   "Yuvarlak oturak, üst kenarın hafif kavisi, oturak altındaki birleşim ve dışa açılan dört ayak katalogdaki alçak bakışla karşılaştırıldı."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-orta-pembe-kirmizi"
+  ]
+ },
+ {
+  "code": "L1734",
+  "title": "Noah 2 kapaklı gardırop",
+  "desc": "Koyu Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Noah",
+   "Seri 24"
+  ],
+  "tags": [
+   "Koyu Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri24L1734",
+  "archived": false,
+  "library": false,
+  "scene": "Kırık beyaz giyinme alanında ekose bordürlü perde ve ince taşlı terrazzo.",
+  "src": "kucuk/L1734.jpg",
+  "proof": "kiyas/L1734.jpg",
+  "checks": [
+   "İki dik damarlı kapağı, yatay damarlı tek alt çekmeceyi ve dört deri kulbu katalogla karşılaştırdım. Kısa silindir ayaklar ile sol yan panel görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-kapakli-gardirop-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1733",
+  "title": "Luna sandalye",
+  "desc": "Natürel Meşe · Durable Velvet Indaco 1025 · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Luna",
+   "Seri 24"
+  ],
+  "tags": [
+   "Natürel Meşe · Durable Velvet Indaco 1025",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri24L1733",
+  "archived": false,
+  "library": false,
+  "scene": "Şeftali tonlu pencere girintisinde ahşap kepenk ve yandan süzülen ışık.",
+  "src": "kucuk/L1733.jpg",
+  "proof": "kiyas/L1733.jpg",
+  "checks": [
+   "Indaco 1025 kadife ve dört ürün açısıyla karşılaştırıldı. Arkadaki tek meşe kayıt, altında devam eden döşeme, yan kuşak kavisi ve dört ayağın yönü korunuyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810397457"
+  ]
+ },
+ {
   "code": "L1731",
   "title": "Henlow ilaveli yemek masası 145-185 cm",
   "desc": "Natürel Meşe · Tekil ürün",
