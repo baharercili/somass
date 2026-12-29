@@ -1,5 +1,145 @@
 [
  {
+  "code": "L1722",
+  "title": "X tabure",
+  "desc": "Lale Masif Turkuaz · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "X",
+   "Seri 21"
+  ],
+  "tags": [
+   "Lale Masif Turkuaz",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri21L1722",
+  "archived": false,
+  "library": false,
+  "scene": "Kiremit rengi vestiyerle cam raf arasındaki giyinme köşesinde turkuaz X tabure. Açık renk taş zemin üzerinde yumuşak ayak gölgeleri var.",
+  "src": "kucuk/L1722.jpg",
+  "proof": "kiyas/L1722.jpg",
+  "checks": [
+   "Yedi katalog fotoğrafındaki yuvarlak oturağı, ince kenarın üst kavsini, oturak altındaki çapraz birleşimi, dört açılı ayağın kesitini ve turkuaz yüzeyin ışık altındaki tonunu karşılaştırdım."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-turkuaz"
+  ]
+ },
+ {
+  "code": "L1721",
+  "title": "Troya sabit yemek masası",
+  "desc": "Lale Masif · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Troya",
+   "Seri 21"
+  ],
+  "tags": [
+   "Lale Masif",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri21L1721",
+  "archived": false,
+  "library": false,
+  "scene": "Kavisli tarçın rengi duvar ve taş döşeme arasında Troya. Tablada taze yeşilliklerle bir pazar filesi, duvarda yaprak gölgeleri.",
+  "src": "kucuk/L1721.jpg",
+  "proof": "kiyas/L1721.jpg",
+  "checks": [
+   "Sekiz katalog görselindeki sabit tablanın kesintisiz yüzeyini, incelen kenarlarını, köşe dönüşünü, kısa kenar kaydını ve dışa açılan dört ayağın zeminle temasını karşılaştırdım."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/troya-sabit-yemek-masasi-lale-masif"
+  ]
+ },
+ {
+  "code": "L1720",
+  "title": "Noir geniş kitaplık",
+  "desc": "Siyah · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Noir",
+   "Seri 21"
+  ],
+  "tags": [
+   "Siyah",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri21L1720",
+  "archived": false,
+  "library": false,
+  "scene": "Açık mavi zeminde siyah Noir kitaplık. Sarı geçitten odanın üst kotu görünüyor. Raflarda leylak tonunda dosyalar ve kiremit rengi bir kutu var.",
+  "src": "kucuk/L1720.jpg",
+  "proof": "kiyas/L1720.jpg",
+  "checks": [
+   "Üç katalog açısını kullanarak beş yuvarlak uçlu rafı, dört açık bölmeyi, öndeki iki dikmenin yuvarlatılmış uçlarını, arka taşıyıcıların yerini ve siyah yüzeyin dokusunu kontrol ettim."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noir-genis-kitaplik-siyah"
+  ]
+ },
+ {
+  "code": "L1718",
+  "title": "Orden kiler dolabı",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Orden",
+   "Seri 21"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri21L1718",
+  "archived": false,
+  "library": false,
+  "scene": "Fıstık yeşili duvarın önünde Orden. Buzlu camın yanında mavi servis arabası, tezgâh tarafında bakır tava.",
+  "src": "kucuk/L1718.jpg",
+  "proof": "kiyas/L1718.jpg",
+  "checks": [
+   "On altı görünümle kapalı gövdenin oranını, girintili düz sol yan paneli, iki kapaktaki altışar ince kanalı, çift kulpu, meşe üst kayıtları ve köşelerdeki kare ayakları karşılaştırdım."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1719",
+  "title": "Hiera karyola 160x200 cm",
+  "desc": "Koyu Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Hiera",
+   "Seri 21"
+  ],
+  "tags": [
+   "Koyu Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri21L1719",
+  "archived": false,
+  "library": false,
+  "scene": "Koyu meşe Hiera, jaluziden süzülen ışık altında açık mavi nevresim ve safran örtüyle. Giyinme nişindeki leylak tonuna yeşil gömlek eşlik ediyor.",
+  "src": "kucuk/L1719.jpg",
+  "proof": "kiyas/L1719.jpg",
+  "checks": [
+   "Yedi katalog görünümünü esas aldım. Karşı köşeden görünen kesintisiz başlık, düz yan kayıt, ayak ucundaki içe oturan panel, iki köşe dikmesi ve döşeme boşluğu Hiera ile uyumlu."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-karyola-koyu-mese"
+  ]
+ },
+ {
   "code": "L1717",
   "title": "Moris büyük bank 40x150 cm",
   "desc": "Natürel Meşe · Tekil ürün",
