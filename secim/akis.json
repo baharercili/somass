@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1754",
+   "title": "Moris büyük bank · Sol çapraz",
+   "desc": "Koyu meşe · 150 cm · L1749 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Moris",
+    "Seri 27"
+   ],
+   "tags": [
+    "Koyu meşe · 150 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri27L1754",
+   "roomParent": "L1749",
+   "archived": false,
+   "library": false,
+   "scene": "L1749’daki antrenin karo kaplı ucundan, mavi atkının kaldığı yöne doğru sol çapraz bakış.",
+   "src": "kucuk/L1754.jpg",
+   "proof": "kiyas/L1754.jpg",
+   "checks": [
+    "Moris · Oturma tablasının köşe dönüşünü, dört düz ayağı ve öndeki ayağın kenara geçtiği çentik ile oval ahşap tapayı yedi katalog fotoğrafıyla karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moris-buyuk-bank-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1754.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1753",
    "title": "Moby çalışma masası · Üstten ön açı",
    "desc": "Natürel meşe · Yeşil linolyum · L1748 ek açısı",
