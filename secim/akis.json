@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1752",
+   "title": "Diamond 120 · Luna · Fluted 160",
+   "desc": "Natürel meşe · Bosco 1020 · Özel kombin · Yemek odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yemek odası",
+    "Diamond",
+    "Luna",
+    "Fluted",
+    "Seri 26"
+   ],
+   "tags": [
+    "Natürel meşe · Bosco 1020 · Özel kombin",
+    "Yemek odası",
+    "Stilize"
+   ],
+   "cover": "seri26L1752",
+   "archived": false,
+   "library": false,
+   "scene": "Tarçın rengi perde, koyu mavi geçiş ve gün ışığı alan meşe parkeli yemek odası.",
+   "src": "kucuk/L1752.jpg",
+   "proof": "kiyas/L1752.jpg",
+   "checks": [
+    "Diamond · Yuvarlak tablayı, iki katmanlı kenarı ve merkezden dört yana açılan ayakları karşılaştırdım. Tabaklar damar yönünün bir kısmını örtüyor.",
+    "Luna · Öndeki sandalyenin açık meşe sırt kaydını ve kavisini, yan profili ve Bosco 1020 kadife rengini kontrol ettim.",
+    "Fluted · Geniş dikey yivler ile sağdaki içerlek ahşap ayağı karşılaştırdım. Sol uç ve alt bölümün bir kısmı sandalyelerin arkasında kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810266385",
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1752.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1751",
    "title": "Shizen orta ve yan sehpa",
    "desc": "Koyu meşe · 120 × 72 ve 40 × 40 cm · Özel kombin · Sehpa takımı",
