@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1756",
+   "title": "Shizen yan sehpa · Üst çapraz",
+   "desc": "Koyu meşe · 40 cm · L1751 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Shizen",
+    "Seri 27"
+   ],
+   "tags": [
+    "Koyu meşe · 40 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri27L1756",
+   "roomParent": "L1751",
+   "archived": false,
+   "library": false,
+   "scene": "L1751’deki kanepenin sağ ucundan, kırmızı cam kâsenin durduğu sehpaya doğru üst çapraz bakış.",
+   "src": "kucuk/L1756.jpg",
+   "proof": "kiyas/L1756.jpg",
+   "checks": [
+    "Shizen yan sehpa · Dört katalog fotoğrafındaki yuvarlatılmış kare tablayı, dışa açılan ince ayakları ve kare alt rafı kontrol ettim. Arka ayağın zemine değdiği yer rafın arkasında kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/shizen-yan-sehpa-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1756.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1755",
    "title": "Hiera komodin · Sol çapraz",
    "desc": "Koyu meşe · 45 cm · L1750 ek açısı",
