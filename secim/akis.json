@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1735",
+   "title": "X tabure",
+   "desc": "Lale Masif Orta Pembe/Kırmızı · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "X",
+    "Seri 24"
+   ],
+   "tags": [
+    "Lale Masif Orta Pembe/Kırmızı",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri24L1735",
+   "archived": false,
+   "library": false,
+   "scene": "Mat yeşil duvar karoları ve terakota zeminle çevrili küçük bir kış bahçesi.",
+   "src": "kucuk/L1735.jpg",
+   "proof": "kiyas/L1735.jpg",
+   "checks": [
+    "Yuvarlak oturak, üst kenarın hafif kavisi, oturak altındaki birleşim ve dışa açılan dört ayak katalogdaki alçak bakışla karşılaştırıldı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/x-tabure-lale-masif-orta-pembe-kirmizi"
+   ]
+  },
+  "size": {
+   "url": "tam/L1735.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1734",
    "title": "Noah 2 kapaklı gardırop",
    "desc": "Koyu Meşe · Tekil ürün",
