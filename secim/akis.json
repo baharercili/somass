@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1753",
+   "title": "Moby çalışma masası · Üstten ön açı",
+   "desc": "Natürel meşe · Yeşil linolyum · L1748 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Moby",
+    "Seri 27"
+   ],
+   "tags": [
+    "Natürel meşe · Yeşil linolyum",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri27L1753",
+   "roomParent": "L1748",
+   "archived": false,
+   "library": false,
+   "scene": "L1748’deki kiremit zeminli çalışma köşesi. Üstten bakışta yeşil tabla ve kenar birleşimi öne çıkıyor.",
+   "src": "kucuk/L1753.jpg",
+   "proof": "kiyas/L1753.jpg",
+   "checks": [
+    "Moby · Altı katalog açısıyla yeşil linolyumun meşe sınırını, sol çekmecenin yüzünü ve soldaki ayağın birleşimini karşılaştırdım. Yakın planda sağ uç kadraj dışında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-yesil-linolyum"
+   ]
+  },
+  "size": {
+   "url": "tam/L1753.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1752",
    "title": "Diamond 120 · Luna · Fluted 160",
    "desc": "Natürel meşe · Bosco 1020 · Özel kombin · Yemek odası",
