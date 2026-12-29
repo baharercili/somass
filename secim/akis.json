@@ -1,6 +1,44 @@
 [
  {
   "photo": {
+   "code": "L1738",
+   "title": "Noah karyola ve iki komodin",
+   "desc": "Koyu meşe · 160 × 200 cm · Yatak odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yatak odası",
+    "Noah",
+    "Seri 25"
+   ],
+   "tags": [
+    "Koyu meşe · 160 × 200 cm",
+    "Yatak odası",
+    "Stilize"
+   ],
+   "cover": "seri25L1738",
+   "archived": false,
+   "library": false,
+   "scene": "Kiremit rengi duvar, koyu mavi geçiş ve amber camla çevrili yatak odası.",
+   "src": "kucuk/L1738.jpg",
+   "proof": "kiyas/L1738.jpg",
+   "checks": [
+    "160 × 200 cm ahşap başlıklı Noah karyolanın yan dikmeleri, yatay damarı ve ayak ucundaki içeri alınmış yuvarlak ayaklar katalogla uyumlu.",
+    "İki komodinde de ikişer çekmece, dört küçük deri kulp ve silindir ayaklar seçiliyor. Yorgan iki komodinin iç köşelerini kısmen örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noah-karyola-ahsap-baslik-koyu-mese?variant=53143516283153",
+    "https://so-mass.com/products/noah-2-cekmeceli-komodin-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1738.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1737",
    "title": "Vasso ahşap kahve masası",
    "desc": "Koyu Meşe · Tekil ürün",
