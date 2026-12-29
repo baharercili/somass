@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1762",
+   "title": "Diamond 180 · Luna · Cut Out 158",
+   "desc": "Koyu meşe · Durable Velvet Amarena 1023 · Özel kombin · Yemek odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yemek odası",
+    "Diamond",
+    "Luna",
+    "Cut",
+    "Seri 28"
+   ],
+   "tags": [
+    "Koyu meşe · Durable Velvet Amarena 1023",
+    "Yemek odası",
+    "Stilize"
+   ],
+   "cover": "seri28L1762",
+   "archived": false,
+   "library": false,
+   "scene": "Yemek alanı sağdaki aydınlık mutfağa açılıyor. Zeytin yeşili perde ve bronz sarkıt vişne tonlu kadifeyi tamamlıyor. Lale dolu cam vazo konsolun solunda.",
+   "src": "kucuk/L1762.jpg",
+   "proof": "kiyas/L1762.jpg",
+   "checks": [
+    "Diamond 180 · Dikdörtgen tablanın katmanlı kenarı, içerideki boyuna kayıt ve iki yana açılan ayaklar çaprazdan seçiliyor. Uzak ayakları sandalyeler kısmen örtüyor.",
+    "Luna · Dört sandalyede Amarena 1023 vişne tonu, oturuma kesintisiz dönen sırt ve koyu meşe iskelet görülüyor. Sağdaki iki sandalyede arka kayıt açıkça seçiliyor.",
+    "Cut Out 158 · Sol yan panel, dört dik kapak, ikili kapakların üstündeki iki yarım daire ve alçak ayaklar görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/diamond-sabit-yemek-masasi-180-cm-koyu-mese",
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813248273",
+    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1762.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1761",
    "title": "Watkins TV ünitesi ve Baylor camlı sehpa",
    "desc": "Natürel meşe · 210 cm ve Ø90 cm · Özel kombin · Yaşam odası",
