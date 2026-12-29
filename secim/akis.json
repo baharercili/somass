@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1699",
+   "title": "Laodikya kanepe sehpa",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Laodikya",
+    "Seri 17"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri17L1699",
+   "archived": false,
+   "library": false,
+   "scene": "Bordo kanepenin önünde zeytin yeşili sıva, çizgili keten ve koyu yeşil yün halı.",
+   "src": "kucuk/L1699.jpg",
+   "proof": "kiyas/L1699.jpg",
+   "checks": [
+    "Laodikya’nın iki kısa kenarındaki ince ahşap çıtalar, iki dikme, koyu renkli iki bağlantılı kayıt ve öne doğru incelen ayaklar altı katalog fotoğrafıyla karşılaştırıldı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/laodikya-kanepe-sehpa-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1699.jpg",
+   "w": 1817,
+   "h": 2272
+  }
+ },
+ {
+  "photo": {
    "code": "L1698",
    "title": "Modesto 4 çekmeceli şifonyer",
    "desc": "Natürel Meşe · Tekil ürün",
