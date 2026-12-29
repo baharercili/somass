@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1713",
+   "title": "Silva alçak camlı vitrin",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Silva",
+    "Seri 20"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri20L1713",
+   "archived": false,
+   "library": false,
+   "scene": "Vişne rengi lake geçidin yanındaki koyu meşe Silva vitrinde, ince cam raflardan süzülen yan ışık.",
+   "src": "kucuk/L1713.jpg",
+   "proof": "kiyas/L1713.jpg",
+   "checks": [
+    "On sekiz katalog görünümüyle iki camlı kapağı, merkezdeki küçük ahşap kulpları, pirinç menteşeleri, iki cam rafı, sol paneli ve köşelerden inen yuvarlak ayakları karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/silva-alcak-camli-vitrin-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1713.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1712",
    "title": "Folde katlanır masa",
    "desc": "Natürel Meşe · Tekil ürün",
