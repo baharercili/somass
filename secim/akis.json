@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1726",
+   "title": "Noah 6 çekmeceli şifonyer",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Noah",
+    "Seri 22"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri22L1726",
+   "archived": false,
+   "library": false,
+   "scene": "Giyinme odasında soluk pembe taş, ince tülün arkasında mandalina tonunda bir gömlek ve natürel meşe.",
+   "src": "kucuk/L1726.jpg",
+   "proof": "kiyas/L1726.jpg",
+   "checks": [
+    "İki sütunda altı çekmece, daha sığ üst sıra, altı koyu düğme ve ortadaki destek dahil beş silindirik ayak seçiliyor. Yatay ön damarlar ile dikey yan yüzey uyumlu. Perspektif hesaba katıldığında en ve derinliğin oranı yaklaşık 3,03. Katalogda bu oran 145/48, yani 3,02."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noah-6-cekmeceli-sifonyer-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1726.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1725",
    "title": "Breeze askılık",
    "desc": "Orta Koyu Yeşil · Tekil ürün",
