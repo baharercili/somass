@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1716",
+   "title": "Luma - yün ve jüt karışımlı el dokuma halı",
+   "desc": "Gri Krem · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Luma",
+    "Seri 20"
+   ],
+   "tags": [
+    "Gri Krem",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri20L1716",
+   "archived": false,
+   "library": false,
+   "scene": "Açık ahşap döşemeli okuma odasında, tütün rengi deri koltuğun yanında Luma. Petrol mavisi örtü ile karamelli tonları dengeleyen yandan ışık.",
+   "src": "kucuk/L1716.jpg",
+   "proof": "kiyas/L1716.jpg",
+   "checks": [
+    "On bir katalog fotoğrafındaki kısa kenar perspektifini, krem bordürün genişliğini, yatay gri ve bej lifleri, düz köşe bitişini ve zemine oturuşu karşılaştırdım. Sol üstte koltuk ayağı kenarın küçük bir bölümünü örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luma-yun-ve-jut-karisimli-el-dokuma-hali-gri-krem"
+   ]
+  },
+  "size": {
+   "url": "tam/L1716.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1715",
    "title": "Shizen yan sehpa",
    "desc": "Koyu Meşe · Tekil ürün",
