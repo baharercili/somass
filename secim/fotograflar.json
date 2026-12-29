@@ -1,5 +1,311 @@
 [
  {
+  "code": "L1747",
+  "title": "Vasso ahşap kahve masası · Alçak cephe",
+  "desc": "Koyu Meşe · L1737 ek açısı · Ek açılar",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Vasso",
+   "Seri 25"
+  ],
+  "tags": [
+   "Koyu Meşe · L1737 ek açısı",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri25L1747",
+  "archived": false,
+  "library": false,
+  "scene": "L1737’deki salonda Vasso’nun ön ayağı ortada, alt raf bağlantıları iki yanda.",
+  "src": "kucuk/L1747.jpg",
+  "proof": "kiyas/L1747.jpg",
+  "checks": [
+   "Katalogdaki cepheye göre üç yassı ayak, alttaki dairesel raf, ön geçme ve tabla dudağı uyumlu. Mekân kadrajı ana kareyle çok yakın, sehpanın yönü değişiyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1746",
+  "title": "Modesto 5 çekmeceli şifonyer · Ön görünüş",
+  "desc": "Natürel Meşe · L1736 ek açısı · Ek açılar",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Modesto",
+   "Seri 25"
+  ],
+  "tags": [
+   "Natürel Meşe · L1736 ek açısı",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri25L1746",
+  "archived": false,
+  "library": false,
+  "scene": "L1736’daki nişte Modesto’nun beş çekmecesi ve köşe birleşimlerine tam karşıdan bakış.",
+  "src": "kucuk/L1746.jpg",
+  "proof": "kiyas/L1746.jpg",
+  "checks": [
+   "Cephedeki yaklaşık 338 × 701 piksel silüeti 55 × 115 cm ile karşılaştırdım. Her iki dikmede üstte ikişer geçme izi, beş çekmece ve gömme tutma aralıkları korunuyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1745",
+  "title": "X tabure · Üst çapraz",
+  "desc": "Lale Masif Orta Pembe/Kırmızı · L1735 ek açısı · Ek açılar",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "X",
+   "Seri 25"
+  ],
+  "tags": [
+   "Lale Masif Orta Pembe/Kırmızı · L1735 ek açısı",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri25L1745",
+  "archived": false,
+  "library": false,
+  "scene": "L1735’teki kış bahçesinde yuvarlak oturağa yukarıdan çapraz bakış.",
+  "src": "kucuk/L1745.jpg",
+  "proof": "kiyas/L1745.jpg",
+  "checks": [
+   "Oturma yüzünün ince yuvarlatılmış kenarını, dört ayağın açılımını ve boya tonunu katalogla karşılaştırdım. Üst yüzey yansıyan pencere ışığında daha açık görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-orta-pembe-kirmizi"
+  ]
+ },
+ {
+  "code": "L1744",
+  "title": "Noah 2 kapaklı gardırop · Ön görünüş",
+  "desc": "Koyu Meşe · L1734 ek açısı · Ek açılar",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Noah",
+   "Seri 25"
+  ],
+  "tags": [
+   "Koyu Meşe · L1734 ek açısı",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri25L1744",
+  "archived": false,
+  "library": false,
+  "scene": "L1734’teki giyinme bölümünde Noah gardırobun tam cephe görünüşü.",
+  "src": "kucuk/L1744.jpg",
+  "proof": "kiyas/L1744.jpg",
+  "checks": [
+   "Önden yaklaşık 445 × 870 piksel görünen dolabın oranı 95 × 185 cm katalog cephesiyle uyumlu. İki kapak, bir çekmece, dört deri kulp ve iki ön ayak görünür."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-kapakli-gardirop-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1743",
+  "title": "Luna sandalye · Ön çapraz",
+  "desc": "Natürel Meşe · Durable Velvet Indaco 1025 · L1733 ek açısı · Ek açılar",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Luna",
+   "Seri 25"
+  ],
+  "tags": [
+   "Natürel Meşe · Durable Velvet Indaco 1025 · L1733 ek açısı",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri25L1743",
+  "archived": false,
+  "library": false,
+  "scene": "L1733’ün pencere tarafına geçerek Luna’nın oturumunu ve ön yüzünü gösteren ek açı.",
+  "src": "kucuk/L1743.jpg",
+  "proof": "kiyas/L1743.jpg",
+  "checks": [
+   "Indaco 1025 numunesiyle ve ilk kareyle karşılaştırdım. Işık alan kadife daha açık mavi görünüyor. Oturum kıvrımı, kavisli yan kuşak ve arkaya açılan ayaklar uyumlu."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810397457"
+  ]
+ },
+ {
+  "code": "L1742",
+  "title": "Linea orta sehpa · Watkins kitaplık",
+  "desc": "Koyu meşe · Özel kombin · Orta sehpa ve kitaplık",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Orta sehpa ve kitaplık",
+   "Linea",
+   "Watkins",
+   "Seri 25"
+  ],
+  "tags": [
+   "Koyu meşe · Özel kombin",
+   "Orta sehpa ve kitaplık",
+   "Stilize"
+  ],
+  "cover": "seri25L1742",
+  "archived": false,
+  "library": false,
+  "scene": "Puslu mavi zeminli okuma alanında açık raflı Watkins ve önünde Linea.",
+  "src": "kucuk/L1742.jpg",
+  "proof": "kiyas/L1742.jpg",
+  "checks": [
+   "Linea’nın ince pahlı çevresi, yuvarlak hatlı asimetrik tablası, alt kuşakları ve dört ayağı tam kadrajda.",
+   "Watkins’in üç sıradaki altı açıklığı, sağ-sol-sağ bölücüleri ve ortak tutamaklı iki kapağı cepheyle karşılaştırıldı. Sağ ayağın bir kısmı sehpanın arkasında kalıyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/linea-orta-sehpa-koyu-mese",
+   "https://so-mass.com/products/watkins-kitaplik-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1741",
+  "title": "Avila berjer ve TV ünitesi · Shizen yan sehpa",
+  "desc": "Natürel meşe · Dokulu bej · Özel kombin · Yaşam odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam odası",
+   "Avila",
+   "Shizen",
+   "Seri 25"
+  ],
+  "tags": [
+   "Natürel meşe · Dokulu bej · Özel kombin",
+   "Yaşam odası",
+   "Stilize"
+  ],
+  "cover": "seri25L1741",
+  "archived": false,
+  "library": false,
+  "scene": "Üst pencereli oturma odasında iki berjer, aralarında yan sehpa ve arkada TV ünitesi.",
+  "src": "kucuk/L1741.jpg",
+  "proof": "kiyas/L1741.jpg",
+  "checks": [
+   "Avila 180’in iki dış kapağı, kablo çıkışlı orta açıklığı, tek çekmecesi ve orta desteği görülebiliyor.",
+   "İki Avila berjerin yan ve arka açılarını karşılaştırdım. Açık yan iskelet, geriye eğimli ayak ve kesintisiz kolçak çizgisi korunuyor.",
+   "Shizen yan sehpada yuvarlatılmış kare tabla, alttaki daha küçük raf ve dört ince ayak seçiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-180-cm-naturel-mese",
+   "https://so-mass.com/products/avila-berjer-naturel-mese?variant=53480585691409",
+   "https://so-mass.com/products/shizen-yan-sehpa-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1739",
+  "title": "Henlow 160 · Luna · Cut Out 158",
+  "desc": "Natürel meşe · Amarena 1023 · Özel kombin · Yemek odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Henlow",
+   "Luna",
+   "Cut",
+   "Seri 25"
+  ],
+  "tags": [
+   "Natürel meşe · Amarena 1023 · Özel kombin",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "cover": "seri25L1739",
+  "archived": false,
+  "library": false,
+  "scene": "Keten perdeli yemek köşesinde zeytin renkli denizlik ve balıksırtı parke.",
+  "src": "kucuk/L1739.jpg",
+  "proof": "kiyas/L1739.jpg",
+  "checks": [
+   "Henlow 160 sabit masanın yuvarlatılmış ince tablasını, kuşağını ve incelen ayaklarını kontrol ettim. Sol ön ayağı sandalye örtüyor.",
+   "Dört Luna sayıldı. İki sırtın alt kaydı ve yan kavisiyle Amarena 1023 kadifenin kısa havı, renk numunesi ve katalogla karşılaştırıldı.",
+   "Cut Out 158 konsolun dört dik damarlı kapağı, iki yarım daire oyuğu, sol yan paneli ve görünen ayağı çapraz katalog açısıyla uyumlu."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810331921",
+   "https://so-mass.com/products/cut-out-konsol-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1740",
+  "title": "Laodikya üçlü zigon sehpa",
+  "desc": "Natürel meşe · Üç boy · Sehpa takımı",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Sehpa takımı",
+   "Laodikya",
+   "Seri 25"
+  ],
+  "tags": [
+   "Natürel meşe · Üç boy",
+   "Sehpa takımı",
+   "Stilize"
+  ],
+  "cover": "seri25L1740",
+  "archived": false,
+  "library": false,
+  "scene": "Yarı saydam cam geçişin önünde keten kolçak ve yumuşak zemin yansımaları.",
+  "src": "kucuk/L1740.jpg",
+  "proof": "kiyas/L1740.jpg",
+  "checks": [
+   "Üç farklı boyun iç içe geçişini, tabla kenarlarındaki yükseltileri, ahşap yan kayıtları ve ayakların açısını aynı yöndeki katalog karesiyle karşılaştırdım."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/laodikya-zigon-sehpa-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1738",
+  "title": "Noah karyola ve iki komodin",
+  "desc": "Koyu meşe · 160 × 200 cm · Yatak odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Noah",
+   "Seri 25"
+  ],
+  "tags": [
+   "Koyu meşe · 160 × 200 cm",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "cover": "seri25L1738",
+  "archived": false,
+  "library": false,
+  "scene": "Kiremit rengi duvar, koyu mavi geçiş ve amber camla çevrili yatak odası.",
+  "src": "kucuk/L1738.jpg",
+  "proof": "kiyas/L1738.jpg",
+  "checks": [
+   "160 × 200 cm ahşap başlıklı Noah karyolanın yan dikmeleri, yatay damarı ve ayak ucundaki içeri alınmış yuvarlak ayaklar katalogla uyumlu.",
+   "İki komodinde de ikişer çekmece, dört küçük deri kulp ve silindir ayaklar seçiliyor. Yorgan iki komodinin iç köşelerini kısmen örtüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-karyola-ahsap-baslik-koyu-mese?variant=53143516283153",
+   "https://so-mass.com/products/noah-2-cekmeceli-komodin-koyu-mese"
+  ]
+ },
+ {
   "code": "L1737",
   "title": "Vasso ahşap kahve masası",
   "desc": "Koyu Meşe · Tekil ürün",
