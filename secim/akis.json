@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1758",
+   "title": "Avila düz kitaplık ve Moris küçük bank",
+   "desc": "Koyu meşe · Özel kombin · Kitaplık ve bank",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Kitaplık ve bank",
+    "Avila",
+    "Moris",
+    "Seri 28"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "Kitaplık ve bank",
+    "Stilize"
+   ],
+   "cover": "seri28L1758",
+   "archived": false,
+   "library": false,
+   "scene": "Petrol mavisi okuma köşesi, ahşap jaluzi ve safran renkli keten.",
+   "src": "kucuk/L1758.jpg",
+   "proof": "kiyas/L1758.jpg",
+   "checks": [
+    "Avila 98 · Beş katta on göz, küçük arkalıklar üstten sağ, sol, sağ, sol, sağ sırasını koruyor. İnce çerçeve ve kısa eğimli ayaklar görülüyor.",
+    "Moris 110 · Pencere boyunca duran bankın yuvarlatılmış oturumu, uzun kenara gömülü oval ayak uçları ve koyu tapaları önden görülebiliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/avila-duz-kitaplik-koyu-mese",
+    "https://so-mass.com/products/moris-kucuk-bank-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1758.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1757",
    "title": "Fluted konsol · Sol çapraz",
    "desc": "Natürel meşe · 160 cm · L1752 ek açısı",
