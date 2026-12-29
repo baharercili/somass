@@ -73,6 +73,7 @@ const revisions=(()=>{
   }catch{saveError=code+' kaydedilemedi. Bağlantını kontrol edip tekrar dene.'}
   finally{
    busy.delete(code);errors();draw();
+   if(saveError&&typeof viewer!=='undefined')viewer.notice(saveError);
    if(active===x){
     render();
     if(library)album.modal(x);
@@ -128,6 +129,7 @@ const revisions=(()=>{
   for(const [css,k] of [['left','x'],['top','y'],['width','w'],['height','h']])el.style[css]=m[k]/100+'%'
  }
  function highlight(id,fromImage){
+  if(typeof viewer!=='undefined'&&viewer.enabled())viewer.panel(fromImage);
   selected=id;
   for(const el of document.querySelectorAll('#zoom [data-mark]'))el.classList.toggle('selected',el.dataset.mark===id);
   const selector=fromImage?'#markList .markRow':'#regions .region';
@@ -179,16 +181,19 @@ const revisions=(()=>{
    const box=document.createElement('div');box.className='region draft';position(box,draft);layer.append(box)
   }
   for(const el of document.querySelectorAll('#zoom [data-mark]'))el.classList.toggle('selected',el.dataset.mark===selected);
-  sizeLayer()
+  sizeLayer();
+  if(typeof viewer!=='undefined')viewer.refresh()
  }
  function resetEditor(){
   draft=drag=null;drawing=false;field.value='';selected='';
   layer.removeAttribute('tabindex')
  }
  function focusEditor(){
+  if(typeof viewer!=='undefined')viewer.panel(true);
   field.focus({preventScroll:true});$('editor').scrollIntoView({block:'nearest'})
  }
  function begin(){
+  if(typeof viewer!=='undefined')viewer.panel(false);
   drawing=true;selected='';render();
   layer.tabIndex=0;
   layer.focus({preventScroll:true});

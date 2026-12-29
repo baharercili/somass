@@ -88,7 +88,8 @@ const photos=(()=>{
   const button=box.querySelector('button');
   button.disabled=true;button.textContent='Tam boy yükleniyor…';
   img.setAttribute('aria-busy','true');
-  img.removeAttribute('src');
+  if(typeof viewer!=='undefined'&&viewer.enabled())img.src=x.src;
+  else img.removeAttribute('src');
   const timeout=setTimeout(()=>item.abort.abort(),60000);
   try{
    const file=await load(x,item.abort.signal);

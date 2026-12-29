@@ -153,7 +153,7 @@ async function send(){
    if(results.some(r=>r.status==='rejected'))throw Error()
   }
   failed=false
- }catch{failed=true}
+ }catch{failed=true;viewer.notice('Ortak kayıt bekliyor. Bağlantını kontrol et.')}
  finally{sending=false;syncStatus();if(dlg.open&&current&&$('note').value.trim()===mine(current.code).note)noteStatus()}
 }
 function noteStatus(){
@@ -178,13 +178,22 @@ function choose(x,choice){
  draw();
  if(dlg.open){
   if(!view.length)dlg.close();
-  else zoom(view.includes(x)?x:view[Math.min(Math.max(i,0),view.length-1)],false,true)
+  else if(viewer.enabled()&&view.includes(x)){
+   pick($('pick'),x);$('note').value=mine(x.code).note;
+   noteStatus();showOthers();wowCaption($('wowZoom'),x);
+   album.modal(x);revisions.open(x,false);
+   $('pos').textContent=(view.indexOf(x)+1)+' / '+view.length
+  }else{
+   zoom(view.includes(x)?x:view[Math.min(Math.max(i,0),view.length-1)],false,true);
+   if(x!==current)viewer.notice(x.code+' · '+label(choice))
+  }
  }
 }
 function pick(el,x){
  el.replaceChildren();
  for(const v of ['k','g']){
-  const b=document.createElement('button');b.className=v;b.textContent=(v==='k'?'✓ ':'✕ ')+label(v);
+  const b=document.createElement('button');b.className=v;const icon=document.createElement('span');icon.className='pickIcon';icon.setAttribute('aria-hidden','true');
+  icon.textContent=v==='k'?'✓':'✕';b.append(icon,' '+label(v));
   const fallback=stats(x).initial;
   const active=(mine(x.code).choice||fallback)===v;
   if(active&&fallback)b.title=fallback==='g'?'Kontrol edilen klasörde yok':'Kontrol edilen klasörde var';
@@ -315,6 +324,7 @@ function draw(){
  $('empty').hidden=view.length>0;$('more').hidden=grouped.length<=shown
 }
 function showOthers(){
+ viewer.refresh();
  const box=$('others');box.replaceChildren();
  const rows=others(current.code);
  if(current.initialChoice){
@@ -351,6 +361,7 @@ function zoom(x,focus=false,checked=false){
  }
  if(!dlg.open)dlg.showModal();
  revisions.open(x,focus==='mark');
+ viewer.show(x,focus);
  dlg.scrollTop=0;
  if(focus===true){$('note').focus();$('note').scrollIntoView({block:'center'})}
 }
@@ -361,7 +372,7 @@ function saveNote(){
  else if(!revisions.editing()&&(!library||lib.allowLeave()))dlg.close()
 }
 function step(n){
- if(!view.length)return;
+ if(!view.length||(view.length===1&&view[0]===current))return;
  const idx=view.indexOf(current);
  if($('note').value.trim()!==mine(current.code).note&&!window.confirm('Kaydetmediğin notu silip diğer görsele geçmek istiyor musun?'))return;
  if(view.length)zoom(view[(idx+n+view.length)%view.length])
@@ -372,28 +383,111 @@ $('wowZoom').onclick=()=>toggleWow(current);
 $('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
 function closeCheck(){if(!revisions.canLeave()||library&&!lib.allowLeave())return false;return !current||$('note').value.trim()===mine(current.code).note||window.confirm('Kaydetmediğin notu silip kapatmak istiyor musun?')}
 $('close').onclick=()=>{if(closeCheck())dlg.close()};
-dlg.oncancel=e=>{if(!closeCheck())e.preventDefault()};
+dlg.oncancel=e=>{
+ if(dlg.classList.contains('showInfo')){e.preventDefault();viewer.dismiss();return}
+ if(viewer.enabled()&&$('regions').classList.contains('drawing')){e.preventDefault();$('stopDrawing').click();return}
+ if(!closeCheck())e.preventDefault()
+};
 dlg.onclose=()=>{
+ viewer.reset();
  revisions.close();
  photos.close();
  if(library)lib.close();
  current=null;draw()
 };
 dlg.onkeydown=e=>{
- if(e.target.matches('textarea,input')||revisions.editing()||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(dlg.classList.contains('showInfo')||e.target.matches('textarea,input')||revisions.editing()||e.altKey||e.metaKey||e.ctrlKey)return;
  if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);
  if(auditPage)return;
  if(!e.repeat&&['g','k'].includes(e.key))choose(current,e.key)
  if(!e.repeat&&e.key.toLowerCase()==='w')toggleWow(current)
 };
-let touchStart;
-$('big').ontouchstart=e=>{touchStart=e.touches.length===1?e.touches[0]:null};
-$('big').ontouchend=e=>{
- if(!touchStart||e.touches.length||auditPage&&$('auditViewport').classList.contains('magnified'))return;
- const dx=e.changedTouches[0].clientX-touchStart.clientX,dy=e.changedTouches[0].clientY-touchStart.clientY;
- if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.4)step(dx>0?-1:1);
- touchStart=null
-};
+// Keep the same pick and WOW controls (and their record IDs) in both layouts.
+const viewer=(()=>{
+ const phone=matchMedia('(max-width: 760px), (max-height: 540px) and (pointer: coarse)');
+ const info=$('photoInfo'), bar=$('mobileActions'), open=$('openInfo'), canvas=$('canvasBox');
+ const flag=$('revisionBox').querySelector('.revFlag'), mark=$('revisionBox').querySelector('.markArea');
+ const quick=$('quickRev'), feedback=$('quickStatus');
+ let touch=null, lastPreview=[], timer;
+ const enabled=()=>phone.matches&&dlg.open;
+ function panel(show){
+  show=!!(show&&enabled());
+  dlg.classList.toggle('showInfo',show);
+  open.setAttribute('aria-expanded',String(show));
+  if(show)info.scrollTop=0;
+  for(const el of [canvas,$('angles'),bar,dlg.querySelector('.nav')])el.inert=show;
+ }
+ function dismiss(){
+  panel(false);
+  open.focus({preventScroll:true})
+ }
+ function layout(){
+  if(phone.matches){
+   bar.prepend($('pick'),$('wowZoom'));
+   if(dlg.open&&(!$('editor').hidden||info.contains(document.activeElement)))panel(true)
+  }else{
+   panel(false);
+   $('close').before($('wowZoom'));
+   $('angles').after($('pick'))
+  }
+ }
+ function refresh(){
+  if(!current)return;
+  const count=revisions.notes(current).length, badge=$('noteTotal');
+  badge.hidden=!count;badge.textContent=count||'';
+  open.setAttribute('aria-label','Notlar ve ayrıntılar'+(count?' · '+count+' not':''));
+  quick.disabled=flag.disabled;
+  quick.setAttribute('aria-pressed',flag.getAttribute('aria-pressed')||'false');
+  quick.setAttribute('aria-label',flag.textContent);
+  quick.querySelector('span').textContent=revisionPage&&flag.getAttribute('aria-pressed')==='true'?'Bitir':'Revize';
+ }
+ function notice(message){
+  if(!enabled())return;
+  clearTimeout(timer);
+  feedback.textContent=message;
+  feedback.hidden=!message;
+  if(message)timer=setTimeout(()=>{feedback.hidden=true},message.length>24?3200:1500)
+ }
+ function show(x,focus){
+  $('frameCode').textContent=x.code;
+  notice('');
+  panel(focus===true);
+  refresh();
+  if(!enabled())return;
+  const i=view.indexOf(x);
+  lastPreview=[view[i+1],view[i-1]].filter(Boolean).map(y=>{
+   const img=new Image();img.fetchPriority='low';img.src=y.src;return img
+  })
+ }
+ function reset(){touch=null;panel(false);lastPreview=[];clearTimeout(timer);feedback.hidden=true}
+ function blocked(){
+  return !current||revisions.editing()||dlg.classList.contains('showInfo')||
+   (window.visualViewport?.scale||1)>1.01||auditPage&&$('auditViewport').classList.contains('magnified')
+ }
+ canvas.addEventListener('touchstart',e=>{
+  const t=e.touches[0];
+  touch=e.touches.length===1&&!blocked()?{x:t.clientX,y:t.clientY,id:t.identifier,photo:current}:null
+ },{passive:true});
+ canvas.addEventListener('touchcancel',()=>{touch=null},{passive:true});
+ canvas.addEventListener('touchend',e=>{
+  const start=touch,t=e.changedTouches[0];touch=null;
+  if(!start||start.photo!==current||e.touches.length||t.identifier!==start.id||blocked()||view.length<2)return;
+  const dx=t.clientX-start.x,dy=t.clientY-start.y;
+  if(Math.abs(dx)<Math.min(55,canvas.clientWidth*.115)||Math.abs(dx)<Math.abs(dy)*1.35)return;
+  if(e.cancelable)e.preventDefault();
+  const old=current;
+  step(dx<0?1:-1);
+  if(enabled()&&old!==current&&!matchMedia('(prefers-reduced-motion: reduce)').matches)
+   canvas.animate([{transform:'translateX('+(dx<0?16:-16)+'px)',opacity:.68},{transform:'none',opacity:1}],{duration:155,easing:'ease-out'})
+ },{passive:false});
+ open.onclick=()=>{panel(true);$('collapseInfo').focus({preventScroll:true})};
+ $('sheetShade').onclick=$('collapseInfo').onclick=dismiss;
+ $('stopDrawing').onclick=()=>mark.click();
+ quick.onclick=()=>flag.click();
+ phone.addEventListener('change',layout);
+ layout();
+ return {enabled,show,reset,panel,refresh,notice,dismiss}
+})();
 $('undo').onclick=()=>{const prev=historyStack.pop();if(!prev)return;save(prev.code,prev.choice,prev.note,false,prev.wow);draw()};
 const reset=()=>{shown=lucea?data.length:48;draw();window.scrollTo(0,0)};
 for(const k of modes)$(k).onclick=()=>{mode=k;reset()};
