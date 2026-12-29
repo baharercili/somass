@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1714",
+   "title": "Capella ayna",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Capella",
+    "Seri 20"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri20L1714",
+   "archived": false,
+   "library": false,
+   "scene": "Açık fıstık yeşili antrede natürel meşe Capella, camda keten perdenin ve lacivert doğramanın yansıması.",
+   "src": "kucuk/L1714.jpg",
+   "proof": "kiyas/L1714.jpg",
+   "checks": [
+    "Sekiz ürün görünümünden tam karşıdaki dairesel çerçeveyi, meşe kenar kalınlığını, askı ipinin boyunu, iki metal bağlantının hizasını ve cam yansımasını karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/capella-ayna-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1714.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1713",
    "title": "Silva alçak camlı vitrin",
    "desc": "Koyu Meşe · Tekil ürün",
