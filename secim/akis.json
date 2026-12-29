@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1733",
+   "title": "Luna sandalye",
+   "desc": "Natürel Meşe · Durable Velvet Indaco 1025 · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Luna",
+    "Seri 24"
+   ],
+   "tags": [
+    "Natürel Meşe · Durable Velvet Indaco 1025",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri24L1733",
+   "archived": false,
+   "library": false,
+   "scene": "Şeftali tonlu pencere girintisinde ahşap kepenk ve yandan süzülen ışık.",
+   "src": "kucuk/L1733.jpg",
+   "proof": "kiyas/L1733.jpg",
+   "checks": [
+    "Indaco 1025 kadife ve dört ürün açısıyla karşılaştırıldı. Arkadaki tek meşe kayıt, altında devam eden döşeme, yan kuşak kavisi ve dört ayağın yönü korunuyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810397457"
+   ]
+  },
+  "size": {
+   "url": "tam/L1733.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1731",
    "title": "Henlow ilaveli yemek masası 145-185 cm",
    "desc": "Natürel Meşe · Tekil ürün",
