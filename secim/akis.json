@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1708",
+   "title": "Vasso ahşap kahve masası",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Vasso",
+    "Seri 19"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri19L1708",
+   "archived": false,
+   "library": false,
+   "scene": "Kahverengi kanepenin önünde, kırmızı dama bordürlü mavi halının üzerinde natürel meşe Vasso.",
+   "src": "kucuk/L1708.jpg",
+   "proof": "kiyas/L1708.jpg",
+   "checks": [
+    "Dokuz katalog fotoğrafındaki ince tabla dudağı, küçük alt raf, üç yassı ayak ve öndeki zıvana izi ile karşılaştırdım. Sağ pencerenin gölgesini ve halıdaki ayak temasını kontrol ettim."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/vasso-ahsap-kahve-masasi-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1708.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1707",
    "title": "Noah 2 kapaklı gardırop",
    "desc": "Natürel Meşe · Tekil ürün",
