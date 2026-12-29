@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1710",
+   "title": "Breeze askılık",
+   "desc": "Turkuaz · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Breeze",
+    "Seri 19"
+   ],
+   "tags": [
+    "Turkuaz",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri19L1710",
+   "archived": false,
+   "library": false,
+   "scene": "Şeftali rengi duvarlı antrede turkuaz Breeze askılık, kırmızı küpeşte ve krom ayaklı lacivert oturma yeri.",
+   "src": "kucuk/L1710.jpg",
+   "proof": "kiyas/L1710.jpg",
+   "checks": [
+    "Yedi katalog açısıyla dört ayağı, aralarındaki yuvarlak rafı, üst bağlantıyı, yivli dört ucu ve küçük askı pimlerini kontrol ettim. Terrazzo üzerindeki ayak temasları ayrı ayrı görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/breeze-askilik-turkuaz"
+   ]
+  },
+  "size": {
+   "url": "tam/L1710.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1709",
    "title": "Modesto 5 çekmeceli şifonyer",
    "desc": "Koyu Meşe · Tekil ürün",
