@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1723",
+   "title": "Watkins dresuar - 120 cm",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Watkins",
+    "Seri 22"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri22L1723",
+   "archived": false,
+   "library": false,
+   "scene": "Bordo pervazlı sahanlıkta açık taş basamaklar ve fırçalanmış metal anahtar tabağı.",
+   "src": "kucuk/L1723.jpg",
+   "proof": "kiyas/L1723.jpg",
+   "checks": [
+    "Katalogdaki iki eşit çekmece, ortadaki çizgi ve yuvarlatılmış kasanın sol yandaki birleşimi seçiliyor. Dört ayak ayrı ve uçlara doğru inceliyor. Yandan gelen ışık koyu meşe damarını ve zemine temasları koruyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-dresuar-120-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1723.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1722",
    "title": "X tabure",
    "desc": "Lale Masif Turkuaz · Tekil ürün",
