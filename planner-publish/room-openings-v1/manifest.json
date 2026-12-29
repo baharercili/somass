@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "editor/index.html",
+      "baseSha256": "493d43544740133930502b879b5f05291a8c71108787a990855f3025e57194c5",
+      "bytes": 20379,
+      "sha256": "dd44f19eb0e709cc40f117532ac09421b053207f7b0a27752361003401def806"
+    },
+    {
+      "path": "view/index.html",
+      "baseSha256": "c082610ac825efe35d92ad31e395149ca6b9256c71267379858619355974378d",
+      "bytes": 2498,
+      "sha256": "f81ced10de8cc824062a7fa0792017b972a3d6501f45f41e36750f3b95a60f8b"
+    },
+    {
+      "path": "room-wall-edit-core.js",
+      "baseSha256": null,
+      "bytes": 9226,
+      "sha256": "68625bd46ba5409a1d8fb4b89083e3db113a4bd13706550bed3668b7f809317e"
+    },
+    {
+      "path": "room-geometry.js",
+      "baseSha256": "698f6df80e8b2631807ab12cbca70f6befc7a38b6a05cb37126ebd3975748876",
+      "bytes": 18596,
+      "sha256": "5d57d6f743b0b3454a23826ee14d3e027c958b6220ee3bc355b9e93bcfabb201"
+    },
+    {
+      "path": "wall-body.js",
+      "baseSha256": "6d9d579ad56fc57835152e0aaa306bf070a01869ae0686b584405ceefefa58d4",
+      "bytes": 29527,
+      "sha256": "53a209bdf2bc8622ca1de7ee03e01f93f7057f3c85c7f8f3a5f6085b2aa77a97"
+    },
+    {
+      "path": "space-data.js",
+      "baseSha256": "ce03e3569d61d8a4cd57a7e6676b82c3aa61d145fee3877c3b4e65d5690bc1b3",
+      "bytes": 6738,
+      "sha256": "395253a6797ec5547529fcd927527be538906a9ee003875a7d596881f6ea2045"
+    },
+    {
+      "path": "space-3d.js",
+      "baseSha256": "0e3952fc613ea827217d7055472578126f9d14d0d6a7a9231404a52eaf3f4116",
+      "bytes": 76229,
+      "sha256": "3f5cd74f92301ab9852dce3804bf7519f5b14b550912d1bf1aaf878abe7bd191"
+    },
+    {
+      "path": "wall-cladding-core.js",
+      "baseSha256": "6e17ac577f2fb02ec7da6b523cf424f67f5fbd04cb7546a0533359fbd1749abc",
+      "bytes": 13876,
+      "sha256": "7cc2dcf723e0d0bc9a1f0a07f68f1ec1ca501dabcddfc667d925e070f2f5429d"
+    },
+    {
+      "path": "decor-elements.js",
+      "baseSha256": "5ab70bc8d25a41bde7b3e0c388cecf25cb4e6c62df90c3db43f74d7036bbe431",
+      "bytes": 28973,
+      "sha256": "4b7dbe6b498be7b2ae414a62a63bed0e7369e053aebde6ad68bee6fbee0f0879"
+    },
+    {
+      "path": "design-materials.js",
+      "baseSha256": "832950d8da5cbed4d14555c3793ef9a2a95613de6444d43b79f540826e230164",
+      "bytes": 8944,
+      "sha256": "2cadcb7140f41bb8cbd5a667554b4177269c8becf5182d30f1d78cf486ed7bac"
+    },
+    {
+      "path": "installations.js",
+      "baseSha256": "b61b974994efb41384c30b02f005e9ac8c1de3462eb0d25cdba8f276fffd0017",
+      "bytes": 28714,
+      "sha256": "7a98122a557711d9af8064454df821c25ce4e39772f874cc2f8aa23281ce1666"
+    },
+    {
+      "path": "dimension-annotations.js",
+      "baseSha256": "3081a115f7c5ddd4832c2db32da2682260e00294dadc10ed1b8ed5fa65380243",
+      "bytes": 14030,
+      "sha256": "c04a19d4e8b556f7a525e379ecc3c0732050b705051379cca5ee7b04db86806f"
+    },
+    {
+      "path": "door-edit.js",
+      "baseSha256": "bf7496ea756ca5f01d20105a3e5715750f4d071b96c75768f24722d92f1d0e92",
+      "bytes": 25150,
+      "sha256": "b8702e955df6139d1c429ddfde673e6470d67b4a513c8086b513d59b670a103e"
+    },
+    {
+      "path": "app.js",
+      "baseSha256": "e840efe332f6320f4fa2602e0185cd19cb2bbc98fb9aa24b3ee0e225ddb696c8",
+      "bytes": 47020,
+      "sha256": "1eebb40f119ffaed5376cb1a0906161d42489f28451ea69eeba4e26790f63083"
+    },
+    {
+      "path": "ui-inspector.js",
+      "baseSha256": "60b7dd12cb0fb0b646ef0d4df6894718b5a4fe8d2dfc09e926ebc007330b14d2",
+      "bytes": 17097,
+      "sha256": "adab95e8b30e410d13f398f09e4659eb0ac88ea7a1bcf97399917df0f3f07f0b"
+    },
+    {
+      "path": "room-wall-edit.js",
+      "baseSha256": null,
+      "bytes": 9983,
+      "sha256": "8abc73b1f364dab66820163b4fd9729040640ff7aaf386a496fa4b4f9abacd9f"
+    },
+    {
+      "path": "room-wall-edit.css",
+      "baseSha256": null,
+      "bytes": 3403,
+      "sha256": "51c8a8cdae3fad1e59fd7266497d0c9ab38ae0655afb731ea763e97a513d4d1e"
+    },
+    {
+      "path": "customer-share.js",
+      "baseSha256": "48dc1fe6cbb3f403818f8d77c2bf3654a3494db15fdc1472ababb7f104b45b7e",
+      "bytes": 7626,
+      "sha256": "2e6a7079ced5f0252440d0a1ac7425a97acf3675b4a019113ce9bad09e11c1b0"
+    },
+    {
+      "path": "view/room-wall-body.js",
+      "baseSha256": null,
+      "bytes": 27064,
+      "sha256": "dad04266d43bab6f9a7196e368e9ddde3cfae334ab88d2d3dcd7f4ed54e30e7a"
+    },
+    {
+      "path": "view/room-wall-installations.js",
+      "baseSha256": null,
+      "bytes": 10852,
+      "sha256": "a8441128dca629c9911d0064836153667f5e3f116420ccc61fbace6fc1b6307e"
+    }
+  ]
+}

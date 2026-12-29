@@ -328,6 +328,8 @@ jobs:
         run: python3 planner-publish/column-paint-v1/apply.py --site _source/_site
       - name: Add connected wall cladding controls
         run: python3 planner-publish/wall-cladding-v1/apply.py --site _source/_site
+      - name: Add room front opening and wall deletion controls
+        run: python3 planner-publish/room-openings-v1/apply.py --site _source/_site
       - name: Include Klog Møbler storefront
         run: cp -R klog-mobler _source/_site/klog-mobler
       - name: Include SO-MASS dining room selections and product comparisons
