@@ -1,6 +1,42 @@
 [
  {
   "photo": {
+   "code": "L1740",
+   "title": "Laodikya üçlü zigon sehpa",
+   "desc": "Natürel meşe · Üç boy · Sehpa takımı",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Sehpa takımı",
+    "Laodikya",
+    "Seri 25"
+   ],
+   "tags": [
+    "Natürel meşe · Üç boy",
+    "Sehpa takımı",
+    "Stilize"
+   ],
+   "cover": "seri25L1740",
+   "archived": false,
+   "library": false,
+   "scene": "Yarı saydam cam geçişin önünde keten kolçak ve yumuşak zemin yansımaları.",
+   "src": "kucuk/L1740.jpg",
+   "proof": "kiyas/L1740.jpg",
+   "checks": [
+    "Üç farklı boyun iç içe geçişini, tabla kenarlarındaki yükseltileri, ahşap yan kayıtları ve ayakların açısını aynı yöndeki katalog karesiyle karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/laodikya-zigon-sehpa-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1740.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1738",
    "title": "Noah karyola ve iki komodin",
    "desc": "Koyu meşe · 160 × 200 cm · Yatak odası",
