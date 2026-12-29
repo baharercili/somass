@@ -1,6 +1,42 @@
 [
  {
   "photo": {
+   "code": "L1743",
+   "title": "Luna sandalye · Ön çapraz",
+   "desc": "Natürel Meşe · Durable Velvet Indaco 1025 · L1733 ek açısı · Ek açılar",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Luna",
+    "Seri 25"
+   ],
+   "tags": [
+    "Natürel Meşe · Durable Velvet Indaco 1025 · L1733 ek açısı",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri25L1743",
+   "archived": false,
+   "library": false,
+   "scene": "L1733’ün pencere tarafına geçerek Luna’nın oturumunu ve ön yüzünü gösteren ek açı.",
+   "src": "kucuk/L1743.jpg",
+   "proof": "kiyas/L1743.jpg",
+   "checks": [
+    "Indaco 1025 numunesiyle ve ilk kareyle karşılaştırdım. Işık alan kadife daha açık mavi görünüyor. Oturum kıvrımı, kavisli yan kuşak ve arkaya açılan ayaklar uyumlu."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810397457"
+   ]
+  },
+  "size": {
+   "url": "tam/L1743.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1742",
    "title": "Linea orta sehpa · Watkins kitaplık",
    "desc": "Koyu meşe · Özel kombin · Orta sehpa ve kitaplık",
