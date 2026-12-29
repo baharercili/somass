@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1701",
+   "title": "Shizen bank",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Shizen",
+    "Seri 17"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri17L1701",
+   "archived": false,
+   "library": false,
+   "scene": "Kahverengi sırlı karolarla kaplı antrede, bankın ucunda lacivert çanta. Açık kapının ardında bordo perde ve kâğıt sarkıt.",
+   "src": "kucuk/L1701.jpg",
+   "proof": "kiyas/L1701.jpg",
+   "checks": [
+    "Shizen’in ince oturma tablasını, alttan kavisli kenarını, içteki ahşap kayıtlarını ve dışa açılan dört ayağını sekiz katalog fotoğrafıyla karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/shizen-bank-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1701.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1700",
    "title": "Moby çalışma masası",
    "desc": "Natürel Meşe · Tekil ürün",
