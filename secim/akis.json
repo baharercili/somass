@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1757",
+   "title": "Fluted konsol · Sol çapraz",
+   "desc": "Natürel meşe · 160 cm · L1752 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Fluted",
+    "Seri 27"
+   ],
+   "tags": [
+    "Natürel meşe · 160 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri27L1757",
+   "roomParent": "L1752",
+   "archived": false,
+   "library": false,
+   "scene": "L1752’deki yemek odasının lacivert kapı eşiğinden, bal rengi apliğin altındaki konsola sol çapraz bakış.",
+   "src": "kucuk/L1757.jpg",
+   "proof": "kiyas/L1757.jpg",
+   "checks": [
+    "Fluted 160 · 24 katalog görseline bakarak dört kulpsuz kapağın geniş yivlerini, sol yan panelin düz yüzünü, gövde kenarını ve iki içerlek tabla ayağı karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1757.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1756",
    "title": "Shizen yan sehpa · Üst çapraz",
    "desc": "Koyu meşe · 40 cm · L1751 ek açısı",
