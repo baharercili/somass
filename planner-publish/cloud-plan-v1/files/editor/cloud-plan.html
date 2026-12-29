@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="light"><title>SOMASS · Buluttaki son plan</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f0f2e9;color:#30392d;font:16px/1.5 system-ui,-apple-system,sans-serif}main{width:min(680px,calc(100% - 32px));margin:7vh auto;background:#fffef9;border:1px solid #dce1d2;border-radius:18px;padding:32px}.brand{font:42px Georgia,serif;letter-spacing:-3px;margin-bottom:25px}h1{font-size:25px;line-height:1.25;margin:0 0 12px}p{margin:10px 0;color:#65705b}#cloudPlanStatus{font-weight:650;color:#39452f}#cloudPlanRecord{margin:22px 0;padding:18px;border:1px solid #dce1d2;border-radius:12px;background:#f8f9f2}#cloudPlanName{font-size:19px;margin:0 0 8px}#cloudPlanCounts,#cloudPlanDate{margin:3px 0}.actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}button,.editor-link{font:inherit;font-weight:650;padding:12px 18px;border:1px solid #cbd3c0;border-radius:9px;background:#fffef9;color:#46553b;cursor:pointer;text-decoration:none;display:inline-block}#cloudPlanDownload{background:#536246;color:white;border-color:#536246}button:disabled{opacity:.45;cursor:default}.instructions{border-top:1px solid #e2e6d9;padding-top:18px;margin-top:24px}.instructions h2{font-size:17px;margin:0 0 10px}ol{padding-left:22px;margin:0;color:#495541}li{padding-left:4px;margin:7px 0}small{display:block;margin-top:20px;color:#78816e}details{margin-top:16px;font-size:13px}#cloudPlanError{white-space:pre-wrap;word-break:break-word;color:#874b3d}button:focus-visible,a:focus-visible{outline:3px solid #b77d38;outline-offset:3px}[hidden]{display:none!important}@media(max-width:520px){main{padding:23px;margin:22px auto}.actions>*{width:100%;text-align:center}}
+</style></head>
+<body><main>
+<div class="brand" aria-label="Somass">somass</div>
+<h1>Buluttaki son planını aç</h1><p id="cloudPlanStatus" role="status" aria-live="polite">Ortak kayıt okunuyor…</p>
+<section id="cloudPlanRecord" hidden aria-label="Buluttaki etkin tasarım"><h2 id="cloudPlanName"></h2><p id="cloudPlanCounts"></p><p id="cloudPlanDate"></p></section>
+<div class="actions"><button id="cloudPlanDownload" type="button" disabled>Son planı indir</button><button id="cloudPlanDownloadAll" type="button" disabled>Tüm sürümlerin yedeğini indir</button><button id="cloudPlanRetry" type="button">Yeniden dene</button></div>
+<section class="instructions"><h2>Bu bilgisayarda devam etmek için</h2><ol><li>Bu bilgisayardaki önceki kayıtları ayrı bir yedekte koru (önerilir):<br><button id="cloudPlanBackupLocal" type="button">Bu bilgisayardaki kayıtları yedekle</button><p id="cloudPlanLocalStatus" role="status" aria-live="polite"></p></li><li><strong>Son planı indir</strong> düğmesine bas.</li><li><a class="editor-link" href="./?cloud-open=1">Planlayıcıyı aç</a> ve <strong>Plan aç</strong> düğmesinden indirdiğin <strong>somass-son-plan.json</strong> dosyasını seç.</li></ol></section>
+<details id="cloudPlanErrorBox" hidden><summary>Bağlantı ayrıntısı</summary><p id="cloudPlanError"></p></details>
+<small>Bu sayfa yalnızca ortak kaydı okur ve yedek indirir. Açık tasarımına ve bu bilgisayardaki kayıtlarına dokunmaz.</small>
+</main>
+<script src="../static-site-config.js"></script>
+<script src="../plan-recovery.js?v=plan-recovery1"></script>
+<script src="../cloud-config.js?v=20261124-shared1"></script>
+<script src="./cloud-plan.js?v=cloud-plan1"></script>
+</body></html>

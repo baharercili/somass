@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "editor/cloud-plan.html",
+      "baseSha256": null,
+      "bytes": 3597,
+      "sha256": "b0c4449997a2e153fc2d1b19b8af498f922f2d016d25b6f45521b7b55f71788e"
+    },
+    {
+      "path": "editor/cloud-plan.js",
+      "baseSha256": null,
+      "bytes": 7222,
+      "sha256": "727a526ef64c8b62c7369cde5b2fe945850097e2bfbb78dcac97992625815919"
+    }
+  ]
+}
