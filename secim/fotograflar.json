@@ -1,5 +1,145 @@
 [
  {
+  "code": "L1702",
+  "title": "Curve raf - 45 cm",
+  "desc": "Çimento Gri · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Curve",
+   "Seri 17"
+  ],
+  "tags": [
+   "Çimento Gri",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri17L1702",
+  "archived": false,
+  "library": false,
+  "scene": "Açık meşe dolap ve iri taşlı terrazzo duvarın önünde Curve raf. Kırmızı sandalye ve raftaki domateslerin rengi birbirini tamamlıyor.",
+  "src": "kucuk/L1702.jpg",
+  "proof": "kiyas/L1702.jpg",
+  "checks": [
+   "Curve’ün kavisli iki yan panelini, ince tabanını, arka çıtalar arasındaki açıklığı ve alt boşluğu 13 katalog fotoğrafıyla karşılaştırdım. Bu karede raf sağ önden görülüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/curve-raf-45-cm-cimento-gri"
+  ]
+ },
+ {
+  "code": "L1701",
+  "title": "Shizen bank",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Shizen",
+   "Seri 17"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri17L1701",
+  "archived": false,
+  "library": false,
+  "scene": "Kahverengi sırlı karolarla kaplı antrede, bankın ucunda lacivert çanta. Açık kapının ardında bordo perde ve kâğıt sarkıt.",
+  "src": "kucuk/L1701.jpg",
+  "proof": "kiyas/L1701.jpg",
+  "checks": [
+   "Shizen’in ince oturma tablasını, alttan kavisli kenarını, içteki ahşap kayıtlarını ve dışa açılan dört ayağını sekiz katalog fotoğrafıyla karşılaştırdım."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-bank-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1700",
+  "title": "Moby çalışma masası",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Moby",
+   "Seri 17"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri17L1700",
+  "archived": false,
+  "library": false,
+  "scene": "Petrol mavisi duvarın önünde pirinç masa lambası, taba deri sümen ve desenli kilim.",
+  "src": "kucuk/L1700.jpg",
+  "proof": "kiyas/L1700.jpg",
+  "checks": [
+   "Moby’nin ince, yuvarlatılmış köşeli tablası, iki yandaki ayrı kulpsuz çekmeceleri, ortadaki açık diz boşluğu ve dışa açılan dört ayağı yedi katalog fotoğrafıyla karşılaştırıldı."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1699",
+  "title": "Laodikya kanepe sehpa",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Laodikya",
+   "Seri 17"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri17L1699",
+  "archived": false,
+  "library": false,
+  "scene": "Bordo kanepenin önünde zeytin yeşili sıva, çizgili keten ve koyu yeşil yün halı.",
+  "src": "kucuk/L1699.jpg",
+  "proof": "kiyas/L1699.jpg",
+  "checks": [
+   "Laodikya’nın iki kısa kenarındaki ince ahşap çıtalar, iki dikme, koyu renkli iki bağlantılı kayıt ve öne doğru incelen ayaklar altı katalog fotoğrafıyla karşılaştırıldı."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/laodikya-kanepe-sehpa-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1698",
+  "title": "Modesto 4 çekmeceli şifonyer",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Seri 17"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri17L1698",
+  "archived": false,
+  "library": false,
+  "scene": "Mürdüm sıvalı yatak odasında hardal keten, pileli abajur ve kehribar cam.",
+  "src": "kucuk/L1698.jpg",
+  "proof": "kiyas/L1698.jpg",
+  "checks": [
+   "Modesto’nun dört eşit çekmecesi, gömme tutma kanalları, çerçeveli sol paneli ve köşelerdeki çift geçme izi katalogla karşılaştırıldı."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-4-cekmeceli-sifonyer-naturel-mese"
+  ]
+ },
+ {
   "code": "L1697",
   "title": "Breeze askılık",
   "desc": "Soluk Yeşil · Tekil ürün",
