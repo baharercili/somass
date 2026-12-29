@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "editor/index.html",
+      "baseSha256": "30dc05abaf59867d614c8921af2726f89fcfad57d2c51f9f150df562744344e0",
+      "bytes": 20732,
+      "sha256": "a7f1b5a74faba69d8bfa4052d4fa255a71ea76cac08e377ca66b2c9348a9fb14"
+    },
+    {
+      "path": "editor/multiselect-core.js",
+      "baseSha256": "79737cfdc8bbe74ccb3320e2243b9379b6ee7422e23cfd1584fa659b73c1c204",
+      "bytes": 7192,
+      "sha256": "530932c97109cb6732ca2cd142e12c5b2a832e8550957d319c2f41fa084eeb37"
+    },
+    {
+      "path": "editor/multiselect.js",
+      "baseSha256": "51c86d495cd6259038b28938f2ada35530a3ec7a71db5c1100e30764b9e4153c",
+      "bytes": 18089,
+      "sha256": "fc46d848ad8d29cf2d2e330dc4087ac685511b4e1de8dec94f0fff9cd862d264"
+    },
+    {
+      "path": "editor/multiselect.css",
+      "baseSha256": "3e3f63b19c2e021f273fd986638d0018d471c2d8637cd40536d49aa3239adaf7",
+      "bytes": 2511,
+      "sha256": "64f5ca2d48f20a9586d85d55a4225aa2c21e34a4118d87153bd32142b2fc6203"
+    },
+    {
+      "path": "wall-height-core.js",
+      "baseSha256": null,
+      "bytes": 2261,
+      "sha256": "a29bd38959a738469fc07391117c67ec7c95ad1446aae9a4447c881fda1feaf3"
+    },
+    {
+      "path": "space-3d.js",
+      "baseSha256": "3f5cd74f92301ab9852dce3804bf7519f5b14b550912d1bf1aaf878abe7bd191",
+      "bytes": 77036,
+      "sha256": "8d2d779f3d0b0380cd7dbc8f2b50a09a3d56befbc772cc1d78632d9539e67e92"
+    },
+    {
+      "path": "decor-elements.js",
+      "baseSha256": "4b7dbe6b498be7b2ae414a62a63bed0e7369e053aebde6ad68bee6fbee0f0879",
+      "bytes": 29151,
+      "sha256": "f10e37fcf66d894e3301d309a703ec7dd74fd39cb64125ddb7f7b69908202700"
+    },
+    {
+      "path": "design-materials.js",
+      "baseSha256": "2cadcb7140f41bb8cbd5a667554b4177269c8becf5182d30f1d78cf486ed7bac",
+      "bytes": 9076,
+      "sha256": "795f8d7a833b02b2ae7ae21c968429b52aa01f6ec77f096f7ebcde2b8395a336"
+    },
+    {
+      "path": "app.js",
+      "baseSha256": "1eebb40f119ffaed5376cb1a0906161d42489f28451ea69eeba4e26790f63083",
+      "bytes": 47097,
+      "sha256": "69b29d1eb5c3f8bdc593cb032748509053c6ec114833cb80f37936a67e916e68"
+    },
+    {
+      "path": "wall-height.js",
+      "baseSha256": null,
+      "bytes": 5106,
+      "sha256": "92128b409023ca0cb8ad59083411a2e88ae0cd4d9d088ac24367bedf28da97b3"
+    },
+    {
+      "path": "wall-height.css",
+      "baseSha256": null,
+      "bytes": 1647,
+      "sha256": "c39bbf65f2f042c8ccba2456e2f3d07041b2152e77d1cae39a0190bda7431b02"
+    },
+    {
+      "path": "view/index.html",
+      "baseSha256": "f81ced10de8cc824062a7fa0792017b972a3d6501f45f41e36750f3b95a60f8b",
+      "bytes": 2574,
+      "sha256": "986fb46bdd47ef062be36d7ce8591e19ef6f08abe6aa5b9bcb03512260026fa9"
+    },
+    {
+      "path": "customer-share.js",
+      "baseSha256": "2e6a7079ced5f0252440d0a1ac7425a97acf3675b4a019113ce9bad09e11c1b0",
+      "bytes": 7683,
+      "sha256": "3cb34e200321773e140d9545b8c45211520fc91ef49661a67939e1128654175f"
+    }
+  ]
+}
