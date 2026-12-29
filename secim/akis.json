@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1742",
+   "title": "Linea orta sehpa · Watkins kitaplık",
+   "desc": "Koyu meşe · Özel kombin · Orta sehpa ve kitaplık",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Orta sehpa ve kitaplık",
+    "Linea",
+    "Watkins",
+    "Seri 25"
+   ],
+   "tags": [
+    "Koyu meşe · Özel kombin",
+    "Orta sehpa ve kitaplık",
+    "Stilize"
+   ],
+   "cover": "seri25L1742",
+   "archived": false,
+   "library": false,
+   "scene": "Puslu mavi zeminli okuma alanında açık raflı Watkins ve önünde Linea.",
+   "src": "kucuk/L1742.jpg",
+   "proof": "kiyas/L1742.jpg",
+   "checks": [
+    "Linea’nın ince pahlı çevresi, yuvarlak hatlı asimetrik tablası, alt kuşakları ve dört ayağı tam kadrajda.",
+    "Watkins’in üç sıradaki altı açıklığı, sağ-sol-sağ bölücüleri ve ortak tutamaklı iki kapağı cepheyle karşılaştırıldı. Sağ ayağın bir kısmı sehpanın arkasında kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/linea-orta-sehpa-koyu-mese",
+    "https://so-mass.com/products/watkins-kitaplik-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1742.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1741",
    "title": "Avila berjer ve TV ünitesi · Shizen yan sehpa",
    "desc": "Natürel meşe · Dokulu bej · Özel kombin · Yaşam odası",
