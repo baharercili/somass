@@ -1,6 +1,42 @@
 [
  {
   "photo": {
+   "code": "L1747",
+   "title": "Vasso ahşap kahve masası · Alçak cephe",
+   "desc": "Koyu Meşe · L1737 ek açısı · Ek açılar",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Vasso",
+    "Seri 25"
+   ],
+   "tags": [
+    "Koyu Meşe · L1737 ek açısı",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri25L1747",
+   "archived": false,
+   "library": false,
+   "scene": "L1737’deki salonda Vasso’nun ön ayağı ortada, alt raf bağlantıları iki yanda.",
+   "src": "kucuk/L1747.jpg",
+   "proof": "kiyas/L1747.jpg",
+   "checks": [
+    "Katalogdaki cepheye göre üç yassı ayak, alttaki dairesel raf, ön geçme ve tabla dudağı uyumlu. Mekân kadrajı ana kareyle çok yakın, sehpanın yönü değişiyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/vasso-ahsap-kahve-masasi-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1747.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1746",
    "title": "Modesto 5 çekmeceli şifonyer · Ön görünüş",
    "desc": "Natürel Meşe · L1736 ek açısı · Ek açılar",
