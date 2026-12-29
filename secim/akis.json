@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1724",
+   "title": "Laodikya kanepe sehpa",
+   "desc": "Beyaz · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Laodikya",
+    "Seri 22"
+   ],
+   "tags": [
+    "Beyaz",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri22L1724",
+   "archived": false,
+   "library": false,
+   "scene": "Ahşap cumbada toprak tonlu kadife kanepenin yanında yarım kalmış bir mektup.",
+   "src": "kucuk/L1724.jpg",
+   "proof": "kiyas/L1724.jpg",
+   "checks": [
+    "Katalogdaki ince üst tabla ve uç birleşimleri, iki siyah bağlantılı yatay kayıt, hafif eğimli dikmeler ve iki yönde incelen üçgen ayaklar görünüyor. Dört temas noktası ve pencere yönündeki beyaz yüzey geçişi doğal."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/laodikya-kanepe-sehpa-beyaz"
+   ]
+  },
+  "size": {
+   "url": "tam/L1724.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1723",
    "title": "Watkins dresuar - 120 cm",
    "desc": "Koyu Meşe · Tekil ürün",
