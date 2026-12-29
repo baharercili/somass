@@ -1,5 +1,155 @@
 [
  {
+  "code": "L1757",
+  "title": "Fluted konsol · Sol çapraz",
+  "desc": "Natürel meşe · 160 cm · L1752 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Fluted",
+   "Seri 27"
+  ],
+  "tags": [
+   "Natürel meşe · 160 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri27L1757",
+  "roomParent": "L1752",
+  "archived": false,
+  "library": false,
+  "scene": "L1752’deki yemek odasının lacivert kapı eşiğinden, bal rengi apliğin altındaki konsola sol çapraz bakış.",
+  "src": "kucuk/L1757.jpg",
+  "proof": "kiyas/L1757.jpg",
+  "checks": [
+   "Fluted 160 · 24 katalog görseline bakarak dört kulpsuz kapağın geniş yivlerini, sol yan panelin düz yüzünü, gövde kenarını ve iki içerlek tabla ayağı karşılaştırdım."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1756",
+  "title": "Shizen yan sehpa · Üst çapraz",
+  "desc": "Koyu meşe · 40 cm · L1751 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Shizen",
+   "Seri 27"
+  ],
+  "tags": [
+   "Koyu meşe · 40 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri27L1756",
+  "roomParent": "L1751",
+  "archived": false,
+  "library": false,
+  "scene": "L1751’deki kanepenin sağ ucundan, kırmızı cam kâsenin durduğu sehpaya doğru üst çapraz bakış.",
+  "src": "kucuk/L1756.jpg",
+  "proof": "kiyas/L1756.jpg",
+  "checks": [
+   "Shizen yan sehpa · Dört katalog fotoğrafındaki yuvarlatılmış kare tablayı, dışa açılan ince ayakları ve kare alt rafı kontrol ettim. Arka ayağın zemine değdiği yer rafın arkasında kalıyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-yan-sehpa-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1755",
+  "title": "Hiera komodin · Sol çapraz",
+  "desc": "Koyu meşe · 45 cm · L1750 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Hiera",
+   "Seri 27"
+  ],
+  "tags": [
+   "Koyu meşe · 45 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri27L1755",
+  "roomParent": "L1750",
+  "archived": false,
+  "library": false,
+  "scene": "L1750’deki yatak odasında perde yanından sol komodine bakış. Turuncu lambanın altındaki açık göz önde.",
+  "src": "kucuk/L1755.jpg",
+  "proof": "kiyas/L1755.jpg",
+  "checks": [
+   "Hiera · Koyu meşe yan paneli, açık üst gözü, tek çekmecenin girintili tutma yerini ve gerideki kaideyi altı kaynak fotoğrafla karşılaştırdım."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-komodin-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1754",
+  "title": "Moris büyük bank · Sol çapraz",
+  "desc": "Koyu meşe · 150 cm · L1749 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Moris",
+   "Seri 27"
+  ],
+  "tags": [
+   "Koyu meşe · 150 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri27L1754",
+  "roomParent": "L1749",
+  "archived": false,
+  "library": false,
+  "scene": "L1749’daki antrenin karo kaplı ucundan, mavi atkının kaldığı yöne doğru sol çapraz bakış.",
+  "src": "kucuk/L1754.jpg",
+  "proof": "kiyas/L1754.jpg",
+  "checks": [
+   "Moris · Oturma tablasının köşe dönüşünü, dört düz ayağı ve öndeki ayağın kenara geçtiği çentik ile oval ahşap tapayı yedi katalog fotoğrafıyla karşılaştırdım."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moris-buyuk-bank-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1753",
+  "title": "Moby çalışma masası · Üstten ön açı",
+  "desc": "Natürel meşe · Yeşil linolyum · L1748 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Moby",
+   "Seri 27"
+  ],
+  "tags": [
+   "Natürel meşe · Yeşil linolyum",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri27L1753",
+  "roomParent": "L1748",
+  "archived": false,
+  "library": false,
+  "scene": "L1748’deki kiremit zeminli çalışma köşesi. Üstten bakışta yeşil tabla ve kenar birleşimi öne çıkıyor.",
+  "src": "kucuk/L1753.jpg",
+  "proof": "kiyas/L1753.jpg",
+  "checks": [
+   "Moby · Altı katalog açısıyla yeşil linolyumun meşe sınırını, sol çekmecenin yüzünü ve soldaki ayağın birleşimini karşılaştırdım. Yakın planda sağ uç kadraj dışında."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-yesil-linolyum"
+  ]
+ },
+ {
   "code": "L1752",
   "title": "Diamond 120 · Luna · Fluted 160",
   "desc": "Natürel meşe · Bosco 1020 · Özel kombin · Yemek odası",
