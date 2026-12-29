@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1721",
+   "title": "Troya sabit yemek masası",
+   "desc": "Lale Masif · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Troya",
+    "Seri 21"
+   ],
+   "tags": [
+    "Lale Masif",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri21L1721",
+   "archived": false,
+   "library": false,
+   "scene": "Kavisli tarçın rengi duvar ve taş döşeme arasında Troya. Tablada taze yeşilliklerle bir pazar filesi, duvarda yaprak gölgeleri.",
+   "src": "kucuk/L1721.jpg",
+   "proof": "kiyas/L1721.jpg",
+   "checks": [
+    "Sekiz katalog görselindeki sabit tablanın kesintisiz yüzeyini, incelen kenarlarını, köşe dönüşünü, kısa kenar kaydını ve dışa açılan dört ayağın zeminle temasını karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/troya-sabit-yemek-masasi-lale-masif"
+   ]
+  },
+  "size": {
+   "url": "tam/L1721.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1720",
    "title": "Noir geniş kitaplık",
    "desc": "Siyah · Tekil ürün",
