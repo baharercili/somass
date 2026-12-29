@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1717",
+   "title": "Moris büyük bank 40x150 cm",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Moris",
+    "Seri 20"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri20L1717",
+   "archived": false,
+   "library": false,
+   "scene": "Açık mavi duvarın yanında natürel meşe Moris bank. Terrazzo zemine düşen yumuşak ışık, bordo sürgülü kapı ve hardal rengi keten.",
+   "src": "kucuk/L1717.jpg",
+   "proof": "kiyas/L1717.jpg",
+   "checks": [
+    "Yedi katalog görseliyle uzun oturma tablasını, yumuşatılmış kısa kenarı, dört düz ayağı, ön iki ayağın tablaya geçişini ve oval ahşap bağlantıları karşılaştırdım. Arka köşenin bir bölümü örtünün gerisinde kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moris-buyuk-bank-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1717.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1716",
    "title": "Luma - yün ve jüt karışımlı el dokuma halı",
    "desc": "Gri Krem · Tekil ürün",
