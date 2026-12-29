@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1725",
+   "title": "Breeze askılık",
+   "desc": "Orta Koyu Yeşil · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Breeze",
+    "Seri 22"
+   ],
+   "tags": [
+    "Orta Koyu Yeşil",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri22L1725",
+   "archived": false,
+   "library": false,
+   "scene": "Oluklu camla aydınlanan kayısı rengi antrede yeşil askılık ve geride kobalt kapı kolu.",
+   "src": "kucuk/L1725.jpg",
+   "proof": "kiyas/L1725.jpg",
+   "checks": [
+    "Dört dikme üstte dört kola ayrılıyor. Dış uçlardaki çentikler, küçük askı pimleri, kısa boyun ve alttaki tek yuvarlak raf katalogdaki açıyla örtüşüyor. Dört ayak terrazzo zemine ayrı ayrı oturuyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/breeze-askilik-orta-koyu-yesil"
+   ]
+  },
+  "size": {
+   "url": "tam/L1725.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1724",
    "title": "Laodikya kanepe sehpa",
    "desc": "Beyaz · Tekil ürün",
