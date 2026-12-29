@@ -1,5 +1,145 @@
 [
  {
+  "code": "L1731",
+  "title": "Henlow ilaveli yemek masası 145-185 cm",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Henlow",
+   "Seri 23"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri23L1731",
+  "archived": false,
+  "library": false,
+  "scene": "Soluk mavi seramik, keten perde ve kiler kapısının önünde açık meşe masa.",
+  "src": "kucuk/L1731.jpg",
+  "proof": "kiyas/L1731.jpg",
+  "checks": [
+   "Kapalı ön görünüşü katalogdaki dördüncü fotoğrafla karşılaştırdım. Ortadaki ince birleşim ve altındaki küçük bağlantı, ön kayıt, uçlardaki yuvarlatma ve incelen dört ayak seçiliyor. Ön kenar genişliğinin görünen yüksekliğe oranı iki karede de yaklaşık 2,04."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1732",
+  "title": "Shizen küçük kahve masası 72x120 cm",
+  "desc": "Natürel Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Shizen",
+   "Seri 23"
+  ],
+  "tags": [
+   "Natürel Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri23L1732",
+  "archived": false,
+  "library": false,
+  "scene": "Kireç taşı basamaklarla ayrılan okuma köşesinde vişne tonlu döşeme ve yaprak yeşili kese.",
+  "src": "kucuk/L1732.jpg",
+  "proof": "kiyas/L1732.jpg",
+  "checks": [
+   "Üst tablanın yuvarlatılmış alt kenarı, ayakların kavisli üst birleşimi ve tek alt raf katalogla uyumlu. Perspektifte üç ayak seçiliyor. Uzak köşenin izdüşümü alt rafın arkasına denk geliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1730",
+  "title": "Breeze raflı ünite",
+  "desc": "Siyah Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Seri 23"
+  ],
+  "tags": [
+   "Siyah Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri23L1730",
+  "archived": false,
+  "library": false,
+  "scene": "Açık ahşap mutfakta mavi zemin ve kırmızı emaye kap. Işık sağdaki buzlu camdan geliyor.",
+  "src": "kucuk/L1730.jpg",
+  "proof": "kiyas/L1730.jpg",
+  "checks": [
+   "Tam karşıdan altı açık bölme, beş ara raf, arkada beş iç çıta ve dar alt kaide sayıldı. Ön görünüşte yaklaşık 848/206 olan boy ve en oranı, katalogdaki 175/42,5 oranına uyuyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-rafli-unite-siyah"
+  ]
+ },
+ {
+  "code": "L1729",
+  "title": "Modesto 2 çekmeceli komodin",
+  "desc": "Koyu Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Seri 23"
+  ],
+  "tags": [
+   "Koyu Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri23L1729",
+  "archived": false,
+  "library": false,
+  "scene": "Mürdüm kumaş kaplı nişte zeytin yeşili nevresim ucu ve pencere yanında bırakılmış bir gözlük.",
+  "src": "kucuk/L1729.jpg",
+  "proof": "kiyas/L1729.jpg",
+  "checks": [
+   "İki kulpsuz çekmecenin oyukları, dikey damarlı yan paneli tutan alt kayıt ve tabla birleşimleri katalogdaki gibi. Kare kesitli dikmeler zemine kadar iniyor. Sağ dikmenin ortası nevresimle kısmen örtülü, ayak ucu seçiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-2-cekmeceli-komodin-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1728",
+  "title": "Avila TV ünitesi - 180 cm",
+  "desc": "Siyah Meşe · Tekil ürün",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Avila",
+   "Seri 23"
+  ],
+  "tags": [
+   "Siyah Meşe",
+   "Tekil ürün",
+   "Stilize"
+  ],
+  "cover": "seri23L1728",
+  "archived": false,
+  "library": false,
+  "scene": "Puslu mavi duvarda jaluzi gölgeleri, kiremit rengi bir geçiş ve açık renk parke.",
+  "src": "kucuk/L1728.jpg",
+  "proof": "kiyas/L1728.jpg",
+  "checks": [
+   "İki yan kapak arasında açık bir göz ve altında tek çekmece var. Sol panelin çerçevesi, alt kayıt, ortadaki destek ve dışa açılan ayaklar katalogla uyumlu. Siyah meşe damarı ışıkta seçiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-180-cm-siyah-mese"
+  ]
+ },
+ {
   "code": "L1727",
   "title": "Baylor camlı kahve masası ⌀90",
   "desc": "Koyu Meşe · Tekil ürün",
