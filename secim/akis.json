@@ -1,6 +1,42 @@
 [
  {
   "photo": {
+   "code": "L1746",
+   "title": "Modesto 5 çekmeceli şifonyer · Ön görünüş",
+   "desc": "Natürel Meşe · L1736 ek açısı · Ek açılar",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Modesto",
+    "Seri 25"
+   ],
+   "tags": [
+    "Natürel Meşe · L1736 ek açısı",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri25L1746",
+   "archived": false,
+   "library": false,
+   "scene": "L1736’daki nişte Modesto’nun beş çekmecesi ve köşe birleşimlerine tam karşıdan bakış.",
+   "src": "kucuk/L1746.jpg",
+   "proof": "kiyas/L1746.jpg",
+   "checks": [
+    "Cephedeki yaklaşık 338 × 701 piksel silüeti 55 × 115 cm ile karşılaştırdım. Her iki dikmede üstte ikişer geçme izi, beş çekmece ve gömme tutma aralıkları korunuyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1746.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1745",
    "title": "X tabure · Üst çapraz",
    "desc": "Lale Masif Orta Pembe/Kırmızı · L1735 ek açısı · Ek açılar",
