@@ -1,6 +1,42 @@
 [
  {
   "photo": {
+   "code": "L1745",
+   "title": "X tabure · Üst çapraz",
+   "desc": "Lale Masif Orta Pembe/Kırmızı · L1735 ek açısı · Ek açılar",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "X",
+    "Seri 25"
+   ],
+   "tags": [
+    "Lale Masif Orta Pembe/Kırmızı · L1735 ek açısı",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri25L1745",
+   "archived": false,
+   "library": false,
+   "scene": "L1735’teki kış bahçesinde yuvarlak oturağa yukarıdan çapraz bakış.",
+   "src": "kucuk/L1745.jpg",
+   "proof": "kiyas/L1745.jpg",
+   "checks": [
+    "Oturma yüzünün ince yuvarlatılmış kenarını, dört ayağın açılımını ve boya tonunu katalogla karşılaştırdım. Üst yüzey yansıyan pencere ışığında daha açık görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/x-tabure-lale-masif-orta-pembe-kirmizi"
+   ]
+  },
+  "size": {
+   "url": "tam/L1745.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1744",
    "title": "Noah 2 kapaklı gardırop · Ön görünüş",
    "desc": "Koyu Meşe · L1734 ek açısı · Ek açılar",
