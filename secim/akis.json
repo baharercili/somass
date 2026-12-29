@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1748",
+   "title": "Moby çalışma masası ve Luna",
+   "desc": "Yeşil linolyum · Cotto 1017 · Özel kombin · Çalışma alanı",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Çalışma alanı",
+    "Moby",
+    "Luna",
+    "Seri 26"
+   ],
+   "tags": [
+    "Yeşil linolyum · Cotto 1017 · Özel kombin",
+    "Çalışma alanı",
+    "Stilize"
+   ],
+   "cover": "seri26L1748",
+   "archived": false,
+   "library": false,
+   "scene": "Kiremit zeminli çalışma köşesinde iç camdan süzülen ışık ve lacivert kalemlik.",
+   "src": "kucuk/L1748.jpg",
+   "proof": "kiyas/L1748.jpg",
+   "checks": [
+    "Moby · Yeşil linolyumun meşe kenarı, iki çekmece, aradaki boşluk ve açılan ayaklar görünür.",
+    "Luna · Sırt kuşağını, döşemeyi, yana açılan iskeleti ve kadifenin Cotto 1017 numunesini karşılaştırdım. Işıkta oturum daha açık."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-yesil-linolyum",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810168081"
+   ]
+  },
+  "size": {
+   "url": "tam/L1748.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1747",
    "title": "Vasso ahşap kahve masası · Alçak cephe",
    "desc": "Koyu Meşe · L1737 ek açısı · Ek açılar",
