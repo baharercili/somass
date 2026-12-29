@@ -1,6 +1,47 @@
 [
  {
   "photo": {
+   "code": "L1741",
+   "title": "Avila berjer ve TV ünitesi · Shizen yan sehpa",
+   "desc": "Natürel meşe · Dokulu bej · Özel kombin · Yaşam odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yaşam odası",
+    "Avila",
+    "Shizen",
+    "Seri 25"
+   ],
+   "tags": [
+    "Natürel meşe · Dokulu bej · Özel kombin",
+    "Yaşam odası",
+    "Stilize"
+   ],
+   "cover": "seri25L1741",
+   "archived": false,
+   "library": false,
+   "scene": "Üst pencereli oturma odasında iki berjer, aralarında yan sehpa ve arkada TV ünitesi.",
+   "src": "kucuk/L1741.jpg",
+   "proof": "kiyas/L1741.jpg",
+   "checks": [
+    "Avila 180’in iki dış kapağı, kablo çıkışlı orta açıklığı, tek çekmecesi ve orta desteği görülebiliyor.",
+    "İki Avila berjerin yan ve arka açılarını karşılaştırdım. Açık yan iskelet, geriye eğimli ayak ve kesintisiz kolçak çizgisi korunuyor.",
+    "Shizen yan sehpada yuvarlatılmış kare tabla, alttaki daha küçük raf ve dört ince ayak seçiliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/avila-tv-unitesi-180-cm-naturel-mese",
+    "https://so-mass.com/products/avila-berjer-naturel-mese?variant=53480585691409",
+    "https://so-mass.com/products/shizen-yan-sehpa-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1741.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1739",
    "title": "Henlow 160 · Luna · Cut Out 158",
    "desc": "Natürel meşe · Amarena 1023 · Özel kombin · Yemek odası",
