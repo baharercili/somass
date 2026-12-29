@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1702",
+   "title": "Curve raf - 45 cm",
+   "desc": "Çimento Gri · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Curve",
+    "Seri 17"
+   ],
+   "tags": [
+    "Çimento Gri",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri17L1702",
+   "archived": false,
+   "library": false,
+   "scene": "Açık meşe dolap ve iri taşlı terrazzo duvarın önünde Curve raf. Kırmızı sandalye ve raftaki domateslerin rengi birbirini tamamlıyor.",
+   "src": "kucuk/L1702.jpg",
+   "proof": "kiyas/L1702.jpg",
+   "checks": [
+    "Curve’ün kavisli iki yan panelini, ince tabanını, arka çıtalar arasındaki açıklığı ve alt boşluğu 13 katalog fotoğrafıyla karşılaştırdım. Bu karede raf sağ önden görülüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/curve-raf-45-cm-cimento-gri"
+   ]
+  },
+  "size": {
+   "url": "tam/L1702.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1701",
    "title": "Shizen bank",
    "desc": "Natürel Meşe · Tekil ürün",
