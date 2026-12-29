@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1731",
+   "title": "Henlow ilaveli yemek masası 145-185 cm",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Henlow",
+    "Seri 23"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri23L1731",
+   "archived": false,
+   "library": false,
+   "scene": "Soluk mavi seramik, keten perde ve kiler kapısının önünde açık meşe masa.",
+   "src": "kucuk/L1731.jpg",
+   "proof": "kiyas/L1731.jpg",
+   "checks": [
+    "Kapalı ön görünüşü katalogdaki dördüncü fotoğrafla karşılaştırdım. Ortadaki ince birleşim ve altındaki küçük bağlantı, ön kayıt, uçlardaki yuvarlatma ve incelen dört ayak seçiliyor. Ön kenar genişliğinin görünen yüksekliğe oranı iki karede de yaklaşık 2,04."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1731.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1732",
    "title": "Shizen küçük kahve masası 72x120 cm",
    "desc": "Natürel Meşe · Tekil ürün",
