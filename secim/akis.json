@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1703",
+   "title": "Baylor camlı kahve masası ⌀90",
+   "desc": "Natürel Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Baylor",
+    "Seri 18"
+   ],
+   "tags": [
+    "Natürel Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri18L1703",
+   "archived": false,
+   "library": false,
+   "scene": "Zeytin yeşili kanepe, leylak duvar ve çizgili açık halının önünde cam tablalı Baylor.",
+   "src": "kucuk/L1703.jpg",
+   "proof": "kiyas/L1703.jpg",
+   "checks": [
+    "Dokuz katalog açısındaki üç meşe desteğin orta birleşimi, camı taşıyan üç nokta ve yuvarlak tablanın ince yeşil kenarı kontrol edildi."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1703.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1702",
    "title": "Curve raf - 45 cm",
    "desc": "Çimento Gri · Tekil ürün",
