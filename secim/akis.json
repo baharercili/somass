@@ -1,6 +1,41 @@
 [
  {
   "photo": {
+   "code": "L1737",
+   "title": "Vasso ahşap kahve masası",
+   "desc": "Koyu Meşe · Tekil ürün",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Vasso",
+    "Seri 24"
+   ],
+   "tags": [
+    "Koyu Meşe",
+    "Tekil ürün",
+    "Stilize"
+   ],
+   "cover": "seri24L1737",
+   "archived": false,
+   "library": false,
+   "scene": "Avlu ışığının vurduğu kireç taşında keten döşeme ve bakır kırmızısı pencere sediri.",
+   "src": "kucuk/L1737.jpg",
+   "proof": "kiyas/L1737.jpg",
+   "checks": [
+    "İnce kenarlı ahşap tabla, daha dar yuvarlak alt raf ve üç yassı ayağı inceledim. Ön ayaktaki koyu geçme ve sağ iç bağlantı, çapraz katalog açısıyla uyumlu."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/vasso-ahsap-kahve-masasi-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1737.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1736",
    "title": "Modesto 5 çekmeceli şifonyer",
    "desc": "Natürel Meşe · Tekil ürün",
