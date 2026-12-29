@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "editor/index.html",
+      "baseSha256": "dd44f19eb0e709cc40f117532ac09421b053207f7b0a27752361003401def806",
+      "bytes": 20509,
+      "sha256": "30dc05abaf59867d614c8921af2726f89fcfad57d2c51f9f150df562744344e0"
+    },
+    {
+      "path": "plan-recovery.js",
+      "baseSha256": null,
+      "bytes": 6571,
+      "sha256": "2d52a916aa3ce9b9978c8f163740e3d111857adc6bca413d23900760f96c6f94"
+    },
+    {
+      "path": "plan-recovery.css",
+      "baseSha256": null,
+      "bytes": 1559,
+      "sha256": "fe18fa440e009596bc538531025feff0849e91ad610c73a5b7d64e7f24e0b59d"
+    }
+  ]
+}
