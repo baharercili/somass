@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1811",
+   "title": "Moris masa, Luna sandalyeler ve Fluted konsol",
+   "desc": "Koyu meşe · 160 × 94 cm · 4 Luna · Siena 1015 · Fluted 160 cm · Özel kombin · Yemek odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yemek odası",
+    "Moris",
+    "Luna",
+    "Fluted",
+    "Seri 38"
+   ],
+   "tags": [
+    "Koyu meşe · 160 × 94 cm · 4 Luna · Siena 1015 · Fluted 160 cm",
+    "Yemek odası",
+    "Stilize"
+   ],
+   "cover": "seri38L1811",
+   "archived": false,
+   "library": false,
+   "scene": "Mavi zeminin üzerinde dört tarçın rengi Luna, koyu meşe Moris masanın iki uzun kenarına diziliyor. Mutfaktan gelen ışık konsolun dalgalı yüzeyinde ince gölgeler bırakıyor.",
+   "src": "kucuk/L1811.jpg",
+   "proof": "kiyas/L1811.jpg",
+   "checks": [
+    "Moris sabit masa · Tek parça tablanın köşe yuvarlatmalarını, ayağın tablaya oturduğu uçları ve öndeki dikey oval geçmeyi katalogdaki üst ve yan detaylarla karşılaştırdım.",
+    "Luna · Dört sandalyede sırtın oturuma dönüşünü ve ince ayakları, öndeki iki sandalyede de arka ahşap kaydı kontrol ettim. Kısa havlı kadifenin tonunu Siena 1015 numunesiyle karşılaştırdım.",
+    "Fluted 160 · Dört kapaktaki geniş düşey dalgaları, düz sağ yan paneli, köşe birleşimini ve içeri çekilmiş iki geniş ayağı ön ve çapraz fotoğraflarla karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moris-sabit-kucuk-yemek-masasi-koyu-mese",
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813051665",
+    "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1811.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1812",
    "title": "Breeze askılık ve Watkins komodin",
    "desc": "Natürel meşe · Askılık ve açık gözlü komodin · Özel kombin · Giyinme köşesi",
