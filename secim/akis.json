@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1817",
+   "title": "Watkins komodin · Kavisli köşe",
+   "desc": "Natürel meşe · 54 × 45 cm · L1812 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Watkins",
+    "Seri 39"
+   ],
+   "tags": [
+    "Natürel meşe · 54 × 45 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri39L1817",
+   "roomParent": "L1812",
+   "archived": false,
+   "library": false,
+   "scene": "Watkins’in üst tablasına ve iki yandaki kavislerine yukarıdan bakıyoruz. Mavi kutu üstte, pembe fular açık raftan çekmecenin önüne düşüyor.",
+   "src": "kucuk/L1817.jpg",
+   "proof": "kiyas/L1817.jpg",
+   "checks": [
+    "Watkins · Üst tablanın yanlarla birleşimini, açık rafı, kulpsuz tek çekmeceyi ve içeride kalan ahşap bazayı katalogla karşılaştırdım. L1812’deki askılık ve lacivert örtü kadrajın iki kenarında görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-komodin-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1817.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1816",
    "title": "Luna sandalye · Sırt birleşimi",
    "desc": "Koyu meşe · Durable Velvet Siena 1015 · L1811 ek açısı",
