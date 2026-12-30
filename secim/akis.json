@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1773",
+   "title": "Modesto tek çekmeceli komodin · Sağ çapraz",
+   "desc": "Koyu meşe · 45 cm · L1768 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Modesto",
+    "Seri 31"
+   ],
+   "tags": [
+    "Koyu meşe · 45 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri31L1773",
+   "roomParent": "L1768",
+   "archived": false,
+   "library": false,
+   "scene": "Mavi duvar önünde, pileli abajurun altında kalan komodin sağ yandan görünüyor. Solda çizgili yastık, sağda kauçuk bitkisi ve saksı.",
+   "src": "kucuk/L1773.jpg",
+   "proof": "kiyas/L1773.jpg",
+   "checks": [
+    "Modesto · Koyu meşe üst köşe birleşimleri, kulpsuz tek çekmecenin parmak boşluğu, açık alt raf ve dört kare dikme 13 katalog karesine göre kontrol edildi. Arka sol ayak rafın gerisinde. Pencereden gelen ışık sağ yana doğru azalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/modesto-tek-cekmeceli-komodin-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1773.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1772",
    "title": "Moris 160 · Luna · Breeze konsol",
    "desc": "Natürel meşe · Durable Velvet Ardesia 1026 · Özel kombin · Yemek odası",
