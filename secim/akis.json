@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1809",
+   "title": "Watkins TV ünitesi ve Shizen orta sehpa",
+   "desc": "Koyu meşe · 180 cm ve 87 × 145 cm · Özel kombin · Salon",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Salon",
+    "Watkins",
+    "Shizen",
+    "Seri 38"
+   ],
+   "tags": [
+    "Koyu meşe · 180 cm ve 87 × 145 cm",
+    "Salon",
+    "Stilize"
+   ],
+   "cover": "seri38L1809",
+   "archived": false,
+   "library": false,
+   "scene": "Jaluziden süzülen ışık açık meşe zemine düşüyor. Koyu meşe sehpanın üzerindeki tek portakal, vişne rengi kadife ve füme camla yan yana.",
+   "src": "kucuk/L1809.jpg",
+   "proof": "kiyas/L1809.jpg",
+   "checks": [
+    "Watkins TV ünitesi · Önden görünüşte iki kapalı sürgüyü, ortadaki bindirmeyi, köşelerde dönen çerçeveyi ve iki kısa taşıyıcının yuvarlatılmış önlerini 180 cm modelle karşılaştırdım.",
+    "Shizen büyük kahve masası · Uzun kenarı, alttan incelen tabla profilini, dört ayağın açısını ve tek alt rafın bağlantılarını önden ve çapraz katalog fotoğraflarıyla karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-tv-unitesi-180-cm-koyu-mese",
+    "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1809.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1810",
    "title": "Avila düz kitaplık ve X tabure",
    "desc": "Natürel meşe · Limon sarısı lale masif · Özel kombin · Kütüphane",
