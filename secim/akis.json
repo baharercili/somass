@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1795",
+   "title": "Shizen yan sehpa · Üstten görünüm",
+   "desc": "Koyu meşe · 40 cm · L1790 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Shizen",
+    "Seri 35"
+   ],
+   "tags": [
+    "Koyu meşe · 40 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri35L1795",
+   "roomParent": "L1790",
+   "archived": false,
+   "library": false,
+   "scene": "Koltuk kolunun yanında, Shizen yan sehpanın üst tablasını ve alt rafını gösteren yakın açı.",
+   "src": "kucuk/L1795.jpg",
+   "proof": "kiyas/L1795.jpg",
+   "checks": [
+    "Shizen · Koyu meşe, yumuşatılmış dört köşe, ince eğimli tabla kenarı, üst kayıttan incelerek açılan dört ayak ve aralarındaki tek alt raf uyumlu. Kolçak, siyah minder, kiremit duvar ve kare parke aynı konumda. Soldan gelen ışıkla örtüşen gölgeler var."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/shizen-yan-sehpa-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1795.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1794",
    "title": "Hiera komodin · Çekmece ve raf",
    "desc": "Koyu meşe · 45 cm · L1789 ek açısı",
