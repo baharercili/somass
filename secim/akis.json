@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1787",
+   "title": "Henlow sabit masa · Uzun kenar",
+   "desc": "Koyu meşe · 160 cm · L1782 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Henlow",
+    "Seri 33"
+   ],
+   "tags": [
+    "Koyu meşe · 160 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri33L1787",
+   "roomParent": "L1782",
+   "archived": false,
+   "library": false,
+   "scene": "L1782’deki pencereye doğru, masanın uzun kenarına yakın bir bakış. Kehribar renkli Luna, erik tabağının ucu ve mavi zemin arkada kalıyor.",
+   "src": "kucuk/L1787.jpg",
+   "proof": "kiyas/L1787.jpg",
+   "checks": [
+    "Henlow 160 · Yumuşatılmış tabla kenarı ayağın dışına yaklaşık dörtte üç ayak eni taşıyor. Yatay damarlı kayıtla hafif açılı ayağın birleşimi katalogdaki yan detaya uyuyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1787.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1786",
    "title": "Watkins dresuar · Kasa detayı",
    "desc": "Koyu meşe · 90 cm · L1781 ek açısı",
