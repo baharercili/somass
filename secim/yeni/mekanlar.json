@@ -4,6 +4,11 @@
   "title": "SOFF çift dinlenmeli kanepe ve Shizen orta sehpa"
  },
  {
+  "code": "L1868",
+  "title": "SOFF çift dinlenmeli kanepe · Oturum ve baza",
+  "roomParent": "L1864"
+ },
+ {
   "code": "L1862",
   "title": "X tabure ve Breeze askılık"
  },
