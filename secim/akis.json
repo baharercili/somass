@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1780",
+   "title": "Avila TV ünitesi ve Vasso ahşap sehpa",
+   "desc": "Siyah meşe · Natürel meşe · Özel kombin · Oturma odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Oturma odası",
+    "Avila",
+    "Vasso",
+    "Seri 32"
+   ],
+   "tags": [
+    "Siyah meşe · Natürel meşe",
+    "Oturma odası",
+    "Stilize"
+   ],
+   "cover": "seri32L1780",
+   "archived": false,
+   "library": false,
+   "scene": "Terastan gelen ışık taş zeminde ve sehpanın alt rafında dağılıyor. Nane yeşili duvar önünde siyah meşe, solda kırmızı ekose ve sağda kauçuk ağacı var.",
+   "src": "kucuk/L1780.jpg",
+   "proof": "kiyas/L1780.jpg",
+   "checks": [
+    "Avila 150 · Siyah meşe gövdede iki kapak, ortadaki cihaz gözü ve alt çekmece ayrı okunuyor. Kısa, dışa açılan ayaklar gövdenin altında.",
+    "Vasso · İki ahşap tabla, üstte ince yükseltili kenar, geride kalan alt tabla, üç geniş ayak ve rafı tutan ahşap bağlantılar görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/avila-tv-unitesi-150-cm-siyah-mese",
+    "https://so-mass.com/products/vasso-ahsap-kahve-masasi-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1780.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1779",
    "title": "Noah ahşap başlıklı karyola ve komodin",
    "desc": "Natürel meşe · 160 × 200 cm · Özel kombin · Yatak odası",
