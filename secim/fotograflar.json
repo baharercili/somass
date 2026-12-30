@@ -1,5 +1,155 @@
 [
  {
+  "code": "L1817",
+  "title": "Watkins komodin · Kavisli köşe",
+  "desc": "Natürel meşe · 54 × 45 cm · L1812 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Watkins",
+   "Seri 39"
+  ],
+  "tags": [
+   "Natürel meşe · 54 × 45 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri39L1817",
+  "roomParent": "L1812",
+  "archived": false,
+  "library": false,
+  "scene": "Watkins’in üst tablasına ve iki yandaki kavislerine yukarıdan bakıyoruz. Mavi kutu üstte, pembe fular açık raftan çekmecenin önüne düşüyor.",
+  "src": "kucuk/L1817.jpg",
+  "proof": "kiyas/L1817.jpg",
+  "checks": [
+   "Watkins · Üst tablanın yanlarla birleşimini, açık rafı, kulpsuz tek çekmeceyi ve içeride kalan ahşap bazayı katalogla karşılaştırdım. L1812’deki askılık ve lacivert örtü kadrajın iki kenarında görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-komodin-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1816",
+  "title": "Luna sandalye · Sırt birleşimi",
+  "desc": "Koyu meşe · Durable Velvet Siena 1015 · L1811 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Luna",
+   "Seri 39"
+  ],
+  "tags": [
+   "Koyu meşe · Durable Velvet Siena 1015",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri39L1816",
+  "roomParent": "L1811",
+  "archived": false,
+  "library": false,
+  "scene": "Mavi zeminli yemek odasında Luna’nın sırtına yakından bakıyoruz. Tarçın rengi kadife ile koyu meşe çıtanın birleşimi öne çıkıyor.",
+  "src": "kucuk/L1816.jpg",
+  "proof": "kiyas/L1816.jpg",
+  "checks": [
+   "Luna · Sırtı alttan saran kavisli ahşap çıtayı, iki uçtaki birleşimleri, altındaki kesintisiz döşemeyi ve Siena 1015 kadifenin havını katalog ve kumaş numunesiyle karşılaştırdım. L1811’deki dört sandalye, üzüm tabağı ve kehribar bardak aynı düzende."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813051665"
+  ]
+ },
+ {
+  "code": "L1815",
+  "title": "Avila Düz kitaplık · Açık yan yüz",
+  "desc": "Natürel meşe · 98 × 184 cm · L1810 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 39"
+  ],
+  "tags": [
+   "Natürel meşe · 98 × 184 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri39L1815",
+  "roomParent": "L1810",
+  "archived": false,
+  "library": false,
+  "scene": "Kitaplığın alt üç rafına soldan yaklaşıyoruz. Pencereden gelen ışık açık yan yüzü ve meşenin taş zeminle buluştuğu noktaları gösteriyor.",
+  "src": "kucuk/L1815.jpg",
+  "proof": "kiyas/L1815.jpg",
+  "checks": [
+   "Avila Düz · Açık yan yüzü, dar gözlerin sırasını, raf kenarlarını ve kısa ayakların alt kayıtla birleşimini katalogla karşılaştırdım. L1810’daki mavi kitap ve raf düzeni korunuyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-duz-kitaplik-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1814",
+  "title": "Watkins TV ünitesi · Sol çapraz",
+  "desc": "Koyu meşe · 180 cm · L1809 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Watkins",
+   "Seri 39"
+  ],
+  "tags": [
+   "Koyu meşe · 180 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri39L1814",
+  "roomParent": "L1809",
+  "archived": false,
+  "library": false,
+  "scene": "Jaluzi tarafından bakınca Watkins’in sol yanı, üst köşeden dönen ahşap ve öne doğru yuvarlanan iki kısa taşıyıcı görünüyor.",
+  "src": "kucuk/L1814.jpg",
+  "proof": "kiyas/L1814.jpg",
+  "checks": [
+   "Watkins 180 · Ön sol çaprazda iki sürgünün kapalı konumunu, orta bindirmeyi, köşe birleşimlerini ve iki geniş ayağı kontrol ettim. L1809’daki füme kâse, perde yansıması ve vişne rengi koltuk korunuyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-tv-unitesi-180-cm-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1813",
+  "title": "Modesto komodin · Çekmece ve raf",
+  "desc": "Koyu meşe · Tek çekmeceli · L1808 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Modesto",
+   "Seri 39"
+  ],
+  "tags": [
+   "Koyu meşe · Tek çekmeceli",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri39L1813",
+  "roomParent": "L1808",
+  "archived": false,
+  "library": false,
+  "scene": "Açık mavi pervazın yanındaki komodine yakından bakıyoruz. Uyku maskesi üstte, saçaklı kahverengi örtü alt rafta duruyor.",
+  "src": "kucuk/L1813.jpg",
+  "proof": "kiyas/L1813.jpg",
+  "checks": [
+   "Modesto · Tek kulpsuz çekmeceyi, üst köşelerdeki dişli birleşimleri, içeri oturan sol yan paneli ve ince alt rafı katalogla karşılaştırdım. L1808’deki aplik, açık mavi pervaz ve örtü aynı yerde."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-tek-cekmeceli-komodin-koyu-mese"
+  ]
+ },
+ {
   "code": "L1811",
   "title": "Moris masa, Luna sandalyeler ve Fluted konsol",
   "desc": "Koyu meşe · 160 × 94 cm · 4 Luna · Siena 1015 · Fluted 160 cm · Özel kombin · Yemek odası",
