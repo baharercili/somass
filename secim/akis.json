@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1799",
+   "title": "Silva alçak camlı vitrin ve Moris küçük bank",
+   "desc": "Natürel meşe · 100 cm ve 110 cm · Özel kombin · Kış bahçesi",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Kış bahçesi",
+    "Silva",
+    "Moris",
+    "Seri 36"
+   ],
+   "tags": [
+    "Natürel meşe · 100 cm ve 110 cm",
+    "Kış bahçesi",
+    "Stilize"
+   ],
+   "cover": "seri36L1799",
+   "archived": false,
+   "library": false,
+   "scene": "Kış bahçesinde bir Silva vitrin ve bir Moris bank. Camdan gelen yaprak gölgeleri, bordo süpürgelik ve limon sarısı aplikle birlikte görülüyor.",
+   "src": "kucuk/L1799.jpg",
+   "proof": "kiyas/L1799.jpg",
+   "checks": [
+    "Silva · İki cam kapak, ahşap çerçeveler ve topuzlar, iki cam raf ve yuvarlak ince ayaklar seçiliyor. Sağdan gelen ışığın camdaki yansıması ile alttaki gölge tutarlı.",
+    "Moris · Uzun kenarda iki oval geçme, tabla içindeki ayak başları, hafif yuvarlatılmış uçlar ve dört ayrı dikdörtgen ayak görülüyor. Oturum genişliği ve vitrine göre yüksekliği katalog oranına uyuyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese",
+    "https://so-mass.com/products/moris-kucuk-bank-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1799.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1798",
    "title": "Moby çalışma masası ve Troya kitaplık",
    "desc": "Natürel meşe ve siyah linolyum · Lale masif · Özel kombin · Çalışma odası",
