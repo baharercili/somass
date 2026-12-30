@@ -1,5 +1,155 @@
 [
  {
+  "code": "L1777",
+  "title": "Breeze TV ve konsol ünitesi · Sol çapraz",
+  "desc": "Natürel meşe · 182,5 cm · L1772 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Breeze",
+   "Seri 31"
+  ],
+  "tags": [
+   "Natürel meşe · 182,5 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri31L1777",
+  "roomParent": "L1772",
+  "archived": false,
+  "library": false,
+  "scene": "Konsolun sol köşesine yakından bakış. Ceviz kaplı duvarın önünde metal sifon, ilk gözde katlı keten ve zeminde ince bir gölge var.",
+  "src": "kucuk/L1777.jpg",
+  "proof": "kiyas/L1777.jpg",
+  "checks": [
+   "Breeze · 21 katalog fotoğrafıyla kıyaslandı. Sol uçta köşelerle birlikte yedi dikme ve altı aralık, tabla birleşimi, ilk rafın çıtalara oturuşu ve içerlek kaide seçiliyor. Kadraj sol uç detayına ayrıldı. Sağ uç ve konsolun tüm genişliği kadraj dışında."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1776",
+  "title": "Noah 2 kapaklı gardırop · Ön görünüş",
+  "desc": "Natürel meşe · 95 cm · L1771 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Noah",
+   "Seri 31"
+  ],
+  "tags": [
+   "Natürel meşe · 95 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri31L1776",
+  "roomParent": "L1771",
+  "archived": false,
+  "library": false,
+  "scene": "Mürdüm storla mavi lambanın arasında kalan Noah gardırobun cepheden görünüşü. Sol kapakta pencerenin ışığı, sağda şifonyerin kenarı görülüyor.",
+  "src": "kucuk/L1776.jpg",
+  "proof": "kiyas/L1776.jpg",
+  "checks": [
+   "Noah · 13 kaynakla karşılaştırıldı. Ön görünüşte gövdenin en ve boy oranı yaklaşık 0,50. Katalogdaki 95 × 185 cm için bu oran 0,51. İki düşey damarlı kapak, tek yatay damarlı çekmece, dört küçük düğme kulp ve içeri alınmış silindirik ayaklar seçiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-kapakli-gardirop-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1775",
+  "title": "Vasso camlı kahve masası · Alçak açı",
+  "desc": "Koyu meşe · 83 cm · L1770 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Vasso",
+   "Seri 31"
+  ],
+  "tags": [
+   "Koyu meşe · 83 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri31L1775",
+  "roomParent": "L1770",
+  "archived": false,
+  "library": false,
+  "scene": "Zeytin yeşili kanepenin önünde sehpanın cam rafı alçak açıdan görünüyor. Mavi kâse, açık meşe zemin ve köşe penceresindeki storlar aynı konumda.",
+  "src": "kucuk/L1775.jpg",
+  "proof": "kiyas/L1775.jpg",
+  "checks": [
+   "Vasso · Sekiz katalog açısındaki ince kenarlı dairesel üst tabla, daha dar alt cam, camın altındaki üç kollu kayıt ve taşıyıcılar karşılaştırıldı. Arka ayak camın ardından, sağ ayak dar kenarından görünüyor. Zeminde camın yansıması seçiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/vasso-camli-kahve-masasi-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1774",
+  "title": "Breeze askılık · Sağ çapraz",
+  "desc": "Orta pembe/kırmızı · 176,5 cm · L1769 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Breeze",
+   "Seri 31"
+  ],
+  "tags": [
+   "Orta pembe/kırmızı · 176,5 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri31L1774",
+  "roomParent": "L1769",
+  "archived": false,
+  "library": false,
+  "scene": "Antredeki mavi şeridin önünde kırmızı askılığa daha yakından, geçişin sağından bakış. Pencereden düşen ışık metal süpürgelikte yansıyor.",
+  "src": "kucuk/L1774.jpg",
+  "proof": "kiyas/L1774.jpg",
+  "checks": [
+   "Breeze · Dört yassı ayak, aralarına oturan dairesel tabla, orta bağlantı, dört kol ve dıştaki çentiklerle pimlerin yerleşimi yedi katalog fotoğrafıyla karşılaştırıldı. Daralan gövde ve zeminde dört temas noktası görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-orta-pembe-kirmizi"
+  ]
+ },
+ {
+  "code": "L1773",
+  "title": "Modesto tek çekmeceli komodin · Sağ çapraz",
+  "desc": "Koyu meşe · 45 cm · L1768 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Modesto",
+   "Seri 31"
+  ],
+  "tags": [
+   "Koyu meşe · 45 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri31L1773",
+  "roomParent": "L1768",
+  "archived": false,
+  "library": false,
+  "scene": "Mavi duvar önünde, pileli abajurun altında kalan komodin sağ yandan görünüyor. Solda çizgili yastık, sağda kauçuk bitkisi ve saksı.",
+  "src": "kucuk/L1773.jpg",
+  "proof": "kiyas/L1773.jpg",
+  "checks": [
+   "Modesto · Koyu meşe üst köşe birleşimleri, kulpsuz tek çekmecenin parmak boşluğu, açık alt raf ve dört kare dikme 13 katalog karesine göre kontrol edildi. Arka sol ayak rafın gerisinde. Pencereden gelen ışık sağ yana doğru azalıyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-tek-cekmeceli-komodin-koyu-mese"
+  ]
+ },
+ {
   "code": "L1772",
   "title": "Moris 160 · Luna · Breeze konsol",
   "desc": "Natürel meşe · Durable Velvet Ardesia 1026 · Özel kombin · Yemek odası",
