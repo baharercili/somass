@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1803",
+   "title": "Moby çalışma masası · Ön görünüm",
+   "desc": "Natürel meşe ve siyah linolyum · 140 cm · L1798 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Moby",
+    "Seri 37"
+   ],
+   "tags": [
+    "Natürel meşe ve siyah linolyum · 140 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri37L1803",
+   "roomParent": "L1798",
+   "archived": false,
+   "library": false,
+   "scene": "Pencereye tam karşıdan bakınca Moby’nin altındaki iki çekmece ile aradaki diz boşluğu birlikte görülüyor. Yeşil zemin, beyaz çizim kâğıdı ve ince masa lambası L1798’deki yerinde.",
+   "src": "kucuk/L1803.jpg",
+   "proof": "kiyas/L1803.jpg",
+   "checks": [
+    "Moby · Dört yuvarlak ayak, siyah linolyumun ince meşe kenarı, yumuşak köşeler ve iki ayrı kulpsuz çekmece önden katalogla karşılaştırıldı. Tabla genişliğinin yüksekliğe oranı yaklaşık 1,84. Ürün ölçülerinde 1,81."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-siyah-linolyum"
+   ]
+  },
+  "size": {
+   "url": "tam/L1803.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1802",
    "title": "Watkins dresuar ve Breeze askılık",
    "desc": "Natürel meşe · Bordo mor lale masif · Özel kombin · Antre",
