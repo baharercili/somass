@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1771",
+   "title": "Noah gardırop ve Watkins şifonyer",
+   "desc": "Natürel meşe · Özel kombin · Giyinme odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Giyinme odası",
+    "Noah",
+    "Watkins",
+    "Seri 30"
+   ],
+   "tags": [
+    "Natürel meşe",
+    "Giyinme odası",
+    "Stilize"
+   ],
+   "cover": "seri30L1771",
+   "archived": false,
+   "library": false,
+   "scene": "Mürdüm storun yanından gelen ışık gardıroba düşüyor. Mavi gömlek ve küçük başlıklı lamba şifonyerin üstünde.",
+   "src": "kucuk/L1771.jpg",
+   "proof": "kiyas/L1771.jpg",
+   "checks": [
+    "Noah gardırop · İki düşey kapak ve tek alt çekmece, dört yuvarlak kulp ve silindirik ayaklar görülüyor. Sağ yan panel açıkta.",
+    "Watkins şifonyer · Dört kulpsuz çekmece, yatay damarlar, yuvarlatılmış çerçeve ve içerlek ahşap kaide katalogla karşılaştırıldı. Gömlek en üst çekmecenin bir bölümünü örtüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noah-2-kapakli-gardirop-naturel-mese",
+    "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1771.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1770",
    "title": "Avila çıtalı kitaplık ve Vasso camlı sehpa",
    "desc": "Koyu meşe · Özel kombin · Salon ve okuma köşesi",
