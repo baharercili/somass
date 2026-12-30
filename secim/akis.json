@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1805",
+   "title": "Noah gardırop · Sol yan ve kapaklar",
+   "desc": "Koyu meşe · 95 cm · L1800 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Noah",
+    "Seri 37"
+   ],
+   "tags": [
+    "Koyu meşe · 95 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri37L1805",
+   "roomParent": "L1800",
+   "archived": false,
+   "library": false,
+   "scene": "L1800’deki Noah gardırobun sol alt köşesine yaklaştım. Pencere ışığı yan panelden geçiyor. Yeşil süpürgelik ve terlikler kadrajın kenarında kalıyor.",
+   "src": "kucuk/L1805.jpg",
+   "proof": "kiyas/L1805.jpg",
+   "checks": [
+    "Noah · İki kapaktaki dikey damarlar, tek geniş çekmecedeki yatay damarlar, dört deri kulbun pirinç bağlantıları ve içeri çekilmiş silindir ayaklar katalogdaki sol çapraz ve ayrıntı fotoğraflarıyla karşılaştırıldı. Üst bölüm kadraj dışında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noah-2-kapakli-gardirop-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1805.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1804",
    "title": "Moris küçük bank · Tabla geçmeleri",
    "desc": "Natürel meşe · 110 cm · L1799 ek açısı",
