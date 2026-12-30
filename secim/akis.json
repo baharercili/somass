@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1784",
+   "title": "Noah 2 çekmeceli komodin · Yan görünüm",
+   "desc": "Natürel meşe · 42 cm · L1779 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Noah",
+    "Seri 33"
+   ],
+   "tags": [
+    "Natürel meşe · 42 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri33L1784",
+   "roomParent": "L1779",
+   "archived": false,
+   "library": false,
+   "scene": "L1779’daki yatağın yanından aşağı doğru bakıldığında açık renk duvardan inen beyaz kablo, gözlük ve yastığın kenarı görünüyor.",
+   "src": "kucuk/L1784.jpg",
+   "proof": "kiyas/L1784.jpg",
+   "checks": [
+    "Noah · Üstten sağ çaprazda yaklaşık kare tabla ve yumuşatılmış ön kenar görülüyor. Üst üste iki çekmecenin ortasında tek koyu düğme kulp var. Düz silindir ayaklarla zemin arasındaki gölge tutarlı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noah-2-cekmeceli-komodin-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1784.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1783",
    "title": "Moby çalışma masası · Çekmece detayı",
    "desc": "Siyah linolyum · Natürel meşe · 140 cm · L1778 ek açısı",
