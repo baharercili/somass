@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1798",
+   "title": "Moby çalışma masası ve Troya kitaplık",
+   "desc": "Natürel meşe ve siyah linolyum · Lale masif · Özel kombin · Çalışma odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Çalışma odası",
+    "Moby",
+    "Troya",
+    "Seri 36"
+   ],
+   "tags": [
+    "Natürel meşe ve siyah linolyum · Lale masif",
+    "Çalışma odası",
+    "Stilize"
+   ],
+   "cover": "seri36L1798",
+   "archived": false,
+   "library": false,
+   "scene": "Pencere önünde bir Moby çalışma masası ve karşı duvarda bir Troya kitaplık. Mavi duvarla yeşil zemin, iki farklı ahşap tonunu bir araya getiriyor.",
+   "src": "kucuk/L1798.jpg",
+   "proof": "kiyas/L1798.jpg",
+   "checks": [
+    "Moby · Siyah linolyumun çevresindeki ince meşe kenar, birbirinden ayrı iki çekmece ve açılı dört ayak yan çaprazdan görülüyor. Masa pencere önünde zemine oturuyor.",
+    "Troya · Dört sırada açık gözler sağdan başlayarak sırayla yön değiştiriyor. Geniş bölmelerin arkalıkları, koyu lale gövde ve alt çerçeveden açılan kısa ayaklar katalogla tutarlı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-siyah-linolyum",
+    "https://so-mass.com/products/troya-kitaplik-lale-masif"
+   ]
+  },
+  "size": {
+   "url": "tam/L1798.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1797",
    "title": "Cut Out konsol · Kapak detayı",
    "desc": "Natürel meşe · 158 cm · L1792 ek açısı",
