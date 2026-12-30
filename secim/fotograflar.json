@@ -1,5 +1,155 @@
 [
  {
+  "code": "L1767",
+  "title": "Cut Out konsol · Yan açı",
+  "desc": "Koyu meşe · 158 cm · L1762 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Cut Out",
+   "Seri 29"
+  ],
+  "tags": [
+   "Koyu meşe · 158 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri29L1767",
+  "roomParent": "L1762",
+  "archived": false,
+  "library": false,
+  "scene": "L1762’deki nişe bu kez yukarıdan ve soldan bakıyoruz. Laleler, cam vazo, zeytin yeşili perde ve sağdan gelen ışık aynı yerde.",
+  "src": "kucuk/L1767.jpg",
+  "proof": "kiyas/L1767.jpg",
+  "checks": [
+   "Cut Out 158 · Sol yan panel, ince tabla, dik damarlı dört kapak ve iki kapak çiftinin birleşimlerini ortalayan yarım daire oyuklar katalogla örtüşüyor. İçerlek ayakların yuvarlak uçları iki yanda da görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1766",
+  "title": "Baylor camlı sehpa · Üst çapraz",
+  "desc": "Natürel meşe · 90 cm · L1761 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Baylor",
+   "Seri 29"
+  ],
+  "tags": [
+   "Natürel meşe · 90 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri29L1766",
+  "roomParent": "L1761",
+  "archived": false,
+  "library": false,
+  "scene": "L1761’deki salonda sehpanın üstüne doğru yaklaşınca camdan görünen geçme ve soldaki pencerenin yansıması öne çıkıyor. Arka planda Watkins ünitenin sol ucu ve sağda kızıl kadife kanepe var.",
+  "src": "kucuk/L1766.jpg",
+  "proof": "kiyas/L1766.jpg",
+  "checks": [
+   "Baylor camlı sehpa · Dairesel tablanın ince yeşil kenarı, üç destek pulu, merkezde birbirine geçen üç meşe parça ve üç ayrı zemin teması katalog açısıyla karşılaştırıldı."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1765",
+  "title": "Watkins komodin · Sağ çapraz",
+  "desc": "Koyu meşe · 54 cm · L1760 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Watkins",
+   "Seri 29"
+  ],
+  "tags": [
+   "Koyu meşe · 54 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri29L1765",
+  "roomParent": "L1760",
+  "archived": false,
+  "library": false,
+  "scene": "L1760’taki yatak ile şifonyer arasına üstten ve sağdan bakılıyor. Aynı lambri, başlık ve tabla üstündeki iki çift küpe yerinde.",
+  "src": "kucuk/L1765.jpg",
+  "proof": "kiyas/L1765.jpg",
+  "checks": [
+   "Watkins komodin · Koyu meşede yuvarlatılmış köşe birleşimleri, açık üst göz, tek çekmece ve içerlek kaide belirgin. Örtü sağ alt köşenin küçük bir bölümünü kapatıyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-komodin-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1764",
+  "title": "X tabure · Üst çapraz",
+  "desc": "Orta koyu yeşil · Lale masif · L1759 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "X",
+   "Seri 29"
+  ],
+  "tags": [
+   "Orta koyu yeşil · Lale masif",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri29L1764",
+  "roomParent": "L1759",
+  "archived": false,
+  "library": false,
+  "scene": "L1759’daki mutfak köşesine pencere yönünden yaklaşıldı. Beyaz kiler dolabının yanı, mavi lambri ve kiremit çizgili minder aynı karede.",
+  "src": "kucuk/L1764.jpg",
+  "proof": "kiyas/L1764.jpg",
+  "checks": [
+   "X tabure · Yuvarlak oturumun ince kenarı, tablanın altındaki kısa kayıtlar ve dört yana açılan yeşil ayağın zemine teması açıkça görülüyor. Fotoğrafta üst yüzey hafif yukarıdan izleniyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-orta-koyu-yesil"
+  ]
+ },
+ {
+  "code": "L1763",
+  "title": "Avila düz kitaplık · Sol çapraz",
+  "desc": "Koyu meşe · 98 cm · L1758 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 29"
+  ],
+  "tags": [
+   "Koyu meşe · 98 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri29L1763",
+  "roomParent": "L1758",
+  "archived": false,
+  "library": false,
+  "scene": "L1758’deki petrol mavisi okuma köşesi soldan görülüyor. Üçüncü raftaki kehribar lamba, kitaplar ve pencere önündeki safran örtü yerini koruyor.",
+  "src": "kucuk/L1763.jpg",
+  "proof": "kiyas/L1763.jpg",
+  "checks": [
+   "Avila düz kitaplık · Sol yandaki açık iskelet, beş sıra, on göz ve sağdan başlayıp dönüşümlü ilerleyen arkalıklar katalogla örtüşüyor. Dört kısa ayağın zeminle birleşimi de görülebiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-duz-kitaplik-koyu-mese"
+  ]
+ },
+ {
   "code": "L1762",
   "title": "Diamond 180 · Luna · Cut Out 158",
   "desc": "Koyu meşe · Durable Velvet Amarena 1023 · Özel kombin · Yemek odası",
