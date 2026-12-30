@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1801",
+   "title": "Linea orta sehpa ve Breeze TV ünitesi",
+   "desc": "Koyu meşe · 118 cm ve 182,5 cm · Özel kombin · Oturma odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Oturma odası",
+    "Linea",
+    "Breeze",
+    "Seri 36"
+   ],
+   "tags": [
+    "Koyu meşe · 118 cm ve 182,5 cm",
+    "Oturma odası",
+    "Stilize"
+   ],
+   "cover": "seri36L1801",
+   "archived": false,
+   "library": false,
+   "scene": "Terasa açılan oturma odasında karamel koltuk ile lacivert duvar arasında koyu meşe Linea ve Breeze yer alıyor.",
+   "src": "kucuk/L1801.jpg",
+   "proof": "kiyas/L1801.jpg",
+   "checks": [
+    "Linea · İnce kenarlı, bir ucu daha dolgun tabla ve içeri çekilmiş alt kayıt, yan çaprazdaki katalog görünümüyle örtüşüyor. Dört ayak ve taş zemindeki gölgeler seçiliyor.",
+    "Breeze · Dört sütunda sekiz açık bölme, ince dikey çıtalar ve alçak baza görülüyor. Soldan ikinci ve dördüncü raflar, katalogdaki gibi diğer iki raftan biraz daha yukarıda."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/linea-orta-sehpa-koyu-mese",
+    "https://so-mass.com/products/breeze-tv-konsol-unitesi-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1801.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1800",
    "title": "Noah gardırop ve Hiera şifonyer",
    "desc": "Koyu meşe · İki kapak ve altı çekmece · Özel kombin · Giyinme odası",
