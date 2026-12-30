@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1770",
+   "title": "Avila çıtalı kitaplık ve Vasso camlı sehpa",
+   "desc": "Koyu meşe · Özel kombin · Salon ve okuma köşesi",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Salon ve okuma köşesi",
+    "Avila",
+    "Vasso",
+    "Seri 30"
+   ],
+   "tags": [
+    "Koyu meşe",
+    "Salon ve okuma köşesi",
+    "Stilize"
+   ],
+   "cover": "seri30L1770",
+   "archived": false,
+   "library": false,
+   "scene": "Köşe penceresinden giren ışık lilaya çalan duvarla zeytin yeşili koltuğun arasına düşüyor. Koyu meşe iki ürünü açık renk zemin ayırıyor.",
+   "src": "kucuk/L1770.jpg",
+   "proof": "kiyas/L1770.jpg",
+   "checks": [
+    "Avila çıtalı kitaplık · Beş seviyede çıtalı bölümler yukarıdan sağ, sol, sağ, sol, sağ sırasıyla ilerliyor. Açık yanlar, dik bölücüler ve dört kısa ayak çapraz açıdan seçiliyor.",
+    "Vasso camlı sehpa · İnce kenarlı ahşap üst tabla, daha küçük çaplı cam alt tabla, üç yöne ayrılan kayıtlar ve yassı ayaklar görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/avila-citali-kitaplik-koyu-mese",
+    "https://so-mass.com/products/vasso-camli-kahve-masasi-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1770.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1769",
    "title": "Breeze askılık ve Curve duvar rafı",
    "desc": "Pembe kırmızı · Natürel meşe · Özel kombin · Antre",
