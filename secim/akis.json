@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1792",
+   "title": "Shizen ilaveli masa · Luna · Cut Out 158",
+   "desc": "Natürel meşe · Durable Velvet Salvia 1018 · Özel kombin · Yemek odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yemek odası",
+    "Shizen",
+    "Luna",
+    "Cut",
+    "Seri 34"
+   ],
+   "tags": [
+    "Natürel meşe · Durable Velvet Salvia 1018",
+    "Yemek odası",
+    "Stilize"
+   ],
+   "cover": "seri34L1792",
+   "archived": false,
+   "library": false,
+   "scene": "Soluk lila duvar önünde konsol, kobalt tabak ve limon görülüyor. Hardal perdelerin yanındaki masada dört Luna, her kenarda birer tane olacak şekilde yerleşiyor.",
+   "src": "kucuk/L1792.jpg",
+   "proof": "kiyas/L1792.jpg",
+   "checks": [
+    "Shizen ilaveli masa · Kapalı tablanın ortasındaki enine birleşim, ince dış kenar, kısa kayıt ve dışa açılan dört ayak kadrajda.",
+    "Luna · Dört sandalyede sırtla oturak kesintisiz. Öndeki örnekte arka kayıt ve altındaki döşeme görülüyor. Zeytin yeşili kısa havlı kadife Salvia 1018 numunesiyle görsel olarak karşılaştırıldı.",
+    "Cut Out 158 · Dört düz kapak, kapak çiftlerine yayılan iki yarım daire oyuk, sol yan panel ve içeri alınmış iki geniş ayak ayrı ayrı görülüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810200849",
+    "https://so-mass.com/products/cut-out-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1792.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1791",
    "title": "Noir geniş kitaplık ve Shizen bank",
    "desc": "Siyah · Natürel meşe · Özel kombin · Okuma alanı",
