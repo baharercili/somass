@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1794",
+   "title": "Hiera komodin · Çekmece ve raf",
+   "desc": "Koyu meşe · 45 cm · L1789 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Hiera",
+    "Seri 35"
+   ],
+   "tags": [
+    "Koyu meşe · 45 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri35L1794",
+   "roomParent": "L1789",
+   "archived": false,
+   "library": false,
+   "scene": "Yatak başucunda, Hiera komodinin üst tablası ve tek çekmecesi yukarıdan görünüyor.",
+   "src": "kucuk/L1794.jpg",
+   "proof": "kiyas/L1794.jpg",
+   "checks": [
+    "Hiera · Ön yüzden yüksek bakışta açık üst göz, yatay kulp boşluğu, damarı enine uzanan tek çekmece ve gömme taban seçiliyor. Koyu meşe tonu ve kenar kalınlıkları katalogla tutarlı. Üstteki gözlük ve kitap, siyah aplik, çizgili çarşaf ve parkenin üzerindeki gölge aynı odanın devamı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/hiera-komodin-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1794.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1793",
    "title": "Orden kiler dolabı · Sol çapraz",
    "desc": "Natürel meşe ve lake · 120 cm · L1788 ek açısı",
