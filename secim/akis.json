@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1767",
+   "title": "Cut Out konsol · Yan açı",
+   "desc": "Koyu meşe · 158 cm · L1762 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Cut Out",
+    "Seri 29"
+   ],
+   "tags": [
+    "Koyu meşe · 158 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri29L1767",
+   "roomParent": "L1762",
+   "archived": false,
+   "library": false,
+   "scene": "L1762’deki nişe bu kez yukarıdan ve soldan bakıyoruz. Laleler, cam vazo, zeytin yeşili perde ve sağdan gelen ışık aynı yerde.",
+   "src": "kucuk/L1767.jpg",
+   "proof": "kiyas/L1767.jpg",
+   "checks": [
+    "Cut Out 158 · Sol yan panel, ince tabla, dik damarlı dört kapak ve iki kapak çiftinin birleşimlerini ortalayan yarım daire oyuklar katalogla örtüşüyor. İçerlek ayakların yuvarlak uçları iki yanda da görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1767.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1766",
    "title": "Baylor camlı sehpa · Üst çapraz",
    "desc": "Natürel meşe · 90 cm · L1761 ek açısı",
