@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1765",
+   "title": "Watkins komodin · Sağ çapraz",
+   "desc": "Koyu meşe · 54 cm · L1760 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Watkins",
+    "Seri 29"
+   ],
+   "tags": [
+    "Koyu meşe · 54 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri29L1765",
+   "roomParent": "L1760",
+   "archived": false,
+   "library": false,
+   "scene": "L1760’taki yatak ile şifonyer arasına üstten ve sağdan bakılıyor. Aynı lambri, başlık ve tabla üstündeki iki çift küpe yerinde.",
+   "src": "kucuk/L1765.jpg",
+   "proof": "kiyas/L1765.jpg",
+   "checks": [
+    "Watkins komodin · Koyu meşede yuvarlatılmış köşe birleşimleri, açık üst göz, tek çekmece ve içerlek kaide belirgin. Örtü sağ alt köşenin küçük bir bölümünü kapatıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-komodin-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1765.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1764",
    "title": "X tabure · Üst çapraz",
    "desc": "Orta koyu yeşil · Lale masif · L1759 ek açısı",
