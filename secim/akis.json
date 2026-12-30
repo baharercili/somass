@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1782",
+   "title": "Henlow 160 · Luna · Fluted 160",
+   "desc": "Koyu meşe · Durable Velvet Ambra 1013 · Özel kombin · Yemek odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yemek odası",
+    "Henlow",
+    "Luna",
+    "Fluted",
+    "Seri 32"
+   ],
+   "tags": [
+    "Koyu meşe · Durable Velvet Ambra 1013",
+    "Yemek odası",
+    "Stilize"
+   ],
+   "cover": "seri32L1782",
+   "archived": false,
+   "library": false,
+   "scene": "Keten perdenin süzdüğü ışık mavi zemine düşüyor. Koyu meşe masa ve kehribar kadife sandalyelerin arkasında hardal tonlu seramik, konsolda cam sürahi var.",
+   "src": "kucuk/L1782.jpg",
+   "proof": "kiyas/L1782.jpg",
+   "checks": [
+    "Henlow 160 · Sabit ve kesintisiz dikdörtgen tabla, yumuşatılmış köşeler, ince alt kayıt ve incelen koyu meşe ayaklar korunmuş.",
+    "Luna · İki yanda ikişer sandalye var. Tek parça sırt ve oturum, arkadaki yatay kayıt ve Ambra 1013 numunesine yakın kısa havlı kadife seçiliyor.",
+    "Fluted 160 · Dört kapaktaki geniş dikey oluklar, kulpsuz yüzey ve iki içe alınmış tabla ayak görünüyor. Sağ uçtaki küçük bölüm sandalye arkasında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese",
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813018897",
+    "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1782.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1781",
    "title": "Watkins dresuar ve X tabure",
    "desc": "Koyu meşe · Bordo/mor lale masif · Özel kombin · Giyinme alanı",
