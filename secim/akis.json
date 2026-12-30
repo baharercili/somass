@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1777",
+   "title": "Breeze TV ve konsol ünitesi · Sol çapraz",
+   "desc": "Natürel meşe · 182,5 cm · L1772 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Breeze",
+    "Seri 31"
+   ],
+   "tags": [
+    "Natürel meşe · 182,5 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri31L1777",
+   "roomParent": "L1772",
+   "archived": false,
+   "library": false,
+   "scene": "Konsolun sol köşesine yakından bakış. Ceviz kaplı duvarın önünde metal sifon, ilk gözde katlı keten ve zeminde ince bir gölge var.",
+   "src": "kucuk/L1777.jpg",
+   "proof": "kiyas/L1777.jpg",
+   "checks": [
+    "Breeze · 21 katalog fotoğrafıyla kıyaslandı. Sol uçta köşelerle birlikte yedi dikme ve altı aralık, tabla birleşimi, ilk rafın çıtalara oturuşu ve içerlek kaide seçiliyor. Kadraj sol uç detayına ayrıldı. Sağ uç ve konsolun tüm genişliği kadraj dışında."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1777.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1776",
    "title": "Noah 2 kapaklı gardırop · Ön görünüş",
    "desc": "Natürel meşe · 95 cm · L1771 ek açısı",
