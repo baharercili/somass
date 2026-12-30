@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1793",
+   "title": "Orden kiler dolabı · Sol çapraz",
+   "desc": "Natürel meşe ve lake · 120 cm · L1788 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Orden",
+    "Seri 35"
+   ],
+   "tags": [
+    "Natürel meşe ve lake · 120 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri35L1793",
+   "roomParent": "L1788",
+   "archived": false,
+   "library": false,
+   "scene": "Ceviz pencerenin yanından, Orden kilerin sol paneline ve kapaklarına çapraz bakış.",
+   "src": "kucuk/L1793.jpg",
+   "proof": "kiyas/L1793.jpg",
+   "checks": [
+    "Orden · İki kapakta yedişer dikey bölüm, merkezde iki küçük ahşap kulp, düz beyaz sol panel, köşe dikmeleri arasındaki meşe şeritler ve alt kayıtlar katalogla uyumlu. Ayaklar karoya oturuyor. Ceviz pervaz, soluk yeşil tabure ve soldan gelen ışık ana kareyle tutarlı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1793.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1792",
    "title": "Shizen ilaveli masa · Luna · Cut Out 158",
    "desc": "Natürel meşe · Durable Velvet Salvia 1018 · Özel kombin · Yemek odası",
