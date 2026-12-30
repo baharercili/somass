@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1813",
+   "title": "Modesto komodin · Çekmece ve raf",
+   "desc": "Koyu meşe · Tek çekmeceli · L1808 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Modesto",
+    "Seri 39"
+   ],
+   "tags": [
+    "Koyu meşe · Tek çekmeceli",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri39L1813",
+   "roomParent": "L1808",
+   "archived": false,
+   "library": false,
+   "scene": "Açık mavi pervazın yanındaki komodine yakından bakıyoruz. Uyku maskesi üstte, saçaklı kahverengi örtü alt rafta duruyor.",
+   "src": "kucuk/L1813.jpg",
+   "proof": "kiyas/L1813.jpg",
+   "checks": [
+    "Modesto · Tek kulpsuz çekmeceyi, üst köşelerdeki dişli birleşimleri, içeri oturan sol yan paneli ve ince alt rafı katalogla karşılaştırdım. L1808’deki aplik, açık mavi pervaz ve örtü aynı yerde."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/modesto-tek-cekmeceli-komodin-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1813.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1811",
    "title": "Moris masa, Luna sandalyeler ve Fluted konsol",
    "desc": "Koyu meşe · 160 × 94 cm · 4 Luna · Siena 1015 · Fluted 160 cm · Özel kombin · Yemek odası",
