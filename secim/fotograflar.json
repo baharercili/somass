@@ -1,5 +1,167 @@
 [
  {
+  "code": "L1772",
+  "title": "Moris 160 · Luna · Breeze konsol",
+  "desc": "Natürel meşe · Durable Velvet Ardesia 1026 · Özel kombin · Yemek odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Moris",
+   "Luna",
+   "Breeze",
+   "Seri 30"
+  ],
+  "tags": [
+   "Natürel meşe · Durable Velvet Ardesia 1026",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "cover": "seri30L1772",
+  "archived": false,
+  "library": false,
+  "scene": "Ceviz renkli duvardan duman mavisi kapıya geçişte dört kişilik yemek alanı. Sağdan süzülen ışık metal sarkıttan ve mavi tabaktan yansıyor.",
+  "src": "kucuk/L1772.jpg",
+  "proof": "kiyas/L1772.jpg",
+  "checks": [
+   "Moris 160 · Dikdörtgen tablanın taşan kısa ucu ve yuvarlatılmış kenarı, uzun kenara oturan yassı ayak ve oval geçme sol önde net. Sağdaki ayakları sandalyeler kısmen örtüyor.",
+   "Luna · Dört sandalyenin kesintisiz döşemesi, açık renk iskeleti ve Ardesia 1026 numunesindeki gri mavi kadife tonu karşılaştırıldı. Öndeki iki sandalyenin arka kayıtları görünüyor.",
+   "Breeze konsol · Dört kolonlu çift sıra açık raf, çıtalı sol yan ve ara bölücüler ile alçak kaide seçiliyor. Alt sıranın sağı masa arkasında kalıyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moris-sabit-kucuk-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810430225",
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1771",
+  "title": "Noah gardırop ve Watkins şifonyer",
+  "desc": "Natürel meşe · Özel kombin · Giyinme odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Giyinme odası",
+   "Noah",
+   "Watkins",
+   "Seri 30"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Giyinme odası",
+   "Stilize"
+  ],
+  "cover": "seri30L1771",
+  "archived": false,
+  "library": false,
+  "scene": "Mürdüm storun yanından gelen ışık gardıroba düşüyor. Mavi gömlek ve küçük başlıklı lamba şifonyerin üstünde.",
+  "src": "kucuk/L1771.jpg",
+  "proof": "kiyas/L1771.jpg",
+  "checks": [
+   "Noah gardırop · İki düşey kapak ve tek alt çekmece, dört yuvarlak kulp ve silindirik ayaklar görülüyor. Sağ yan panel açıkta.",
+   "Watkins şifonyer · Dört kulpsuz çekmece, yatay damarlar, yuvarlatılmış çerçeve ve içerlek ahşap kaide katalogla karşılaştırıldı. Gömlek en üst çekmecenin bir bölümünü örtüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-kapakli-gardirop-naturel-mese",
+   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1770",
+  "title": "Avila çıtalı kitaplık ve Vasso camlı sehpa",
+  "desc": "Koyu meşe · Özel kombin · Salon ve okuma köşesi",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Salon ve okuma köşesi",
+   "Avila",
+   "Vasso",
+   "Seri 30"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Salon ve okuma köşesi",
+   "Stilize"
+  ],
+  "cover": "seri30L1770",
+  "archived": false,
+  "library": false,
+  "scene": "Köşe penceresinden giren ışık lilaya çalan duvarla zeytin yeşili koltuğun arasına düşüyor. Koyu meşe iki ürünü açık renk zemin ayırıyor.",
+  "src": "kucuk/L1770.jpg",
+  "proof": "kiyas/L1770.jpg",
+  "checks": [
+   "Avila çıtalı kitaplık · Beş seviyede çıtalı bölümler yukarıdan sağ, sol, sağ, sol, sağ sırasıyla ilerliyor. Açık yanlar, dik bölücüler ve dört kısa ayak çapraz açıdan seçiliyor.",
+   "Vasso camlı sehpa · İnce kenarlı ahşap üst tabla, daha küçük çaplı cam alt tabla, üç yöne ayrılan kayıtlar ve yassı ayaklar görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-citali-kitaplik-koyu-mese",
+   "https://so-mass.com/products/vasso-camli-kahve-masasi-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1769",
+  "title": "Breeze askılık ve Curve duvar rafı",
+  "desc": "Pembe kırmızı · Natürel meşe · Özel kombin · Antre",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Antre",
+   "Breeze",
+   "Curve",
+   "Seri 30"
+  ],
+  "tags": [
+   "Pembe kırmızı · Natürel meşe",
+   "Antre",
+   "Stilize"
+  ],
+  "cover": "seri30L1769",
+  "archived": false,
+  "library": false,
+  "scene": "Pudra duvarın altındaki mavi şerit koridor boyunca devam ediyor. Anahtar ve mavi zarf rafın üstünde, hardal rengi ayakkabılar girişte.",
+  "src": "kucuk/L1769.jpg",
+  "proof": "kiyas/L1769.jpg",
+  "checks": [
+   "Breeze askılık · Dört ayak ile çentikli dört kolun birleşimi, askı pimleri ve aradaki yuvarlak tabla ayrı ayrı görünüyor.",
+   "Curve raf · Natürel meşe rafta iki yatay arka kayıt ve öne doğru alçalan kavisli yanlıklar görünüyor. Alt tabla önde."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-orta-pembe-kirmizi",
+   "https://so-mass.com/products/curve-raf-75-cm-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1768",
+  "title": "Modesto karyola ve tek çekmeceli komodin",
+  "desc": "Koyu meşe · 120 × 200 cm · Özel kombin · Misafir odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Misafir odası",
+   "Modesto",
+   "Seri 30"
+  ],
+  "tags": [
+   "Koyu meşe · 120 × 200 cm",
+   "Misafir odası",
+   "Stilize"
+  ],
+  "cover": "seri30L1768",
+  "archived": false,
+  "library": false,
+  "scene": "Mavi perdenin yanından gelen ışık balıksırtı parkede dağılıyor. Krem örtü ve çizgili yastıklar koyu meşenin önünde.",
+  "src": "kucuk/L1768.jpg",
+  "proof": "kiyas/L1768.jpg",
+  "checks": [
+   "Modesto karyola · Yuvarlak üst köşeli başlıkta eğimleri değişen 16 ince çubuk, düz ayak ucu ve iki köşe ayağı önden görülüyor.",
+   "Modesto komodin · Tek kulpsuz çekmece, açık alt raf ve kare kesitli ayaklar sağda. Sol ön ayağın bir kısmı karyolanın arkasında kalıyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-parmaklikli-karyola-koyu-mese-120x200-cm",
+   "https://so-mass.com/products/modesto-tek-cekmeceli-komodin-koyu-mese"
+  ]
+ },
+ {
   "code": "L1767",
   "title": "Cut Out konsol · Yan açı",
   "desc": "Koyu meşe · 158 cm · L1762 ek açısı",
