@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1775",
+   "title": "Vasso camlı kahve masası · Alçak açı",
+   "desc": "Koyu meşe · 83 cm · L1770 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Vasso",
+    "Seri 31"
+   ],
+   "tags": [
+    "Koyu meşe · 83 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri31L1775",
+   "roomParent": "L1770",
+   "archived": false,
+   "library": false,
+   "scene": "Zeytin yeşili kanepenin önünde sehpanın cam rafı alçak açıdan görünüyor. Mavi kâse, açık meşe zemin ve köşe penceresindeki storlar aynı konumda.",
+   "src": "kucuk/L1775.jpg",
+   "proof": "kiyas/L1775.jpg",
+   "checks": [
+    "Vasso · Sekiz katalog açısındaki ince kenarlı dairesel üst tabla, daha dar alt cam, camın altındaki üç kollu kayıt ve taşıyıcılar karşılaştırıldı. Arka ayak camın ardından, sağ ayak dar kenarından görünüyor. Zeminde camın yansıması seçiliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/vasso-camli-kahve-masasi-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1775.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1774",
    "title": "Breeze askılık · Sağ çapraz",
    "desc": "Orta pembe/kırmızı · 176,5 cm · L1769 ek açısı",
