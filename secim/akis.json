@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1781",
+   "title": "Watkins dresuar ve X tabure",
+   "desc": "Koyu meşe · Bordo/mor lale masif · Özel kombin · Giyinme alanı",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Giyinme alanı",
+    "Watkins",
+    "X",
+    "Seri 32"
+   ],
+   "tags": [
+    "Koyu meşe · Bordo/mor lale masif",
+    "Giyinme alanı",
+    "Stilize"
+   ],
+   "cover": "seri32L1781",
+   "archived": false,
+   "library": false,
+   "scene": "Petrol mavisi duvar ve pirinç askının önünde bordo tabure duruyor. Yandan gelen ışık, çekmece yüzeyinin bir bölümüne ve balıksırtı parkeye düşüyor.",
+   "src": "kucuk/L1781.jpg",
+   "proof": "kiyas/L1781.jpg",
+   "checks": [
+    "Watkins 90 · Tek uzun kulpsuz çekmece, iki yanda dönen yuvarlatılmış kasa, ince alt kayıt ve açılı ayaklar katalogdaki ön görünümle uyumlu.",
+    "X tabure · Bordo mor yüzeyde ince daire tabla, alt birleşim ve dışa açılan dört ayrı ahşap ayak görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-dresuar-90-cm-koyu-mese",
+    "https://so-mass.com/products/x-tabure-lale-masif-bordo-mor"
+   ]
+  },
+  "size": {
+   "url": "tam/L1781.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1780",
    "title": "Avila TV ünitesi ve Vasso ahşap sehpa",
    "desc": "Siyah meşe · Natürel meşe · Özel kombin · Oturma odası",
