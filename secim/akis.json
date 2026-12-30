@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1766",
+   "title": "Baylor camlı sehpa · Üst çapraz",
+   "desc": "Natürel meşe · 90 cm · L1761 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Baylor",
+    "Seri 29"
+   ],
+   "tags": [
+    "Natürel meşe · 90 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri29L1766",
+   "roomParent": "L1761",
+   "archived": false,
+   "library": false,
+   "scene": "L1761’deki salonda sehpanın üstüne doğru yaklaşınca camdan görünen geçme ve soldaki pencerenin yansıması öne çıkıyor. Arka planda Watkins ünitenin sol ucu ve sağda kızıl kadife kanepe var.",
+   "src": "kucuk/L1766.jpg",
+   "proof": "kiyas/L1766.jpg",
+   "checks": [
+    "Baylor camlı sehpa · Dairesel tablanın ince yeşil kenarı, üç destek pulu, merkezde birbirine geçen üç meşe parça ve üç ayrı zemin teması katalog açısıyla karşılaştırıldı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1766.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1765",
    "title": "Watkins komodin · Sağ çapraz",
    "desc": "Koyu meşe · 54 cm · L1760 ek açısı",
