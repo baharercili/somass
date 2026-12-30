@@ -13,6 +13,11 @@
   "title": "Vasso camlı orta sehpa ve Laodikya kanepe sehpası"
  },
  {
+  "code": "L1856",
+  "title": "Vasso orta sehpa · Meşe ve cam birleşimi",
+  "roomParent": "L1851"
+ },
+ {
   "code": "L1850",
   "title": "Avila TV ünitesi ve Noir geniş kitaplık"
  },
@@ -24,6 +29,11 @@
  {
   "code": "L1849",
   "title": "Orden kiler dolabı ve X tabure"
+ },
+ {
+  "code": "L1854",
+  "title": "Orden kiler dolabı · İç çekmeceler ve kapak rafları",
+  "roomParent": "L1849"
  },
  {
   "code": "L1842",
