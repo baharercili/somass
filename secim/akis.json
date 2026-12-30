@@ -1,6 +1,44 @@
 [
  {
   "photo": {
+   "code": "L1790",
+   "title": "Shizen orta sehpa ve yan sehpa",
+   "desc": "Koyu meşe · 120 × 72 cm ve 40 × 40 cm · Özel kombin · Oturma odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Oturma odası",
+    "Shizen",
+    "Seri 34"
+   ],
+   "tags": [
+    "Koyu meşe · 120 × 72 cm ve 40 × 40 cm",
+    "Oturma odası",
+    "Stilize"
+   ],
+   "cover": "seri34L1790",
+   "archived": false,
+   "library": false,
+   "scene": "Kiremit tonlu salondaki iki sehpa farklı derinliklerde duruyor. Ön planda mektup ve cam ağırlık, kanepenin sağında lacivert mutfağa açılan geçit var.",
+   "src": "kucuk/L1790.jpg",
+   "proof": "kiyas/L1790.jpg",
+   "checks": [
+    "Shizen 120 × 72 · Köşeleri yumuşatılmış ince tabla, dört ayağın arasına oturan raf ve dışa açılan ayaklar görünüyor. Koyu meşe damarları ışığı yandan alıyor.",
+    "Shizen 40 × 40 · Kanepenin yanındaki yüksek sehpanın yuvarlatılmış kare tablası, alt rafı ve dört ince ayağı seçiliyor. Yükseklik farkı oturma yüzeyine göre de okunuyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-koyu-mese",
+    "https://so-mass.com/products/shizen-yan-sehpa-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1790.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1789",
    "title": "Hiera karyola ve komodin",
    "desc": "Koyu meşe · 160 × 200 cm · Özel kombin · Yatak odası",
