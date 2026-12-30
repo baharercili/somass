@@ -1,6 +1,44 @@
 [
  {
   "photo": {
+   "code": "L1808",
+   "title": "Modesto karyola ve komodin",
+   "desc": "Koyu meşe · Parmaklıklı 140 × 200 cm ve tek çekmeceli · Özel kombin · Yatak odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yatak odası",
+    "Modesto",
+    "Seri 38"
+   ],
+   "tags": [
+    "Koyu meşe · Parmaklıklı 140 × 200 cm ve tek çekmeceli",
+    "Yatak odası",
+    "Stilize"
+   ],
+   "cover": "seri38L1808",
+   "archived": false,
+   "library": false,
+   "scene": "Açık mavi kapıdan bakınca pencerenin önündeki tül, meşe karyolanın ayak ucuna kadar yumuşak bir ışık yayıyor. Komodinin alt rafında çikolata tonunda bir örtü var.",
+   "src": "kucuk/L1808.jpg",
+   "proof": "kiyas/L1808.jpg",
+   "checks": [
+    "Modesto karyola · 140 × 200 cm iskeletinin önden ve çapraz fotoğraflarındaki 16 parmaklığı saydım. Ayak ucu, yan kayıtlar ve köşe birleşimleri bu ölçüye ait iskeletle uyumlu. Yatak örtülü katalog karesinde 18 parmaklık göründüğü için ölçüye özgü iki iskelet fotoğrafını esas aldım.",
+    "Modesto komodin · Katalogdaki tek kulpsuz çekmece, köşelerdeki dişli birleşimler, düz ayaklar ve zeminden yükseltilmiş alt rafı yan görünümle karşılaştırdım."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/modesto-parmaklikli-karyola-koyu-mese-140x200-cm",
+    "https://so-mass.com/products/modesto-tek-cekmeceli-komodin-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1808.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1807",
    "title": "Watkins dresuar · Sol yan ve çekmeceler",
    "desc": "Natürel meşe · 120 cm · L1802 ek açısı",
