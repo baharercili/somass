@@ -1,0 +1,131 @@
+[
+ {
+  "code": "L1852",
+  "title": "Moris sabit masa, dört Luna ve Cut Out konsol"
+ },
+ {
+  "code": "L1851",
+  "title": "Vasso camlı orta sehpa ve Laodikya kanepe sehpası"
+ },
+ {
+  "code": "L1850",
+  "title": "Avila TV ünitesi ve Noir geniş kitaplık"
+ },
+ {
+  "code": "L1855",
+  "title": "Noir geniş kitaplık · Raflar ve dikmeler",
+  "roomParent": "L1850"
+ },
+ {
+  "code": "L1849",
+  "title": "Orden kiler dolabı ve X tabure"
+ },
+ {
+  "code": "L1842",
+  "title": "Diamond yuvarlak masa, dört Luna ve Silva vitrin"
+ },
+ {
+  "code": "L1847",
+  "title": "Luna sandalye · Arka bağlantı",
+  "roomParent": "L1842"
+ },
+ {
+  "code": "L1841",
+  "title": "Watkins dresuar ve Breeze askılık"
+ },
+ {
+  "code": "L1846",
+  "title": "Watkins dresuar · Kavisli gövde",
+  "roomParent": "L1841"
+ },
+ {
+  "code": "L1840",
+  "title": "Baylor camlı orta sehpa ve Shizen yan sehpa"
+ },
+ {
+  "code": "L1845",
+  "title": "Baylor sehpa · Cam altındaki birleşim",
+  "roomParent": "L1840"
+ },
+ {
+  "code": "L1839",
+  "title": "Moby çalışma masası ve Breeze kitaplık"
+ },
+ {
+  "code": "L1844",
+  "title": "Moby çalışma masası · Sol köşe",
+  "roomParent": "L1839"
+ },
+ {
+  "code": "L1832",
+  "title": "Fluted konsol ve Moris bank"
+ },
+ {
+  "code": "L1837",
+  "title": "Moris bank · Oturak ve ayak birleşimleri",
+  "roomParent": "L1832"
+ },
+ {
+  "code": "L1831",
+  "title": "Watkins TV ünitesi ve kitaplık"
+ },
+ {
+  "code": "L1836",
+  "title": "Watkins TV ünitesi · Sol köşe ve ayak",
+  "roomParent": "L1831"
+ },
+ {
+  "code": "L1830",
+  "title": "Laodikya kanepe sehpası ve üçlü zigon"
+ },
+ {
+  "code": "L1835",
+  "title": "Laodikya kanepe sehpası · Yan görünüm",
+  "roomParent": "L1830"
+ },
+ {
+  "code": "L1829",
+  "title": "Noah şifonyer ve gardırop"
+ },
+ {
+  "code": "L1834",
+  "title": "Noah şifonyer · Kulp ve üst kenar",
+  "roomParent": "L1829"
+ },
+ {
+  "code": "L1828",
+  "title": "Breeze kitaplık ve Linea orta sehpa"
+ },
+ {
+  "code": "L1833",
+  "title": "Linea orta sehpa · Tabla ve kenar",
+  "roomParent": "L1828"
+ },
+ {
+  "code": "L1822",
+  "title": "Henlow ilaveli masa, Luna sandalyeler ve Cut Out konsol"
+ },
+ {
+  "code": "L1827",
+  "title": "Luna sandalye · Sırt bağlantısı",
+  "roomParent": "L1822"
+ },
+ {
+  "code": "L1820",
+  "title": "Breeze askılık ve X tabure"
+ },
+ {
+  "code": "L1825",
+  "title": "Breeze askılık · Üst birleşim",
+  "roomParent": "L1820"
+ },
+ {
+  "code": "L1819",
+  "title": "Avila TV ünitesi ve Shizen orta sehpa"
+ },
+ {
+  "code": "L1824",
+  "title": "Avila TV ünitesi · Yan panel ve raf",
+  "roomParent": "L1819"
+ }
+]

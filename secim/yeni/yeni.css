@@ -1,0 +1,34 @@
+
+*{box-sizing:border-box}body{margin:0;color:#20352e;background:#faf9f5;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,a{color:inherit;cursor:pointer;font:inherit}a{text-underline-offset:.24em}button{border:0;padding:0;background:none}
+main{width:min(96%,1550px);margin:0 auto;padding:32px 12px 48px}
+header,.line,.tools,.top,.strip{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{font-size:14px;color:#536057;border-bottom:1px solid #d8d7ce;padding-bottom:16px}header strong{font-size:17px;letter-spacing:.13em;color:#1f352e}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.1}h1{font-size:clamp(40px,5vw,74px);margin:0;letter-spacing:-.04em}h2{font-size:clamp(22px,2.4vw,35px);margin:.5rem 0}
+.line{align-items:baseline;margin:34px 0 24px}.line p{font-size:14px;margin:0;color:#57665b}
+#wall{display:grid;gap:26px 12px;grid-template-columns:repeat(6,minmax(0,1fr))}
+figure{margin:0;grid-column:span 2}figure:nth-child(-n+2){grid-column:span 3}
+figure>a{display:block;line-height:0;cursor:zoom-in;background:#e9e7df}
+figure img{display:block;width:100%;height:auto;aspect-ratio:928/1152;object-fit:contain}
+figcaption{margin-top:10px}.label{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#67756e}
+.tools{margin:12px 0 0;justify-content:flex-start;flex-wrap:wrap;gap:7px}
+.tools>*{font-size:14px;padding:8px 13px;border:1px solid #c4cdc6;border-radius:24px;text-decoration:none}
+.tools>*:hover{background:#eeeae1}details{margin-top:12px;font-size:14px;max-width:64ch}details p{margin:.6em 0;color:#435149}summary{cursor:pointer;font-weight:500}summary.attention{color:#8d481b}
+footer{border-top:1px solid #d8d7ce;padding-top:16px;font-size:14px;color:#5d685e;margin-top:32px}
+dialog{margin:0;top:0;left:0;border:0;background:#101511;color:#fff;max-width:none;max-height:none;width:100vw;height:100vh;height:100dvh;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+body:has(dialog[open]){overflow:hidden}.top{padding:5px 14px 6px 18px;font-size:14px}.top strong{font-weight:500}#close{width:44px;height:44px;font-size:26px}
+#view{display:block;width:100%;height:100%;object-fit:contain;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-drag:none}
+.strip{justify-content:center;padding:10px 6px 14px;gap:6px}.strip>*{font-size:14px;min-height:44px;padding:0 14px;display:grid;place-items:center;background:#27302b;border-radius:30px;text-decoration:none}.strip [aria-pressed="true"]{background:#f5f3ea;color:#1e3229}#prev,#next{font-size:20px;min-width:44px;padding:0 8px}
+:focus-visible{outline:3px solid #d48a4b;outline-offset:2px}
+@media(max-width:760px){main{width:100%;padding:18px 12px}header strong{font-size:14px}.line{display:block;margin:20px 0 18px}.line p{margin-top:8px}#wall{grid-template-columns:1fr 1fr;gap:24px 8px}figure,figure:nth-child(-n+2){grid-column:span 1}figure:first-child{grid-column:span 2}h2{font-size:20px}.tools{gap:5px}.tools>*{font-size:13px;padding:8px 10px}.label{font-size:11px}.strip>*{padding:0 10px;font-size:13px}.top{font-size:13px;line-height:1.25}}
+@media(max-width:360px){.strip{gap:3px}.strip>*{font-size:12px;padding:0 7px}.tools>*{padding:7px;font-size:12px}}
+
+main{max-width:1440px}header a,.tools a{text-decoration:none}header a{font-weight:600}header a:hover{text-decoration:underline}
+#wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 14px;grid-auto-flow:row}
+.room{grid-column:span 2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start}
+.room.single{grid-column:span 1;grid-template-columns:minmax(0,1fr)}
+.room figure:nth-child(n){grid-column:auto;min-width:0}
+.room h2{font:500 16px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:0;text-wrap:pretty}
+.room img{border-radius:5px}.line{margin:24px 0 4px}.line p{font-variant-numeric:tabular-nums}.intro{font-size:14px;color:#526357;margin:10px 0 24px}
+@media(max-width:980px){#wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 9px}.room{gap:9px}.room h2{font-size:14px}.label{font-size:11px}.tools{gap:5px}.tools>*{font-size:13px;padding:8px}.intro{font-size:13px}}
+@media(max-width:370px){.tools>*{font-size:12px;padding:7px}.label{font-size:10px}.strip>*{padding:0 6px;font-size:12px}}
