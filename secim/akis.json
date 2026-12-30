@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1800",
+   "title": "Noah gardırop ve Hiera şifonyer",
+   "desc": "Koyu meşe · İki kapak ve altı çekmece · Özel kombin · Giyinme odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Giyinme odası",
+    "Noah",
+    "Hiera",
+    "Seri 36"
+   ],
+   "tags": [
+    "Koyu meşe · İki kapak ve altı çekmece",
+    "Giyinme odası",
+    "Stilize"
+   ],
+   "cover": "seri36L1800",
+   "archived": false,
+   "library": false,
+   "scene": "Keten perdenin yanındaki bir Noah gardırop ve bir Hiera şifonyer. Koyu meşenin damarları, kayısı duvar ve yeşil seramiklerin önünde seçiliyor.",
+   "src": "kucuk/L1800.jpg",
+   "proof": "kiyas/L1800.jpg",
+   "checks": [
+    "Noah · İki uzun kapaktaki dikey damar, birbirine yakın deri kulplar, tek yatay çekmecedeki iki aralıklı kulp ve silindirik ayaklar tam cephede izlenebiliyor.",
+    "Hiera · İki sütunda üçer kulpsuz çekmece, yatay kavrama boşlukları, alçak baza ve kesintisiz üst tabla görünüyor. Koyu meşe tonu ve soldan gelen ışığın gölgesi mekânla uyumlu."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noah-2-kapakli-gardirop-koyu-mese",
+    "https://so-mass.com/products/hiera-6-cekmeceli-sifonyer-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1800.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1799",
    "title": "Silva alçak camlı vitrin ve Moris küçük bank",
    "desc": "Natürel meşe · 100 cm ve 110 cm · Özel kombin · Kış bahçesi",
