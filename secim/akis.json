@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1814",
+   "title": "Watkins TV ünitesi · Sol çapraz",
+   "desc": "Koyu meşe · 180 cm · L1809 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Watkins",
+    "Seri 39"
+   ],
+   "tags": [
+    "Koyu meşe · 180 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri39L1814",
+   "roomParent": "L1809",
+   "archived": false,
+   "library": false,
+   "scene": "Jaluzi tarafından bakınca Watkins’in sol yanı, üst köşeden dönen ahşap ve öne doğru yuvarlanan iki kısa taşıyıcı görünüyor.",
+   "src": "kucuk/L1814.jpg",
+   "proof": "kiyas/L1814.jpg",
+   "checks": [
+    "Watkins 180 · Ön sol çaprazda iki sürgünün kapalı konumunu, orta bindirmeyi, köşe birleşimlerini ve iki geniş ayağı kontrol ettim. L1809’daki füme kâse, perde yansıması ve vişne rengi koltuk korunuyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-tv-unitesi-180-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1814.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1813",
    "title": "Modesto komodin · Çekmece ve raf",
    "desc": "Koyu meşe · Tek çekmeceli · L1808 ek açısı",
