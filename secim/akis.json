@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1797",
+   "title": "Cut Out konsol · Kapak detayı",
+   "desc": "Natürel meşe · 158 cm · L1792 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Cut",
+    "Seri 35"
+   ],
+   "tags": [
+    "Natürel meşe · 158 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri35L1797",
+   "roomParent": "L1792",
+   "archived": false,
+   "library": false,
+   "scene": "Soldan derin çapraz bakışla Cut Out 158 konsolun yan paneli, kapak oyukları ve ayakları.",
+   "src": "kucuk/L1797.jpg",
+   "proof": "kiyas/L1797.jpg",
+   "checks": [
+    "Cut Out 158 · Dört düşey damarlı kapak, birinci ve üçüncü birleşimi ortalayan iki yarım daire oyuk, düz sol panel ve içeri çekilmiş yuvarlak uçlu iki geniş ayak seçiliyor. Lila duvar, sarı perde, mavi tabak ve sağdan gelen ışık aynı odayla tutarlı."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/cut-out-konsol-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1797.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1796",
    "title": "Noir geniş kitaplık · Raf detayı",
    "desc": "Siyah · 100 cm · L1791 ek açısı",
