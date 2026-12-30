@@ -1,5 +1,167 @@
 [
  {
+  "code": "L1782",
+  "title": "Henlow 160 · Luna · Fluted 160",
+  "desc": "Koyu meşe · Durable Velvet Ambra 1013 · Özel kombin · Yemek odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Henlow",
+   "Luna",
+   "Fluted",
+   "Seri 32"
+  ],
+  "tags": [
+   "Koyu meşe · Durable Velvet Ambra 1013",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "cover": "seri32L1782",
+  "archived": false,
+  "library": false,
+  "scene": "Keten perdenin süzdüğü ışık mavi zemine düşüyor. Koyu meşe masa ve kehribar kadife sandalyelerin arkasında hardal tonlu seramik, konsolda cam sürahi var.",
+  "src": "kucuk/L1782.jpg",
+  "proof": "kiyas/L1782.jpg",
+  "checks": [
+   "Henlow 160 · Sabit ve kesintisiz dikdörtgen tabla, yumuşatılmış köşeler, ince alt kayıt ve incelen koyu meşe ayaklar korunmuş.",
+   "Luna · İki yanda ikişer sandalye var. Tek parça sırt ve oturum, arkadaki yatay kayıt ve Ambra 1013 numunesine yakın kısa havlı kadife seçiliyor.",
+   "Fluted 160 · Dört kapaktaki geniş dikey oluklar, kulpsuz yüzey ve iki içe alınmış tabla ayak görünüyor. Sağ uçtaki küçük bölüm sandalye arkasında."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese",
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813018897",
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1781",
+  "title": "Watkins dresuar ve X tabure",
+  "desc": "Koyu meşe · Bordo/mor lale masif · Özel kombin · Giyinme alanı",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Giyinme alanı",
+   "Watkins",
+   "X",
+   "Seri 32"
+  ],
+  "tags": [
+   "Koyu meşe · Bordo/mor lale masif",
+   "Giyinme alanı",
+   "Stilize"
+  ],
+  "cover": "seri32L1781",
+  "archived": false,
+  "library": false,
+  "scene": "Petrol mavisi duvar ve pirinç askının önünde bordo tabure duruyor. Yandan gelen ışık, çekmece yüzeyinin bir bölümüne ve balıksırtı parkeye düşüyor.",
+  "src": "kucuk/L1781.jpg",
+  "proof": "kiyas/L1781.jpg",
+  "checks": [
+   "Watkins 90 · Tek uzun kulpsuz çekmece, iki yanda dönen yuvarlatılmış kasa, ince alt kayıt ve açılı ayaklar katalogdaki ön görünümle uyumlu.",
+   "X tabure · Bordo mor yüzeyde ince daire tabla, alt birleşim ve dışa açılan dört ayrı ahşap ayak görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dresuar-90-cm-koyu-mese",
+   "https://so-mass.com/products/x-tabure-lale-masif-bordo-mor"
+  ]
+ },
+ {
+  "code": "L1780",
+  "title": "Avila TV ünitesi ve Vasso ahşap sehpa",
+  "desc": "Siyah meşe · Natürel meşe · Özel kombin · Oturma odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Oturma odası",
+   "Avila",
+   "Vasso",
+   "Seri 32"
+  ],
+  "tags": [
+   "Siyah meşe · Natürel meşe",
+   "Oturma odası",
+   "Stilize"
+  ],
+  "cover": "seri32L1780",
+  "archived": false,
+  "library": false,
+  "scene": "Terastan gelen ışık taş zeminde ve sehpanın alt rafında dağılıyor. Nane yeşili duvar önünde siyah meşe, solda kırmızı ekose ve sağda kauçuk ağacı var.",
+  "src": "kucuk/L1780.jpg",
+  "proof": "kiyas/L1780.jpg",
+  "checks": [
+   "Avila 150 · Siyah meşe gövdede iki kapak, ortadaki cihaz gözü ve alt çekmece ayrı okunuyor. Kısa, dışa açılan ayaklar gövdenin altında.",
+   "Vasso · İki ahşap tabla, üstte ince yükseltili kenar, geride kalan alt tabla, üç geniş ayak ve rafı tutan ahşap bağlantılar görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-150-cm-siyah-mese",
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1779",
+  "title": "Noah ahşap başlıklı karyola ve komodin",
+  "desc": "Natürel meşe · 160 × 200 cm · Özel kombin · Yatak odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Noah",
+   "Seri 32"
+  ],
+  "tags": [
+   "Natürel meşe · 160 × 200 cm",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "cover": "seri32L1779",
+  "archived": false,
+  "library": false,
+  "scene": "Bahçeye bakan mavi doğramalı yatak odasında açık sarı duvara gün ışığı düşüyor. Çizgili yastık ve bal rengi hırka beyaz pamuklu örtünün üzerinde.",
+  "src": "kucuk/L1779.jpg",
+  "proof": "kiyas/L1779.jpg",
+  "checks": [
+   "Noah karyola · Başlığın iki yanındaki dikmeler, yatay damar, düz ayak ucu ve içeri alınmış silindir ayaklar çaprazdan seçiliyor.",
+   "Noah komodin · İki eş çekmece, ortadaki yuvarlak koyu kulplar, yuvarlatılmış üst kenar ve düz ahşap ayaklar görünüyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-karyola-ahsap-baslikli-naturel-mese",
+   "https://so-mass.com/products/noah-2-cekmeceli-komodin-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1778",
+  "title": "Moby çalışma masası ve Breeze kitaplık",
+  "desc": "Siyah linolyum · Natürel meşe ve siyah meşe · Özel kombin · Çalışma köşesi",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Çalışma köşesi",
+   "Moby",
+   "Breeze",
+   "Seri 32"
+  ],
+  "tags": [
+   "Siyah linolyum · Natürel meşe ve siyah meşe",
+   "Çalışma köşesi",
+   "Stilize"
+  ],
+  "cover": "seri32L1778",
+  "archived": false,
+  "library": false,
+  "scene": "Çizim masasının üstünde sürgülü yeşil bir dolap, sağda avluya bakan pencereden metal lambaya kadar uzanan yumuşak bir ışık var.",
+  "src": "kucuk/L1778.jpg",
+  "proof": "kiyas/L1778.jpg",
+  "checks": [
+   "Moby · Siyah linolyumun meşe kenarı, iki ayrı çekmece, ortadaki diz boşluğu ve dört ince açılı ayak okunuyor.",
+   "Breeze · Beş raf aralığı, siyah yan çıtalar, yatay kayıtlar ve alçak kaide görünüyor. Yükseklik ve en oranı katalogla uyumlu."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-siyah-linolyum",
+   "https://so-mass.com/products/breeze-kitaplik-siyah"
+  ]
+ },
+ {
   "code": "L1777",
   "title": "Breeze TV ve konsol ünitesi · Sol çapraz",
   "desc": "Natürel meşe · 182,5 cm · L1772 ek açısı",
