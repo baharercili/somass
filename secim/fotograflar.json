@@ -1,5 +1,165 @@
 [
  {
+  "code": "L1802",
+  "title": "Watkins dresuar ve Breeze askılık",
+  "desc": "Natürel meşe · Bordo mor lale masif · Özel kombin · Antre",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Antre",
+   "Watkins",
+   "Breeze",
+   "Seri 36"
+  ],
+  "tags": [
+   "Natürel meşe · Bordo mor lale masif",
+   "Antre",
+   "Stilize"
+  ],
+  "cover": "seri36L1802",
+  "archived": false,
+  "library": false,
+  "scene": "Antrede natürel meşe Watkins dresuar ve bordo Breeze askılık, camdan süzülen yaprak gölgeleri ve iki renkli taş zeminle birlikte görülüyor.",
+  "src": "kucuk/L1802.jpg",
+  "proof": "kiyas/L1802.jpg",
+  "checks": [
+   "Watkins · İki eşit kulpsuz çekmeceyi saran yuvarlak dönüşlü üst ve alt parçalar, sağ yan birleşimleri ve açılı dört ayak ayrı ayrı görülüyor.",
+   "Breeze · Dört çentikli kol, küçük yan askılar, gövdeyi bağlayan parça, alçak yuvarlak raf ve dört ayak katalogla uyumlu. Duvardaki gölge soldaki camdan gelen ışığı izliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dresuar-120-cm-naturel-mese",
+   "https://so-mass.com/products/breeze-askilik-bordo-mor"
+  ]
+ },
+ {
+  "code": "L1801",
+  "title": "Linea orta sehpa ve Breeze TV ünitesi",
+  "desc": "Koyu meşe · 118 cm ve 182,5 cm · Özel kombin · Oturma odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Oturma odası",
+   "Linea",
+   "Breeze",
+   "Seri 36"
+  ],
+  "tags": [
+   "Koyu meşe · 118 cm ve 182,5 cm",
+   "Oturma odası",
+   "Stilize"
+  ],
+  "cover": "seri36L1801",
+  "archived": false,
+  "library": false,
+  "scene": "Terasa açılan oturma odasında karamel koltuk ile lacivert duvar arasında koyu meşe Linea ve Breeze yer alıyor.",
+  "src": "kucuk/L1801.jpg",
+  "proof": "kiyas/L1801.jpg",
+  "checks": [
+   "Linea · İnce kenarlı, bir ucu daha dolgun tabla ve içeri çekilmiş alt kayıt, yan çaprazdaki katalog görünümüyle örtüşüyor. Dört ayak ve taş zemindeki gölgeler seçiliyor.",
+   "Breeze · Dört sütunda sekiz açık bölme, ince dikey çıtalar ve alçak baza görülüyor. Soldan ikinci ve dördüncü raflar, katalogdaki gibi diğer iki raftan biraz daha yukarıda."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/linea-orta-sehpa-koyu-mese",
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1800",
+  "title": "Noah gardırop ve Hiera şifonyer",
+  "desc": "Koyu meşe · İki kapak ve altı çekmece · Özel kombin · Giyinme odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Giyinme odası",
+   "Noah",
+   "Hiera",
+   "Seri 36"
+  ],
+  "tags": [
+   "Koyu meşe · İki kapak ve altı çekmece",
+   "Giyinme odası",
+   "Stilize"
+  ],
+  "cover": "seri36L1800",
+  "archived": false,
+  "library": false,
+  "scene": "Keten perdenin yanındaki bir Noah gardırop ve bir Hiera şifonyer. Koyu meşenin damarları, kayısı duvar ve yeşil seramiklerin önünde seçiliyor.",
+  "src": "kucuk/L1800.jpg",
+  "proof": "kiyas/L1800.jpg",
+  "checks": [
+   "Noah · İki uzun kapaktaki dikey damar, birbirine yakın deri kulplar, tek yatay çekmecedeki iki aralıklı kulp ve silindirik ayaklar tam cephede izlenebiliyor.",
+   "Hiera · İki sütunda üçer kulpsuz çekmece, yatay kavrama boşlukları, alçak baza ve kesintisiz üst tabla görünüyor. Koyu meşe tonu ve soldan gelen ışığın gölgesi mekânla uyumlu."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-kapakli-gardirop-koyu-mese",
+   "https://so-mass.com/products/hiera-6-cekmeceli-sifonyer-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1799",
+  "title": "Silva alçak camlı vitrin ve Moris küçük bank",
+  "desc": "Natürel meşe · 100 cm ve 110 cm · Özel kombin · Kış bahçesi",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Kış bahçesi",
+   "Silva",
+   "Moris",
+   "Seri 36"
+  ],
+  "tags": [
+   "Natürel meşe · 100 cm ve 110 cm",
+   "Kış bahçesi",
+   "Stilize"
+  ],
+  "cover": "seri36L1799",
+  "archived": false,
+  "library": false,
+  "scene": "Kış bahçesinde bir Silva vitrin ve bir Moris bank. Camdan gelen yaprak gölgeleri, bordo süpürgelik ve limon sarısı aplikle birlikte görülüyor.",
+  "src": "kucuk/L1799.jpg",
+  "proof": "kiyas/L1799.jpg",
+  "checks": [
+   "Silva · İki cam kapak, ahşap çerçeveler ve topuzlar, iki cam raf ve yuvarlak ince ayaklar seçiliyor. Sağdan gelen ışığın camdaki yansıması ile alttaki gölge tutarlı.",
+   "Moris · Uzun kenarda iki oval geçme, tabla içindeki ayak başları, hafif yuvarlatılmış uçlar ve dört ayrı dikdörtgen ayak görülüyor. Oturum genişliği ve vitrine göre yüksekliği katalog oranına uyuyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese",
+   "https://so-mass.com/products/moris-kucuk-bank-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1798",
+  "title": "Moby çalışma masası ve Troya kitaplık",
+  "desc": "Natürel meşe ve siyah linolyum · Lale masif · Özel kombin · Çalışma odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Çalışma odası",
+   "Moby",
+   "Troya",
+   "Seri 36"
+  ],
+  "tags": [
+   "Natürel meşe ve siyah linolyum · Lale masif",
+   "Çalışma odası",
+   "Stilize"
+  ],
+  "cover": "seri36L1798",
+  "archived": false,
+  "library": false,
+  "scene": "Pencere önünde bir Moby çalışma masası ve karşı duvarda bir Troya kitaplık. Mavi duvarla yeşil zemin, iki farklı ahşap tonunu bir araya getiriyor.",
+  "src": "kucuk/L1798.jpg",
+  "proof": "kiyas/L1798.jpg",
+  "checks": [
+   "Moby · Siyah linolyumun çevresindeki ince meşe kenar, birbirinden ayrı iki çekmece ve açılı dört ayak yan çaprazdan görülüyor. Masa pencere önünde zemine oturuyor.",
+   "Troya · Dört sırada açık gözler sağdan başlayarak sırayla yön değiştiriyor. Geniş bölmelerin arkalıkları, koyu lale gövde ve alt çerçeveden açılan kısa ayaklar katalogla tutarlı."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-siyah-linolyum",
+   "https://so-mass.com/products/troya-kitaplik-lale-masif"
+  ]
+ },
+ {
   "code": "L1797",
   "title": "Cut Out konsol · Kapak detayı",
   "desc": "Natürel meşe · 158 cm · L1792 ek açısı",
