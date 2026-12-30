@@ -1,6 +1,44 @@
 [
  {
   "photo": {
+   "code": "L1768",
+   "title": "Modesto karyola ve tek çekmeceli komodin",
+   "desc": "Koyu meşe · 120 × 200 cm · Özel kombin · Misafir odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Misafir odası",
+    "Modesto",
+    "Seri 30"
+   ],
+   "tags": [
+    "Koyu meşe · 120 × 200 cm",
+    "Misafir odası",
+    "Stilize"
+   ],
+   "cover": "seri30L1768",
+   "archived": false,
+   "library": false,
+   "scene": "Mavi perdenin yanından gelen ışık balıksırtı parkede dağılıyor. Krem örtü ve çizgili yastıklar koyu meşenin önünde.",
+   "src": "kucuk/L1768.jpg",
+   "proof": "kiyas/L1768.jpg",
+   "checks": [
+    "Modesto karyola · Yuvarlak üst köşeli başlıkta eğimleri değişen 16 ince çubuk, düz ayak ucu ve iki köşe ayağı önden görülüyor.",
+    "Modesto komodin · Tek kulpsuz çekmece, açık alt raf ve kare kesitli ayaklar sağda. Sol ön ayağın bir kısmı karyolanın arkasında kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/modesto-parmaklikli-karyola-koyu-mese-120x200-cm",
+    "https://so-mass.com/products/modesto-tek-cekmeceli-komodin-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1768.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1767",
    "title": "Cut Out konsol · Yan açı",
    "desc": "Koyu meşe · 158 cm · L1762 ek açısı",
