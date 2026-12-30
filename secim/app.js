@@ -684,7 +684,7 @@ function watchFlow(){
  dlg.addEventListener('close',update)
 }
 async function readGallery(file){
- const res=await fetch('./'+file+'.json?v=73',{cache:'no-cache'});
+ const res=await fetch('./'+file+'.json?v=74',{cache:'no-cache'});
  if(!res.ok)throw Error();
  const base=await res.json();
  if(file==='fotograflar'||file==='boyutlar'){
