@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1796",
+   "title": "Noir geniş kitaplık · Raf detayı",
+   "desc": "Siyah · 100 cm · L1791 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Noir",
+    "Seri 35"
+   ],
+   "tags": [
+    "Siyah · 100 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri35L1796",
+   "roomParent": "L1791",
+   "archived": false,
+   "library": false,
+   "scene": "Antre girişinden, Noir geniş kitaplığın raf derinliğine ve dikmelerine yakın bakış.",
+   "src": "kucuk/L1796.jpg",
+   "proof": "kiyas/L1796.jpg",
+   "checks": [
+    "Noir · Beş yuvarlak uçlu raf, dört açık aralık ve iki ön, iki arka dikme görünüyor. Dikme uçları, mat siyah yüzey ve taş zemindeki oturuş katalogla tutarlı. Kitapların ve kutunun yerleri, duvar silmeleri ve soldan düşen ışık ana kareyle uyumlu."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noir-genis-kitaplik-siyah"
+   ]
+  },
+  "size": {
+   "url": "tam/L1796.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1795",
    "title": "Shizen yan sehpa · Üstten görünüm",
    "desc": "Koyu meşe · 40 cm · L1790 ek açısı",
