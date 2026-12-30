@@ -1,6 +1,48 @@
 [
  {
   "photo": {
+   "code": "L1772",
+   "title": "Moris 160 · Luna · Breeze konsol",
+   "desc": "Natürel meşe · Durable Velvet Ardesia 1026 · Özel kombin · Yemek odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yemek odası",
+    "Moris",
+    "Luna",
+    "Breeze",
+    "Seri 30"
+   ],
+   "tags": [
+    "Natürel meşe · Durable Velvet Ardesia 1026",
+    "Yemek odası",
+    "Stilize"
+   ],
+   "cover": "seri30L1772",
+   "archived": false,
+   "library": false,
+   "scene": "Ceviz renkli duvardan duman mavisi kapıya geçişte dört kişilik yemek alanı. Sağdan süzülen ışık metal sarkıttan ve mavi tabaktan yansıyor.",
+   "src": "kucuk/L1772.jpg",
+   "proof": "kiyas/L1772.jpg",
+   "checks": [
+    "Moris 160 · Dikdörtgen tablanın taşan kısa ucu ve yuvarlatılmış kenarı, uzun kenara oturan yassı ayak ve oval geçme sol önde net. Sağdaki ayakları sandalyeler kısmen örtüyor.",
+    "Luna · Dört sandalyenin kesintisiz döşemesi, açık renk iskeleti ve Ardesia 1026 numunesindeki gri mavi kadife tonu karşılaştırıldı. Öndeki iki sandalyenin arka kayıtları görünüyor.",
+    "Breeze konsol · Dört kolonlu çift sıra açık raf, çıtalı sol yan ve ara bölücüler ile alçak kaide seçiliyor. Alt sıranın sağı masa arkasında kalıyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moris-sabit-kucuk-yemek-masasi-naturel-mese",
+    "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810430225",
+    "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1772.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1771",
    "title": "Noah gardırop ve Watkins şifonyer",
    "desc": "Natürel meşe · Özel kombin · Giyinme odası",
