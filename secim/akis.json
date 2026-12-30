@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1788",
+   "title": "Orden kiler dolabı ve X tabure",
+   "desc": "Natürel meşe · Soluk yeşil lale masif · Özel kombin · Mutfak",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Mutfak",
+    "Orden",
+    "X",
+    "Seri 34"
+   ],
+   "tags": [
+    "Natürel meşe · Soluk yeşil lale masif",
+    "Mutfak",
+    "Stilize"
+   ],
+   "cover": "seri34L1788",
+   "archived": false,
+   "library": false,
+   "scene": "Ceviz pencere nişleri ve mavi gri storlar kiler köşesini çevreliyor. Arka odaya açılan geçitte soluk yeşil tabure, önde çelik tezgâh ve meyveler var.",
+   "src": "kucuk/L1788.jpg",
+   "proof": "kiyas/L1788.jpg",
+   "checks": [
+    "Orden kiler dolabı · İki kapakta yedişer dikey bölüm ve iki küçük gömme kulp seçiliyor. Üstteki meşe şerit beyaz dikmeler arasında bitiyor. Tezgâh sağ alt köşenin bir bölümünü örtüyor.",
+    "X tabure · Soluk yeşil yuvarlak oturak altında dışa açılan dört köşeli ayak görülüyor. Oturak yüksekliği, yanında duran dolabın yüksekliğinin yaklaşık beşte biri."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese",
+    "https://so-mass.com/products/x-tabure-lale-masif-soluk-yesil"
+   ]
+  },
+  "size": {
+   "url": "tam/L1788.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1787",
    "title": "Henlow sabit masa · Uzun kenar",
    "desc": "Koyu meşe · 160 cm · L1782 ek açısı",
