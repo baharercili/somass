@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1791",
+   "title": "Noir geniş kitaplık ve Shizen bank",
+   "desc": "Siyah · Natürel meşe · Özel kombin · Okuma alanı",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Okuma alanı",
+    "Noir",
+    "Shizen",
+    "Seri 34"
+   ],
+   "tags": [
+    "Siyah · Natürel meşe",
+    "Okuma alanı",
+    "Stilize"
+   ],
+   "cover": "seri34L1791",
+   "archived": false,
+   "library": false,
+   "scene": "Kütüphane ile antre arasında iki parça aynı duvar boyunca yerleşiyor. Siyah raflar, açık meşe oturma yüzeyi ve bordo çanta yandaki odadan gelen ışığı alıyor.",
+   "src": "kucuk/L1791.jpg",
+   "proof": "kiyas/L1791.jpg",
+   "checks": [
+    "Noir geniş kitaplık · Beş rafın kapsül biçimli uçları, dört açık aralık ve yuvarlak uçlu ön dikmeler seçiliyor. En ve yükseklik oranı katalogdaki geniş modelle uyumlu.",
+    "Shizen bank · İnceltilen tabla uçları, alt kayıt ve dışa açılan dört ayak görülüyor. Aynı düzlemdeki 100 cm genişliğinde kitaplığa göre bankın genişliği 130 cm oranıyla uyumlu."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noir-genis-kitaplik-siyah",
+    "https://so-mass.com/products/shizen-bank-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1791.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1790",
    "title": "Shizen orta sehpa ve yan sehpa",
    "desc": "Koyu meşe · 120 × 72 cm ve 40 × 40 cm · Özel kombin · Oturma odası",
