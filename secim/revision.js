@@ -1,7 +1,44 @@
 'use strict';
 const revisions=(()=>{
  const rows=new Map(),busy=new Set(),empty={requested:false,marks:[],version:0};
- const get=x=>rows.get(x.code)||empty;
+ const localKey=code=>'somass-secim:1:bolge:'+code;
+ function readLocal(code){
+  try{
+   const row=JSON.parse(localStorage.getItem(localKey(code)));
+   if(row?.code===code&&Array.isArray(row.marks)&&Number.isSafeInteger(row.version))return row
+  }catch{}
+  return empty
+ }
+ function get(x){
+  if(x.deviceOnly&&!rows.has(x.code))rows.set(x.code,readLocal(x.code));
+  return rows.get(x.code)||empty
+ }
+ function reload(code){
+  if(!deviceCodes.has(code))return;
+  rows.set(code,readLocal(code));draw();
+  if(active?.code===code&&!drag)render()
+ }
+ function localRevision(photo,change,version){
+  const code=photo.code,old=readLocal(code);
+  if(old.version!==version){reload(code);throw Error('changed')}
+  const row={...old,code,version:version+1,marks:old.marks.slice()};
+  const {action,id,x,y,w,h,note}=change;
+  if(action==='home')row.realHome=!!change.realHome;
+  else if(action==='flag')row.requested=!!change.requested;
+  else if(action==='add'){
+   if(row.marks.length>=40)throw Error('limit');
+   row.marks.push({id:crypto.randomUUID(),x,y,w,h,note,person});
+   row.requested=true
+  }else{
+   const i=row.marks.findIndex(m=>m.id===id);
+   if(i<0)throw Error();
+   if(action==='remove')row.marks.splice(i,1);
+   else if(action==='edit')row.marks[i]={...row.marks[i],x,y,w,h,note};
+   else throw Error()
+  }
+  localStorage.setItem(localKey(code),JSON.stringify(row));
+  return row
+ }
  const notes=x=>[...get(x).marks.map(m=>m.note),...choices(x.code).map(r=>r.note).filter(Boolean)];
  const units=10000,clamp=n=>Math.max(0,Math.min(units,n));
  let ready=false,fetching=false,loadError='',saveError='',active=null;
@@ -47,13 +84,16 @@ const revisions=(()=>{
   }
  }
  async function save(x,change){
-  if(!ready||busy.has(x.code))return;
+  if((!ready&&!x.deviceOnly)||busy.has(x.code))return;
   const {code}=x,version=get(x).version;
   busy.add(code);saveError='';errors();
   if(active===x)render();
   const card=document.querySelector('article[data-code="'+code+'"]');
   card?.querySelectorAll('.revTools button').forEach(b=>b.disabled=true);
   try{
+   let row;
+   if(x.deviceOnly)row=localRevision(x,change,version);
+   else{
    const res=await fetch(api+'revize',{method:'POST',credentials:'omit',headers:{'Content-Type':'text/plain;charset=UTF-8'},
     body:JSON.stringify({code,version,token,...change}),keepalive:true,signal:AbortSignal.timeout(15000)});
    if(res.status===409){
@@ -63,14 +103,17 @@ const revisions=(()=>{
    }
    if(res.status===422){saveError='Bu karede en fazla 40 bölge işaretlenebilir.';return}
    if(!res.ok)throw Error();
-   const row=await res.json();
+   row=await res.json();
+   }
    if(row.code!==code||row.version!==version+1)throw Error();
    apply(row);
    if(active===x){
     if(['add','edit','remove'].includes(change.action))resetEditor();
     selected=change.action==='edit'?change.id:change.action==='add'?row.marks.at(-1).id:''
    }
-  }catch{saveError=code+' kaydedilemedi. Bağlantını kontrol edip tekrar dene.'}
+  }catch(err){
+   saveError=err.message==='limit'?'Bir karede en fazla 40 bölge işaretlenebilir.':err.message==='changed'?'Not başka bir sekmede değişti. Kontrol edip tekrar dene.':x.deviceOnly?code+' bu tarayıcıya kaydedilemedi.':code+' kaydedilemedi. Bağlantını kontrol edip tekrar dene.'
+  }
   finally{
    busy.delete(code);errors();draw();
    if(saveError&&typeof viewer!=='undefined')viewer.notice(saveError);
@@ -85,7 +128,7 @@ const revisions=(()=>{
   const row=get(x),on=row.requested;
   const tag=b.parentElement.querySelector('.classification');
   const pressed=auditPage?row.checked:row.realHome;
-  tag.disabled=b.disabled=!ready||busy.has(x.code)||active===x&&editing();
+  tag.disabled=b.disabled=(!ready&&!x.deviceOnly)||busy.has(x.code)||active===x&&editing();
   tag.setAttribute('aria-pressed',String(!!pressed));
   tag.textContent=(pressed?'✓ ':'')+(auditPage?'Sorunsuz':'Gerçek ev');
   tag.title=pressed?'İşareti kaldır':auditPage?'Denetimi tamamla ve notları koru':'Gerçek ev olarak işaretle';
@@ -106,7 +149,7 @@ const revisions=(()=>{
   const b=el.querySelector('.markArea'),marks=get(x).marks;
   flagButton(el.querySelector('.revFlag'),x);
   b.textContent=marks.length?marks.length+' bölge':'Bölge işaretle';
-  b.disabled=!ready||busy.has(x.code);
+  b.disabled=(!ready&&!x.deviceOnly)||busy.has(x.code);
   b.onclick=()=>zoom(x,marks.length?false:'mark');
   if((revisionPage||auditPage)&&notes(x).length){
    const preview=document.createElement('button');
@@ -144,7 +187,7 @@ const revisions=(()=>{
   if(!active)return;
   const marks=get(active).marks,busyHere=busy.has(active.code);
   flagButton(flag,active);
-  tool.disabled=!ready||busyHere;
+  tool.disabled=(!ready&&!active.deviceOnly)||busyHere;
   tool.textContent=drawing?'İşaretlemeyi bırak':draft?'Yeniden çiz':'Bölge işaretle';
   tool.setAttribute('aria-pressed',String(drawing));
   layer.classList.toggle('drawing',drawing);
@@ -262,5 +305,5 @@ const revisions=(()=>{
  function close(){
   resetEditor();active=null;layer.hidden=true
  }
- return {init,sync,open,close,card,get,notes,editing,canLeave,get ready(){return ready}}
+ return {init,sync,open,close,card,get,notes,editing,canLeave,reload,get ready(){return ready}}
 })();

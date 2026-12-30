@@ -140,6 +140,7 @@ const album=(()=>{
   return div
  }
  function siteActions(x){
+  if(x.deviceOnly)return node('p','localReview','Bu karedeki karar ve notlar yalnızca bu tarayıcıda saklanır.');
   const p=place(x),code=keyOf(x),el=node('div','placement');
   el.setAttribute('role','group');el.setAttribute('aria-label',x.code+' · Site durumu');
   for(const [key,label] of [['var','Sitede var'],['yok','Yok'],['add','Eklensin']]){
@@ -293,6 +294,7 @@ const album=(()=>{
   open.setAttribute('aria-label',x.code+' · '+open.title);open.onclick=()=>zoom(x);
   info.append(open,vote);
   const tags=[],r=revisions.get(x),v=stats(x);
+  if(x.deviceOnly)tags.push('Bu cihaz');
   if(v.conflict)tags.push('Oylar farklı');
   else if(v.keep)tags.push('✓');
   else if(v.blocked)tags.push('×');
@@ -303,7 +305,7 @@ const album=(()=>{
    const badge=node('span','decisionBadge',tags.join(' · '));
    if(v.conflict)badge.classList.add('conflicting');
    else if(v.blocked)badge.classList.add('rejected');
-   if(!v.conflict&&!notes&&!r.requested&&vote.querySelector('[aria-pressed=true]'))badge.classList.add('repeatChoice');
+   if(!x.deviceOnly&&!v.conflict&&!notes&&!r.requested&&vote.querySelector('[aria-pressed=true]'))badge.classList.add('repeatChoice');
    frame.append(badge)
   }
   if(list.length>1){

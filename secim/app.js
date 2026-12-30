@@ -77,8 +77,11 @@ function persist(k,v){
 function get(k){
  try{return JSON.parse(localStorage.getItem(key+k))}catch{storage=false;return null}
 }
+const deviceCodes=new Set();
+const recordKey=code=>deviceCodes.has(code)?'tarayici:'+code:code;
 function loadRecord(code){
- const r=get(code);
+ const r=get(recordKey(code));
+ if(r&&deviceCodes.has(code))r.dirty=false;
  if(r&&['','k','g','p'].includes(r.choice)&&typeof r.note==='string'&&Number.isSafeInteger(r.version))records.set(code,r)
 }
 const mine=code=>records.get(code)||{choice:'',note:'',version:0};
@@ -88,13 +91,23 @@ function choices(code){
  if(me.choice||me.note||me.wow)rows.unshift({...me,person});
  return rows
 }
+function storageMessage(){
+ const el=$('deviceNotice');
+ const isRecent=$('family').value==='Yeni çekimler';
+ el.hidden=!(unavailable||(!storage&&deviceCodes.size)||view.some(x=>x.deviceOnly));
+ el.textContent=unavailable?'Yeni çekimler yüklenemedi. Sayfayı yenileyerek tekrar dene.':
+   !storage?'Tarayıcıya kaydedilemiyor. Yeni çekimlerdeki kararlar bu sekme kapanınca kaybolabilir.':
+   (isRecent?'Bu çekimlerde':'“Bu cihaz” etiketli çekimlerde')+' seçim ve notlar yalnızca bu tarayıcıya kaydedilir.'
+}
 function syncStatus(){
+ storageMessage();
  const n=[...records.values()].filter(x=>x.dirty).length;
- $('status').textContent=n?(sending?'Kaydediliyor…':'Bekleyen kayıt · '+n):offline?'Bağlantı bekleniyor':(storage?'Ortak kayıt · ':'Geçici oturum · ')+person;
+ $('status').textContent=$('family').value==='Yeni çekimler'?(storage?'Bu tarayıcı':'Geçici oturum'):n?(sending?'Kaydediliyor…':'Bekleyen kayıt · '+n):offline?'Bağlantı bekleniyor':(storage?'Ortak kayıt · ':'Geçici oturum · ')+person;
  $('alert').hidden=!offline&&!failed;
  $('failure').textContent=failed?'Bazı seçimler ortak kayda ulaşmadı. Sayfayı kapatmadan tekrar dene.':'Ortak kayıt güncellenemedi. Bağlantını kontrol et.';
 }
 function storeRow(row){
+ if(deviceCodes.has(row.code))return;
  const local=mine(row.code);
  if(row.person===person&&!local.dirty&&row.version>local.version){
   const {choice,note,version,wow}=row;
@@ -128,7 +141,7 @@ async function refresh(){
     $('pos').textContent=view.includes(current)?(view.indexOf(current)+1)+' / '+view.length:'—'
    }
   }
- }catch{offline=true}
+ }catch{offline=true;if(!synced&&deviceCodes.size)draw()}
  finally{loading=false;syncStatus()}
 }
 async function send(){
@@ -136,7 +149,7 @@ async function send(){
  sending=true;syncStatus();
  try{
   for(;;){
-   const batch=[...records].filter(([,r])=>r.dirty).slice(0,4);
+   const batch=[...records].filter(([c,r])=>r.dirty&&!deviceCodes.has(c)).slice(0,4);
    if(!batch.length)break;
    const results=await Promise.allSettled(batch.map(async([code,row])=>{
     const {choice,note,version}=row;
@@ -159,6 +172,10 @@ async function send(){
 }
 function noteStatus(){
  const r=mine(current.code);
+ if(current.deviceOnly){
+  $('hint').textContent=!storage?'Not bu sekme kapanınca kaybolabilir.':r.note?'Bu tarayıcıya kaydedildi.':'Notun yalnızca bu tarayıcıda saklanır.';
+  $('hint').classList.toggle('error',!storage);return
+ }
  $('hint').textContent=r.dirty?(failed?'Gönderilemedi. Yeniden dene.':'Kaydediliyor…'):r.note?'Ortak kayıtta görünüyor.':'Notunu herkes görebilir. Kişisel bilgi yazma.';
  $('hint').classList.toggle('error',r.dirty&&failed)
 }
@@ -167,8 +184,11 @@ function save(code,choice,note,remember=true,wow=!!mine(code).wow){
  if(before.choice===choice&&before.note===note&&!!before.wow===wow)return;
  gridFeedback.hide();
  if(remember)historyStack.push({code,choice:before.choice,note:before.note,wow:!!before.wow});
- const row={choice,note,wow,version:Math.max(Date.now(),before.version+1),dirty:true};
- records.set(code,row);persist(code,row);syncStatus();send()
+ const row={choice,note,wow,version:Math.max(Date.now(),before.version+1),dirty:!deviceCodes.has(code)};
+ persist(recordKey(code),row);
+ records.set(code,row);syncStatus();
+ if(row.dirty)send();
+ else if(!storage)viewer.notice('Kalıcı kayıt yapılamadı. Bu sekmeyi açık tut.')
 }
 function choose(x,choice){
  if(dlg.open&&!revisions.canLeave())return;
@@ -348,7 +368,7 @@ function makeFrame(list,x){
 function draw(){
 
  if(auditPage)return cutouts.draw();
- if(!synced||revisionPage&&!revisions.ready)return;
+ if((!synced||revisionPage&&!revisions.ready)&&!deviceCodes.size)return;
  $('grid').removeAttribute('aria-busy');
  const q=fold($('q').value),f=$('family').value,model=$('model').value;
  if(library)updateImportLinks(f);
@@ -361,7 +381,8 @@ function draw(){
   document.title='SO-MASS · '+$('pageTitle').textContent
  }
  const matches=x=>(!hasText||x.text)&&(!f||(teams?x.series===f||x.palette===f:lucea?x.desc===f:x.family.includes(f)));
- const base=library?data.filter(album.visible):data.filter(x=>!stats(x).blocked);
+ const available=synced&&(!revisionPage||revisions.ready)?data:data.filter(x=>x.deviceOnly);
+ const base=library?available.filter(album.visible):available.filter(x=>!stats(x).blocked);
  if(revisionPage){
   const n=base.reduce((sum,x)=>sum+revisions.get(x).marks.length,0);
   $('summary').textContent=base.length+' fotoğraf · '+n+' işaretli bölge';
@@ -402,7 +423,7 @@ function draw(){
  $('covers').hidden=!coverPicker.active();$('covers').disabled=!coverPicker.ready();
  $('banners').hidden=!coverPicker.active();$('banners').disabled=!bannerPicker.ready();
  $('undo').disabled=!historyStack.length;
- pager.render(grouped);
+ syncStatus();pager.render(grouped);
  if(library)$('empty').textContent='Bu filtrelere uygun kayıt bulunamadı.';
  if(dropped&&!base.length)$('empty').textContent='Henüz elenen kare yok.';
  if(revisionPage&&!base.length)$('empty').textContent='Henüz revize edilecek fotoğraf yok. Fotoğrafı açıp “Revize edilecek” düğmesine dokun veya bir bölgeye not ekle.';
@@ -467,7 +488,7 @@ function step(n){
  if($('note').value.trim()!==mine(current.code).note&&!window.confirm('Kaydetmediğin notu silip diğer görsele geçmek istiyor musun?'))return;
  if(view.length)zoom(view[(idx+n+view.length)%view.length])
 }
-$('note').oninput=()=>{$('hint').textContent='Kaydettiğinde veya karar verdiğinde notun herkese görünür.'};
+$('note').oninput=()=>{$('hint').textContent=current?.deviceOnly?'Notun yalnızca bu tarayıcıda saklanır.':'Kaydettiğinde veya karar verdiğinde notun herkese görünür.'};
 $('saveNote').onclick=saveNote;
 $('wowZoom').onclick=()=>toggleWow(current);
 $('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
@@ -539,7 +560,7 @@ const viewer=(()=>{
   if(message)timer=setTimeout(()=>{feedback.hidden=true},message.length>24?3200:1500)
  }
  function show(x,focus){
-  $('frameCode').textContent=x.code;
+  $('frameCode').textContent=x.code+(x.deviceOnly?' · Bu cihaz':'');
   notice('');
   panel(focus===true);
   refresh();
@@ -619,7 +640,10 @@ window.addEventListener('online',retry);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)retry()});
 window.addEventListener('storage',e=>{
  if(!e.key?.startsWith(key))return;
- const code=e.key.slice(key.length);
+ const subkey=e.key.slice(key.length);
+ if(subkey.startsWith('bolge:')){revisions.reload(subkey.slice(6));return}
+ const code=subkey.replace(/^tarayici:/,'');
+ if(recordKey(code)!==subkey)return;
  if(!/^[LPG]\d+$/.test(code)||!data.some(x=>x.code===code))return;
  loadRecord(code);draw();
  if(dlg.open&&current?.code===code){
@@ -630,14 +654,44 @@ window.addEventListener('storage',e=>{
 // The local catalogue is always authoritative once a photograph ships with Pages.
 const streamRoot='https://raw.githubusercontent.com/baharercili/somass/secim-orijinaller/secim/';
 let streamPromise;
-function flowItems(refresh=false){
+function sharedFlow(refresh=false){
  if(refresh||!streamPromise)streamPromise=fetch(streamRoot+'akis.json?t='+Math.floor(Date.now()/60000),{credentials:'omit',cache:'no-cache',signal:AbortSignal.timeout(refresh?15000:5000)})
   .then(res=>res.ok?res.json():[]).then(rows=>rows.filter(({photo:p,size:s})=>
     /^L[0-9]{4}$/.test(p.code)&&Number(p.code.slice(1))>=270&&p.src==='kucuk/'+p.code+'.jpg'&&p.proof==='kiyas/'+p.code+'.jpg'&&s.url==='tam/'+p.code+'.jpg'&&Number.isSafeInteger(s.w)&&Number.isSafeInteger(s.h)&&Array.isArray(p.family)&&Array.isArray(p.tags)))
   .catch(()=>[]);
  return streamPromise
 }
+// Public images may be ready before the shared review service recognises their codes.
+let galleryPromise,unavailable=false;
+async function recentShots(){
+ try{
+  const res=await fetch('./yeni/mekanlar.json',{cache:'no-cache',credentials:'omit',signal:AbortSignal.timeout(9000)});
+  if(!res.ok)throw Error();
+  const items=await res.json();
+  const rows=items.map(({w,h,...p})=>{
+   if(!/^L\d{4}$/.test(p.code)||!Number.isSafeInteger(w)||w<=0||!Number.isSafeInteger(h)||h<=0||
+    !Array.isArray(p.family)||!Array.isArray(p.tags)||typeof p.title!=='string')throw Error();
+   const file=p.code+'.jpg';
+   return {photo:{...p,deviceOnly:true,src:'kucuk/'+file,proof:'kiyas/'+file,
+    family:[...new Set(['Yeni çekimler',...p.family])]},size:{w,h,url:'tam/'+file}}
+  });
+  unavailable=false;
+  return rows
+ }catch{unavailable=true;return []}
+}
+function flowItems(refresh=false){
+ if(refresh||!galleryPromise)galleryPromise=Promise.all([recentShots(),sharedFlow(refresh)]).then(([recent,shared])=>{
+  const known=new Set(shared.map(row=>row.photo.code));
+  return recent.filter(({photo})=>{
+   if(known.has(photo.code))return false;
+   known.add(photo.code);return true
+  }).concat(shared)
+ });
+ return galleryPromise
+}
+const assetRoot=p=>p.deviceOnly?'':streamRoot;
 function indexPhoto(x){
+ if(x.deviceOnly)deviceCodes.add(x.code);
  x.search=fold([x.title,x.desc,x.code,...x.family,x.ref,x.series,x.palette,x.scene,x.summary,x.layout,x.vibe,x.tags?.join(' '),x.room,x.info?.name,x.info?.description,x.info?.styles?.join(' '),x.text&&lib?.texts[x.text]].join(' '));
  if(!records.has(x.code))loadRecord(x.code)
 }
@@ -656,10 +710,10 @@ function watchFlow(){
    for(const {photo:p,size:s} of rows){
     if(known.has(p.code))continue;
     known.add(p.code);
-    const x={...p,fromStyle:true,kind:'photo',src:streamRoot+p.src,proof:streamRoot+p.proof,asset:{...s,url:streamRoot+s.url}};
+    const x={...p,fromStyle:true,kind:'photo',src:assetRoot(p)+p.src,proof:assetRoot(p)+p.proof,asset:{...s,url:assetRoot(p)+s.url}};
     indexPhoto(x);added.push(x)
    }
-   if(!added.length)return;
+   if(!added.length){storageMessage();return}
    lib.items.unshift(...added);
    album.linkRooms(lib.items);
    if(added.some(x=>x.room))$('groupFilter').hidden=false;
@@ -668,6 +722,7 @@ function watchFlow(){
    const families=new Set([...$('family').options].map(o=>o.value));
    for(const f of new Set(visible.flatMap(x=>x.family)))if(!families.has(f))$('family').add(new Option(f,f));
    data.unshift(...visible);
+   if(params.get('koleksiyon')==='Yeni çekimler'&&!$('family').value)restoreFamily();
    const code=params.get('kod')?.toUpperCase();
    if(code&&!$('q').value&&visible.some(x=>x.code===code))$('q').value=code;
    const anchor=scrollY>250?[...$('grid').querySelectorAll('.photo')].find(el=>el.getBoundingClientRect().bottom>0):null;
@@ -691,9 +746,9 @@ async function readGallery(file){
   const recent=await flowItems();
   if(file==='fotograflar'){
    const known=new Set(base.map(x=>x.code));
-   return recent.filter(({photo:p})=>!known.has(p.code)).map(({photo:p})=>({...p,src:streamRoot+p.src,proof:streamRoot+p.proof})).concat(base)
+   return recent.filter(({photo:p})=>!known.has(p.code)).map(({photo:p})=>({...p,src:assetRoot(p)+p.src,proof:assetRoot(p)+p.proof})).concat(base)
   }
-  for(const {photo:p,size:s} of recent)if(!base[p.code])base[p.code]={...s,url:streamRoot+s.url}
+  for(const {photo:p,size:s} of recent)if(!base[p.code])base[p.code]={...s,url:assetRoot(p)+s.url}
  }
  return base
 }
@@ -710,7 +765,7 @@ async function start(){
   return
  }
  const files=readGallery('boyutlar').catch(()=>({}));
- const sourcePages=new Map([['Tekil ürünler','soloList'],['SOFF onaylı','soffList'],['Fotoğraf arşivi','archiveList'],['Web styling','webList']]);
+ const sourcePages=new Map([['Yeni çekimler','newShots'],['Tekil ürünler','soloList'],['SOFF onaylı','soffList'],['Fotoğraf arşivi','archiveList'],['Web styling','webList']]);
  $(!tab&&sourcePages.has(params.get('koleksiyon'))?sourcePages.get(params.get('koleksiyon')):dropped?'droppedList':tab==='gun'?'dayList':tab==='stil'?'styledList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
  if(lucea){
   $('pageTitle').textContent='Lucea';
@@ -765,6 +820,6 @@ async function start(){
  for(const id of ['tools','modes','undo'])$(id).hidden=false;
  $('grid').setAttribute('aria-busy','true');
  revisions.init();
- draw();retry();watchFlow();setInterval(()=>{if(!document.hidden)retry()},20000)
+ retry();watchFlow();setInterval(()=>{if(!document.hidden)retry()},20000)
 }
 start().catch(()=>{$('status').textContent='Liste yüklenemedi';$('alert').hidden=false;$('failure').textContent='Fotoğraflar açılamadı.'});

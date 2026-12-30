@@ -13,10 +13,10 @@
 <script src="./library.js?v=78" defer></script>
 <script src="./kapak.js?v=38" defer></script>
 <script src="./banner.js?v=38" defer></script>
-<script src="./gallery.js?v=78.2" defer></script>
+<script src="./gallery.js?v=c55c11367851" defer></script>
 <script src="./download.js?v=78.1" defer></script>
-<script src="./revision.js?v=78.1" defer></script>
-<script src="./app.js?v=78.3" defer></script>
+<script src="./revision.js?v=fa406de5d564" defer></script>
+<script src="./app.js?v=958e4700cdf9" defer></script>
 </head>
 <body>
 <div id="app">
@@ -25,7 +25,7 @@
   <div class="title">
    <nav aria-label="Görsel listeleri" class="lists">
     <a id="normalList" href="./">Styling seçimi</a>
-    <a id="newShots" href="./yeni/">Yeni çekimler</a>
+    <a id="newShots" href="./?koleksiyon=Yeni%20%C3%A7ekimler">Yeni çekimler</a>
     <a id="soloList" href="./?koleksiyon=Tekil%20%C3%BCr%C3%BCnler">Tekil ürünler</a>
     <a id="soffList" href="./?koleksiyon=SOFF%20onayl%C4%B1">SOFF onaylı</a>
     <a id="archiveList" href="./?koleksiyon=Foto%C4%9Fraf%20ar%C5%9Fivi">Fotoğraf arşivi</a>
@@ -62,7 +62,7 @@
   <button id="withText" aria-pressed="false" hidden>Promptlu</button>
   <button id="all" aria-pressed="false">Tümü</button><button id="notes" aria-pressed="false">Notlar</button><button id="undo" hidden disabled>Geri al</button>
  </div></header>
- <main class="wrap"><p class="warning" id="bannerWarning" role="status"></p><p class="warning" id="coverWarning" role="status"></p><p hidden id="syncPlace" role="status"></p><p class="warning" id="revAlert" role="status"></p><div id="alert" role="status" hidden><span id="failure"></span><button id="retry">Yeniden dene</button></div><div class="viewBar">
+ <main class="wrap"><p id="deviceNotice" hidden role="status" style="font-size:13px;line-height:1.5;color:#45594e;margin:12px 0 6px"></p><p class="warning" id="bannerWarning" role="status"></p><p class="warning" id="coverWarning" role="status"></p><p hidden id="syncPlace" role="status"></p><p class="warning" id="revAlert" role="status"></p><div id="alert" role="status" hidden><span id="failure"></span><button id="retry">Yeniden dene</button></div><div class="viewBar">
   <div id="groupFilter" class="pair" role="group" aria-label="Galeri görünümü" hidden>
    <button type="button" data-group="" aria-pressed="true" aria-controls="grid">Mekânlar</button>
    <button type="button" data-group="frames" aria-pressed="false" aria-controls="grid">Tüm kareler</button>
