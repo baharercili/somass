@@ -1,5 +1,155 @@
 [
  {
+  "code": "L1787",
+  "title": "Henlow sabit masa · Uzun kenar",
+  "desc": "Koyu meşe · 160 cm · L1782 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Henlow",
+   "Seri 33"
+  ],
+  "tags": [
+   "Koyu meşe · 160 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri33L1787",
+  "roomParent": "L1782",
+  "archived": false,
+  "library": false,
+  "scene": "L1782’deki pencereye doğru, masanın uzun kenarına yakın bir bakış. Kehribar renkli Luna, erik tabağının ucu ve mavi zemin arkada kalıyor.",
+  "src": "kucuk/L1787.jpg",
+  "proof": "kiyas/L1787.jpg",
+  "checks": [
+   "Henlow 160 · Yumuşatılmış tabla kenarı ayağın dışına yaklaşık dörtte üç ayak eni taşıyor. Yatay damarlı kayıtla hafif açılı ayağın birleşimi katalogdaki yan detaya uyuyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1786",
+  "title": "Watkins dresuar · Kasa detayı",
+  "desc": "Koyu meşe · 90 cm · L1781 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Watkins",
+   "Seri 33"
+  ],
+  "tags": [
+   "Koyu meşe · 90 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri33L1786",
+  "roomParent": "L1781",
+  "archived": false,
+  "library": false,
+  "scene": "L1781’in petrol mavisi duvarı önünde dresuarı sağ üstten görüyoruz. Anahtar, kırmızı tabak, fırça ve turuncu kâse aynı sırada.",
+  "src": "kucuk/L1786.jpg",
+  "proof": "kiyas/L1786.jpg",
+  "checks": [
+   "Watkins · Koyu meşe kasanın sağ ucunda üst ve alt kenarların döndüğü iki kavis, aradaki yan parça ve kulpsuz tek çekmece net. Açılı ayakların parkeye oturduğu noktalar seçiliyor."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dresuar-90-cm-koyu-mese"
+  ]
+ },
+ {
+  "code": "L1785",
+  "title": "Avila TV ünitesi · Sol çapraz",
+  "desc": "Siyah meşe · 150 cm · L1780 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 33"
+  ],
+  "tags": [
+   "Siyah meşe · 150 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri33L1785",
+  "roomParent": "L1780",
+  "archived": false,
+  "library": false,
+  "scene": "L1780’deki oturma odasının koltuk tarafından bakıldığında nane yeşili duvar, kauçuk ağacı ve teras ışığı siyah meşe üniteyi çevreliyor.",
+  "src": "kucuk/L1785.jpg",
+  "proof": "kiyas/L1785.jpg",
+  "checks": [
+   "Avila TV 150 · Sol yan panelin iç çerçevesi, yuvarlatılmış üst köşe ve iki kapak arasındaki cihaz gözü ile alt çekmece seçiliyor. Ayakların açısı ve kulpsuz kapak üstlerindeki boşluklar katalogla uyumlu."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-150-cm-siyah-mese"
+  ]
+ },
+ {
+  "code": "L1784",
+  "title": "Noah 2 çekmeceli komodin · Yan görünüm",
+  "desc": "Natürel meşe · 42 cm · L1779 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Noah",
+   "Seri 33"
+  ],
+  "tags": [
+   "Natürel meşe · 42 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri33L1784",
+  "roomParent": "L1779",
+  "archived": false,
+  "library": false,
+  "scene": "L1779’daki yatağın yanından aşağı doğru bakıldığında açık renk duvardan inen beyaz kablo, gözlük ve yastığın kenarı görünüyor.",
+  "src": "kucuk/L1784.jpg",
+  "proof": "kiyas/L1784.jpg",
+  "checks": [
+   "Noah · Üstten sağ çaprazda yaklaşık kare tabla ve yumuşatılmış ön kenar görülüyor. Üst üste iki çekmecenin ortasında tek koyu düğme kulp var. Düz silindir ayaklarla zemin arasındaki gölge tutarlı."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-cekmeceli-komodin-naturel-mese"
+  ]
+ },
+ {
+  "code": "L1783",
+  "title": "Moby çalışma masası · Çekmece detayı",
+  "desc": "Siyah linolyum · Natürel meşe · 140 cm · L1778 ek açısı",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Moby",
+   "Seri 33"
+  ],
+  "tags": [
+   "Siyah linolyum · Natürel meşe · 140 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "cover": "seri33L1783",
+  "roomParent": "L1778",
+  "archived": false,
+  "library": false,
+  "scene": "L1778’deki çalışma köşesi bu kez pencere tarafından görülüyor. Açık sağ çekmecenin üstünde çizim kâğıtları, yeşil dolabın altında metal lamba duruyor.",
+  "src": "kucuk/L1783.jpg",
+  "proof": "kiyas/L1783.jpg",
+  "checks": [
+   "Moby · Sağ ön köşede siyah linolyumun ince meşe kenarla birleşimi, iki ayrı çekmece arasındaki boşluk ve incelen yuvarlak ayaklar görülüyor. Sağ çekmece ana kareye göre biraz daha açık."
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-siyah-linolyum"
+  ]
+ },
+ {
   "code": "L1782",
   "title": "Henlow 160 · Luna · Fluted 160",
   "desc": "Koyu meşe · Durable Velvet Ambra 1013 · Özel kombin · Yemek odası",
