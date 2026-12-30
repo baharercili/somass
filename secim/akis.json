@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1816",
+   "title": "Luna sandalye · Sırt birleşimi",
+   "desc": "Koyu meşe · Durable Velvet Siena 1015 · L1811 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Luna",
+    "Seri 39"
+   ],
+   "tags": [
+    "Koyu meşe · Durable Velvet Siena 1015",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri39L1816",
+   "roomParent": "L1811",
+   "archived": false,
+   "library": false,
+   "scene": "Mavi zeminli yemek odasında Luna’nın sırtına yakından bakıyoruz. Tarçın rengi kadife ile koyu meşe çıtanın birleşimi öne çıkıyor.",
+   "src": "kucuk/L1816.jpg",
+   "proof": "kiyas/L1816.jpg",
+   "checks": [
+    "Luna · Sırtı alttan saran kavisli ahşap çıtayı, iki uçtaki birleşimleri, altındaki kesintisiz döşemeyi ve Siena 1015 kadifenin havını katalog ve kumaş numunesiyle karşılaştırdım. L1811’deki dört sandalye, üzüm tabağı ve kehribar bardak aynı düzende."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813051665"
+   ]
+  },
+  "size": {
+   "url": "tam/L1816.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1815",
    "title": "Avila Düz kitaplık · Açık yan yüz",
    "desc": "Natürel meşe · 98 × 184 cm · L1810 ek açısı",
