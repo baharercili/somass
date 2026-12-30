@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1804",
+   "title": "Moris küçük bank · Tabla geçmeleri",
+   "desc": "Natürel meşe · 110 cm · L1799 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Moris",
+    "Seri 37"
+   ],
+   "tags": [
+    "Natürel meşe · 110 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri37L1804",
+   "roomParent": "L1799",
+   "archived": false,
+   "library": false,
+   "scene": "Kış bahçesinde Moris banka önden, oturum seviyesinin üzerinden bakış. Sağ uçtaki zarf, bordo süpürgelik ve yaprak gölgeleri önceki kareyle aynı.",
+   "src": "kucuk/L1804.jpg",
+   "proof": "kiyas/L1804.jpg",
+   "checks": [
+    "Moris · Dört ayak başı ve öndeki iki dikey oval geçme, oturumun yuvarlatılmış köşeleri ve kenar payları katalog ön görünüşüyle karşılaştırıldı. Sol arka ayak öndekinin arkasında kısmen görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moris-kucuk-bank-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1804.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1803",
    "title": "Moby çalışma masası · Ön görünüm",
    "desc": "Natürel meşe ve siyah linolyum · 140 cm · L1798 ek açısı",
