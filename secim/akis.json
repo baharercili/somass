@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1774",
+   "title": "Breeze askılık · Sağ çapraz",
+   "desc": "Orta pembe/kırmızı · 176,5 cm · L1769 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Breeze",
+    "Seri 31"
+   ],
+   "tags": [
+    "Orta pembe/kırmızı · 176,5 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri31L1774",
+   "roomParent": "L1769",
+   "archived": false,
+   "library": false,
+   "scene": "Antredeki mavi şeridin önünde kırmızı askılığa daha yakından, geçişin sağından bakış. Pencereden düşen ışık metal süpürgelikte yansıyor.",
+   "src": "kucuk/L1774.jpg",
+   "proof": "kiyas/L1774.jpg",
+   "checks": [
+    "Breeze · Dört yassı ayak, aralarına oturan dairesel tabla, orta bağlantı, dört kol ve dıştaki çentiklerle pimlerin yerleşimi yedi katalog fotoğrafıyla karşılaştırıldı. Daralan gövde ve zeminde dört temas noktası görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/breeze-askilik-orta-pembe-kirmizi"
+   ]
+  },
+  "size": {
+   "url": "tam/L1774.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1773",
    "title": "Modesto tek çekmeceli komodin · Sağ çapraz",
    "desc": "Koyu meşe · 45 cm · L1768 ek açısı",
