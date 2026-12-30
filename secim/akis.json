@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1769",
+   "title": "Breeze askılık ve Curve duvar rafı",
+   "desc": "Pembe kırmızı · Natürel meşe · Özel kombin · Antre",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Antre",
+    "Breeze",
+    "Curve",
+    "Seri 30"
+   ],
+   "tags": [
+    "Pembe kırmızı · Natürel meşe",
+    "Antre",
+    "Stilize"
+   ],
+   "cover": "seri30L1769",
+   "archived": false,
+   "library": false,
+   "scene": "Pudra duvarın altındaki mavi şerit koridor boyunca devam ediyor. Anahtar ve mavi zarf rafın üstünde, hardal rengi ayakkabılar girişte.",
+   "src": "kucuk/L1769.jpg",
+   "proof": "kiyas/L1769.jpg",
+   "checks": [
+    "Breeze askılık · Dört ayak ile çentikli dört kolun birleşimi, askı pimleri ve aradaki yuvarlak tabla ayrı ayrı görünüyor.",
+    "Curve raf · Natürel meşe rafta iki yatay arka kayıt ve öne doğru alçalan kavisli yanlıklar görünüyor. Alt tabla önde."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/breeze-askilik-orta-pembe-kirmizi",
+    "https://so-mass.com/products/curve-raf-75-cm-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1769.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1768",
    "title": "Modesto karyola ve tek çekmeceli komodin",
    "desc": "Koyu meşe · 120 × 200 cm · Özel kombin · Misafir odası",
