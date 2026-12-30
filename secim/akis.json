@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1778",
+   "title": "Moby çalışma masası ve Breeze kitaplık",
+   "desc": "Siyah linolyum · Natürel meşe ve siyah meşe · Özel kombin · Çalışma köşesi",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Çalışma köşesi",
+    "Moby",
+    "Breeze",
+    "Seri 32"
+   ],
+   "tags": [
+    "Siyah linolyum · Natürel meşe ve siyah meşe",
+    "Çalışma köşesi",
+    "Stilize"
+   ],
+   "cover": "seri32L1778",
+   "archived": false,
+   "library": false,
+   "scene": "Çizim masasının üstünde sürgülü yeşil bir dolap, sağda avluya bakan pencereden metal lambaya kadar uzanan yumuşak bir ışık var.",
+   "src": "kucuk/L1778.jpg",
+   "proof": "kiyas/L1778.jpg",
+   "checks": [
+    "Moby · Siyah linolyumun meşe kenarı, iki ayrı çekmece, ortadaki diz boşluğu ve dört ince açılı ayak okunuyor.",
+    "Breeze · Beş raf aralığı, siyah yan çıtalar, yatay kayıtlar ve alçak kaide görünüyor. Yükseklik ve en oranı katalogla uyumlu."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-siyah-linolyum",
+    "https://so-mass.com/products/breeze-kitaplik-siyah"
+   ]
+  },
+  "size": {
+   "url": "tam/L1778.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1777",
    "title": "Breeze TV ve konsol ünitesi · Sol çapraz",
    "desc": "Natürel meşe · 182,5 cm · L1772 ek açısı",
