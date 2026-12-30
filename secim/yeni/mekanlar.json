@@ -24,6 +24,29 @@
   "h": 1152
  },
  {
+  "code": "L1878",
+  "title": "Breeze askılık · Üst birleşim",
+  "roomParent": "L1873",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Breeze",
+   "Seri 51"
+  ],
+  "tags": [
+   "Çimento grisi",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-cimento-gri"
+  ],
+  "desc": "Çimento grisi · L1873 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1872",
   "title": "Azora berjer ve Baylor camlı orta sehpa",
   "series": "Stilize",
