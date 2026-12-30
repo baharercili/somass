@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1786",
+   "title": "Watkins dresuar · Kasa detayı",
+   "desc": "Koyu meşe · 90 cm · L1781 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Watkins",
+    "Seri 33"
+   ],
+   "tags": [
+    "Koyu meşe · 90 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri33L1786",
+   "roomParent": "L1781",
+   "archived": false,
+   "library": false,
+   "scene": "L1781’in petrol mavisi duvarı önünde dresuarı sağ üstten görüyoruz. Anahtar, kırmızı tabak, fırça ve turuncu kâse aynı sırada.",
+   "src": "kucuk/L1786.jpg",
+   "proof": "kiyas/L1786.jpg",
+   "checks": [
+    "Watkins · Koyu meşe kasanın sağ ucunda üst ve alt kenarların döndüğü iki kavis, aradaki yan parça ve kulpsuz tek çekmece net. Açılı ayakların parkeye oturduğu noktalar seçiliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-dresuar-90-cm-koyu-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1786.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1785",
    "title": "Avila TV ünitesi · Sol çapraz",
    "desc": "Siyah meşe · 150 cm · L1780 ek açısı",
