@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1783",
+   "title": "Moby çalışma masası · Çekmece detayı",
+   "desc": "Siyah linolyum · Natürel meşe · 140 cm · L1778 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Moby",
+    "Seri 33"
+   ],
+   "tags": [
+    "Siyah linolyum · Natürel meşe · 140 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri33L1783",
+   "roomParent": "L1778",
+   "archived": false,
+   "library": false,
+   "scene": "L1778’deki çalışma köşesi bu kez pencere tarafından görülüyor. Açık sağ çekmecenin üstünde çizim kâğıtları, yeşil dolabın altında metal lamba duruyor.",
+   "src": "kucuk/L1783.jpg",
+   "proof": "kiyas/L1783.jpg",
+   "checks": [
+    "Moby · Sağ ön köşede siyah linolyumun ince meşe kenarla birleşimi, iki ayrı çekmece arasındaki boşluk ve incelen yuvarlak ayaklar görülüyor. Sağ çekmece ana kareye göre biraz daha açık."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-siyah-linolyum"
+   ]
+  },
+  "size": {
+   "url": "tam/L1783.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1782",
    "title": "Henlow 160 · Luna · Fluted 160",
    "desc": "Koyu meşe · Durable Velvet Ambra 1013 · Özel kombin · Yemek odası",
