@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1810",
+   "title": "Avila düz kitaplık ve X tabure",
+   "desc": "Natürel meşe · Limon sarısı lale masif · Özel kombin · Kütüphane",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Kütüphane",
+    "Avila",
+    "X",
+    "Seri 38"
+   ],
+   "tags": [
+    "Natürel meşe · Limon sarısı lale masif",
+    "Kütüphane",
+    "Stilize"
+   ],
+   "cover": "seri38L1810",
+   "archived": false,
+   "library": false,
+   "scene": "Pencerenin önündeki zeytin yeşili perde, açık renk taş zemine kadar iniyor. Kitaplığın önüne limon sarısı bir tabure çekilmiş.",
+   "src": "kucuk/L1810.jpg",
+   "proof": "kiyas/L1810.jpg",
+   "checks": [
+    "Avila Düz kitaplık · Beş sıradaki on gözü saydım. Ahşap arkalıklı dar gözler en üstte sağdan başlayarak sırayla taraf değiştiriyor. Açık yanları, ince dikmeleri ve eğimli ayakları çapraz görünümle karşılaştırdım.",
+    "X tabure · Limon sarısı yuvarlak oturağın kenarını, altındaki çapraz bağlantıyı ve dışa açılan dört köşeli ayağı ön ve yan fotoğraflarla karşılaştırdım. Dört ayağın da zemine bastığı yer görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/avila-duz-kitaplik-naturel-mese",
+    "https://so-mass.com/products/x-tabure-lale-masif-limon-sari"
+   ]
+  },
+  "size": {
+   "url": "tam/L1810.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1808",
    "title": "Modesto karyola ve komodin",
    "desc": "Koyu meşe · Parmaklıklı 140 × 200 cm ve tek çekmeceli · Özel kombin · Yatak odası",
