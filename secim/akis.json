@@ -1,6 +1,45 @@
 [
  {
   "photo": {
+   "code": "L1802",
+   "title": "Watkins dresuar ve Breeze askılık",
+   "desc": "Natürel meşe · Bordo mor lale masif · Özel kombin · Antre",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Antre",
+    "Watkins",
+    "Breeze",
+    "Seri 36"
+   ],
+   "tags": [
+    "Natürel meşe · Bordo mor lale masif",
+    "Antre",
+    "Stilize"
+   ],
+   "cover": "seri36L1802",
+   "archived": false,
+   "library": false,
+   "scene": "Antrede natürel meşe Watkins dresuar ve bordo Breeze askılık, camdan süzülen yaprak gölgeleri ve iki renkli taş zeminle birlikte görülüyor.",
+   "src": "kucuk/L1802.jpg",
+   "proof": "kiyas/L1802.jpg",
+   "checks": [
+    "Watkins · İki eşit kulpsuz çekmeceyi saran yuvarlak dönüşlü üst ve alt parçalar, sağ yan birleşimleri ve açılı dört ayak ayrı ayrı görülüyor.",
+    "Breeze · Dört çentikli kol, küçük yan askılar, gövdeyi bağlayan parça, alçak yuvarlak raf ve dört ayak katalogla uyumlu. Duvardaki gölge soldaki camdan gelen ışığı izliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/watkins-dresuar-120-cm-naturel-mese",
+    "https://so-mass.com/products/breeze-askilik-bordo-mor"
+   ]
+  },
+  "size": {
+   "url": "tam/L1802.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1801",
    "title": "Linea orta sehpa ve Breeze TV ünitesi",
    "desc": "Koyu meşe · 118 cm ve 182,5 cm · Özel kombin · Oturma odası",
