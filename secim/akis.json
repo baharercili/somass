@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1776",
+   "title": "Noah 2 kapaklı gardırop · Ön görünüş",
+   "desc": "Natürel meşe · 95 cm · L1771 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "Noah",
+    "Seri 31"
+   ],
+   "tags": [
+    "Natürel meşe · 95 cm",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri31L1776",
+   "roomParent": "L1771",
+   "archived": false,
+   "library": false,
+   "scene": "Mürdüm storla mavi lambanın arasında kalan Noah gardırobun cepheden görünüşü. Sol kapakta pencerenin ışığı, sağda şifonyerin kenarı görülüyor.",
+   "src": "kucuk/L1776.jpg",
+   "proof": "kiyas/L1776.jpg",
+   "checks": [
+    "Noah · 13 kaynakla karşılaştırıldı. Ön görünüşte gövdenin en ve boy oranı yaklaşık 0,50. Katalogdaki 95 × 185 cm için bu oran 0,51. İki düşey damarlı kapak, tek yatay damarlı çekmece, dört küçük düğme kulp ve içeri alınmış silindirik ayaklar seçiliyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noah-2-kapakli-gardirop-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1776.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1775",
    "title": "Vasso camlı kahve masası · Alçak açı",
    "desc": "Koyu meşe · 83 cm · L1770 ek açısı",
