@@ -1,6 +1,43 @@
 [
  {
   "photo": {
+   "code": "L1764",
+   "title": "X tabure · Üst çapraz",
+   "desc": "Orta koyu yeşil · Lale masif · L1759 ek açısı",
+   "series": "Tekil ürün",
+   "family": [
+    "Tekil ürünler",
+    "Ek açılar",
+    "X",
+    "Seri 29"
+   ],
+   "tags": [
+    "Orta koyu yeşil · Lale masif",
+    "Ek açılar",
+    "Stilize"
+   ],
+   "cover": "seri29L1764",
+   "roomParent": "L1759",
+   "archived": false,
+   "library": false,
+   "scene": "L1759’daki mutfak köşesine pencere yönünden yaklaşıldı. Beyaz kiler dolabının yanı, mavi lambri ve kiremit çizgili minder aynı karede.",
+   "src": "kucuk/L1764.jpg",
+   "proof": "kiyas/L1764.jpg",
+   "checks": [
+    "X tabure · Yuvarlak oturumun ince kenarı, tablanın altındaki kısa kayıtlar ve dört yana açılan yeşil ayağın zemine teması açıkça görülüyor. Fotoğrafta üst yüzey hafif yukarıdan izleniyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/x-tabure-lale-masif-orta-koyu-yesil"
+   ]
+  },
+  "size": {
+   "url": "tam/L1764.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1763",
    "title": "Avila düz kitaplık · Sol çapraz",
    "desc": "Koyu meşe · 98 cm · L1758 ek açısı",
