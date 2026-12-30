@@ -1,6 +1,44 @@
 [
  {
   "photo": {
+   "code": "L1779",
+   "title": "Noah ahşap başlıklı karyola ve komodin",
+   "desc": "Natürel meşe · 160 × 200 cm · Özel kombin · Yatak odası",
+   "series": "Stilize",
+   "family": [
+    "Takımlar",
+    "Yatak odası",
+    "Noah",
+    "Seri 32"
+   ],
+   "tags": [
+    "Natürel meşe · 160 × 200 cm",
+    "Yatak odası",
+    "Stilize"
+   ],
+   "cover": "seri32L1779",
+   "archived": false,
+   "library": false,
+   "scene": "Bahçeye bakan mavi doğramalı yatak odasında açık sarı duvara gün ışığı düşüyor. Çizgili yastık ve bal rengi hırka beyaz pamuklu örtünün üzerinde.",
+   "src": "kucuk/L1779.jpg",
+   "proof": "kiyas/L1779.jpg",
+   "checks": [
+    "Noah karyola · Başlığın iki yanındaki dikmeler, yatay damar, düz ayak ucu ve içeri alınmış silindir ayaklar çaprazdan seçiliyor.",
+    "Noah komodin · İki eş çekmece, ortadaki yuvarlak koyu kulplar, yuvarlatılmış üst kenar ve düz ahşap ayaklar görünüyor."
+   ],
+   "catalog": [
+    "https://so-mass.com/products/noah-karyola-ahsap-baslikli-naturel-mese",
+    "https://so-mass.com/products/noah-2-cekmeceli-komodin-naturel-mese"
+   ]
+  },
+  "size": {
+   "url": "tam/L1779.jpg",
+   "w": 928,
+   "h": 1152
+  }
+ },
+ {
+  "photo": {
    "code": "L1778",
    "title": "Moby çalışma masası ve Breeze kitaplık",
    "desc": "Siyah linolyum · Natürel meşe ve siyah meşe · Özel kombin · Çalışma köşesi",
