@@ -120,6 +120,52 @@
   "h": 1152
  },
  {
+  "code": "L1915",
+  "title": "Ruben sandalye · Sırt ve oturum",
+  "roomParent": "L1908",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Ruben",
+   "Seri 57"
+  ],
+  "tags": [
+   "Koyu meşe · Fulya Siyah 5495/05",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/ruben-sandalye-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Fulya Siyah 5495/05 · L1908 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1916",
+  "title": "Shizen ilaveli masa · Tabla ve köşe",
+  "roomParent": "L1908",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Shizen",
+   "Seri 57"
+  ],
+  "tags": [
+   "160 cm · Koyu meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-koyu-mese"
+  ],
+  "desc": "160 cm · Koyu meşe · L1908 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1901",
   "title": "Breeze askılık ve Moris bank",
   "series": "Stilize",
@@ -212,6 +258,29 @@
    "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
   ],
   "desc": "198 cm · Koyu meşe · L1898 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1914",
+  "title": "Diamond ilaveli masa · Ayak bağlantısı",
+  "roomParent": "L1898",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Diamond",
+   "Seri 57"
+  ],
+  "tags": [
+   "180 cm · Koyu meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-koyu-mese"
+  ],
+  "desc": "180 cm · Koyu meşe · L1898 ek açısı",
   "w": 928,
   "h": 1152
  },
