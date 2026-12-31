@@ -26,6 +26,29 @@
   "h": 1152
  },
  {
+  "code": "L1951",
+  "title": "Avila 150 · Konsolun içi",
+  "roomParent": "L1950",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 72"
+  ],
+  "tags": [
+   "Koyu meşe · 150 × 45 × 72 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 150 × 45 × 72 cm · L1950 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1945",
   "title": "Henlow oval · Luna ve Avila",
   "series": "Stilize",
