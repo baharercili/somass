@@ -524,7 +524,7 @@ const studio=(()=>{
  }
  function init(){
   addNav('yeniden',labels.y);addNav('kontrol',labels.k);
-  $('newShots').after($('droppedList'),$('retouchList'),$('revisionList'),$('kontrolList'),$('yenidenList'));
+  $('normalList').after($('droppedList'),$('retouchList'),$('revisionList'),$('kontrolList'),$('yenidenList'));
   if(task()){
    $('normalList').removeAttribute('aria-current');
    document.title='SO-MASS · '+labels[task()];$('pageTitle').textContent=labels[task()]
@@ -543,7 +543,6 @@ const studio=(()=>{
  function counters(all){
   const shots=all.filter(newShot),ret=all.filter(x=>x.retouch),active=all.filter(x=>revisions.get(x).requested);
   const count=shots.filter(x=>!stats(x).blocked).length;
-  $('newShots').textContent='Yeni çekimler '+count;
   $('retouchList').textContent='Rötuş '+ret.length;
   $('revisionList').textContent='Revize edilecek'+(revisions.ready?' '+active.length:'');
   for(const [n,t] of [['kontrol','k'],['yeniden','y']])$(n+'List').textContent=labels[t]+' '+all.filter(x=>has(x,t)).length;

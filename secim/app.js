@@ -856,7 +856,7 @@ async function start(){
   return
  }
  const files=readGallery('boyutlar').catch(()=>({}));
- const sourcePages=new Map([['Rötuş','retouchList'],['Yeni çekimler','newShots'],['Tekil ürünler','soloList'],['SOFF onaylı','soffList'],['Fotoğraf arşivi','archiveList'],['Web styling','webList']]);
+ const sourcePages=new Map([['Rötuş','retouchList'],['Tekil ürünler','soloList'],['SOFF onaylı','soffList'],['Fotoğraf arşivi','archiveList'],['Web styling','webList']]);
  $(!tab&&sourcePages.has(params.get('koleksiyon'))?sourcePages.get(params.get('koleksiyon')):dropped?'droppedList':tab==='gun'?'dayList':tab==='stil'?'styledList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
  if(lucea){
   $('pageTitle').textContent='Lucea';
