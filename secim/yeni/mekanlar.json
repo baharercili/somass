@@ -3438,6 +3438,32 @@
   "h": 1152
  },
  {
+  "code": "L8021",
+  "title": "Diamond 180 · Viking ve Avila",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yemek odası",
+   "Diamond",
+   "Viking",
+   "Avila",
+   "Seri 83"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1962a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-koyu-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese",
+   "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+  ],
+  "desc": "Seri 83 · L1962a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
   "code": "L8020",
   "title": "SOFF sol köşe ve Shizen orta sehpa",
   "series": "Rötuş",
