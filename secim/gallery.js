@@ -298,7 +298,7 @@ const album=(()=>{
   if(v.conflict)tags.push('Oylar farklı');
   else if(v.keep)tags.push('✓');
   else if(v.blocked)tags.push('×');
-  if(r.requested)tags.push('Revize');
+  if(r.requested)tags.push('Revize');else if(x.retouch)tags.push('Rötuş');
   const notes=revisions.notes(x).length;
   if(notes)tags.push(notes+' not');
   if(tags.length){

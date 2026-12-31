@@ -160,9 +160,57 @@ const revisions=(()=>{
   }
  }
  // Match the rendered image, excluding the padding left by object-fit: contain.
+ let hiddenMarks=false,toggle,caption,captionText,cycle;
+ function installCaption(){
+  const style=document.createElement('style');
+  style.textContent=`
+   #regions.noInk .region{visibility:hidden}
+   #canvasBox .inkSwitch,#canvasBox .inkNote{position:absolute;z-index:3;background:rgba(22,39,34,.94);color:white;box-shadow:0 2px 12px #0002;border:1px solid #ffffff42;font:500 13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+   #canvasBox .inkSwitch{right:10px;top:10px;border-radius:24px;min-height:36px;padding:6px 14px}
+   #canvasBox .inkNote{bottom:10px;left:50%;transform:translateX(-50%);width:min(460px,calc(100% - 20px));border-radius:12px;display:flex;align-items:center;gap:10px;padding:10px 12px;box-sizing:border-box;text-align:left}
+   #canvasBox .inkNote.above{top:52px;bottom:auto}
+   #canvasBox .inkNote span{flex:1;overflow-wrap:anywhere;max-height:min(14vh,112px);overflow-y:auto;user-select:text;white-space:pre-line}
+   #canvasBox .inkNote button{white-space:nowrap;min-width:44px;min-height:40px;padding:4px 9px;border-radius:8px;background:#ffffff1c;border:1px solid #ffffff40;color:white;font-size:13px;font-weight:600;line-height:1.25}
+   #canvasBox .inkNote[hidden],#canvasBox .inkSwitch[hidden],#canvasBox .inkNote button[hidden]{display:none}
+   #regions .region.selected span{background:#ffcf65;color:#2a2113}
+   #regions .region span{min-width:25px;line-height:25px}
+   #zoom #regions .region{box-shadow:0 0 0 1px #582704bb,0 1px 5px #32190160}
+   @media(max-height:500px){#canvasBox .inkNote{font-size:12px;padding:5px 8px}#canvasBox .inkNote.above{top:4px;left:6px;transform:none;max-width:calc(100% - 164px)}}
+  `;
+  document.head.append(style);
+  toggle=button('',()=>{hiddenMarks=!hiddenMarks;refreshCaption()});
+  toggle.className='inkSwitch';toggle.setAttribute('aria-controls','regions');
+  caption=document.createElement('div');caption.className='inkNote';
+  captionText=document.createElement('span');captionText.setAttribute('aria-live','polite');
+  cycle=button('',()=>{
+   const marks=get(active).marks;
+   if(marks.length)highlight(marks[(marks.findIndex(m=>m.id===selected)+1)%marks.length].id,true)
+  });
+  cycle.setAttribute('aria-label','Sonraki bölge');
+  caption.append(captionText,cycle);caption.hidden=toggle.hidden=true;$('canvasBox').append(toggle,caption)
+ }
+ function refreshCaption(){
+  if(!toggle)return;
+  const marks=active?get(active).marks:[];
+  const index=Math.max(0,marks.findIndex(m=>m.id===selected));
+  const mark=marks[index];
+  toggle.hidden=!mark||drawing||!!draft||layer.hidden;
+  layer.classList.toggle('noInk',hiddenMarks&&!drawing&&!draft);
+  toggle.textContent=hiddenMarks?'İşaretleri göster':'İşaretleri gizle';
+  toggle.setAttribute('aria-pressed',String(!hiddenMarks));
+  caption.hidden=toggle.hidden||hiddenMarks;
+  if(caption.hidden)return;
+  if(!selected||!marks.some(m=>m.id===selected))selected=mark.id;
+  for(const el of document.querySelectorAll('#zoom [data-mark]'))el.classList.toggle('selected',el.dataset.mark===selected);
+  caption.classList.toggle('above',mark.y+mark.h/2>5300);
+  captionText.textContent=(index+1)+'. '+mark.note;
+  captionText.scrollTop=0;
+  cycle.hidden=marks.length<2;cycle.textContent=(index+1)+' / '+marks.length+'  ›'
+ }
  function sizeLayer(){
   const img=$('big');
   layer.hidden=!active||!img.complete||!img.naturalWidth||!img.clientWidth;
+  refreshCaption();
   if(layer.hidden)return;
   const scale=Math.min(img.clientWidth/img.naturalWidth,img.clientHeight/img.naturalHeight);
   layer.style.width=img.naturalWidth*scale+'px';
@@ -172,12 +220,12 @@ const revisions=(()=>{
   for(const [css,k] of [['left','x'],['top','y'],['width','w'],['height','h']])el.style[css]=m[k]/100+'%'
  }
  function highlight(id,fromImage){
-  if(typeof viewer!=='undefined'&&viewer.enabled())viewer.panel(fromImage);
-  selected=id;
+  if(!toggle&&typeof viewer!=='undefined'&&viewer.enabled())viewer.panel(fromImage);
+  selected=id;hiddenMarks=false;refreshCaption();
   for(const el of document.querySelectorAll('#zoom [data-mark]'))el.classList.toggle('selected',el.dataset.mark===id);
   const selector=fromImage?'#markList .markRow':'#regions .region';
   const target=[...document.querySelectorAll(selector)].find(el=>el.dataset.mark===id);
-  target?.scrollIntoView({block:'nearest'})
+  if(!toggle||!fromImage)target?.scrollIntoView({block:'nearest'})
  }
  function button(title,action){
   const b=document.createElement('button');b.textContent=title;b.onclick=action;
@@ -237,7 +285,7 @@ const revisions=(()=>{
  }
  function begin(){
   if(typeof viewer!=='undefined')viewer.panel(false);
-  drawing=true;selected='';render();
+  hiddenMarks=false;drawing=true;selected='';render();
   layer.tabIndex=0;
   layer.focus({preventScroll:true});
   $(auditPage?'auditViewport':'canvasBox').scrollIntoView({block:'nearest'})
@@ -264,6 +312,7 @@ const revisions=(()=>{
  }
  function init(){
   layer=$('regions');field=$('regionNote');tool=$('revisionBox').querySelector('.markArea');flag=$('revisionBox').querySelector('.revFlag');
+  if(!auditPage)installCaption();
   $('big').addEventListener('load',sizeLayer);
   new ResizeObserver(sizeLayer).observe($('big'));
   tool.onclick=()=>{if(!drawing)begin();else{drawing=false;drag=null;layer.removeAttribute('tabindex');render()}};
@@ -299,11 +348,11 @@ const revisions=(()=>{
   window.addEventListener('beforeunload',e=>{if(draft||busy.size){e.preventDefault();e.returnValue=''}})
  }
  function open(x,start){
-  active=x;resetEditor();errors();
+  active=x;hiddenMarks=false;resetEditor();errors();
   if(start)begin();else render()
  }
  function close(){
-  resetEditor();active=null;layer.hidden=true
+  resetEditor();active=null;layer.hidden=true;refreshCaption()
  }
  async function importLocal(x,old){
   if(!ready||x.deviceOnly||busy.has(x.code))throw Error();

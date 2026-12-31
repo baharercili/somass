@@ -447,7 +447,7 @@ function draw(){
  }
  const matches=x=>(!hasText||x.text)&&(!f||(teams?x.series===f||x.palette===f:lucea?x.desc===f:x.family.includes(f)));
  const available=synced&&(!revisionPage||revisions.ready)?data:data.filter(x=>x.deviceOnly);
- const base=library?available.filter(album.visible):available.filter(x=>!stats(x).blocked);
+ const base=library?available.filter(x=>f==='Rötuş'&&x.retouch&&!tab||album.visible(x)):available.filter(x=>!stats(x).blocked);
  if(revisionPage){
   const n=base.reduce((sum,x)=>sum+revisions.get(x).marks.length,0);
   $('summary').textContent=base.length+' fotoğraf · '+n+' işaretli bölge';
@@ -460,6 +460,7 @@ function draw(){
    .sort((a,b)=>b.wows-a.wows||a.x.code.localeCompare(b.x.code)).map(r=>r.x);
  }
  if(library)all=album.bySite(all);
+ if(f==='Rötuş'||revisionPage)all.sort((a,b)=>Number(!!b.retouch)-Number(!!a.retouch)||(a.retouch&&b.retouch?b.code.localeCompare(a.code):0));
  const lists={all,homes:all.filter(x=>revisions.get(x).realHome),pending:all.filter(x=>wowPage?mine(x.code).wow:library?!stats(x).blocked&&!album.accepted(x):!mine(x.code).choice),keep:all.filter(x=>library?album.accepted(x):mine(x.code).choice==='k'),notes:all.filter(x=>revisions.notes(x).length)};
  if(coverPicker.active()){lists.covers=all.filter(coverPicker.selected);lists.banners=bannerPicker.list(all)}
  if(library)lists.reviewWow=all.filter(x=>stats(x).wows);
@@ -800,7 +801,7 @@ function watchFlow(){
    const families=new Set([...$('family').options].map(o=>o.value));
    for(const f of new Set(visible.flatMap(x=>x.family)))if(!families.has(f))$('family').add(new Option(f,f));
    data.unshift(...visible);
-   if(params.get('koleksiyon')==='Yeni çekimler'&&!$('family').value)restoreFamily();
+   if(['Yeni çekimler','Rötuş'].includes(params.get('koleksiyon'))&&!$('family').value)restoreFamily();
    const code=params.get('kod')?.toUpperCase();
    if(code&&!$('q').value&&visible.some(x=>x.code===code))$('q').value=code;
    const anchor=scrollY>250?[...$('grid').querySelectorAll('.photo')].find(el=>el.getBoundingClientRect().bottom>0):null;
@@ -843,7 +844,7 @@ async function start(){
   return
  }
  const files=readGallery('boyutlar').catch(()=>({}));
- const sourcePages=new Map([['Yeni çekimler','newShots'],['Tekil ürünler','soloList'],['SOFF onaylı','soffList'],['Fotoğraf arşivi','archiveList'],['Web styling','webList']]);
+ const sourcePages=new Map([['Rötuş','retouchList'],['Yeni çekimler','newShots'],['Tekil ürünler','soloList'],['SOFF onaylı','soffList'],['Fotoğraf arşivi','archiveList'],['Web styling','webList']]);
  $(!tab&&sourcePages.has(params.get('koleksiyon'))?sourcePages.get(params.get('koleksiyon')):dropped?'droppedList':tab==='gun'?'dayList':tab==='stil'?'styledList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
  if(lucea){
   $('pageTitle').textContent='Lucea';

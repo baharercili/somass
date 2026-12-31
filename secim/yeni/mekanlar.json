@@ -98,6 +98,29 @@
   "h": 1152
  },
  {
+  "code": "L8011",
+  "title": "Avila geniş konsol · İç düzen",
+  "roomParent": "L1945",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Avila",
+   "Seri 69"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1946a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese"
+  ],
+  "desc": "Seri 69 · L1946a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
   "code": "L1940",
   "title": "Viking ip örgülü sandalye",
   "series": "Tekil ürün",
@@ -190,6 +213,76 @@
   "desc": "Natürel meşe · 185 cm · L1935 ek açısı",
   "w": 928,
   "h": 1152
+ },
+ {
+  "code": "L8004",
+  "title": "Cut Out geniş konsol · İç düzen",
+  "roomParent": "L1935",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Cut Out",
+   "Seri 63"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1936a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Seri 63 · L1936a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8005",
+  "title": "Diamond ilaveli masa · Ayak bağlantısı",
+  "roomParent": "L1935",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Diamond",
+   "Seri 64"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1937a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-naturel-mese"
+  ],
+  "desc": "Seri 64 · L1937a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8006",
+  "title": "Ruben sandalye · Oturum köşesi",
+  "roomParent": "L1935",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Ruben",
+   "Seri 64"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1938a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/ruben-sandalye-naturel-mese",
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Seri 64 · L1938a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
  },
  {
   "code": "L1929",
@@ -1792,6 +1885,29 @@
   "h": 1152
  },
  {
+  "code": "L8015",
+  "title": "Silva alçak vitrin · Açık görünüm",
+  "roomParent": "L1842",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Silva",
+   "Seri 71"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1949a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Seri 71 · L1949a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
   "code": "L1841",
   "title": "Watkins dresuar ve Breeze askılık",
   "series": "Stilize",
@@ -2260,6 +2376,29 @@
   "h": 1152
  },
  {
+  "code": "L8016",
+  "title": "Henlow ilaveli masa · Tabla ve ayak birleşimi",
+  "roomParent": "L1822",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Henlow",
+   "Seri 74"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1953a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-180-235-cm-koyu-mese"
+  ],
+  "desc": "Seri 74 · L1953a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
   "code": "L1820",
   "title": "Breeze askılık ve X tabure",
   "series": "Stilize",
@@ -2352,5 +2491,254 @@
   "desc": "Natürel meşe · 150 cm · L1819 ek açısı",
   "w": 928,
   "h": 1152
+ },
+ {
+  "code": "L8014",
+  "title": "SOFF dörtlü koltuk ve Shizen",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Oturma odası",
+   "SOFF",
+   "Shizen",
+   "Seri 70"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1947c"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-dortlu-koltuk-dikdortgen-sehpali-368x107",
+   "https://so-mass.com/products/soff-dikdortgen-ahsap-modul",
+   "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-koyu-mese"
+  ],
+  "desc": "Seri 70 · L1947c · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8013",
+  "title": "SOFF dörtlü koltuk ve Shizen",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Oturma odası",
+   "SOFF",
+   "Shizen",
+   "Seri 70"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1947b"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-dortlu-koltuk-dikdortgen-sehpali-368x107",
+   "https://so-mass.com/products/soff-dikdortgen-ahsap-modul",
+   "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-koyu-mese"
+  ],
+  "desc": "Seri 70 · L1947b · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8012",
+  "title": "SOFF dörtlü koltuk ve Shizen",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Oturma odası",
+   "SOFF",
+   "Shizen",
+   "Seri 70"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1947a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-dortlu-koltuk-dikdortgen-sehpali-368x107",
+   "https://so-mass.com/products/soff-dikdortgen-ahsap-modul",
+   "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-koyu-mese"
+  ],
+  "desc": "Seri 70 · L1947a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8010",
+  "title": "Henlow oval · Luna ve Avila",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yemek odası",
+   "Henlow",
+   "Luna",
+   "Avila",
+   "Seri 69"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1945a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-oval-yemek-masasi-200-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese"
+  ],
+  "desc": "Seri 69 · L1945a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8008",
+  "title": "Watkins · Döşemeli karyola ve iki komodin",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yatak odası",
+   "Watkins",
+   "Seri 67"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1942a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-naturel-mese",
+   "https://so-mass.com/products/watkins-komodin-naturel-mese"
+  ],
+  "desc": "Seri 67 · L1942a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8009",
+  "title": "Watkins döşemeli karyola · Yan çekmece",
+  "roomParent": "L8008",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Watkins",
+   "Seri 67"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1943a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-naturel-mese"
+  ],
+  "desc": "Seri 67 · L1943a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8007",
+  "title": "Watkins · Karyola, iki komodin ve şifonyer",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yatak odası",
+   "Watkins",
+   "Seri 65"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1939a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-naturel-mese",
+   "https://so-mass.com/products/watkins-komodin-naturel-mese",
+   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-naturel-mese"
+  ],
+  "desc": "Seri 65 · L1939a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8003",
+  "title": "Diamond ilaveli · Ruben ve Cut Out",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yemek odası",
+   "Diamond",
+   "Ruben",
+   "Cut Out",
+   "Seri 63"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1935c"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-naturel-mese",
+   "https://so-mass.com/products/ruben-sandalye-naturel-mese",
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Seri 63 · L1935c · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8002",
+  "title": "Diamond ilaveli · Ruben ve Cut Out",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yemek odası",
+   "Diamond",
+   "Ruben",
+   "Cut Out",
+   "Seri 63"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1935b"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-naturel-mese",
+   "https://so-mass.com/products/ruben-sandalye-naturel-mese",
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Seri 63 · L1935b · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8001",
+  "title": "Diamond ilaveli · Ruben ve Cut Out",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yemek odası",
+   "Diamond",
+   "Ruben",
+   "Cut Out",
+   "Seri 63"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1935a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-naturel-mese",
+   "https://so-mass.com/products/ruben-sandalye-naturel-mese",
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Seri 63 · L1935a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
  }
 ]
