@@ -1,5 +1,54 @@
 [
  {
+  "code": "L1935",
+  "title": "Diamond ilaveli · Ruben ve Cut Out",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Ruben",
+   "Cut Out",
+   "Seri 63"
+  ],
+  "tags": [
+   "Natürel meşe · 180 cm · 6 Ruben · Antracite 1032 · Cut Out 185 cm",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-naturel-mese",
+   "https://so-mass.com/products/ruben-sandalye-naturel-mese",
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 180 cm · 6 Ruben · Antracite 1032 · Cut Out 185 cm · Yemek odası",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1936",
+  "title": "Cut Out geniş konsol · İç düzen",
+  "roomParent": "L1935",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Cut Out",
+   "Seri 63"
+  ],
+  "tags": [
+   "Natürel meşe · 185 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 185 cm · L1935 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1929",
   "title": "Modesto bank ve Watkins dresuar",
   "series": "Stilize",
