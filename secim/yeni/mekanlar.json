@@ -590,6 +590,30 @@
   "h": 1152
  },
  {
+  "code": "L1971",
+  "title": "Avila Düz Kitaplık · Açık yan ve raf birleşimi",
+  "roomParent": "L1920",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila Düz Kitaplık",
+   "Seri 92"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Beş raf ve on göz",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-duz-kitaplik-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Beş raf ve on göz · L1920 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1919",
   "title": "Viking ve Moby",
   "series": "Stilize",
