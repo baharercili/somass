@@ -1,50 +1,448 @@
 [
  {
-  "code": "L1950",
-  "title": "Diamond 192 · Viking ve Avila",
-  "series": "Stilize",
+  "code": "L1975",
+  "title": "Watkins dresuar · Sol köşe ve çekmece",
+  "roomParent": "L1929",
+  "series": "Tekil ürün",
   "family": [
-   "Takımlar",
-   "Yemek odası",
-   "Diamond",
-   "Viking",
-   "Avila",
-   "Seri 72"
+   "Tekil ürünler",
+   "Ek açılar",
+   "Watkins",
+   "Seri 96"
   ],
   "tags": [
-   "Koyu meşe · 8 Viking · Durable Velvet Avorio 1006 · Avila 150",
-   "Yemek odası",
+   "Natürel meşe",
+   "120 × 37 × 79 cm",
+   "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-192-cm-koyu-mese",
-   "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese",
-   "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+   "https://so-mass.com/products/watkins-dresuar-120-cm-naturel-mese"
   ],
-  "desc": "Koyu meşe · 8 Viking · Durable Velvet Avorio 1006 · Avila 150 · Yemek odası",
+  "desc": "Natürel meşe · 120 × 37 × 79 cm · L1929 ek açısı",
   "w": 928,
   "h": 1152
  },
  {
-  "code": "L1951",
-  "title": "Avila 150 · Konsolun içi",
+  "code": "L1933",
+  "title": "Modesto döşemeli bank · Açık çekmeceler",
+  "roomParent": "L1929",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Modesto",
+   "Seri 61"
+  ],
+  "tags": [
+   "Natürel meşe · Siyah döşeme",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-dosemeli-bank-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Siyah döşeme · L1929 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1929",
+  "title": "Modesto bank ve Watkins dresuar",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Giyinme alanı",
+   "Modesto",
+   "Watkins",
+   "Seri 60"
+  ],
+  "tags": [
+   "Siyah döşemeli bank 130 cm · Natürel meşe dresuar 120 cm",
+   "Giyinme alanı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-dosemeli-bank-naturel-mese",
+   "https://so-mass.com/products/watkins-dresuar-120-cm-naturel-mese"
+  ],
+  "desc": "Siyah döşemeli bank 130 cm · Natürel meşe dresuar 120 cm · Özel kombin · Giyinme alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1973",
+  "title": "X Tabure · Tabla ve ayak birleşimi",
+  "roomParent": "L1849",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "X Tabure",
+   "Seri 94"
+  ],
+  "tags": [
+   "Limon sarısı",
+   "Lale masif · Ø35 × 45 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-limon-sari"
+  ],
+  "desc": "Limon sarısı · Lale masif · Ø35 × 45 cm · L1849 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1854",
+  "title": "Orden kiler dolabı · İç çekmeceler ve kapak rafları",
+  "roomParent": "L1849",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Orden",
+   "Seri 47"
+  ],
+  "tags": [
+   "Natürel meşe ve lake · 120 × 60 × 207 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese"
+  ],
+  "desc": "Natürel meşe ve lake · 120 × 60 × 207 cm · L1849 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1849",
+  "title": "Orden kiler dolabı ve X tabure",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Mutfak",
+   "Orden",
+   "X",
+   "Seri 46"
+  ],
+  "tags": [
+   "Natürel meşe ve lake · Orden 120 cm · Limon sarısı X",
+   "Mutfak",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese",
+   "https://so-mass.com/products/x-tabure-lale-masif-limon-sari"
+  ],
+  "desc": "Natürel meşe ve lake · Orden 120 cm · Limon sarısı X · Özel kombin · Mutfak",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L7825",
+  "title": "Orden kiler dolabı · İç çekmeceler ve kapak rafları",
+  "roomParent": "L1849",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Orden",
+   "Seri 47"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1854c"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese"
+  ],
+  "desc": "Seri 47 · L1854c · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L7824",
+  "title": "Orden kiler dolabı · İç çekmeceler ve kapak rafları",
+  "roomParent": "L1849",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Orden",
+   "Seri 47"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1854b"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese"
+  ],
+  "desc": "Seri 47 · L1854b · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L7821",
+  "title": "Orden kiler dolabı · İç çekmeceler ve kapak rafları",
+  "roomParent": "L1849",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Orden",
+   "Seri 47"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1854a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese"
+  ],
+  "desc": "Seri 47 · L1854a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L1971",
+  "title": "Avila Düz Kitaplık · Açık yan ve raf birleşimi",
+  "roomParent": "L1920",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila Düz Kitaplık",
+   "Seri 92"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Beş raf ve on göz",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-duz-kitaplik-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Beş raf ve on göz · L1920 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1922",
+  "title": "Silva alçak vitrin · İç düzen",
+  "roomParent": "L1920",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Silva",
+   "Seri 59"
+  ],
+  "tags": [
+   "Koyu meşe · İki cam raf",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-koyu-mese"
+  ],
+  "desc": "Koyu meşe · İki cam raf · L1920 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1920",
+  "title": "Silva ve Avila",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam alanı",
+   "Silva",
+   "Avila",
+   "Seri 58"
+  ],
+  "tags": [
+   "İki cam kapaklı Silva vitrin · Avila düz kitaplık · Koyu meşe",
+   "Yaşam alanı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-koyu-mese",
+   "https://so-mass.com/products/avila-duz-kitaplik-koyu-mese"
+  ],
+  "desc": "İki cam kapaklı Silva vitrin · Avila düz kitaplık · Koyu meşe · Özel kombin · Yaşam alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1969",
+  "title": "Modesto 5 Çekmeceli Şifonyer · Üst çekmece",
+  "roomParent": "L1858",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Modesto şifonyer",
+   "Seri 90"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Beş çekmece",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Beş çekmece · L1858 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1865",
+  "title": "Modesto döşemeli bank · Çekmeceler",
+  "roomParent": "L1858",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Modesto",
+   "Seri 49"
+  ],
+  "tags": [
+   "Koyu meşe · Yeşil dokuma",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-dosemeli-bank-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Yeşil dokuma · L1858 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1858",
+  "title": "Modesto bank ve beş çekmeceli şifonyer",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Giyinme alanı",
+   "Modesto",
+   "Seri 48"
+  ],
+  "tags": [
+   "Koyu meşe · Yeşil dokuma",
+   "Giyinme alanı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-dosemeli-bank-koyu-mese",
+   "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Yeşil dokuma · Özel kombin · Giyinme alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1967",
+  "title": "X Tabure · Tabla ve ayak birleşimi",
+  "roomParent": "L1820",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "X Tabure",
+   "Seri 88"
+  ],
+  "tags": [
+   "Lale masif",
+   "Çimento gri",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-cimento-gri"
+  ],
+  "desc": "Lale masif · Çimento gri · L1820 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1825",
+  "title": "Breeze askılık · Üst birleşim",
+  "roomParent": "L1820",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Breeze",
+   "Seri 41"
+  ],
+  "tags": [
+   "Koyu meşe · 176,5 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 176,5 cm · L1820 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1820",
+  "title": "Breeze askılık ve X tabure",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Antre",
+   "Breeze",
+   "X",
+   "Seri 40"
+  ],
+  "tags": [
+   "Koyu meşe · Çimento gri lale masif",
+   "Antre",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-koyu-mese",
+   "https://so-mass.com/products/x-tabure-lale-masif-cimento-gri"
+  ],
+  "desc": "Koyu meşe · Çimento gri lale masif · Özel kombin · Antre",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1965",
+  "title": "Diamond ilaveli masa · Tabla köşesi",
   "roomParent": "L1950",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Ek açılar",
-   "Avila",
-   "Seri 72"
+   "Diamond",
+   "Seri 86"
   ],
   "tags": [
-   "Koyu meşe · 150 × 45 × 72 cm",
+   "Koyu meşe",
+   "192 × 100 cm",
    "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-192-cm-koyu-mese"
   ],
-  "desc": "Koyu meşe · 150 × 45 × 72 cm · L1950 ek açısı",
+  "desc": "Koyu meşe · 192 × 100 cm · L1950 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -73,26 +471,168 @@
   "h": 1152
  },
  {
-  "code": "L1965",
-  "title": "Diamond ilaveli masa · Tabla köşesi",
+  "code": "L1951",
+  "title": "Avila 150 · Konsolun içi",
   "roomParent": "L1950",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Ek açılar",
-   "Diamond",
-   "Seri 86"
+   "Avila",
+   "Seri 72"
   ],
   "tags": [
-   "Koyu meşe",
-   "192 × 100 cm",
+   "Koyu meşe · 150 × 45 × 72 cm",
    "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-192-cm-koyu-mese"
+   "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
   ],
-  "desc": "Koyu meşe · 192 × 100 cm · L1950 ek açısı",
+  "desc": "Koyu meşe · 150 × 45 × 72 cm · L1950 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1950",
+  "title": "Diamond 192 · Viking ve Avila",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Viking",
+   "Avila",
+   "Seri 72"
+  ],
+  "tags": [
+   "Koyu meşe · 8 Viking · Durable Velvet Avorio 1006 · Avila 150",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-192-cm-koyu-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese",
+   "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 8 Viking · Durable Velvet Avorio 1006 · Avila 150 · Yemek odası",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1961",
+  "title": "Watkins karyola · Yan çekmece",
+  "roomParent": "L1897",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Watkins",
+   "Seri 82"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Fulya Bej 4754/34",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-4-cekmeceli-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 160 × 200 cm · Fulya Bej 4754/34 · L1897 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1952",
+  "title": "Watkins şifonyer · Çekmece detayı",
+  "roomParent": "L1897",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Watkins",
+   "Seri 73"
+  ],
+  "tags": [
+   "Koyu meşe · 92 × 48 × 110 cm · Dört çekmece",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 92 × 48 × 110 cm · Dört çekmece · L1897 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1897",
+  "title": "Watkins yatak odası",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Watkins",
+   "Seri 54"
+  ],
+  "tags": [
+   "Koyu meşe · Fulya Bej 4754/34 · 4 çekmeceli karyola, iki komodin ve şifonyer",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-4-cekmeceli-koyu-mese",
+   "https://so-mass.com/products/watkins-komodin-koyu-mese",
+   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Fulya Bej 4754/34 · 4 çekmeceli karyola, iki komodin ve şifonyer · Özel kombin · Yatak odası",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1959",
+  "title": "Henlow oval masa · Tabla ve ayak birleşimi",
+  "roomParent": "L1945",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Henlow",
+   "Seri 80"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-oval-yemek-masasi-200-cm-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 120 × 200 cm · L1945 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1946",
+  "title": "Avila geniş konsol · İç düzen",
+  "roomParent": "L1945",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 69"
+  ],
+  "tags": [
+   "Natürel meşe · 198 × 45 × 78 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 198 × 45 × 78 cm · L1945 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -123,52 +663,6 @@
   "h": 1152
  },
  {
-  "code": "L1946",
-  "title": "Avila geniş konsol · İç düzen",
-  "roomParent": "L1945",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Avila",
-   "Seri 69"
-  ],
-  "tags": [
-   "Natürel meşe · 198 × 45 × 78 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese"
-  ],
-  "desc": "Natürel meşe · 198 × 45 × 78 cm · L1945 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1959",
-  "title": "Henlow oval masa · Tabla ve ayak birleşimi",
-  "roomParent": "L1945",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Henlow",
-   "Seri 80"
-  ],
-  "tags": [
-   "Natürel meşe",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/henlow-oval-yemek-masasi-200-cm-naturel-mese"
-  ],
-  "desc": "Natürel meşe · 120 × 200 cm · L1945 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
   "code": "L8011",
   "title": "Avila geniş konsol · İç düzen",
   "roomParent": "L1945",
@@ -192,14 +686,16 @@
   "retouch": true
  },
  {
-  "code": "L1940",
-  "title": "Viking ip örgülü sandalye",
+  "code": "L1957",
+  "title": "Viking ip örgülü sandalye · Pencere önü",
+  "roomParent": "L1940",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Sandalye",
    "Viking",
-   "Seri 66"
+   "Seri 78",
+   "Revize"
   ],
   "tags": [
    "Koyu meşe · Hasır ip örgü",
@@ -209,7 +705,7 @@
   "catalog": [
    "https://so-mass.com/products/viking-ip-orgulu-sandalye-koyu-mese"
   ],
-  "desc": "Koyu meşe · Hasır ip örgü · Sandalye",
+  "desc": "Koyu meşe · Eldivenler kaldırıldı · L1940 revizesi",
   "w": 928,
   "h": 1152
  },
@@ -237,16 +733,14 @@
   "h": 1152
  },
  {
-  "code": "L1957",
-  "title": "Viking ip örgülü sandalye · Pencere önü",
-  "roomParent": "L1940",
+  "code": "L1940",
+  "title": "Viking ip örgülü sandalye",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Sandalye",
    "Viking",
-   "Seri 78",
-   "Revize"
+   "Seri 66"
   ],
   "tags": [
    "Koyu meşe · Hasır ip örgü",
@@ -256,7 +750,311 @@
   "catalog": [
    "https://so-mass.com/products/viking-ip-orgulu-sandalye-koyu-mese"
   ],
-  "desc": "Koyu meşe · Eldivenler kaldırıldı · L1940 revizesi",
+  "desc": "Koyu meşe · Hasır ip örgü · Sandalye",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1955",
+  "title": "Watkins karyola · Başlık köşesi",
+  "roomParent": "L1918",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Watkins",
+   "Seri 76"
+  ],
+  "tags": [
+   "Koyu meşe · Duas Dokulu Bej 6955/03 · 160 × 200 cm · L1918 ek açısı",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-koyu-mese-160x200-cm"
+  ],
+  "desc": "Koyu meşe · Duas Dokulu Bej 6955/03 · 160 × 200 cm · L1918 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1918",
+  "title": "Watkins ve Modesto",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Watkins",
+   "Modesto",
+   "Seri 58"
+  ],
+  "tags": [
+   "Çekmecesiz Watkins 160 × 200 cm · Duas Dokulu Bej 6955/03 · İki komodin ve dört çekmeceli şifonyer",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-koyu-mese-160x200-cm",
+   "https://so-mass.com/products/watkins-komodin-koyu-mese",
+   "https://so-mass.com/products/modesto-4-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Çekmecesiz Watkins 160 × 200 cm · Duas Dokulu Bej 6955/03 · İki komodin ve dört çekmeceli şifonyer · Özel kombin · Yatak odası",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1949",
+  "title": "Silva alçak vitrin · Açık görünüm",
+  "roomParent": "L1842",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Silva",
+   "Seri 71"
+  ],
+  "tags": [
+   "Natürel meşe · 100 × 120 cm · İki cam raf",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 100 × 120 cm · İki cam raf · L1842 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1906",
+  "title": "Diamond yuvarlak masa · Tabla detayı",
+  "roomParent": "L1842",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Diamond",
+   "Seri 55"
+  ],
+  "tags": [
+   "120 cm · Natürel meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese"
+  ],
+  "desc": "120 cm · Natürel meşe · L1842 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1847",
+  "title": "Luna sandalye · Arka bağlantı",
+  "roomParent": "L1842",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Luna",
+   "Seri 45"
+  ],
+  "tags": [
+   "Natürel meşe · Durable Velvet Pesca 1021",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Durable Velvet Pesca 1021 · L1842 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1842",
+  "title": "Diamond yuvarlak masa, dört Luna ve Silva vitrin",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Luna",
+   "Silva",
+   "Seri 44"
+  ],
+  "tags": [
+   "Natürel meşe · Diamond Ø120 cm · Luna Pesca 1021 · Silva 100 cm",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese",
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Diamond Ø120 cm · Luna Pesca 1021 · Silva 100 cm · Özel kombin · Yemek odası",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L8015",
+  "title": "Silva alçak vitrin · Açık görünüm",
+  "roomParent": "L1842",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Silva",
+   "Seri 71"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1949a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Seri 71 · L1949a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L7809",
+  "title": "Luna sandalye · Arka bağlantı",
+  "roomParent": "L1842",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Luna",
+   "Seri 45"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1847a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese"
+  ],
+  "desc": "Seri 45 · L1847a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L1944",
+  "title": "Noah gardırop · İç düzen",
+  "roomParent": "L1829",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Noah",
+   "Seri 68"
+  ],
+  "tags": [
+   "Koyu meşe · 95 × 60 × 185 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-kapakli-gardirop-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 95 × 60 × 185 cm · L1829 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1834",
+  "title": "Noah şifonyer · Kulp ve üst kenar",
+  "roomParent": "L1829",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Noah",
+   "Seri 43"
+  ],
+  "tags": [
+   "Koyu meşe · Altı çekmece",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-6-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Altı çekmece · L1829 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1829",
+  "title": "Noah şifonyer ve gardırop",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Giyinme alanı",
+   "Noah",
+   "Seri 42"
+  ],
+  "tags": [
+   "Koyu meşe · Altı çekmece · İki kapaklı gardırop",
+   "Giyinme alanı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-6-cekmeceli-sifonyer-koyu-mese",
+   "https://so-mass.com/products/noah-2-kapakli-gardirop-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Altı çekmece · İki kapaklı gardırop · Özel kombin · Giyinme alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L7802",
+  "title": "Noah şifonyer · Kulp ve üst kenar",
+  "roomParent": "L1829",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Noah",
+   "Seri 43"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1834b"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-6-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Seri 43 · L1834b · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L1936",
+  "title": "Cut Out geniş konsol · İç düzen",
+  "roomParent": "L1935",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Cut Out",
+   "Seri 63"
+  ],
+  "tags": [
+   "Natürel meşe · 185 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 185 cm · L1935 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -287,47 +1085,25 @@
   "h": 1152
  },
  {
-  "code": "L1936",
-  "title": "Cut Out geniş konsol · İç düzen",
-  "roomParent": "L1935",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Cut Out",
-   "Seri 63"
-  ],
-  "tags": [
-   "Natürel meşe · 185 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
-  ],
-  "desc": "Natürel meşe · 185 cm · L1935 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L8004",
-  "title": "Cut Out geniş konsol · İç düzen",
+  "code": "L8006",
+  "title": "Ruben sandalye · Oturum köşesi",
   "roomParent": "L1935",
   "series": "Rötuş",
   "family": [
    "Rötuş",
    "Ek açılar",
-   "Cut Out",
-   "Seri 63"
+   "Ruben",
+   "Seri 64"
   ],
   "tags": [
    "Rötuş",
-   "L1936a"
+   "L1938a"
   ],
   "catalog": [
+   "https://so-mass.com/products/ruben-sandalye-naturel-mese",
    "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
   ],
-  "desc": "Seri 63 · L1936a · Rötuş için orijinal",
+  "desc": "Seri 64 · L1938a · Rötuş için orijinal",
   "w": 928,
   "h": 1152,
   "retouch": true
@@ -356,284 +1132,48 @@
   "retouch": true
  },
  {
-  "code": "L8006",
-  "title": "Ruben sandalye · Oturum köşesi",
+  "code": "L8004",
+  "title": "Cut Out geniş konsol · İç düzen",
   "roomParent": "L1935",
   "series": "Rötuş",
   "family": [
    "Rötuş",
    "Ek açılar",
-   "Ruben",
-   "Seri 64"
+   "Cut Out",
+   "Seri 63"
   ],
   "tags": [
    "Rötuş",
-   "L1938a"
+   "L1936a"
   ],
   "catalog": [
-   "https://so-mass.com/products/ruben-sandalye-naturel-mese",
    "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
   ],
-  "desc": "Seri 64 · L1938a · Rötuş için orijinal",
+  "desc": "Seri 63 · L1936a · Rötuş için orijinal",
   "w": 928,
   "h": 1152,
   "retouch": true
  },
  {
-  "code": "L1929",
-  "title": "Modesto bank ve Watkins dresuar",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Giyinme alanı",
-   "Modesto",
-   "Watkins",
-   "Seri 60"
-  ],
-  "tags": [
-   "Siyah döşemeli bank 130 cm · Natürel meşe dresuar 120 cm",
-   "Giyinme alanı",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/modesto-dosemeli-bank-naturel-mese",
-   "https://so-mass.com/products/watkins-dresuar-120-cm-naturel-mese"
-  ],
-  "desc": "Siyah döşemeli bank 130 cm · Natürel meşe dresuar 120 cm · Özel kombin · Giyinme alanı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1933",
-  "title": "Modesto döşemeli bank · Açık çekmeceler",
-  "roomParent": "L1929",
+  "code": "L1934",
+  "title": "Viking döşemeli sandalye · Sırt kavisi",
+  "roomParent": "L1919",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Ek açılar",
-   "Modesto",
-   "Seri 61"
+   "Viking",
+   "Seri 62"
   ],
   "tags": [
-   "Natürel meşe · Siyah döşeme",
+   "Ceviz · Bej dokuma",
    "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/modesto-dosemeli-bank-naturel-mese"
+   "https://so-mass.com/products/viking-dosemeli-sandalye-ceviz"
   ],
-  "desc": "Natürel meşe · Siyah döşeme · L1929 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1975",
-  "title": "Watkins dresuar · Sol köşe ve çekmece",
-  "roomParent": "L1929",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Watkins",
-   "Seri 96"
-  ],
-  "tags": [
-   "Natürel meşe",
-   "120 × 37 × 79 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/watkins-dresuar-120-cm-naturel-mese"
-  ],
-  "desc": "Natürel meşe · 120 × 37 × 79 cm · L1929 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1921",
-  "title": "SOFF dörtlü koltuk ve Shizen",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Salon",
-   "SOFF",
-   "Shizen",
-   "Seri 58"
-  ],
-  "tags": [
-   "Arenaria 1029 kadife · 321 cm · 145 × 87 cm natürel meşe orta sehpa",
-   "Salon",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/soff-dortlu-koltuk-321x107",
-   "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-naturel-mese"
-  ],
-  "desc": "Arenaria 1029 kadife · 321 cm · 145 × 87 cm natürel meşe orta sehpa · Özel kombin · Salon",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1924",
-  "title": "Shizen büyük orta sehpa · Tabla ve raf",
-  "roomParent": "L1921",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Shizen",
-   "Seri 59"
-  ],
-  "tags": [
-   "Natürel meşe · 145 × 87 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-naturel-mese"
-  ],
-  "desc": "Natürel meşe · 145 × 87 cm · L1921 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1926",
-  "title": "SOFF dörtlü koltuk · Arka bağlantılar",
-  "roomParent": "L1921",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "SOFF",
-   "Seri 59"
-  ],
-  "tags": [
-   "Arenaria 1029 kadife · Natürel meşe",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/soff-dortlu-koltuk-321x107"
-  ],
-  "desc": "Arenaria 1029 kadife · Natürel meşe · L1921 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L7898",
-  "title": "SOFF dörtlü koltuk · Arka bağlantılar",
-  "roomParent": "L1921",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "SOFF",
-   "Seri 59"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1926b"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/soff-dortlu-koltuk-321x107"
-  ],
-  "desc": "Seri 59 · L1926b · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L7900",
-  "title": "SOFF dörtlü koltuk · Arka bağlantılar",
-  "roomParent": "L1921",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "SOFF",
-   "Seri 59"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1926c"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/soff-dortlu-koltuk-321x107"
-  ],
-  "desc": "Seri 59 · L1926c · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L1920",
-  "title": "Silva ve Avila",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yaşam alanı",
-   "Silva",
-   "Avila",
-   "Seri 58"
-  ],
-  "tags": [
-   "İki cam kapaklı Silva vitrin · Avila düz kitaplık · Koyu meşe",
-   "Yaşam alanı",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/silva-alcak-camli-vitrin-koyu-mese",
-   "https://so-mass.com/products/avila-duz-kitaplik-koyu-mese"
-  ],
-  "desc": "İki cam kapaklı Silva vitrin · Avila düz kitaplık · Koyu meşe · Özel kombin · Yaşam alanı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1922",
-  "title": "Silva alçak vitrin · İç düzen",
-  "roomParent": "L1920",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Silva",
-   "Seri 59"
-  ],
-  "tags": [
-   "Koyu meşe · İki cam raf",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/silva-alcak-camli-vitrin-koyu-mese"
-  ],
-  "desc": "Koyu meşe · İki cam raf · L1920 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1971",
-  "title": "Avila Düz Kitaplık · Açık yan ve raf birleşimi",
-  "roomParent": "L1920",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Avila Düz Kitaplık",
-   "Seri 92"
-  ],
-  "tags": [
-   "Koyu meşe",
-   "Beş raf ve on göz",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-duz-kitaplik-koyu-mese"
-  ],
-  "desc": "Koyu meşe · Beş raf ve on göz · L1920 ek açısı",
+  "desc": "Ceviz · Bej dokuma · L1919 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -662,29 +1202,6 @@
   "h": 1152
  },
  {
-  "code": "L1934",
-  "title": "Viking döşemeli sandalye · Sırt kavisi",
-  "roomParent": "L1919",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Viking",
-   "Seri 62"
-  ],
-  "tags": [
-   "Ceviz · Bej dokuma",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/viking-dosemeli-sandalye-ceviz"
-  ],
-  "desc": "Ceviz · Bej dokuma · L1919 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
   "code": "L7913",
   "title": "Viking döşemeli sandalye · Sırt kavisi",
   "roomParent": "L1919",
@@ -708,50 +1225,141 @@
   "retouch": true
  },
  {
-  "code": "L1918",
-  "title": "Watkins ve Modesto",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yatak odası",
-   "Watkins",
-   "Modesto",
-   "Seri 58"
-  ],
-  "tags": [
-   "Çekmecesiz Watkins 160 × 200 cm · Duas Dokulu Bej 6955/03 · İki komodin ve dört çekmeceli şifonyer",
-   "Yatak odası",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/watkins-dosemeli-karyola-koyu-mese-160x200-cm",
-   "https://so-mass.com/products/watkins-komodin-koyu-mese",
-   "https://so-mass.com/products/modesto-4-cekmeceli-sifonyer-koyu-mese"
-  ],
-  "desc": "Çekmecesiz Watkins 160 × 200 cm · Duas Dokulu Bej 6955/03 · İki komodin ve dört çekmeceli şifonyer · Özel kombin · Yatak odası",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1955",
-  "title": "Watkins karyola · Başlık köşesi",
-  "roomParent": "L1918",
+  "code": "L1926",
+  "title": "SOFF dörtlü koltuk · Arka bağlantılar",
+  "roomParent": "L1921",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Ek açılar",
-   "Watkins",
-   "Seri 76"
+   "SOFF",
+   "Seri 59"
   ],
   "tags": [
-   "Koyu meşe · Duas Dokulu Bej 6955/03 · 160 × 200 cm · L1918 ek açısı",
+   "Arenaria 1029 kadife · Natürel meşe",
    "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/watkins-dosemeli-karyola-koyu-mese-160x200-cm"
+   "https://so-mass.com/products/soff-dortlu-koltuk-321x107"
   ],
-  "desc": "Koyu meşe · Duas Dokulu Bej 6955/03 · 160 × 200 cm · L1918 ek açısı",
+  "desc": "Arenaria 1029 kadife · Natürel meşe · L1921 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1924",
+  "title": "Shizen büyük orta sehpa · Tabla ve raf",
+  "roomParent": "L1921",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Shizen",
+   "Seri 59"
+  ],
+  "tags": [
+   "Natürel meşe · 145 × 87 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 145 × 87 cm · L1921 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1921",
+  "title": "SOFF dörtlü koltuk ve Shizen",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Salon",
+   "SOFF",
+   "Shizen",
+   "Seri 58"
+  ],
+  "tags": [
+   "Arenaria 1029 kadife · 321 cm · 145 × 87 cm natürel meşe orta sehpa",
+   "Salon",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-dortlu-koltuk-321x107",
+   "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-naturel-mese"
+  ],
+  "desc": "Arenaria 1029 kadife · 321 cm · 145 × 87 cm natürel meşe orta sehpa · Özel kombin · Salon",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L7900",
+  "title": "SOFF dörtlü koltuk · Arka bağlantılar",
+  "roomParent": "L1921",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "SOFF",
+   "Seri 59"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1926c"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-dortlu-koltuk-321x107"
+  ],
+  "desc": "Seri 59 · L1926c · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L7898",
+  "title": "SOFF dörtlü koltuk · Arka bağlantılar",
+  "roomParent": "L1921",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "SOFF",
+   "Seri 59"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1926b"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-dortlu-koltuk-321x107"
+  ],
+  "desc": "Seri 59 · L1926b · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L1925",
+  "title": "SOFF tekli koltuk · Kolçak ve sırt minderi",
+  "roomParent": "L1917",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "SOFF",
+   "Seri 59"
+  ],
+  "tags": [
+   "Oliva 1019 kadife · Natürel meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-cift-kollu-tekli-koltuk-131x107"
+  ],
+  "desc": "Oliva 1019 kadife · Natürel meşe · L1917 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -780,30 +1388,7 @@
   "h": 1152
  },
  {
-  "code": "L1925",
-  "title": "SOFF tekli koltuk · Kolçak ve sırt minderi",
-  "roomParent": "L1917",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "SOFF",
-   "Seri 59"
-  ],
-  "tags": [
-   "Oliva 1019 kadife · Natürel meşe",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/soff-cift-kollu-tekli-koltuk-131x107"
-  ],
-  "desc": "Oliva 1019 kadife · Natürel meşe · L1917 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L7895",
+  "code": "L7899",
   "title": "SOFF tekli koltuk · Kolçak ve sırt minderi",
   "roomParent": "L1917",
   "series": "Rötuş",
@@ -815,12 +1400,12 @@
   ],
   "tags": [
    "Rötuş",
-   "L1925a"
+   "L1925c"
   ],
   "catalog": [
    "https://so-mass.com/products/soff-cift-kollu-tekli-koltuk-131x107"
   ],
-  "desc": "Seri 59 · L1925a · Rötuş için orijinal",
+  "desc": "Seri 59 · L1925c · Rötuş için orijinal",
   "w": 928,
   "h": 1152,
   "retouch": true
@@ -849,7 +1434,7 @@
   "retouch": true
  },
  {
-  "code": "L7899",
+  "code": "L7895",
   "title": "SOFF tekli koltuk · Kolçak ve sırt minderi",
   "roomParent": "L1917",
   "series": "Rötuş",
@@ -861,12 +1446,482 @@
   ],
   "tags": [
    "Rötuş",
-   "L1925c"
+   "L1925a"
   ],
   "catalog": [
    "https://so-mass.com/products/soff-cift-kollu-tekli-koltuk-131x107"
   ],
-  "desc": "Seri 59 · L1925c · Rötuş için orijinal",
+  "desc": "Seri 59 · L1925a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L1923",
+  "title": "Moris sabit masa · Köşe birleşimi",
+  "roomParent": "L1852",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Moris",
+   "Seri 59"
+  ],
+  "tags": [
+   "Koyu meşe · 160 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moris-sabit-kucuk-yemek-masasi-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 160 cm · L1852 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1857",
+  "title": "Cut Out konsol · Açık kapak ve iç raf",
+  "roomParent": "L1852",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Cut",
+   "Seri 47"
+  ],
+  "tags": [
+   "Koyu meşe · 158 × 45 × 72 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 158 × 45 × 72 cm · L1852 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1852",
+  "title": "Moris sabit masa, dört Luna ve Cut Out konsol",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Moris",
+   "Luna",
+   "Cut",
+   "Seri 46"
+  ],
+  "tags": [
+   "Koyu meşe · Moris 160 cm · Luna Cammello 1007 · Cut Out 158 cm",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moris-sabit-kucuk-yemek-masasi-koyu-mese",
+   "https://so-mass.com/products/luna-sandalye-koyu-mese",
+   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Moris 160 cm · Luna Cammello 1007 · Cut Out 158 cm · Özel kombin · Yemek odası",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L7823",
+  "title": "Cut Out konsol · Açık kapak ve iç raf",
+  "roomParent": "L1852",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Cut",
+   "Seri 47"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1857a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+  ],
+  "desc": "Seri 47 · L1857a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L1916",
+  "title": "Shizen ilaveli masa · Tabla ve köşe",
+  "roomParent": "L1908",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Shizen",
+   "Seri 57"
+  ],
+  "tags": [
+   "160 cm · Koyu meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-koyu-mese"
+  ],
+  "desc": "160 cm · Koyu meşe · L1908 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1915",
+  "title": "Ruben sandalye · Sırt ve oturum",
+  "roomParent": "L1908",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Ruben",
+   "Seri 57"
+  ],
+  "tags": [
+   "Koyu meşe · Fulya Siyah 5495/05",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/ruben-sandalye-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Fulya Siyah 5495/05 · L1908 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1912",
+  "title": "Cut Out geniş konsol · Açık iç düzen",
+  "roomParent": "L1908",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Cut",
+   "Seri 57"
+  ],
+  "tags": [
+   "Koyu meşe · İki raflı bölüm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-genis-konsol-koyu-mese"
+  ],
+  "desc": "Koyu meşe · İki raflı bölüm · L1908 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1908",
+  "title": "Shizen, Ruben ve Cut Out",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Shizen",
+   "Ruben",
+   "Cut",
+   "Seri 56"
+  ],
+  "tags": [
+   "160 cm · Altı Ruben · Fulya Siyah 5495/05 · Cut Out 185 cm",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-koyu-mese",
+   "https://so-mass.com/products/ruben-sandalye-koyu-mese",
+   "https://so-mass.com/products/cut-out-genis-konsol-koyu-mese"
+  ],
+  "desc": "160 cm · Altı Ruben · Fulya Siyah 5495/05 · Cut Out 185 cm · Özel kombin · Yemek odası",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L7888",
+  "title": "Shizen ilaveli masa · Tabla ve köşe",
+  "roomParent": "L1908",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Shizen",
+   "Seri 57"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1916b"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-koyu-mese"
+  ],
+  "desc": "Seri 57 · L1916b · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L7887",
+  "title": "Ruben sandalye · Sırt ve oturum",
+  "roomParent": "L1908",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Ruben",
+   "Seri 57"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1915b"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/ruben-sandalye-koyu-mese"
+  ],
+  "desc": "Seri 57 · L1915b · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L7886",
+  "title": "Shizen ilaveli masa · Tabla ve köşe",
+  "roomParent": "L1908",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Shizen",
+   "Seri 57"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1916a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-koyu-mese"
+  ],
+  "desc": "Seri 57 · L1916a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L7885",
+  "title": "Ruben sandalye · Sırt ve oturum",
+  "roomParent": "L1908",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Ruben",
+   "Seri 57"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1915a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/ruben-sandalye-koyu-mese"
+  ],
+  "desc": "Seri 57 · L1915a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L1914",
+  "title": "Diamond ilaveli masa · Ayak bağlantısı",
+  "roomParent": "L1898",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Diamond",
+   "Seri 57"
+  ],
+  "tags": [
+   "180 cm · Koyu meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-koyu-mese"
+  ],
+  "desc": "180 cm · Koyu meşe · L1898 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1902",
+  "title": "Avila geniş konsol · Açık iç düzen",
+  "roomParent": "L1898",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 55"
+  ],
+  "tags": [
+   "198 cm · Koyu meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
+  ],
+  "desc": "198 cm · Koyu meşe · L1898 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1898",
+  "title": "Diamond ilaveli · Viking ve Avila",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Viking",
+   "Avila",
+   "Seri 54"
+  ],
+  "tags": [
+   "Koyu meşe · 180 cm · 6 Viking · Fulya Yeşil 5495/07 · Avila 198 cm",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-koyu-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 180 cm · 6 Viking · Fulya Yeşil 5495/07 · Avila 198 cm · Katalog takımı · Yemek odası",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L7884",
+  "title": "Diamond ilaveli masa · Ayak bağlantısı",
+  "roomParent": "L1898",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Diamond",
+   "Seri 57"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1914a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-koyu-mese"
+  ],
+  "desc": "Seri 57 · L1914a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L7871",
+  "title": "Avila geniş konsol · Açık iç düzen",
+  "roomParent": "L1898",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Avila",
+   "Seri 55"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1902b"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
+  ],
+  "desc": "Seri 55 · L1902b · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L1913",
+  "title": "Avila berjer · Yan iskelet",
+  "roomParent": "L1910",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 57"
+  ],
+  "tags": [
+   "Natürel meşe · Duas Dokulu Yeşil 6955/12",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-berjer-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Duas Dokulu Yeşil 6955/12 · L1910 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1910",
+  "title": "Avila berjerler ve Vasso",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam alanı",
+   "Avila",
+   "Vasso",
+   "Seri 56"
+  ],
+  "tags": [
+   "Natürel meşe · Duas Dokulu Yeşil 6955/12 · Vasso ahşap",
+   "Yaşam alanı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-berjer-naturel-mese",
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Duas Dokulu Yeşil 6955/12 · Vasso ahşap · Özel kombin · Yaşam alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L7883",
+  "title": "Avila berjer · Yan iskelet",
+  "roomParent": "L1910",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Avila",
+   "Seri 57"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1913a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-berjer-naturel-mese"
+  ],
+  "desc": "Seri 57 · L1913a · Rötuş için orijinal",
   "w": 928,
   "h": 1152,
   "retouch": true
@@ -919,287 +1974,6 @@
   "retouch": true
  },
  {
-  "code": "L1910",
-  "title": "Avila berjerler ve Vasso",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yaşam alanı",
-   "Avila",
-   "Vasso",
-   "Seri 56"
-  ],
-  "tags": [
-   "Natürel meşe · Duas Dokulu Yeşil 6955/12 · Vasso ahşap",
-   "Yaşam alanı",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-berjer-naturel-mese",
-   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-naturel-mese"
-  ],
-  "desc": "Natürel meşe · Duas Dokulu Yeşil 6955/12 · Vasso ahşap · Özel kombin · Yaşam alanı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1913",
-  "title": "Avila berjer · Yan iskelet",
-  "roomParent": "L1910",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Avila",
-   "Seri 57"
-  ],
-  "tags": [
-   "Natürel meşe · Duas Dokulu Yeşil 6955/12",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-berjer-naturel-mese"
-  ],
-  "desc": "Natürel meşe · Duas Dokulu Yeşil 6955/12 · L1910 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L7883",
-  "title": "Avila berjer · Yan iskelet",
-  "roomParent": "L1910",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Avila",
-   "Seri 57"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1913a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-berjer-naturel-mese"
-  ],
-  "desc": "Seri 57 · L1913a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L1908",
-  "title": "Shizen, Ruben ve Cut Out",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yemek odası",
-   "Shizen",
-   "Ruben",
-   "Cut",
-   "Seri 56"
-  ],
-  "tags": [
-   "160 cm · Altı Ruben · Fulya Siyah 5495/05 · Cut Out 185 cm",
-   "Yemek odası",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-koyu-mese",
-   "https://so-mass.com/products/ruben-sandalye-koyu-mese",
-   "https://so-mass.com/products/cut-out-genis-konsol-koyu-mese"
-  ],
-  "desc": "160 cm · Altı Ruben · Fulya Siyah 5495/05 · Cut Out 185 cm · Özel kombin · Yemek odası",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1912",
-  "title": "Cut Out geniş konsol · Açık iç düzen",
-  "roomParent": "L1908",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Cut",
-   "Seri 57"
-  ],
-  "tags": [
-   "Koyu meşe · İki raflı bölüm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/cut-out-genis-konsol-koyu-mese"
-  ],
-  "desc": "Koyu meşe · İki raflı bölüm · L1908 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1915",
-  "title": "Ruben sandalye · Sırt ve oturum",
-  "roomParent": "L1908",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Ruben",
-   "Seri 57"
-  ],
-  "tags": [
-   "Koyu meşe · Fulya Siyah 5495/05",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/ruben-sandalye-koyu-mese"
-  ],
-  "desc": "Koyu meşe · Fulya Siyah 5495/05 · L1908 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1916",
-  "title": "Shizen ilaveli masa · Tabla ve köşe",
-  "roomParent": "L1908",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Shizen",
-   "Seri 57"
-  ],
-  "tags": [
-   "160 cm · Koyu meşe",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-koyu-mese"
-  ],
-  "desc": "160 cm · Koyu meşe · L1908 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L7885",
-  "title": "Ruben sandalye · Sırt ve oturum",
-  "roomParent": "L1908",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Ruben",
-   "Seri 57"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1915a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/ruben-sandalye-koyu-mese"
-  ],
-  "desc": "Seri 57 · L1915a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L7886",
-  "title": "Shizen ilaveli masa · Tabla ve köşe",
-  "roomParent": "L1908",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Shizen",
-   "Seri 57"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1916a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-koyu-mese"
-  ],
-  "desc": "Seri 57 · L1916a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L7887",
-  "title": "Ruben sandalye · Sırt ve oturum",
-  "roomParent": "L1908",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Ruben",
-   "Seri 57"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1915b"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/ruben-sandalye-koyu-mese"
-  ],
-  "desc": "Seri 57 · L1915b · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L7888",
-  "title": "Shizen ilaveli masa · Tabla ve köşe",
-  "roomParent": "L1908",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Shizen",
-   "Seri 57"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1916b"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-koyu-mese"
-  ],
-  "desc": "Seri 57 · L1916b · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L1901",
-  "title": "Breeze askılık ve Moris bank",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Antre",
-   "Breeze",
-   "Moris",
-   "Seri 54"
-  ],
-  "tags": [
-   "Natürel meşe · 110 cm bank",
-   "Antre",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/breeze-askilik-naturel-mese",
-   "https://so-mass.com/products/moris-kucuk-bank-naturel-mese"
-  ],
-  "desc": "Natürel meşe · 110 cm bank · Özel kombin · Antre",
-  "w": 928,
-  "h": 1152
- },
- {
   "code": "L1905",
   "title": "Breeze askılık · Üst bağlantı",
   "roomParent": "L1901",
@@ -1223,563 +1997,26 @@
   "h": 1152
  },
  {
-  "code": "L1898",
-  "title": "Diamond ilaveli · Viking ve Avila",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yemek odası",
-   "Diamond",
-   "Viking",
-   "Avila",
-   "Seri 54"
-  ],
-  "tags": [
-   "Koyu meşe · 180 cm · 6 Viking · Fulya Yeşil 5495/07 · Avila 198 cm",
-   "Yemek odası",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-koyu-mese",
-   "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese",
-   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
-  ],
-  "desc": "Koyu meşe · 180 cm · 6 Viking · Fulya Yeşil 5495/07 · Avila 198 cm · Katalog takımı · Yemek odası",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1902",
-  "title": "Avila geniş konsol · Açık iç düzen",
-  "roomParent": "L1898",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Avila",
-   "Seri 55"
-  ],
-  "tags": [
-   "198 cm · Koyu meşe",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
-  ],
-  "desc": "198 cm · Koyu meşe · L1898 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1914",
-  "title": "Diamond ilaveli masa · Ayak bağlantısı",
-  "roomParent": "L1898",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Diamond",
-   "Seri 57"
-  ],
-  "tags": [
-   "180 cm · Koyu meşe",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-koyu-mese"
-  ],
-  "desc": "180 cm · Koyu meşe · L1898 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L7871",
-  "title": "Avila geniş konsol · Açık iç düzen",
-  "roomParent": "L1898",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Avila",
-   "Seri 55"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1902b"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
-  ],
-  "desc": "Seri 55 · L1902b · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L7884",
-  "title": "Diamond ilaveli masa · Ayak bağlantısı",
-  "roomParent": "L1898",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Diamond",
-   "Seri 57"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1914a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-koyu-mese"
-  ],
-  "desc": "Seri 57 · L1914a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L1897",
-  "title": "Watkins yatak odası",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yatak odası",
-   "Watkins",
-   "Seri 54"
-  ],
-  "tags": [
-   "Koyu meşe · Fulya Bej 4754/34 · 4 çekmeceli karyola, iki komodin ve şifonyer",
-   "Yatak odası",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-4-cekmeceli-koyu-mese",
-   "https://so-mass.com/products/watkins-komodin-koyu-mese",
-   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-koyu-mese"
-  ],
-  "desc": "Koyu meşe · Fulya Bej 4754/34 · 4 çekmeceli karyola, iki komodin ve şifonyer · Özel kombin · Yatak odası",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1952",
-  "title": "Watkins şifonyer · Çekmece detayı",
-  "roomParent": "L1897",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Watkins",
-   "Seri 73"
-  ],
-  "tags": [
-   "Koyu meşe · 92 × 48 × 110 cm · Dört çekmece",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-koyu-mese"
-  ],
-  "desc": "Koyu meşe · 92 × 48 × 110 cm · Dört çekmece · L1897 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1961",
-  "title": "Watkins karyola · Yan çekmece",
-  "roomParent": "L1897",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Watkins",
-   "Seri 82"
-  ],
-  "tags": [
-   "Koyu meşe",
-   "Fulya Bej 4754/34",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-4-cekmeceli-koyu-mese"
-  ],
-  "desc": "Koyu meşe · 160 × 200 cm · Fulya Bej 4754/34 · L1897 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1889",
-  "title": "Breeze üçlü · İki Raflı Ünite ve konsol",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yaşam alanı",
-   "Breeze",
-   "Seri 52"
-  ],
-  "tags": [
-   "Natürel meşe · Bitişik üç parça · 267,5 cm",
-   "Yaşam alanı",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/breeze-rafli-unite-naturel-mese",
-   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
-  ],
-  "desc": "Natürel meşe · Bitişik üç parça · 267,5 cm · Özel kombin · Yaşam alanı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1893",
-  "title": "Breeze konsol · Ara raflar",
-  "roomParent": "L1889",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Breeze",
-   "Seri 53"
-  ],
-  "tags": [
-   "Natürel meşe · Bitişik üçlü",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
-  ],
-  "desc": "Natürel meşe · Bitişik üçlü · L1889 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1888",
-  "title": "Breeze ikili · Raflı Ünite ve konsol",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yaşam alanı",
-   "Breeze",
-   "Seri 52"
-  ],
-  "tags": [
-   "Natürel meşe · Bitişik iki parça · 225 cm",
-   "Yaşam alanı",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/breeze-rafli-unite-naturel-mese",
-   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
-  ],
-  "desc": "Natürel meşe · Bitişik iki parça · 225 cm · Özel kombin · Yaşam alanı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1892",
-  "title": "Breeze konsol · Sağ yan ve sekiz göz",
-  "roomParent": "L1888",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Breeze",
-   "Seri 53"
-  ],
-  "tags": [
-   "Natürel meşe · Bitişik ikili",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
-  ],
-  "desc": "Natürel meşe · Bitişik ikili · L1888 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L7858",
-  "title": "Breeze konsol · Sağ yan ve sekiz göz",
-  "roomParent": "L1888",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Breeze",
-   "Seri 53"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1892a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
-  ],
-  "desc": "Seri 53 · L1892a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L1887",
-  "title": "Moby çalışma masası ve Viking ip örgülü sandalye",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Çalışma alanı",
-   "Moby",
-   "Viking",
-   "Seri 52"
-  ],
-  "tags": [
-   "Natürel meşe ve ceviz · 140 cm",
-   "Çalışma alanı",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese",
-   "https://so-mass.com/products/viking-ip-orgulu-sandalye-ceviz"
-  ],
-  "desc": "Natürel meşe ve ceviz · 140 cm · Özel kombin · Çalışma alanı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1896",
-  "title": "Viking sandalye · İp örgü ve sırt",
-  "roomParent": "L1887",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Viking",
-   "Seri 53"
-  ],
-  "tags": [
-   "Ceviz · İp örgülü oturum",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/viking-ip-orgulu-sandalye-ceviz"
-  ],
-  "desc": "Ceviz · İp örgülü oturum · L1887 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1886",
-  "title": "Breeze üçlü · İki kitaplık ve konsol",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yaşam alanı",
-   "Breeze",
-   "Seri 52"
-  ],
-  "tags": [
-   "Siyah meşe · Koyu meşe · 2 kitaplık ve 1 TV ve konsol ünitesi",
-   "Yaşam alanı",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/breeze-kitaplik-siyah",
-   "https://so-mass.com/products/breeze-tv-konsol-unitesi-koyu-mese"
-  ],
-  "desc": "Siyah meşe · Koyu meşe · 2 kitaplık ve 1 TV ve konsol ünitesi · Özel kombin · Yaşam alanı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1884",
-  "title": "Avila berjer ve Vasso orta sehpa",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Okuma köşesi",
-   "Avila",
-   "Vasso",
-   "Seri 52"
-  ],
-  "tags": [
-   "Koyu meşe · Durable Velvet Bruno 1009 · Ø 81,9 cm",
-   "Okuma köşesi",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-berjer-koyu-mese",
-   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-koyu-mese"
-  ],
-  "desc": "Koyu meşe · Durable Velvet Bruno 1009 · Ø 81,9 cm · Özel kombin · Okuma köşesi",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1894",
-  "title": "Avila berjer · Kol ve arka ayak",
-  "roomParent": "L1884",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Avila",
-   "Seri 53"
-  ],
-  "tags": [
-   "Koyu meşe · Durable Velvet Bruno 1009",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-berjer-koyu-mese"
-  ],
-  "desc": "Koyu meşe · Durable Velvet Bruno 1009 · L1884 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1873",
-  "title": "Breeze askılık ve Shizen bank",
+  "code": "L1901",
+  "title": "Breeze askılık ve Moris bank",
   "series": "Stilize",
   "family": [
    "Takımlar",
    "Antre",
    "Breeze",
-   "Shizen",
-   "Seri 50"
+   "Moris",
+   "Seri 54"
   ],
   "tags": [
-   "Çimento gri · Natürel meşe · 130 cm bank",
+   "Natürel meşe · 110 cm bank",
    "Antre",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/breeze-askilik-cimento-gri",
-   "https://so-mass.com/products/shizen-bank-naturel-mese"
+   "https://so-mass.com/products/breeze-askilik-naturel-mese",
+   "https://so-mass.com/products/moris-kucuk-bank-naturel-mese"
   ],
-  "desc": "Çimento gri · Natürel meşe · 130 cm bank · Özel kombin · Antre",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1878",
-  "title": "Breeze askılık · Üst birleşim",
-  "roomParent": "L1873",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Breeze",
-   "Seri 51"
-  ],
-  "tags": [
-   "Çimento grisi",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/breeze-askilik-cimento-gri"
-  ],
-  "desc": "Çimento grisi · L1873 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1872",
-  "title": "Azora berjer ve Baylor camlı orta sehpa",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Okuma köşesi",
-   "Azora",
-   "Baylor",
-   "Seri 50"
-  ],
-  "tags": [
-   "Natürel meşe · Durable Velvet Cotto 1017 · 90 cm cam",
-   "Okuma köşesi",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/azora-berjer-naturel-mese",
-   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
-  ],
-  "desc": "Natürel meşe · Durable Velvet Cotto 1017 · 90 cm cam · Özel kombin · Okuma köşesi",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1877",
-  "title": "Azora berjer · Sırt ve kolçak",
-  "roomParent": "L1872",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Azora",
-   "Seri 51"
-  ],
-  "tags": [
-   "Natürel meşe · Cotto 1017",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/azora-berjer-naturel-mese"
-  ],
-  "desc": "Natürel meşe · Cotto 1017 · L1872 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1871",
-  "title": "Avila TV ünitesi ve çıtalı kitaplık",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yaşam alanı",
-   "Avila",
-   "Seri 50"
-  ],
-  "tags": [
-   "Koyu meşe · 180 cm TV ünitesi · 98 cm kitaplık",
-   "Yaşam alanı",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-tv-unitesi-180-cm-koyu-mese",
-   "https://so-mass.com/products/avila-citali-kitaplik-koyu-mese"
-  ],
-  "desc": "Koyu meşe · 180 cm TV ünitesi · 98 cm kitaplık · Özel kombin · Yaşam alanı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1903",
-  "title": "Avila TV ünitesi · Kapaklar ve çekmece",
-  "roomParent": "L1871",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Avila",
-   "Seri 55"
-  ],
-  "tags": [
-   "180 cm · Koyu meşe",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-tv-unitesi-180-cm-koyu-mese"
-  ],
-  "desc": "180 cm · Koyu meşe · L1871 ek açısı",
+  "desc": "Natürel meşe · 110 cm bank · Özel kombin · Antre",
   "w": 928,
   "h": 1152
  },
@@ -1807,70 +2044,70 @@
   "h": 1152
  },
  {
-  "code": "L7846",
-  "title": "Avila TV ünitesi · Açık kapaklar ve yan panel",
+  "code": "L1903",
+  "title": "Avila TV ünitesi · Kapaklar ve çekmece",
   "roomParent": "L1871",
-  "series": "Rötuş",
+  "series": "Tekil ürün",
   "family": [
-   "Rötuş",
+   "Tekil ürünler",
    "Ek açılar",
    "Avila",
-   "Seri 51"
+   "Seri 55"
   ],
   "tags": [
-   "Rötuş",
-   "L1876a"
+   "180 cm · Koyu meşe",
+   "Ek açılar",
+   "Stilize"
   ],
   "catalog": [
    "https://so-mass.com/products/avila-tv-unitesi-180-cm-koyu-mese"
   ],
-  "desc": "Seri 51 · L1876a · Rötuş için orijinal",
+  "desc": "180 cm · Koyu meşe · L1871 ek açısı",
   "w": 928,
-  "h": 1152,
-  "retouch": true
+  "h": 1152
  },
  {
-  "code": "L7847",
-  "title": "Avila çıtalı kitaplık · Raflar ve çıtalar",
-  "roomParent": "L1871",
-  "series": "Rötuş",
+  "code": "L1871",
+  "title": "Avila TV ünitesi ve çıtalı kitaplık",
+  "series": "Stilize",
   "family": [
-   "Rötuş",
-   "Ek açılar",
+   "Takımlar",
+   "Yaşam alanı",
    "Avila",
-   "Seri 51"
+   "Seri 50"
   ],
   "tags": [
-   "Rötuş",
-   "L1879a"
+   "Koyu meşe · 180 cm TV ünitesi · 98 cm kitaplık",
+   "Yaşam alanı",
+   "Stilize"
   ],
   "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-180-cm-koyu-mese",
    "https://so-mass.com/products/avila-citali-kitaplik-koyu-mese"
   ],
-  "desc": "Seri 51 · L1879a · Rötuş için orijinal",
+  "desc": "Koyu meşe · 180 cm TV ünitesi · 98 cm kitaplık · Özel kombin · Yaşam alanı",
   "w": 928,
-  "h": 1152,
-  "retouch": true
+  "h": 1152
  },
  {
-  "code": "L7848",
-  "title": "Avila TV ünitesi · Açık kapaklar ve yan panel",
+  "code": "L7870",
+  "title": "Avila TV ünitesi · Kapaklar ve çekmece",
   "roomParent": "L1871",
   "series": "Rötuş",
   "family": [
    "Rötuş",
    "Ek açılar",
    "Avila",
-   "Seri 51"
+   "Seri 55"
   ],
   "tags": [
    "Rötuş",
-   "L1876b"
+   "L1903a"
   ],
   "catalog": [
    "https://so-mass.com/products/avila-tv-unitesi-180-cm-koyu-mese"
   ],
-  "desc": "Seri 51 · L1876b · Rötuş için orijinal",
+  "desc": "Seri 55 · L1903a · Rötuş için orijinal",
   "w": 928,
   "h": 1152,
   "retouch": true
@@ -1899,48 +2136,490 @@
   "retouch": true
  },
  {
-  "code": "L7870",
-  "title": "Avila TV ünitesi · Kapaklar ve çekmece",
+  "code": "L7848",
+  "title": "Avila TV ünitesi · Açık kapaklar ve yan panel",
   "roomParent": "L1871",
   "series": "Rötuş",
   "family": [
    "Rötuş",
    "Ek açılar",
    "Avila",
-   "Seri 55"
+   "Seri 51"
   ],
   "tags": [
    "Rötuş",
-   "L1903a"
+   "L1876b"
   ],
   "catalog": [
    "https://so-mass.com/products/avila-tv-unitesi-180-cm-koyu-mese"
   ],
-  "desc": "Seri 55 · L1903a · Rötuş için orijinal",
+  "desc": "Seri 51 · L1876b · Rötuş için orijinal",
   "w": 928,
   "h": 1152,
   "retouch": true
  },
  {
-  "code": "L1869",
-  "title": "Modesto döşemeli karyola ve iki komodin",
-  "series": "Stilize",
+  "code": "L7847",
+  "title": "Avila çıtalı kitaplık · Raflar ve çıtalar",
+  "roomParent": "L1871",
+  "series": "Rötuş",
   "family": [
-   "Takımlar",
-   "Yatak odası",
-   "Modesto",
-   "Seri 50"
+   "Rötuş",
+   "Ek açılar",
+   "Avila",
+   "Seri 51"
   ],
   "tags": [
-   "Natürel meşe · Siyah döşeme · 160 × 200 cm yatak",
-   "Yatak odası",
+   "Rötuş",
+   "L1879a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-citali-kitaplik-koyu-mese"
+  ],
+  "desc": "Seri 51 · L1879a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L7846",
+  "title": "Avila TV ünitesi · Açık kapaklar ve yan panel",
+  "roomParent": "L1871",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Avila",
+   "Seri 51"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1876a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-180-cm-koyu-mese"
+  ],
+  "desc": "Seri 51 · L1876a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L1896",
+  "title": "Viking sandalye · İp örgü ve sırt",
+  "roomParent": "L1887",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Viking",
+   "Seri 53"
+  ],
+  "tags": [
+   "Ceviz · İp örgülü oturum",
+   "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/modesto-dosemeli-karyola-naturel-mese",
-   "https://so-mass.com/products/modesto-2-cekmeceli-komodin-naturel-mese"
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-ceviz"
   ],
-  "desc": "Natürel meşe · Siyah döşeme · 160 × 200 cm yatak · Özel kombin · Yatak odası",
+  "desc": "Ceviz · İp örgülü oturum · L1887 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1887",
+  "title": "Moby çalışma masası ve Viking ip örgülü sandalye",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Çalışma alanı",
+   "Moby",
+   "Viking",
+   "Seri 52"
+  ],
+  "tags": [
+   "Natürel meşe ve ceviz · 140 cm",
+   "Çalışma alanı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese",
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-ceviz"
+  ],
+  "desc": "Natürel meşe ve ceviz · 140 cm · Özel kombin · Çalışma alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1895",
+  "title": "Fluted konsol · İç düzen",
+  "roomParent": "L1832",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Fluted",
+   "Seri 53"
+  ],
+  "tags": [
+   "Koyu meşe · 160 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 160 cm · L1832 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1837",
+  "title": "Moris bank · Oturak ve ayak birleşimleri",
+  "roomParent": "L1832",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Moris",
+   "Seri 43"
+  ],
+  "tags": [
+   "Koyu meşe · 110 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moris-kucuk-bank-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 110 cm · L1832 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1832",
+  "title": "Fluted konsol ve Moris bank",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Giriş holü",
+   "Fluted",
+   "Moris",
+   "Seri 42"
+  ],
+  "tags": [
+   "Koyu meşe · Fluted 160 cm · Moris 110 cm",
+   "Giriş holü",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese",
+   "https://so-mass.com/products/moris-kucuk-bank-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Fluted 160 cm · Moris 110 cm · Özel kombin · Giriş holü",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L7801",
+  "title": "Moris bank · Oturak ve ayak birleşimleri",
+  "roomParent": "L1832",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Moris",
+   "Seri 43"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1837a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moris-kucuk-bank-koyu-mese"
+  ],
+  "desc": "Seri 43 · L1837a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L1894",
+  "title": "Avila berjer · Kol ve arka ayak",
+  "roomParent": "L1884",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 53"
+  ],
+  "tags": [
+   "Koyu meşe · Durable Velvet Bruno 1009",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-berjer-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Durable Velvet Bruno 1009 · L1884 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1884",
+  "title": "Avila berjer ve Vasso orta sehpa",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Okuma köşesi",
+   "Avila",
+   "Vasso",
+   "Seri 52"
+  ],
+  "tags": [
+   "Koyu meşe · Durable Velvet Bruno 1009 · Ø 81,9 cm",
+   "Okuma köşesi",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-berjer-koyu-mese",
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Durable Velvet Bruno 1009 · Ø 81,9 cm · Özel kombin · Okuma köşesi",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1893",
+  "title": "Breeze konsol · Ara raflar",
+  "roomParent": "L1889",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Breeze",
+   "Seri 53"
+  ],
+  "tags": [
+   "Natürel meşe · Bitişik üçlü",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Bitişik üçlü · L1889 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1889",
+  "title": "Breeze üçlü · İki Raflı Ünite ve konsol",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam alanı",
+   "Breeze",
+   "Seri 52"
+  ],
+  "tags": [
+   "Natürel meşe · Bitişik üç parça · 267,5 cm",
+   "Yaşam alanı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-rafli-unite-naturel-mese",
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Bitişik üç parça · 267,5 cm · Özel kombin · Yaşam alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1892",
+  "title": "Breeze konsol · Sağ yan ve sekiz göz",
+  "roomParent": "L1888",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Breeze",
+   "Seri 53"
+  ],
+  "tags": [
+   "Natürel meşe · Bitişik ikili",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Bitişik ikili · L1888 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1888",
+  "title": "Breeze ikili · Raflı Ünite ve konsol",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam alanı",
+   "Breeze",
+   "Seri 52"
+  ],
+  "tags": [
+   "Natürel meşe · Bitişik iki parça · 225 cm",
+   "Yaşam alanı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-rafli-unite-naturel-mese",
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Bitişik iki parça · 225 cm · Özel kombin · Yaşam alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L7858",
+  "title": "Breeze konsol · Sağ yan ve sekiz göz",
+  "roomParent": "L1888",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Breeze",
+   "Seri 53"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1892a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ],
+  "desc": "Seri 53 · L1892a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L1886",
+  "title": "Breeze üçlü · İki kitaplık ve konsol",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam alanı",
+   "Breeze",
+   "Seri 52"
+  ],
+  "tags": [
+   "Siyah meşe · Koyu meşe · 2 kitaplık ve 1 TV ve konsol ünitesi",
+   "Yaşam alanı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-kitaplik-siyah",
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-koyu-mese"
+  ],
+  "desc": "Siyah meşe · Koyu meşe · 2 kitaplık ve 1 TV ve konsol ünitesi · Özel kombin · Yaşam alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1878",
+  "title": "Breeze askılık · Üst birleşim",
+  "roomParent": "L1873",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Breeze",
+   "Seri 51"
+  ],
+  "tags": [
+   "Çimento grisi",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-cimento-gri"
+  ],
+  "desc": "Çimento grisi · L1873 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1873",
+  "title": "Breeze askılık ve Shizen bank",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Antre",
+   "Breeze",
+   "Shizen",
+   "Seri 50"
+  ],
+  "tags": [
+   "Çimento gri · Natürel meşe · 130 cm bank",
+   "Antre",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-cimento-gri",
+   "https://so-mass.com/products/shizen-bank-naturel-mese"
+  ],
+  "desc": "Çimento gri · Natürel meşe · 130 cm bank · Özel kombin · Antre",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1877",
+  "title": "Azora berjer · Sırt ve kolçak",
+  "roomParent": "L1872",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Azora",
+   "Seri 51"
+  ],
+  "tags": [
+   "Natürel meşe · Cotto 1017",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/azora-berjer-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Cotto 1017 · L1872 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1872",
+  "title": "Azora berjer ve Baylor camlı orta sehpa",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Okuma köşesi",
+   "Azora",
+   "Baylor",
+   "Seri 50"
+  ],
+  "tags": [
+   "Natürel meşe · Durable Velvet Cotto 1017 · 90 cm cam",
+   "Okuma köşesi",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/azora-berjer-naturel-mese",
+   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Durable Velvet Cotto 1017 · 90 cm cam · Özel kombin · Okuma köşesi",
   "w": 928,
   "h": 1152
  },
@@ -1968,25 +2647,25 @@
   "h": 1152
  },
  {
-  "code": "L1864",
-  "title": "SOFF çift dinlenmeli kanepe ve Shizen orta sehpa",
+  "code": "L1869",
+  "title": "Modesto döşemeli karyola ve iki komodin",
   "series": "Stilize",
   "family": [
    "Takımlar",
-   "Oturma odası",
-   "SOFF",
-   "Seri 49"
+   "Yatak odası",
+   "Modesto",
+   "Seri 50"
   ],
   "tags": [
-   "226 × 167 cm · Durable Velvet 1026 · Natürel meşe · Özel kombin",
-   "Oturma odası",
+   "Natürel meşe · Siyah döşeme · 160 × 200 cm yatak",
+   "Yatak odası",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/soff-cift-dinlenmeli-kanepe-226x167",
-   "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-naturel-mese"
+   "https://so-mass.com/products/modesto-dosemeli-karyola-naturel-mese",
+   "https://so-mass.com/products/modesto-2-cekmeceli-komodin-naturel-mese"
   ],
-  "desc": "226 × 167 cm · Durable Velvet 1026 · Natürel meşe · Özel kombin",
+  "desc": "Natürel meşe · Siyah döşeme · 160 × 200 cm yatak · Özel kombin · Yatak odası",
   "w": 928,
   "h": 1152
  },
@@ -2014,7 +2693,30 @@
   "h": 1152
  },
  {
-  "code": "L7840",
+  "code": "L1864",
+  "title": "SOFF çift dinlenmeli kanepe ve Shizen orta sehpa",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Oturma odası",
+   "SOFF",
+   "Seri 49"
+  ],
+  "tags": [
+   "226 × 167 cm · Durable Velvet 1026 · Natürel meşe · Özel kombin",
+   "Oturma odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-cift-dinlenmeli-kanepe-226x167",
+   "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-naturel-mese"
+  ],
+  "desc": "226 × 167 cm · Durable Velvet 1026 · Natürel meşe · Özel kombin",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L7842",
   "title": "SOFF çift dinlenmeli kanepe · Oturum ve baza",
   "roomParent": "L1864",
   "series": "Rötuş",
@@ -2026,12 +2728,12 @@
   ],
   "tags": [
    "Rötuş",
-   "L1868a"
+   "L1868c"
   ],
   "catalog": [
    "https://so-mass.com/products/soff-cift-dinlenmeli-kanepe-226x167"
   ],
-  "desc": "Seri 49 · L1868a · Rötuş için orijinal",
+  "desc": "Seri 49 · L1868c · Rötuş için orijinal",
   "w": 928,
   "h": 1152,
   "retouch": true
@@ -2060,7 +2762,7 @@
   "retouch": true
  },
  {
-  "code": "L7842",
+  "code": "L7840",
   "title": "SOFF çift dinlenmeli kanepe · Oturum ve baza",
   "roomParent": "L1864",
   "series": "Rötuş",
@@ -2072,15 +2774,38 @@
   ],
   "tags": [
    "Rötuş",
-   "L1868c"
+   "L1868a"
   ],
   "catalog": [
    "https://so-mass.com/products/soff-cift-dinlenmeli-kanepe-226x167"
   ],
-  "desc": "Seri 49 · L1868c · Rötuş için orijinal",
+  "desc": "Seri 49 · L1868a · Rötuş için orijinal",
   "w": 928,
   "h": 1152,
   "retouch": true
+ },
+ {
+  "code": "L1867",
+  "title": "X tabure · Tabla ve ayak birleşimi",
+  "roomParent": "L1862",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "X",
+   "Seri 49"
+  ],
+  "tags": [
+   "Lale masif beyaz",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-beyaz"
+  ],
+  "desc": "Lale masif beyaz · L1862 ek açısı",
+  "w": 928,
+  "h": 1152
  },
  {
   "code": "L1862",
@@ -2107,25 +2832,94 @@
   "h": 1152
  },
  {
-  "code": "L1867",
-  "title": "X tabure · Tabla ve ayak birleşimi",
-  "roomParent": "L1862",
+  "code": "L1866",
+  "title": "Watkins karyola · Döşeme ve başlık",
+  "roomParent": "L1860",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Ek açılar",
-   "X",
+   "Watkins",
    "Seri 49"
   ],
   "tags": [
-   "Lale masif beyaz",
+   "Koyu meşe · Salvia 1018",
    "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/x-tabure-lale-masif-beyaz"
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-koyu-mese"
   ],
-  "desc": "Lale masif beyaz · L1862 ek açısı",
+  "desc": "Koyu meşe · Salvia 1018 · L1860 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1860",
+  "title": "Watkins karyola ve iki komodin",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Watkins",
+   "Seri 48"
+  ],
+  "tags": [
+   "Koyu meşe · Salvia 1018 · 160 × 200 cm yatak · İki çekmece",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-koyu-mese",
+   "https://so-mass.com/products/watkins-komodin-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Salvia 1018 · 160 × 200 cm yatak · İki çekmece · Özel kombin · Yatak odası",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L7838",
+  "title": "Watkins karyola · Döşeme ve başlık",
+  "roomParent": "L1860",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Watkins",
+   "Seri 49"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1866a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-koyu-mese"
+  ],
+  "desc": "Seri 49 · L1866a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L1863",
+  "title": "Avila TV ünitesi · Açık kapaklar ve sol yan panel",
+  "roomParent": "L1861",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 49"
+  ],
+  "tags": [
+   "150 cm · Koyu meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-150-cm-koyu-mese"
+  ],
+  "desc": "150 cm · Koyu meşe · L1861 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -2157,52 +2951,6 @@
   "h": 1152
  },
  {
-  "code": "L1863",
-  "title": "Avila TV ünitesi · Açık kapaklar ve sol yan panel",
-  "roomParent": "L1861",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Avila",
-   "Seri 49"
-  ],
-  "tags": [
-   "150 cm · Koyu meşe",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-tv-unitesi-150-cm-koyu-mese"
-  ],
-  "desc": "150 cm · Koyu meşe · L1861 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L7833",
-  "title": "Avila TV ünitesi · Açık kapaklar ve sol yan panel",
-  "roomParent": "L1861",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Avila",
-   "Seri 49"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1863a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-tv-unitesi-150-cm-koyu-mese"
-  ],
-  "desc": "Seri 49 · L1863a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
   "code": "L7835",
   "title": "Avila TV ünitesi · Açık kapaklar ve sol yan panel",
   "roomParent": "L1861",
@@ -2226,70 +2974,24 @@
   "retouch": true
  },
  {
-  "code": "L1860",
-  "title": "Watkins karyola ve iki komodin",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yatak odası",
-   "Watkins",
-   "Seri 48"
-  ],
-  "tags": [
-   "Koyu meşe · Salvia 1018 · 160 × 200 cm yatak · İki çekmece",
-   "Yatak odası",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-koyu-mese",
-   "https://so-mass.com/products/watkins-komodin-koyu-mese"
-  ],
-  "desc": "Koyu meşe · Salvia 1018 · 160 × 200 cm yatak · İki çekmece · Özel kombin · Yatak odası",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1866",
-  "title": "Watkins karyola · Döşeme ve başlık",
-  "roomParent": "L1860",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Watkins",
-   "Seri 49"
-  ],
-  "tags": [
-   "Koyu meşe · Salvia 1018",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-koyu-mese"
-  ],
-  "desc": "Koyu meşe · Salvia 1018 · L1860 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L7838",
-  "title": "Watkins karyola · Döşeme ve başlık",
-  "roomParent": "L1860",
+  "code": "L7833",
+  "title": "Avila TV ünitesi · Açık kapaklar ve sol yan panel",
+  "roomParent": "L1861",
   "series": "Rötuş",
   "family": [
    "Rötuş",
    "Ek açılar",
-   "Watkins",
+   "Avila",
    "Seri 49"
   ],
   "tags": [
    "Rötuş",
-   "L1866a"
+   "L1863a"
   ],
   "catalog": [
-   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-koyu-mese"
+   "https://so-mass.com/products/avila-tv-unitesi-150-cm-koyu-mese"
   ],
-  "desc": "Seri 49 · L1866a · Rötuş için orijinal",
+  "desc": "Seri 49 · L1863a · Rötuş için orijinal",
   "w": 928,
   "h": 1152,
   "retouch": true
@@ -2319,169 +3021,27 @@
   "h": 1152
  },
  {
-  "code": "L1858",
-  "title": "Modesto bank ve beş çekmeceli şifonyer",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Giyinme alanı",
-   "Modesto",
-   "Seri 48"
-  ],
-  "tags": [
-   "Koyu meşe · Yeşil dokuma",
-   "Giyinme alanı",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/modesto-dosemeli-bank-koyu-mese",
-   "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-koyu-mese"
-  ],
-  "desc": "Koyu meşe · Yeşil dokuma · Özel kombin · Giyinme alanı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1865",
-  "title": "Modesto döşemeli bank · Çekmeceler",
-  "roomParent": "L1858",
+  "code": "L1856",
+  "title": "Vasso orta sehpa · Meşe ve cam birleşimi",
+  "roomParent": "L1851",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Ek açılar",
-   "Modesto",
-   "Seri 49"
-  ],
-  "tags": [
-   "Koyu meşe · Yeşil dokuma",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/modesto-dosemeli-bank-koyu-mese"
-  ],
-  "desc": "Koyu meşe · Yeşil dokuma · L1858 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1969",
-  "title": "Modesto 5 Çekmeceli Şifonyer · Üst çekmece",
-  "roomParent": "L1858",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Modesto şifonyer",
-   "Seri 90"
-  ],
-  "tags": [
-   "Koyu meşe",
-   "Beş çekmece",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-koyu-mese"
-  ],
-  "desc": "Koyu meşe · Beş çekmece · L1858 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1852",
-  "title": "Moris sabit masa, dört Luna ve Cut Out konsol",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yemek odası",
-   "Moris",
-   "Luna",
-   "Cut",
-   "Seri 46"
-  ],
-  "tags": [
-   "Koyu meşe · Moris 160 cm · Luna Cammello 1007 · Cut Out 158 cm",
-   "Yemek odası",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/moris-sabit-kucuk-yemek-masasi-koyu-mese",
-   "https://so-mass.com/products/luna-sandalye-koyu-mese",
-   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
-  ],
-  "desc": "Koyu meşe · Moris 160 cm · Luna Cammello 1007 · Cut Out 158 cm · Özel kombin · Yemek odası",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1857",
-  "title": "Cut Out konsol · Açık kapak ve iç raf",
-  "roomParent": "L1852",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Cut",
+   "Vasso",
    "Seri 47"
   ],
   "tags": [
-   "Koyu meşe · 158 × 45 × 72 cm",
+   "Natürel meşe · 83 × 83 × 35 cm",
    "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+   "https://so-mass.com/products/vasso-camli-kahve-masasi-naturel-mese"
   ],
-  "desc": "Koyu meşe · 158 × 45 × 72 cm · L1852 ek açısı",
+  "desc": "Natürel meşe · 83 × 83 × 35 cm · L1851 ek açısı",
   "w": 928,
   "h": 1152
- },
- {
-  "code": "L1923",
-  "title": "Moris sabit masa · Köşe birleşimi",
-  "roomParent": "L1852",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Moris",
-   "Seri 59"
-  ],
-  "tags": [
-   "Koyu meşe · 160 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/moris-sabit-kucuk-yemek-masasi-koyu-mese"
-  ],
-  "desc": "Koyu meşe · 160 cm · L1852 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L7823",
-  "title": "Cut Out konsol · Açık kapak ve iç raf",
-  "roomParent": "L1852",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Cut",
-   "Seri 47"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1857a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
-  ],
-  "desc": "Seri 47 · L1857a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
  },
  {
   "code": "L1851",
@@ -2504,29 +3064,6 @@
    "https://so-mass.com/products/laodikya-kanepe-sehpa-beyaz"
   ],
   "desc": "Natürel meşe ve cam · Vasso 83 cm · Beyaz Laodikya · Özel kombin · Oturma alanı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1856",
-  "title": "Vasso orta sehpa · Meşe ve cam birleşimi",
-  "roomParent": "L1851",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Vasso",
-   "Seri 47"
-  ],
-  "tags": [
-   "Natürel meşe · 83 × 83 × 35 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/vasso-camli-kahve-masasi-naturel-mese"
-  ],
-  "desc": "Natürel meşe · 83 × 83 × 35 cm · L1851 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -2554,6 +3091,29 @@
   "retouch": true
  },
  {
+  "code": "L1855",
+  "title": "Noir geniş kitaplık · Raflar ve dikmeler",
+  "roomParent": "L1850",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Noir",
+   "Seri 47"
+  ],
+  "tags": [
+   "Siyah meşe · 100 × 39,6 × 185 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noir-genis-kitaplik-siyah"
+  ],
+  "desc": "Siyah meşe · 100 × 39,6 × 185 cm · L1850 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1850",
   "title": "Avila TV ünitesi ve Noir geniş kitaplık",
   "series": "Stilize",
@@ -2578,308 +3138,27 @@
   "h": 1152
  },
  {
-  "code": "L1855",
-  "title": "Noir geniş kitaplık · Raflar ve dikmeler",
-  "roomParent": "L1850",
+  "code": "L1846",
+  "title": "Watkins dresuar · Kavisli gövde",
+  "roomParent": "L1841",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Ek açılar",
-   "Noir",
-   "Seri 47"
-  ],
-  "tags": [
-   "Siyah meşe · 100 × 39,6 × 185 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/noir-genis-kitaplik-siyah"
-  ],
-  "desc": "Siyah meşe · 100 × 39,6 × 185 cm · L1850 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1849",
-  "title": "Orden kiler dolabı ve X tabure",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Mutfak",
-   "Orden",
-   "X",
-   "Seri 46"
-  ],
-  "tags": [
-   "Natürel meşe ve lake · Orden 120 cm · Limon sarısı X",
-   "Mutfak",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese",
-   "https://so-mass.com/products/x-tabure-lale-masif-limon-sari"
-  ],
-  "desc": "Natürel meşe ve lake · Orden 120 cm · Limon sarısı X · Özel kombin · Mutfak",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1854",
-  "title": "Orden kiler dolabı · İç çekmeceler ve kapak rafları",
-  "roomParent": "L1849",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Orden",
-   "Seri 47"
-  ],
-  "tags": [
-   "Natürel meşe ve lake · 120 × 60 × 207 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese"
-  ],
-  "desc": "Natürel meşe ve lake · 120 × 60 × 207 cm · L1849 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1973",
-  "title": "X Tabure · Tabla ve ayak birleşimi",
-  "roomParent": "L1849",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "X Tabure",
-   "Seri 94"
-  ],
-  "tags": [
-   "Limon sarısı",
-   "Lale masif · Ø35 × 45 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/x-tabure-lale-masif-limon-sari"
-  ],
-  "desc": "Limon sarısı · Lale masif · Ø35 × 45 cm · L1849 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L7821",
-  "title": "Orden kiler dolabı · İç çekmeceler ve kapak rafları",
-  "roomParent": "L1849",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Orden",
-   "Seri 47"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1854a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese"
-  ],
-  "desc": "Seri 47 · L1854a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L7824",
-  "title": "Orden kiler dolabı · İç çekmeceler ve kapak rafları",
-  "roomParent": "L1849",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Orden",
-   "Seri 47"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1854b"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese"
-  ],
-  "desc": "Seri 47 · L1854b · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L7825",
-  "title": "Orden kiler dolabı · İç çekmeceler ve kapak rafları",
-  "roomParent": "L1849",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Orden",
-   "Seri 47"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1854c"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese"
-  ],
-  "desc": "Seri 47 · L1854c · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L1842",
-  "title": "Diamond yuvarlak masa, dört Luna ve Silva vitrin",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yemek odası",
-   "Diamond",
-   "Luna",
-   "Silva",
-   "Seri 44"
-  ],
-  "tags": [
-   "Natürel meşe · Diamond Ø120 cm · Luna Pesca 1021 · Silva 100 cm",
-   "Yemek odası",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
-   "https://so-mass.com/products/luna-sandalye-naturel-mese",
-   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
-  ],
-  "desc": "Natürel meşe · Diamond Ø120 cm · Luna Pesca 1021 · Silva 100 cm · Özel kombin · Yemek odası",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1847",
-  "title": "Luna sandalye · Arka bağlantı",
-  "roomParent": "L1842",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Luna",
+   "Watkins",
    "Seri 45"
   ],
   "tags": [
-   "Natürel meşe · Durable Velvet Pesca 1021",
+   "Koyu meşe · 120 × 37 × 79 cm",
    "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/luna-sandalye-naturel-mese"
+   "https://so-mass.com/products/watkins-dresuar-120-cm-koyu-mese"
   ],
-  "desc": "Natürel meşe · Durable Velvet Pesca 1021 · L1842 ek açısı",
+  "desc": "Koyu meşe · 120 × 37 × 79 cm · L1841 ek açısı",
   "w": 928,
   "h": 1152
- },
- {
-  "code": "L1906",
-  "title": "Diamond yuvarlak masa · Tabla detayı",
-  "roomParent": "L1842",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Diamond",
-   "Seri 55"
-  ],
-  "tags": [
-   "120 cm · Natürel meşe",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese"
-  ],
-  "desc": "120 cm · Natürel meşe · L1842 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1949",
-  "title": "Silva alçak vitrin · Açık görünüm",
-  "roomParent": "L1842",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Silva",
-   "Seri 71"
-  ],
-  "tags": [
-   "Natürel meşe · 100 × 120 cm · İki cam raf",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
-  ],
-  "desc": "Natürel meşe · 100 × 120 cm · İki cam raf · L1842 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L8015",
-  "title": "Silva alçak vitrin · Açık görünüm",
-  "roomParent": "L1842",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Silva",
-   "Seri 71"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1949a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
-  ],
-  "desc": "Seri 71 · L1949a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L7809",
-  "title": "Luna sandalye · Arka bağlantı",
-  "roomParent": "L1842",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Luna",
-   "Seri 45"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1847a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/luna-sandalye-naturel-mese"
-  ],
-  "desc": "Seri 45 · L1847a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
  },
  {
   "code": "L1841",
@@ -2906,25 +3185,25 @@
   "h": 1152
  },
  {
-  "code": "L1846",
-  "title": "Watkins dresuar · Kavisli gövde",
-  "roomParent": "L1841",
+  "code": "L1845",
+  "title": "Baylor sehpa · Cam altındaki birleşim",
+  "roomParent": "L1840",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Ek açılar",
-   "Watkins",
+   "Baylor",
    "Seri 45"
   ],
   "tags": [
-   "Koyu meşe · 120 × 37 × 79 cm",
+   "Natürel meşe · Ø90 cm",
    "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/watkins-dresuar-120-cm-koyu-mese"
+   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
   ],
-  "desc": "Koyu meşe · 120 × 37 × 79 cm · L1841 ek açısı",
+  "desc": "Natürel meşe · Ø90 cm · L1840 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -2953,29 +3232,6 @@
   "h": 1152
  },
  {
-  "code": "L1845",
-  "title": "Baylor sehpa · Cam altındaki birleşim",
-  "roomParent": "L1840",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Baylor",
-   "Seri 45"
-  ],
-  "tags": [
-   "Natürel meşe · Ø90 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
-  ],
-  "desc": "Natürel meşe · Ø90 cm · L1840 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
   "code": "L7808",
   "title": "Baylor sehpa · Cam altındaki birleşim",
   "roomParent": "L1840",
@@ -2997,6 +3253,29 @@
   "w": 928,
   "h": 1152,
   "retouch": true
+ },
+ {
+  "code": "L1844",
+  "title": "Moby çalışma masası · Sol köşe",
+  "roomParent": "L1839",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Moby",
+   "Seri 45"
+  ],
+  "tags": [
+   "Natürel meşe · 140 × 75 × 77,5 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 140 × 75 × 77,5 cm · L1839 ek açısı",
+  "w": 928,
+  "h": 1152
  },
  {
   "code": "L1839",
@@ -3023,27 +3302,27 @@
   "h": 1152
  },
  {
-  "code": "L1844",
+  "code": "L7810",
   "title": "Moby çalışma masası · Sol köşe",
   "roomParent": "L1839",
-  "series": "Tekil ürün",
+  "series": "Rötuş",
   "family": [
-   "Tekil ürünler",
+   "Rötuş",
    "Ek açılar",
    "Moby",
    "Seri 45"
   ],
   "tags": [
-   "Natürel meşe · 140 × 75 × 77,5 cm",
-   "Ek açılar",
-   "Stilize"
+   "Rötuş",
+   "L1844b"
   ],
   "catalog": [
    "https://so-mass.com/products/moby-calisma-masasi-naturel-mese"
   ],
-  "desc": "Natürel meşe · 140 × 75 × 77,5 cm · L1839 ek açısı",
+  "desc": "Seri 45 · L1844b · Rötuş için orijinal",
   "w": 928,
-  "h": 1152
+  "h": 1152,
+  "retouch": true
  },
  {
   "code": "L7807",
@@ -3069,145 +3348,6 @@
   "retouch": true
  },
  {
-  "code": "L7810",
-  "title": "Moby çalışma masası · Sol köşe",
-  "roomParent": "L1839",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Moby",
-   "Seri 45"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1844b"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese"
-  ],
-  "desc": "Seri 45 · L1844b · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L1832",
-  "title": "Fluted konsol ve Moris bank",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Giriş holü",
-   "Fluted",
-   "Moris",
-   "Seri 42"
-  ],
-  "tags": [
-   "Koyu meşe · Fluted 160 cm · Moris 110 cm",
-   "Giriş holü",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese",
-   "https://so-mass.com/products/moris-kucuk-bank-koyu-mese"
-  ],
-  "desc": "Koyu meşe · Fluted 160 cm · Moris 110 cm · Özel kombin · Giriş holü",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1837",
-  "title": "Moris bank · Oturak ve ayak birleşimleri",
-  "roomParent": "L1832",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Moris",
-   "Seri 43"
-  ],
-  "tags": [
-   "Koyu meşe · 110 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/moris-kucuk-bank-koyu-mese"
-  ],
-  "desc": "Koyu meşe · 110 cm · L1832 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1895",
-  "title": "Fluted konsol · İç düzen",
-  "roomParent": "L1832",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Fluted",
-   "Seri 53"
-  ],
-  "tags": [
-   "Koyu meşe · 160 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
-  ],
-  "desc": "Koyu meşe · 160 cm · L1832 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L7801",
-  "title": "Moris bank · Oturak ve ayak birleşimleri",
-  "roomParent": "L1832",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Moris",
-   "Seri 43"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1837a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/moris-kucuk-bank-koyu-mese"
-  ],
-  "desc": "Seri 43 · L1837a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L1831",
-  "title": "Watkins TV ünitesi ve kitaplık",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yaşam odası",
-   "Watkins",
-   "Seri 42"
-  ],
-  "tags": [
-   "Natürel meşe · Ünite 180 cm · Kitaplık 98 cm",
-   "Yaşam odası",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/watkins-tv-unitesi-180-cm-naturel-mese",
-   "https://so-mass.com/products/watkins-kitaplik-naturel-mese"
-  ],
-  "desc": "Natürel meşe · Ünite 180 cm · Kitaplık 98 cm · Özel kombin · Yaşam odası",
-  "w": 928,
-  "h": 1152
- },
- {
   "code": "L1836",
   "title": "Watkins TV ünitesi · Sol köşe ve ayak",
   "roomParent": "L1831",
@@ -3231,25 +3371,25 @@
   "h": 1152
  },
  {
-  "code": "L1830",
-  "title": "Laodikya kanepe sehpası ve üçlü zigon",
+  "code": "L1831",
+  "title": "Watkins TV ünitesi ve kitaplık",
   "series": "Stilize",
   "family": [
    "Takımlar",
-   "Sehpa grubu",
-   "Laodikya",
+   "Yaşam odası",
+   "Watkins",
    "Seri 42"
   ],
   "tags": [
-   "Natürel meşe · Bir kanepe sehpası ve üç zigon",
-   "Sehpa grubu",
+   "Natürel meşe · Ünite 180 cm · Kitaplık 98 cm",
+   "Yaşam odası",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/laodikya-kanepe-sehpa-naturel-mese",
-   "https://so-mass.com/products/laodikya-zigon-sehpa-naturel-mese"
+   "https://so-mass.com/products/watkins-tv-unitesi-180-cm-naturel-mese",
+   "https://so-mass.com/products/watkins-kitaplik-naturel-mese"
   ],
-  "desc": "Natürel meşe · Bir kanepe sehpası ve üç zigon · Özel kombin · Sehpa grubu",
+  "desc": "Natürel meşe · Ünite 180 cm · Kitaplık 98 cm · Özel kombin · Yaşam odası",
   "w": 928,
   "h": 1152
  },
@@ -3277,96 +3417,50 @@
   "h": 1152
  },
  {
-  "code": "L1829",
-  "title": "Noah şifonyer ve gardırop",
+  "code": "L1830",
+  "title": "Laodikya kanepe sehpası ve üçlü zigon",
   "series": "Stilize",
   "family": [
    "Takımlar",
-   "Giyinme alanı",
-   "Noah",
+   "Sehpa grubu",
+   "Laodikya",
    "Seri 42"
   ],
   "tags": [
-   "Koyu meşe · Altı çekmece · İki kapaklı gardırop",
-   "Giyinme alanı",
+   "Natürel meşe · Bir kanepe sehpası ve üç zigon",
+   "Sehpa grubu",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/noah-6-cekmeceli-sifonyer-koyu-mese",
-   "https://so-mass.com/products/noah-2-kapakli-gardirop-koyu-mese"
+   "https://so-mass.com/products/laodikya-kanepe-sehpa-naturel-mese",
+   "https://so-mass.com/products/laodikya-zigon-sehpa-naturel-mese"
   ],
-  "desc": "Koyu meşe · Altı çekmece · İki kapaklı gardırop · Özel kombin · Giyinme alanı",
+  "desc": "Natürel meşe · Bir kanepe sehpası ve üç zigon · Özel kombin · Sehpa grubu",
   "w": 928,
   "h": 1152
  },
  {
-  "code": "L1834",
-  "title": "Noah şifonyer · Kulp ve üst kenar",
-  "roomParent": "L1829",
+  "code": "L1833",
+  "title": "Linea orta sehpa · Tabla ve kenar",
+  "roomParent": "L1828",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Ek açılar",
-   "Noah",
+   "Linea",
    "Seri 43"
   ],
   "tags": [
-   "Koyu meşe · Altı çekmece",
+   "Natürel meşe · 118 × 94,5 cm",
    "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/noah-6-cekmeceli-sifonyer-koyu-mese"
+   "https://so-mass.com/products/linea-orta-sehpa-naturel-mese"
   ],
-  "desc": "Koyu meşe · Altı çekmece · L1829 ek açısı",
+  "desc": "Natürel meşe · 118 × 94,5 cm · L1828 ek açısı",
   "w": 928,
   "h": 1152
- },
- {
-  "code": "L1944",
-  "title": "Noah gardırop · İç düzen",
-  "roomParent": "L1829",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Noah",
-   "Seri 68"
-  ],
-  "tags": [
-   "Koyu meşe · 95 × 60 × 185 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/noah-2-kapakli-gardirop-koyu-mese"
-  ],
-  "desc": "Koyu meşe · 95 × 60 × 185 cm · L1829 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L7802",
-  "title": "Noah şifonyer · Kulp ve üst kenar",
-  "roomParent": "L1829",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Noah",
-   "Seri 43"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1834b"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/noah-6-cekmeceli-sifonyer-koyu-mese"
-  ],
-  "desc": "Seri 43 · L1834b · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
  },
  {
   "code": "L1828",
@@ -3393,25 +3487,25 @@
   "h": 1152
  },
  {
-  "code": "L1833",
-  "title": "Linea orta sehpa · Tabla ve kenar",
-  "roomParent": "L1828",
+  "code": "L1827",
+  "title": "Luna sandalye · Sırt bağlantısı",
+  "roomParent": "L1822",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Ek açılar",
-   "Linea",
-   "Seri 43"
+   "Luna",
+   "Seri 41"
   ],
   "tags": [
-   "Natürel meşe · 118 × 94,5 cm",
+   "Koyu meşe · Durable Velvet Oliva 1019",
    "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/linea-orta-sehpa-naturel-mese"
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813149969"
   ],
-  "desc": "Natürel meşe · 118 × 94,5 cm · L1828 ek açısı",
+  "desc": "Koyu meşe · Durable Velvet Oliva 1019 · L1822 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -3442,29 +3536,6 @@
   "h": 1152
  },
  {
-  "code": "L1827",
-  "title": "Luna sandalye · Sırt bağlantısı",
-  "roomParent": "L1822",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Luna",
-   "Seri 41"
-  ],
-  "tags": [
-   "Koyu meşe · Durable Velvet Oliva 1019",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813149969"
-  ],
-  "desc": "Koyu meşe · Durable Velvet Oliva 1019 · L1822 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
   "code": "L8016",
   "title": "Henlow ilaveli masa · Tabla ve ayak birleşimi",
   "roomParent": "L1822",
@@ -3488,73 +3559,25 @@
   "retouch": true
  },
  {
-  "code": "L1820",
-  "title": "Breeze askılık ve X tabure",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Antre",
-   "Breeze",
-   "X",
-   "Seri 40"
-  ],
-  "tags": [
-   "Koyu meşe · Çimento gri lale masif",
-   "Antre",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/breeze-askilik-koyu-mese",
-   "https://so-mass.com/products/x-tabure-lale-masif-cimento-gri"
-  ],
-  "desc": "Koyu meşe · Çimento gri lale masif · Özel kombin · Antre",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1825",
-  "title": "Breeze askılık · Üst birleşim",
-  "roomParent": "L1820",
+  "code": "L1824",
+  "title": "Avila TV ünitesi · Yan panel ve raf",
+  "roomParent": "L1819",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
    "Ek açılar",
-   "Breeze",
+   "Avila",
    "Seri 41"
   ],
   "tags": [
-   "Koyu meşe · 176,5 cm",
+   "Natürel meşe · 150 cm",
    "Ek açılar",
    "Stilize"
   ],
   "catalog": [
-   "https://so-mass.com/products/breeze-askilik-koyu-mese"
+   "https://so-mass.com/products/avila-tv-unitesi-150-cm-naturel-mese"
   ],
-  "desc": "Koyu meşe · 176,5 cm · L1820 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1967",
-  "title": "X Tabure · Tabla ve ayak birleşimi",
-  "roomParent": "L1820",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "X Tabure",
-   "Seri 88"
-  ],
-  "tags": [
-   "Lale masif",
-   "Çimento gri",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/x-tabure-lale-masif-cimento-gri"
-  ],
-  "desc": "Lale masif · Çimento gri · L1820 ek açısı",
+  "desc": "Natürel meşe · 150 cm · L1819 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -3579,29 +3602,6 @@
    "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-naturel-mese"
   ],
   "desc": "Natürel meşe · 150 cm ve 87 × 145 cm · Özel kombin · Salon",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1824",
-  "title": "Avila TV ünitesi · Yan panel ve raf",
-  "roomParent": "L1819",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Avila",
-   "Seri 41"
-  ],
-  "tags": [
-   "Natürel meşe · 150 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/avila-tv-unitesi-150-cm-naturel-mese"
-  ],
-  "desc": "Natürel meşe · 150 cm · L1819 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -3956,29 +3956,6 @@
   "retouch": true
  },
  {
-  "code": "L8008",
-  "title": "Watkins · Döşemeli karyola ve iki komodin",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Yatak odası",
-   "Watkins",
-   "Seri 67"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1942a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-naturel-mese",
-   "https://so-mass.com/products/watkins-komodin-naturel-mese"
-  ],
-  "desc": "Seri 67 · L1942a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
   "code": "L8009",
   "title": "Watkins döşemeli karyola · Yan çekmece",
   "roomParent": "L8008",
@@ -3997,6 +3974,29 @@
    "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-naturel-mese"
   ],
   "desc": "Seri 67 · L1943a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8008",
+  "title": "Watkins · Döşemeli karyola ve iki komodin",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yatak odası",
+   "Watkins",
+   "Seri 67"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1942a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-naturel-mese",
+   "https://so-mass.com/products/watkins-komodin-naturel-mese"
+  ],
+  "desc": "Seri 67 · L1942a · Rötuş için orijinal",
   "w": 928,
   "h": 1152,
   "retouch": true

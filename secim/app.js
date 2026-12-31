@@ -24,7 +24,9 @@ const wowButtons={};
 function stats(x){
  const all=choices(x.code);
  const initial=x.initialChoice&&!all.some(r=>r.choice)?x.initialChoice:'';
- const keep=initial==='k'||all.some(r=>r.choice==='k'),drop=initial==='g'||all.some(r=>r.choice==='g');
+ const lead=all.find(r=>r.person===studio.mainPerson&&['k','g'].includes(r.choice));
+ const keep=lead?lead.choice==='k':initial==='k'||all.some(r=>r.choice==='k');
+ const drop=lead?lead.choice==='g':initial==='g'||all.some(r=>r.choice==='g');
  return {initial,keep,blocked:drop&&!keep,conflict:drop&&keep,wows:all.filter(r=>r.wow).length}
 }
 function updateImportLinks(family){
@@ -145,7 +147,7 @@ async function reviewStatus(items){
 const deviceCodes=new Set();
 const recordKey=code=>deviceCodes.has(code)?'tarayici:'+code:code;
 function loadRecord(code){
- const r=get(recordKey(code));
+ const r=studio.decode(get(recordKey(code)));
  if(r&&deviceCodes.has(code))r.dirty=false;
  if(r&&['','k','g','p'].includes(r.choice)&&typeof r.note==='string'&&Number.isSafeInteger(r.version))records.set(code,r)
 }
@@ -153,12 +155,12 @@ const mine=code=>records.get(code)||{choice:'',note:'',version:0};
 const others=code=>[...(shared.get(code)?.values()||[])].filter(r=>r.person!==person);
 function choices(code){
  const me=mine(code),rows=others(code);
- if(me.choice||me.note||me.wow)rows.unshift({...me,person});
+ if(me.choice||me.note||me.wow||me.tasks?.y||me.tasks?.k)rows.unshift({...me,person});
  return rows
 }
 function storageMessage(){
  const el=$('deviceNotice');
- const isRecent=$('family').value==='Yeni çekimler';
+ const isRecent=studio.source()==='Yeni çekimler';
  el.hidden=!(unavailable||(!storage&&deviceCodes.size)||view.some(x=>x.deviceOnly));
  el.textContent=unavailable?'Yeni çekimler yüklenemedi. Sayfayı yenileyerek tekrar dene.':
    !storage?'Tarayıcıya kaydedilemiyor. Yeni çekimlerdeki kararlar bu sekme kapanınca kaybolabilir.':
@@ -172,16 +174,17 @@ function syncStatus(){
  $('failure').textContent=failed?'Bazı seçimler ortak kayda ulaşmadı. Sayfayı kapatmadan tekrar dene.':'Ortak kayıt güncellenemedi. Bağlantını kontrol et.';
 }
 function storeRow(row){
+ row=studio.decode(row);
  if(deviceCodes.has(row.code))return;
  const local=mine(row.code);
  if(row.person===person&&!local.dirty&&row.version>local.version){
   const {choice,note,version,wow}=row;
-  const entry={choice,note,version,wow,dirty:false};
+  const entry={choice,note,version,wow,tasks:row.tasks,dirty:false};
   records.set(row.code,entry);persist(row.code,entry)
  }
  if(!shared.has(row.code))shared.set(row.code,new Map());
  const m=shared.get(row.code);
- if(row.choice||row.note||row.wow)m.set(row.person,row);else m.delete(row.person)
+ if(row.choice||row.note||row.wow||row.tasks?.y||row.tasks?.k)m.set(row.person,row);else m.delete(row.person)
 }
 async function refresh(){
  if(loading||document.hidden&&synced||!data.length)return;
@@ -219,7 +222,7 @@ async function send(){
    const results=await Promise.allSettled(batch.map(async([code,row])=>{
     const {choice,note,version}=row;
     const res=await fetch(api+'secim',{method:'POST',credentials:'omit',headers:{'Content-Type':'text/plain;charset=UTF-8'},
-     body:JSON.stringify({token,code,choice,note,version,wow:row.wow}),keepalive:true,signal:AbortSignal.timeout(16000)});
+     body:JSON.stringify({token,code,choice,note:studio.encode(row),version,wow:row.wow}),keepalive:true,signal:AbortSignal.timeout(16000)});
     if(!res.ok)throw Error();
     const out=await res.json();
     if(!out.saved||out.version!==version||out.code!==code||(row.wow!==undefined&&out.wow!==row.wow))throw Error();
@@ -233,7 +236,7 @@ async function send(){
   }
   failed=false
  }catch{failed=true;viewer.notice('Ortak kayıt bekliyor. Bağlantını kontrol et.')}
- finally{sending=false;syncStatus();if(dlg.open&&current&&$('note').value.trim()===mine(current.code).note)noteStatus()}
+ finally{sending=false;syncStatus();if(dlg.open&&current){studio.updateModal(current);if($('note').value.trim()===mine(current.code).note)noteStatus()}}
 }
 function noteStatus(){
  const r=mine(current.code);
@@ -244,16 +247,18 @@ function noteStatus(){
  $('hint').textContent=r.dirty?(failed?'Gönderilemedi. Yeniden dene.':'Kaydediliyor…'):r.note?'Ortak kayıtta görünüyor.':'Notunu herkes görebilir. Kişisel bilgi yazma.';
  $('hint').classList.toggle('error',r.dirty&&failed)
 }
-function save(code,choice,note,remember=true,wow=!!mine(code).wow){
+function save(code,choice,note,remember=true,wow=!!mine(code).wow,tasks=mine(code).tasks||{}){
  const before=mine(code);
- if(before.choice===choice&&before.note===note&&!!before.wow===wow)return;
+ if(before.choice===choice&&before.note===note&&!!before.wow===wow&&JSON.stringify(before.tasks||{})===JSON.stringify(tasks))return false;
+ if(studio.encode({note,tasks}).length>600){window.alert('Talep ve not birlikte 600 karakteri geçiyor. Kaydın korunuyor. Notu biraz kısaltıp tekrar dene.');return false}
  gridFeedback.hide();
- if(remember)historyStack.push({code,choice:before.choice,note:before.note,wow:!!before.wow});
- const row={choice,note,wow,version:Math.max(Date.now(),before.version+1),dirty:!deviceCodes.has(code)};
+ if(remember)historyStack.push({code,choice:before.choice,note:before.note,wow:!!before.wow,tasks:before.tasks||{}});
+ const row={choice,note,wow,tasks,version:Math.max(Date.now(),before.version+1),dirty:!deviceCodes.has(code)};
  persist(recordKey(code),row);
  records.set(code,row);syncStatus();
  if(row.dirty)send();
  else if(!storage)viewer.notice('Kalıcı kayıt yapılamadı. Bu sekmeyi açık tut.')
+ return true
 }
 function choose(x,choice){
  if(dlg.open&&!revisions.canLeave())return;
@@ -261,7 +266,7 @@ function choose(x,choice){
  if(dlg.open)revisions.close();
  const i=view.indexOf(x),me=mine(x.code);
  const note=dlg.open?$('note').value.trim():me.note;
- save(x.code,choice,note);
+ if(!save(x.code,choice,note))return;
  draw();
  if(!dlg.open&&!view.includes(x))gridFeedback.show(x,choice);
  if(dlg.open){
@@ -302,7 +307,7 @@ function cardFooter(card,x){
  const t=document.createElement('span');t.textContent=action;el.append(t)
 }
 function restoreFamily(){
- const requested=params.get('koleksiyon');
+ const requested=params.get('aile')||params.get('koleksiyon');
  if(requested&&[...$('family').options].some(x=>x.value===requested))$('family').value=requested;
 }
 // Keep the complete order for filtering and the viewer. Only mount successive
@@ -332,23 +337,23 @@ const pager=(()=>{
  function signature(x){
   const v=stats(x),me=mine(x.code);
   return [v.initial,v.keep,v.blocked,v.conflict,v.wows,me.choice,!!me.wow,
-   revisions.get(x).requested,revisions.notes(x).length].join('|')
+   revisions.get(x).requested,revisions.notes(x).length,studio.sig(x),studio.products,studio.products?album.placeStamp(x):0].join('|')
  }
  function mount(append){
   const limit=Math.min(groups.length,shown);
   const cards=[],fresh=[];
   const existing=new Map();
   if(!append){
-   for(const card of grid.children)existing.set(card.dataset.code,card);
+   for(const card of grid.children)existing.set(card.dataset.groupKey||card.dataset.code,card);
    for(const code in wowButtons)delete wowButtons[code]
   }
   for(let i=append?mounted:0;i<limit;i++){
-   const list=groups[i],x=library?album.face(list):list[0];
-   const old=existing.get(x.code),snapshot=snapshots.get(old);
+   const list=groups[i],x=list.product?studio.face(list):library?album.face(list):list[0];
+   const old=existing.get(list.product||x.code),snapshot=snapshots.get(old);
    const state=library?signature(x):'';
    if(library&&snapshot&&snapshot.state===state&&snapshot.list.length===list.length&&
     list.every((item,index)=>item===snapshot.list[index])){
-    existing.delete(x.code);
+    existing.delete(list.product||x.code);
     cards.push(old);
     wowButtons[x.code]=old.querySelector('.wow');
     continue
@@ -436,46 +441,47 @@ function draw(){
  if((!synced||revisionPage&&!revisions.ready)&&!deviceCodes.size)return;
  $('grid').removeAttribute('aria-busy');
  const q=fold($('q').value),f=$('family').value,model=$('model').value;
- if(library)updateImportLinks(f);
+ if(library){updateImportLinks(studio.source()||f);studio.counters(lib.items)}
  if(!tab&&!revisionPage&&!wowPage){
-  const active=[...document.querySelectorAll('nav.lists a')].find(a=>new URL(a.href).searchParams.get('koleksiyon')===f)||$('normalList');
+  const active=[...document.querySelectorAll('nav.lists a')].find(a=>new URL(a.href).searchParams.get('koleksiyon')===studio.source())||$('normalList');
   for(const a of document.querySelectorAll('nav.lists a')){
    if(a===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
   }
-  $('pageTitle').textContent=f||'Styling seçimi';
+  $('pageTitle').textContent=studio.source()||f||'Styling seçimi';
   document.title='SO-MASS · '+$('pageTitle').textContent
  }
- const matches=x=>(!hasText||x.text)&&(!f||(teams?x.series===f||x.palette===f:lucea?x.desc===f:x.family.includes(f)));
+ const matches=x=>(!hasText||x.text)&&studio.visibleSource(x)&&(!f||studio.collectionNames(x).has(f));
  const available=synced&&(!revisionPage||revisions.ready)?data:data.filter(x=>x.deviceOnly);
- const base=library?available.filter(x=>f==='Rötuş'&&x.retouch&&!tab||album.visible(x)):available.filter(x=>!stats(x).blocked);
+ const base=available.filter(studio.inView);
  if(revisionPage){
   const n=base.reduce((sum,x)=>sum+revisions.get(x).marks.length,0);
   $('summary').textContent=base.length+' fotoğraf · '+n+' işaretli bölge';
  }
  if(lucea)$('summary').textContent=base.length+' fotoğraf · Aynı fotoğrafın tüm galerilerde tek kaydı var.';
- const room=library&&lib.grouping!=='frames'&&album.searchRoom(base,q);
+ const room=library&&!studio.products&&lib.grouping!=='frames'&&album.searchRoom(base,q);
  let all=base.filter(x=>matches(x)&&(!model||x.model===model)&&(!q||(room&&room===x.room)||x.search.includes(q)||revisions.notes(x).some(n=>fold(n).includes(q))));
  if(wowPage){
   all=all.map(x=>({x,...stats(x)})).filter(r=>r.wows&&!r.blocked&&!r.x.review)
    .sort((a,b)=>b.wows-a.wows||a.x.code.localeCompare(b.x.code)).map(r=>r.x);
  }
  if(library)all=album.bySite(all);
- if(f==='Rötuş'||revisionPage)all.sort((a,b)=>Number(!!b.retouch)-Number(!!a.retouch)||(a.retouch&&b.retouch?b.code.localeCompare(a.code):0));
+ if(!wowPage)all.sort(studio.byTime);
  const lists={all,homes:all.filter(x=>revisions.get(x).realHome),pending:all.filter(x=>wowPage?mine(x.code).wow:library?!stats(x).blocked&&!album.accepted(x):!mine(x.code).choice),keep:all.filter(x=>library?album.accepted(x):mine(x.code).choice==='k'),notes:all.filter(x=>revisions.notes(x).length)};
  if(coverPicker.active()){lists.covers=all.filter(coverPicker.selected);lists.banners=bannerPicker.list(all)}
  if(library)lists.reviewWow=all.filter(x=>stats(x).wows);
- if(library&&lib.grouping){
+ if(library&&lib.grouping&&!studio.products){
   for(const k of modes)if(k!=='covers'&&k!=='banners')lists[k]=album.filter(lists[k],lib.grouping);
   if(lists.banners)lists.banners=bannerPicker.list(lists.all);
   if(lists.covers)lists.covers=lists.all.filter(coverPicker.selected)
  }
- if(library&&!wowPage&&!revisionPage)album.summary(lib.grouping||q||f?lists[mode]:base);
- const grouped=library&&lib.grouping!=='frames'?album.group(lists[mode]):lists[mode].map(x=>[x]);
- if(library){
-  const rooms=grouped.filter(a=>a.length>1).length;
-  $('viewCount').textContent=lists[mode].length+' kare'+(rooms?' · '+rooms+' çok açılı mekân':'');
- }
- view=grouped.flat();
+ const items=lists[mode];
+ if(!wowPage&&!revisionPage)album.summary(items);
+ if(revisionPage)$('summary').textContent=items.length+' fotoğraf · '+items.reduce((n,x)=>n+revisions.get(x).marks.length,0)+' işaretli bölge';
+ const grouped=studio.products?studio.group(items):lib.grouping!=='frames'?album.group(items):items.map(x=>[x]);
+ $('grid').classList.toggle('productGrid',studio.products);
+ const rooms=grouped.filter(a=>a.length>1).length;
+ $('viewCount').textContent=items.length+' kare'+(studio.products?' · '+grouped.length+' kart':rooms?' · '+rooms+' çok açılı mekân':'');
+ view=studio.products?items:grouped.flat();
  for(const k of modes){
   $(k).setAttribute('aria-pressed',String(k===mode));
   const modeName=({covers:'Kapaklar',banners:'Bannerlar',homes:'Gerçek ev',pending:wowPage?'Benimkiler':'Bekleyen',keep:'Kalsın',all:'Tümü',notes:'Notlar',reviewWow:'✦ WOW'})[k];
@@ -492,6 +498,7 @@ function draw(){
  syncStatus();pager.render(grouped);
  if(library)$('empty').textContent='Bu filtrelere uygun kayıt bulunamadı.';
  if(dropped&&!base.length)$('empty').textContent='Henüz elenen kare yok.';
+ if(studio.task()&&!base.length)$('empty').textContent='Bekleyen talep yok.';
  if(revisionPage&&!base.length)$('empty').textContent='Henüz revize edilecek fotoğraf yok. Fotoğrafı açıp “Revize edilecek” düğmesine dokun veya bir bölgeye not ekle.';
  if(wowPage)$('empty').textContent=q||f||mode!=='all'?'Bu filtreye uygun WOW seçimi yok.':'Henüz öncelikli kare yok. Styling seçiminde fotoğrafın sol üstündeki ✦ WOW düğmesine dokun.';
  if(mode==='banners'&&!view.length)$('empty').textContent=bannerPicker.ready()?'Bu görünümde banner yok. Fotoğrafı açıp “Banner” düğmesiyle ekleyebilirsin.':'Bannerlar yükleniyor…';
@@ -543,7 +550,7 @@ function zoom(x,focus=false,checked=false){
  if(focus===true){$('note').focus();$('note').scrollIntoView({block:'center'})}
 }
 function saveNote(){
- const {code}=current;save(code,mine(code).choice,$('note').value.trim());
+ const {code}=current;if(!save(code,mine(code).choice,$('note').value.trim())&&mine(code).note!==$('note').value.trim())return;
  $('note').value=mine(code).note;noteStatus();draw();showOthers();
  if(view.includes(current))$('pos').textContent=(view.indexOf(current)+1)+' / '+view.length;
  else if(!revisions.editing()&&(!library||lib.allowLeave()))dlg.close()
@@ -687,10 +694,17 @@ const gridFeedback=(()=>{
  };
  return {hide,show}
 })();
-$('undo').onclick=()=>{const prev=historyStack.pop();if(!prev)return;save(prev.code,prev.choice,prev.note,false,prev.wow);draw()};
+$('undo').onclick=()=>{const prev=historyStack.pop();if(!prev)return;save(prev.code,prev.choice,prev.note,false,prev.wow,prev.tasks);draw()};
 const reset=()=>{shown=lucea?data.length:pageSize();draw();window.scrollTo(0,0)};
 for(const k of modes)$(k).onclick=()=>{mode=k;reset()};
-$('family').onchange=reset;$('model').onchange=reset;$('q').oninput=()=>{
+$('family').onchange=()=>{
+ const url=new URL(location.href);
+ if(!studio.source()){
+  if($('family').value){url.searchParams.set('koleksiyon',$('family').value);params.set('koleksiyon',$('family').value)}
+  else{url.searchParams.delete('koleksiyon');params.delete('koleksiyon')}
+ }else if($('family').value)url.searchParams.set('aile',$('family').value);else url.searchParams.delete('aile');
+ history.replaceState(null,'',url);reset()
+};$('model').onchange=reset;$('q').oninput=()=>{
  if(params.has('ara')){
   const url=new URL(location.href);
   url.searchParams.delete('ara');
@@ -740,7 +754,7 @@ async function recentShots(){
     !Array.isArray(p.family)||!Array.isArray(p.tags)||typeof p.title!=='string')throw Error();
    const file=p.code+'.jpg';
    return {photo:{...p,recentSource:true,deviceOnly:!verifiedCodes.has(p.code),src:'kucuk/'+file,proof:'kiyas/'+file,
-    family:[...new Set(['Yeni çekimler',...p.family])]},size:{w,h,url:'tam/'+file}}
+    family:[...new Set(p.retouch?p.family:['Yeni çekimler',...p.family])]},size:{w,h,url:'tam/'+file}}
   });
   unavailable=false;
   return rows
@@ -798,10 +812,8 @@ function watchFlow(){
    if(added.some(x=>x.room))$('groupFilter').hidden=false;
    const visible=added.filter(x=>!section||x.series===section);
    if(!visible.length)return;
-   const families=new Set([...$('family').options].map(o=>o.value));
-   for(const f of new Set(visible.flatMap(x=>x.family)))if(!families.has(f))$('family').add(new Option(f,f));
    data.unshift(...visible);
-   if(['Yeni çekimler','Rötuş'].includes(params.get('koleksiyon'))&&!$('family').value)restoreFamily();
+   studio.options();
    const code=params.get('kod')?.toUpperCase();
    if(code&&!$('q').value&&visible.some(x=>x.code===code))$('q').value=code;
    const anchor=scrollY>250?[...$('grid').querySelectorAll('.photo')].find(el=>el.getBoundingClientRect().bottom>0):null;
@@ -895,7 +907,7 @@ async function start(){
   $('summary').textContent='Instagram, ana sayfa ve blog için en çok WOW alan kareler önce gelir.';
   $('wowIntro').textContent='WOW verdiğin çekimler burada toplanır.';
  }
- if(library)lib.init();
+ if(library){lib.init();studio.init()}
  if(dropped){$('pending').hidden=true;$('keep').hidden=true}
  for(const id of ['tools','modes','undo'])$(id).hidden=false;
  $('grid').setAttribute('aria-busy','true');
