@@ -77,6 +77,71 @@ function persist(k,v){
 function get(k){
  try{return JSON.parse(localStorage.getItem(key+k))}catch{storage=false;return null}
 }
+// Browser-only choices used to be private. Keep their originals and ask on
+// each device before putting those notes into the public shared gallery.
+const olderLocal=new Set();
+function oldReview(c){
+ const r=get('tarayici:'+c), b=get('bolge:'+c);
+ const choice=r&&['k','g',''].includes(r.choice)&&typeof r.note==='string'&&Number.isSafeInteger(r.version)&&(r.choice||r.note||r.wow)?r:null;
+ const region=b?.code===c&&Array.isArray(b.marks)&&Number.isSafeInteger(b.version)&&(b.realHome||b.requested||b.marks.length)?b:null;
+ const sig=(choice?.version||0)+'/'+(region?.version||0);
+ return {choice,region,sig,needed:!!((choice||region)&&get('aktarildi:'+c)!==sig)}
+}
+function collectLocal(x){
+ if(x.recentSource&&!x.deviceOnly&&oldReview(x.code).needed)olderLocal.add(x.code)
+}
+function transferPanel(){
+ if(!olderLocal.size||$('shareOld'))return;
+ const area=document.createElement('section');area.id='shareOld';area.setAttribute('aria-label','Eski yerel kayıtlar');
+ area.style.cssText='margin:12px 0;padding:14px;background:#eef2ed;border-radius:12px;line-height:1.5';
+ const t=document.createElement('p'),b=document.createElement('button');
+ t.textContent=olderLocal.size+' fotoğrafın eski seçimi veya notu bu tarayıcıda. Aktarırsan bağlantıyı açan herkes bunları görebilir. Mevcut ortak kararlar korunur.';
+ t.style.margin='0 0 10px';t.setAttribute('role','status');
+ b.type='button';b.className='main';b.textContent='Ortak kayda aktar';area.append(t,b);$('deviceNotice').after(area);
+ b.onclick=async()=>{
+  if(!synced||offline||!revisions.ready||sending||!storage){retry();t.textContent='Bağlantı ve kayıtlar hazır olduğunda tekrar dene. Eski notların bu tarayıcıda korunuyor.';return}
+  b.disabled=true;
+  let kept=[],done=0;
+  try{
+   for(const code of [...olderLocal]){
+    const {choice,region,sig,needed}=oldReview(code);
+    if(!needed){olderLocal.delete(code);continue}
+    const x=data.find(p=>p.code===code);
+    if(!x||x.deviceOnly)continue;
+    t.textContent=code+' kontrol ediliyor…';
+    let conflict=false;
+    if(choice){
+     const r=mine(code);
+     if(!r.version&&!r.dirty){
+      save(code,choice.choice,choice.note,false,!!choice.wow);
+      while(sending)await new Promise(ok=>setTimeout(ok,120));
+     }
+     const saved=mine(code);
+     if(saved.dirty||failed||offline)throw Error();
+     if(saved.choice!==choice.choice||saved.note!==choice.note||!!saved.wow!==!!choice.wow)conflict=true
+    }
+    if(region)await revisions.importLocal(x,region);
+    if(conflict){kept.push(code);continue}
+    persist('aktarildi:'+code,sig);if(!storage)throw Error();
+    olderLocal.delete(code);done++
+   }
+   t.textContent=(done?done+' fotoğrafın kaydı aktarıldı. ':'')+(kept.length?'Farklı kararlar bulundu. Bu kodların önceki seçimleri bu tarayıcıda korundu. '+kept.join(', '):'Ortak kayıt güncel.');
+   b.hidden=!olderLocal.size||kept.length===olderLocal.size;
+  }catch{t.textContent='Aktarım tamamlanamadı. Eski kayıtların korunuyor. Devam etmek için tekrar dene.'}
+  finally{b.disabled=false;draw();syncStatus()}
+ }
+}
+
+const verifiedCodes=new Set(["L1819","L1820","L1822","L1824","L1825","L1827","L1828","L1829","L1830","L1831","L1832","L1833","L1834","L1835","L1836","L1837","L1839","L1840","L1841","L1842","L1844","L1845","L1846","L1847","L1849","L1850","L1851","L1852","L1854","L1855","L1856","L1857","L1858","L1859","L1860","L1861","L1862","L1863","L1864","L1865","L1866","L1867","L1868","L1869","L1871","L1872","L1873","L1875","L1877","L1878","L1884","L1886","L1887","L1888","L1889","L1892","L1893","L1894","L1895","L1896","L1897","L1898","L1901","L1902","L1903","L1904","L1905","L1906","L1908","L1910","L1911","L1912","L1913","L1914","L1915","L1916","L1917","L1918","L1919","L1920","L1921","L1922","L1923","L1924","L1925","L1926","L1929"]);
+async function reviewStatus(items){
+ if (items.every(p=>verifiedCodes.has(p.code)))return;
+ try{
+  const r=await fetch(api+'ortak?kapsam=yeni',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(7300)});
+  if(!r.ok)return;
+  const s=await r.json();
+  if(s.choices===true&&s.revisions===true&&Array.isArray(s.codes))for(const c of s.codes)if(/^L[0-9]{4}$/.test(c))verifiedCodes.add(c)
+ }catch{}
+}
 const deviceCodes=new Set();
 const recordKey=code=>deviceCodes.has(code)?'tarayici:'+code:code;
 function loadRecord(code){
@@ -97,12 +162,12 @@ function storageMessage(){
  el.hidden=!(unavailable||(!storage&&deviceCodes.size)||view.some(x=>x.deviceOnly));
  el.textContent=unavailable?'Yeni çekimler yüklenemedi. Sayfayı yenileyerek tekrar dene.':
    !storage?'Tarayıcıya kaydedilemiyor. Yeni çekimlerdeki kararlar bu sekme kapanınca kaybolabilir.':
-   (isRecent?'Bu çekimlerde':'“Bu cihaz” etiketli çekimlerde')+' seçim ve notlar yalnızca bu tarayıcıya kaydedilir.'
+   (isRecent&&view.every(x=>x.deviceOnly)?'Bu çekimlerde':'“Bu cihaz” etiketli çekimlerde')+' seçim ve notlar yalnızca bu tarayıcıya kaydedilir.'
 }
 function syncStatus(){
  storageMessage();
  const n=[...records.values()].filter(x=>x.dirty).length;
- $('status').textContent=$('family').value==='Yeni çekimler'?(storage?'Bu tarayıcı':'Geçici oturum'):n?(sending?'Kaydediliyor…':'Bekleyen kayıt · '+n):offline?'Bağlantı bekleniyor':(storage?'Ortak kayıt · ':'Geçici oturum · ')+person;
+ $('status').textContent=n?(sending?'Kaydediliyor…':'Bekleyen kayıt · '+n):offline?'Bağlantı bekleniyor':(storage?'Ortak kayıt · ':'Geçici oturum · ')+person;
  $('alert').hidden=!offline&&!failed;
  $('failure').textContent=failed?'Bazı seçimler ortak kayda ulaşmadı. Sayfayı kapatmadan tekrar dene.':'Ortak kayıt güncellenemedi. Bağlantını kontrol et.';
 }
@@ -668,11 +733,12 @@ async function recentShots(){
   const res=await fetch('./yeni/mekanlar.json',{cache:'no-cache',credentials:'omit',signal:AbortSignal.timeout(9000)});
   if(!res.ok)throw Error();
   const items=await res.json();
+  await reviewStatus(items);
   const rows=items.map(({w,h,...p})=>{
    if(!/^L\d{4}$/.test(p.code)||!Number.isSafeInteger(w)||w<=0||!Number.isSafeInteger(h)||h<=0||
     !Array.isArray(p.family)||!Array.isArray(p.tags)||typeof p.title!=='string')throw Error();
    const file=p.code+'.jpg';
-   return {photo:{...p,deviceOnly:true,src:'kucuk/'+file,proof:'kiyas/'+file,
+   return {photo:{...p,recentSource:true,deviceOnly:!verifiedCodes.has(p.code),src:'kucuk/'+file,proof:'kiyas/'+file,
     family:[...new Set(['Yeni çekimler',...p.family])]},size:{w,h,url:'tam/'+file}}
   });
   unavailable=false;
@@ -689,9 +755,10 @@ function flowItems(refresh=false){
  });
  return galleryPromise
 }
-const assetRoot=p=>p.deviceOnly?'':streamRoot;
+const assetRoot=p=>p.recentSource?'':streamRoot;
 function indexPhoto(x){
  if(x.deviceOnly)deviceCodes.add(x.code);
+ else collectLocal(x);
  x.search=fold([x.title,x.desc,x.code,...x.family,x.ref,x.series,x.palette,x.scene,x.summary,x.layout,x.vibe,x.tags?.join(' '),x.room,x.info?.name,x.info?.description,x.info?.styles?.join(' '),x.text&&lib?.texts[x.text]].join(' '));
  if(!records.has(x.code))loadRecord(x.code)
 }
@@ -707,6 +774,17 @@ function watchFlow(){
    if(editing())return;
    checked=Date.now();
    const known=new Set(lib.items.map(x=>x.code)),added=[];
+   let promoted=false;
+   for(const {photo:p} of rows){
+    if(!p.recentSource||p.deviceOnly||!deviceCodes.has(p.code))continue;
+    const x=lib.items.find(x=>x.code===p.code);
+    if(!x)continue;
+    x.deviceOnly=false;deviceCodes.delete(x.code);records.delete(x.code);loadRecord(x.code);
+    revisions.promote(x.code);collectLocal(x);promoted=true
+   }
+   if(promoted){
+    cursor={updated:0,id:0};transferPanel();retry();draw()
+   }
    for(const {photo:p,size:s} of rows){
     if(known.has(p.code))continue;
     known.add(p.code);
@@ -788,6 +866,7 @@ async function start(){
  const sizes=await files;
  for(const x of data)x.asset=sizes[x.code];
  for(const x of data)indexPhoto(x);
+ transferPanel();
  if(lucea){
   shown=data.length;
   $('app').classList.add('lucea');

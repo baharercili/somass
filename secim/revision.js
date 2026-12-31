@@ -305,5 +305,20 @@ const revisions=(()=>{
  function close(){
   resetEditor();active=null;layer.hidden=true
  }
- return {init,sync,open,close,card,get,notes,editing,canLeave,reload,get ready(){return ready}}
+ async function importLocal(x,old){
+  if(!ready||x.deviceOnly||busy.has(x.code))throw Error();
+  async function write(change){
+   const v=get(x).version;
+   await save(x,change);
+   if(saveError||get(x).version!==v+1)throw Error()
+  }
+  for(const m of old.marks){
+   if(get(x).marks.some(v=>v.person===person&&['x','y','w','h','note'].every(k=>v[k]===m[k])))continue;
+   const {x:left,y,w,h,note}=m;
+   await write({action:'add',x:left,y,w,h,note})
+  }
+  if(old.realHome&&!get(x).realHome)await write({action:'home',realHome:true});
+  if(old.requested&&!get(x).requested)await write({action:'flag',requested:true})
+ }
+ return {importLocal,promote:code=>rows.delete(code),init,sync,open,close,card,get,notes,editing,canLeave,reload,get ready(){return ready}}
 })();
