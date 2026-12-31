@@ -93,6 +93,29 @@
   "h": 1152
  },
  {
+  "code": "L1896",
+  "title": "Viking sandalye · İp örgü ve sırt",
+  "roomParent": "L1887",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Viking",
+   "Seri 53"
+  ],
+  "tags": [
+   "Ceviz · İp örgülü oturum",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-ceviz"
+  ],
+  "desc": "Ceviz · İp örgülü oturum · L1887 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1886",
   "title": "Breeze üçlü · İki kitaplık ve konsol",
   "series": "Stilize",
@@ -136,6 +159,29 @@
    "https://so-mass.com/products/vasso-ahsap-kahve-masasi-koyu-mese"
   ],
   "desc": "Koyu meşe · Durable Velvet Bruno 1009 · Ø 81,9 cm · Özel kombin · Okuma köşesi",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1894",
+  "title": "Avila berjer · Kol ve arka ayak",
+  "roomParent": "L1884",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 53"
+  ],
+  "tags": [
+   "Koyu meşe · Durable Velvet Bruno 1009",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-berjer-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Durable Velvet Bruno 1009 · L1884 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -985,6 +1031,29 @@
    "https://so-mass.com/products/moris-kucuk-bank-koyu-mese"
   ],
   "desc": "Koyu meşe · 110 cm · L1832 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1895",
+  "title": "Fluted konsol · İç düzen",
+  "roomParent": "L1832",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Fluted",
+   "Seri 53"
+  ],
+  "tags": [
+   "Koyu meşe · 160 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 160 cm · L1832 ek açısı",
   "w": 928,
   "h": 1152
  },
