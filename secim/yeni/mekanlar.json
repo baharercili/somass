@@ -24,6 +24,29 @@
   "h": 1152
  },
  {
+  "code": "L1924",
+  "title": "Shizen büyük orta sehpa · Tabla ve raf",
+  "roomParent": "L1921",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Shizen",
+   "Seri 59"
+  ],
+  "tags": [
+   "Natürel meşe · 145 × 87 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 145 × 87 cm · L1921 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1920",
   "title": "Silva ve Avila",
   "series": "Stilize",
@@ -1175,6 +1198,29 @@
    "https://so-mass.com/products/cut-out-konsol-koyu-mese"
   ],
   "desc": "Koyu meşe · 158 × 45 × 72 cm · L1852 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1923",
+  "title": "Moris sabit masa · Köşe birleşimi",
+  "roomParent": "L1852",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Moris",
+   "Seri 59"
+  ],
+  "tags": [
+   "Koyu meşe · 160 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moris-sabit-kucuk-yemek-masasi-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 160 cm · L1852 ek açısı",
   "w": 928,
   "h": 1152
  },
