@@ -166,6 +166,30 @@
   "h": 1152
  },
  {
+  "code": "L1957",
+  "title": "Viking ip örgülü sandalye · Pencere önü",
+  "roomParent": "L1940",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 78",
+   "Revize"
+  ],
+  "tags": [
+   "Koyu meşe · Hasır ip örgü",
+   "Sandalye",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Eldivenler kaldırıldı · L1940 revizesi",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1935",
   "title": "Diamond ilaveli · Ruben ve Cut Out",
   "series": "Stilize",
