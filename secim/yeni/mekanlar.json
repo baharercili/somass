@@ -24,6 +24,29 @@
   "h": 1152
  },
  {
+  "code": "L1933",
+  "title": "Modesto döşemeli bank · Açık çekmeceler",
+  "roomParent": "L1929",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Modesto",
+   "Seri 61"
+  ],
+  "tags": [
+   "Natürel meşe · Siyah döşeme",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-dosemeli-bank-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Siyah döşeme · L1929 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1921",
   "title": "SOFF dörtlü koltuk ve Shizen",
   "series": "Stilize",
