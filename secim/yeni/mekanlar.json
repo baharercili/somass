@@ -3534,6 +3534,30 @@
   "h": 1152
  },
  {
+  "code": "L8025",
+  "title": "Diamond yuvarlak masa, Ruben ve Avila 198",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yemek odası",
+   "Diamond",
+   "Seri 91"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1970a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+   "https://so-mass.com/products/ruben-sandalye-koyu-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
+  ],
+  "desc": "Seri 91 · L1970a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
   "code": "L8024",
   "title": "SOFF köşe koltuk ve Vasso orta sehpa",
   "series": "Rötuş",
