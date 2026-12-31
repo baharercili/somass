@@ -24,6 +24,29 @@
   "h": 1152
  },
  {
+  "code": "L1905",
+  "title": "Breeze askılık · Üst bağlantı",
+  "roomParent": "L1901",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Breeze",
+   "Seri 55"
+  ],
+  "tags": [
+   "Natürel meşe · Askı kolları",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Askı kolları · L1901 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1898",
   "title": "Diamond ilaveli · Viking ve Avila",
   "series": "Stilize",
@@ -46,6 +69,29 @@
    "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
   ],
   "desc": "Koyu meşe · 180 cm · 6 Viking · Fulya Yeşil 5495/07 · Avila 198 cm · Katalog takımı · Yemek odası",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1902",
+  "title": "Avila geniş konsol · Açık iç düzen",
+  "roomParent": "L1898",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 55"
+  ],
+  "tags": [
+   "198 cm · Koyu meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
+  ],
+  "desc": "198 cm · Koyu meşe · L1898 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -396,6 +442,29 @@
    "https://so-mass.com/products/avila-citali-kitaplik-koyu-mese"
   ],
   "desc": "Koyu meşe · 180 cm TV ünitesi · 98 cm kitaplık · Özel kombin · Yaşam alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1903",
+  "title": "Avila TV ünitesi · Kapaklar ve çekmece",
+  "roomParent": "L1871",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 55"
+  ],
+  "tags": [
+   "180 cm · Koyu meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-180-cm-koyu-mese"
+  ],
+  "desc": "180 cm · Koyu meşe · L1871 ek açısı",
   "w": 928,
   "h": 1152
  },
@@ -963,6 +1032,29 @@
    "https://so-mass.com/products/luna-sandalye-naturel-mese"
   ],
   "desc": "Natürel meşe · Durable Velvet Pesca 1021 · L1842 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1906",
+  "title": "Diamond yuvarlak masa · Tabla detayı",
+  "roomParent": "L1842",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Diamond",
+   "Seri 55"
+  ],
+  "tags": [
+   "120 cm · Natürel meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese"
+  ],
+  "desc": "120 cm · Natürel meşe · L1842 ek açısı",
   "w": 928,
   "h": 1152
  },
