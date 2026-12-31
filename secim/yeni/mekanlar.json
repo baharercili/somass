@@ -1,5 +1,29 @@
 [
  {
+  "code": "L1921",
+  "title": "SOFF dörtlü koltuk ve Shizen",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Salon",
+   "SOFF",
+   "Shizen",
+   "Seri 58"
+  ],
+  "tags": [
+   "Arenaria 1029 kadife · 321 cm · 145 × 87 cm natürel meşe orta sehpa",
+   "Salon",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-dortlu-koltuk-321x107",
+   "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-naturel-mese"
+  ],
+  "desc": "Arenaria 1029 kadife · 321 cm · 145 × 87 cm natürel meşe orta sehpa · Özel kombin · Salon",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1920",
   "title": "Silva ve Avila",
   "series": "Stilize",
@@ -44,6 +68,31 @@
    "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-siyah-linolyum"
   ],
   "desc": "Ceviz Viking · Bej dokuma · Siyah linolyumlu Moby 140 cm · Özel kombin · Çalışma alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1918",
+  "title": "Watkins ve Modesto",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Watkins",
+   "Modesto",
+   "Seri 58"
+  ],
+  "tags": [
+   "Çekmecesiz Watkins 160 × 200 cm · Duas Dokulu Bej 6955/03 · İki komodin ve dört çekmeceli şifonyer",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-koyu-mese-160x200-cm",
+   "https://so-mass.com/products/watkins-komodin-koyu-mese",
+   "https://so-mass.com/products/modesto-4-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Çekmecesiz Watkins 160 × 200 cm · Duas Dokulu Bej 6955/03 · İki komodin ve dört çekmeceli şifonyer · Özel kombin · Yatak odası",
   "w": 928,
   "h": 1152
  },
