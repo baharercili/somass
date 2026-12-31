@@ -3510,6 +3510,30 @@
   "h": 1152
  },
  {
+  "code": "L8024",
+  "title": "SOFF köşe koltuk ve Vasso orta sehpa",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yaşam odası",
+   "SOFF",
+   "Seri 89"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1968a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-kare-sehpali-kose-koltuk-220x220",
+   "https://so-mass.com/products/soff-kare-ahsap-modul",
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-koyu-mese"
+  ],
+  "desc": "Seri 89 · L1968a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
   "code": "L8023",
   "title": "Viking ip örgülü sandalye ve Moby çalışma masası",
   "series": "Rötuş",
