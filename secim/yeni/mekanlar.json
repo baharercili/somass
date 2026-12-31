@@ -3582,6 +3582,32 @@
   "h": 1152
  },
  {
+  "code": "L8027",
+  "title": "Diamond 180 · Viking ve Avila",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yemek odası",
+   "Diamond",
+   "Viking",
+   "Avila",
+   "Seri 95"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1974a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-naturel-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese",
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Seri 95 · L1974a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
   "code": "L8026",
   "title": "Avila ve Shizen · Natürel meşe",
   "series": "Rötuş",
