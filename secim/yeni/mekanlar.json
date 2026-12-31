@@ -47,6 +47,29 @@
   "h": 1152
  },
  {
+  "code": "L1926",
+  "title": "SOFF dörtlü koltuk · Arka bağlantılar",
+  "roomParent": "L1921",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "SOFF",
+   "Seri 59"
+  ],
+  "tags": [
+   "Arenaria 1029 kadife · Natürel meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-dortlu-koltuk-321x107"
+  ],
+  "desc": "Arenaria 1029 kadife · Natürel meşe · L1921 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1920",
   "title": "Silva ve Avila",
   "series": "Stilize",
@@ -163,6 +186,29 @@
    "https://so-mass.com/products/vasso-camli-kahve-masasi-naturel-mese"
   ],
   "desc": "Oliva 1019 kadife · Natürel meşe · Cam alt raflı Vasso · Özel kombin · Oturma odası",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1925",
+  "title": "SOFF tekli koltuk · Kolçak ve sırt minderi",
+  "roomParent": "L1917",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "SOFF",
+   "Seri 59"
+  ],
+  "tags": [
+   "Oliva 1019 kadife · Natürel meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-cift-kollu-tekli-koltuk-131x107"
+  ],
+  "desc": "Oliva 1019 kadife · Natürel meşe · L1917 ek açısı",
   "w": 928,
   "h": 1152
  },
