@@ -753,6 +753,29 @@
   "h": 1152
  },
  {
+  "code": "L8018",
+  "title": "Laodikya zigon sehpa · Tabla ve ayak bağlantıları",
+  "roomParent": "L1911",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Laodikya",
+   "Seri 77"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1956a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/laodikya-zigon-sehpa-koyu-mese"
+  ],
+  "desc": "Seri 77 · L1956a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
   "code": "L1910",
   "title": "Avila berjerler ve Vasso",
   "series": "Stilize",
