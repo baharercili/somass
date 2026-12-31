@@ -3321,6 +3321,30 @@
   "h": 1152
  },
  {
+  "code": "L8017",
+  "title": "SOFF geniş düz kanepe ve Shizen büyük orta sehpa",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Oturma odası",
+   "SOFF",
+   "Shizen",
+   "Seri 75"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1954a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-genis-duz-kanepe-416x107",
+   "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-koyu-mese"
+  ],
+  "desc": "Seri 75 · L1954a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
   "code": "L8014",
   "title": "SOFF dörtlü koltuk ve Shizen",
   "series": "Rötuş",
