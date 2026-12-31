@@ -400,6 +400,29 @@
   "h": 1152
  },
  {
+  "code": "L1904",
+  "title": "Avila çıtalı kitaplık · Raf birleşimleri",
+  "roomParent": "L1871",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 55"
+  ],
+  "tags": [
+   "98 cm · Koyu meşe",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-citali-kitaplik-koyu-mese"
+  ],
+  "desc": "98 cm · Koyu meşe · L1871 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1869",
   "title": "Modesto döşemeli karyola ve iki komodin",
   "series": "Stilize",
