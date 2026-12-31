@@ -49,6 +49,30 @@
   "h": 1152
  },
  {
+  "code": "L1963",
+  "title": "Viking döşemeli sandalye · Oturum ve ön ayak",
+  "roomParent": "L1950",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Viking",
+   "Seri 84"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Avorio 1006",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Durable Velvet Avorio 1006 · L1950 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1945",
   "title": "Henlow oval · Luna ve Avila",
   "series": "Stilize",
