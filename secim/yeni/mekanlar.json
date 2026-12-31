@@ -3414,6 +3414,30 @@
   "h": 1152
  },
  {
+  "code": "L8020",
+  "title": "SOFF sol köşe ve Shizen orta sehpa",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yaşam odası",
+   "SOFF",
+   "Shizen",
+   "Seri 81"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1960a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-genis-sol-kose-koltuk-ucgen-sehpali-372x231",
+   "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-koyu-mese"
+  ],
+  "desc": "Seri 81 · L1960a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
   "code": "L8019",
   "title": "Avila ve Shizen · Düz kitaplık",
   "series": "Rötuş",
