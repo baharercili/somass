@@ -48,6 +48,29 @@
   "h": 1152
  },
  {
+  "code": "L1922",
+  "title": "Silva alçak vitrin · İç düzen",
+  "roomParent": "L1920",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Silva",
+   "Seri 59"
+  ],
+  "tags": [
+   "Koyu meşe · İki cam raf",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-koyu-mese"
+  ],
+  "desc": "Koyu meşe · İki cam raf · L1920 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1919",
   "title": "Viking ve Moby",
   "series": "Stilize",
