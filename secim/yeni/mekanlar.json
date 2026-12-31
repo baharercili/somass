@@ -3439,6 +3439,30 @@
   "h": 1152
  },
  {
+  "code": "L1967",
+  "title": "X Tabure · Tabla ve ayak birleşimi",
+  "roomParent": "L1820",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "X Tabure",
+   "Seri 88"
+  ],
+  "tags": [
+   "Lale masif",
+   "Çimento gri",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-cimento-gri"
+  ],
+  "desc": "Lale masif · Çimento gri · L1820 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1819",
   "title": "Avila TV ünitesi ve Shizen orta sehpa",
   "series": "Stilize",
