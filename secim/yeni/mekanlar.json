@@ -1,5 +1,53 @@
 [
  {
+  "code": "L1920",
+  "title": "Silva ve Avila",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam alanı",
+   "Silva",
+   "Avila",
+   "Seri 58"
+  ],
+  "tags": [
+   "İki cam kapaklı Silva vitrin · Avila düz kitaplık · Koyu meşe",
+   "Yaşam alanı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-koyu-mese",
+   "https://so-mass.com/products/avila-duz-kitaplik-koyu-mese"
+  ],
+  "desc": "İki cam kapaklı Silva vitrin · Avila düz kitaplık · Koyu meşe · Özel kombin · Yaşam alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1919",
+  "title": "Viking ve Moby",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Çalışma alanı",
+   "Viking",
+   "Moby",
+   "Seri 58"
+  ],
+  "tags": [
+   "Ceviz Viking · Bej dokuma · Siyah linolyumlu Moby 140 cm",
+   "Çalışma alanı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-ceviz",
+   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-siyah-linolyum"
+  ],
+  "desc": "Ceviz Viking · Bej dokuma · Siyah linolyumlu Moby 140 cm · Özel kombin · Çalışma alanı",
+  "w": 928,
+  "h": 1152
+ },
+ {
   "code": "L1917",
   "title": "SOFF tekli koltuk ve Vasso",
   "series": "Stilize",
