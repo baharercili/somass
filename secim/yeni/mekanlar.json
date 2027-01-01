@@ -1,5 +1,54 @@
 [
  {
+  "code": "L2058",
+  "title": "Luna Sandalye | Natürel Meşe · Durable Velvet Bosco 1020",
+  "roomParent": "L2057",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Luna",
+   "Seri 179"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yemek odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810266385"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2057",
+  "title": "Diamond 120 · Luna · Fluted 160",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Luna",
+   "Fluted",
+   "Seri 178"
+  ],
+  "tags": [
+   "Natürel meşe · Bosco 1020 · Özel kombin · Yemek odası",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810266385",
+   "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Bosco 1020 · Özel kombin · Yemek odası",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2056",
   "title": "Hiera 6 Çekmeceli Şifonyer | Koyu Meşe",
   "roomParent": "L2055",
@@ -43,6 +92,96 @@
    "https://so-mass.com/products/hiera-6-cekmeceli-sifonyer-koyu-mese"
   ],
   "desc": "Koyu meşe · 160 × 200 cm · İki komodin ve altı çekmeceli şifonyer",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2054",
+  "title": "Silva Alçak Camlı Vitrin | Natürel Meşe",
+  "roomParent": "L2053",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Vitrin",
+   "Silva",
+   "Seri 175"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Vitrin",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2053",
+  "title": "Silva Alçak Camlı Vitrin",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Vitrin",
+   "Silva",
+   "Seri 174"
+  ],
+  "tags": [
+   "Natürel meşe · Cam kapaklı alçak vitrin",
+   "Vitrin",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Cam kapaklı alçak vitrin",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2052",
+  "title": "Breeze TV ve Konsol Ünitesi | Natürel Meşe",
+  "roomParent": "L2051",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Konsol",
+   "Breeze",
+   "Seri 173"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Konsol",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2051",
+  "title": "Breeze TV ve Konsol Ünitesi",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Konsol",
+   "Breeze",
+   "Seri 172"
+  ],
+  "tags": [
+   "Natürel meşe · Açık raflı konsol",
+   "Konsol",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Açık raflı konsol",
   "w": 896,
   "h": 1120
  },
