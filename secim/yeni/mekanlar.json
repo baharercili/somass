@@ -1,5 +1,29 @@
 [
  {
+  "code": "L2030",
+  "title": "Avila 198 · Açık konsol",
+  "roomParent": "L2029",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Avila",
+   "Seri 151"
+  ],
+  "tags": [
+   "Stilize",
+   "Koyu meşe",
+   "Avila",
+   "Ek açılar"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Dört çekmece ve iki raflı bölme",
+  "w": 895,
+  "h": 1120
+ },
+ {
   "code": "L2029",
   "title": "Diamond 180 · Viking · Avila 198",
   "series": "Stilize",
