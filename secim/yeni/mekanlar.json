@@ -26,6 +26,29 @@
   "h": 1120
  },
  {
+  "code": "L8033",
+  "title": "Viking ip örgülü sandalye · Örgü ve sırt",
+  "roomParent": "L1979",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Viking",
+   "Seri 106"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1985a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-naturel-mese"
+  ],
+  "desc": "Seri 106 · L1985a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
+ },
+ {
   "code": "L8032",
   "title": "Avila 150 · Açık konsolun iç düzeni",
   "roomParent": "L1979",
