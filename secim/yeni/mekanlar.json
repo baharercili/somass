@@ -3796,6 +3796,30 @@
   "h": 1152
  },
  {
+  "code": "L8036",
+  "title": "Hiera yatak odası · Dört parça",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yatak odası",
+   "Hiera",
+   "Seri 111"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1990a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-karyola-koyu-mese",
+   "https://so-mass.com/products/hiera-komodin-koyu-mese",
+   "https://so-mass.com/products/hiera-6-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Seri 111 · L1990a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
+ },
+ {
   "code": "L8035",
   "title": "Diamond ilaveli masa, Viking ve Avila 198",
   "series": "Rötuş",
