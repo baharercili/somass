@@ -113,7 +113,7 @@ const album=(()=>{
  function strip(x,list,modal){
   const div=node('div','room');
   if(list.length<2)return div;
-  const title=x.room?x.room+'  ·  '+(list.indexOf(x)+1)+' / '+list.length:'Aynı fotoğraf · '+list.length+' kayıt';
+  const title=list.product?'Ürün fotoğrafları · '+(list.indexOf(x)+1)+' / '+list.length:x.room?x.room+'  ·  '+(list.indexOf(x)+1)+' / '+list.length:'Aynı fotoğraf · '+list.length+' kayıt';
   const bar=node('div','thumbs');
   bar.setAttribute('role','group');bar.setAttribute('aria-label',title);
   for(const y of list){
@@ -198,15 +198,33 @@ const album=(()=>{
   tool(write,'write',mine(x.code).note?'Notum':notes?'Notlar':'Not ekle',notes)
  }
  function modal(x){
-  const list=view.filter(y=>groupId(y)===groupId(x));
+  const list=view.product?view:view.filter(y=>groupId(y)===groupId(x));
+  $('prev').disabled=$('next').disabled=!!list.product&&list.length<2;
+  const previous=$('angles').querySelector('.thumbs');
+  const scroll=previous?.dataset.product===list.product?previous?.scrollLeft:0;
   $('angles').replaceChildren();
   
   if(list.includes(x)){
-   selected.set(groupId(x),x.code);
+   if(list.product)studio.remember(list,x);
+   else selected.set(groupId(x),x.code);
    if(list.length>1){
     $('angles').append(strip(x,list,true));
     const bar=$('angles').querySelector('.thumbs');
-    bar.scrollLeft=bar.querySelector('[aria-pressed=true]').offsetLeft-bar.clientWidth/2
+    requestAnimationFrame(()=>{
+     if(!bar.isConnected||!dlg.open)return;
+     const active=bar.querySelector('[aria-pressed=true]');
+     if(list.product){
+      bar.dataset.product=list.product;
+      bar.scrollLeft=scroll||0;
+      studio.reveal(bar)
+     }else bar.scrollLeft=active.offsetLeft-(bar.clientWidth-active.offsetWidth)/2;
+     const angles=$('angles');
+     if(angles.scrollHeight>angles.clientHeight){
+      const r=active.getBoundingClientRect(),box=angles.getBoundingClientRect();
+      if(r.top<box.top)angles.scrollTop-=box.top-r.top;
+      else if(r.bottom>box.bottom)angles.scrollTop+=r.bottom-box.bottom
+     }
+    })
    }
   }
   studio.updateModal(x);
@@ -466,6 +484,31 @@ const studio=(()=>{
  function face(list){
   return list.find(x=>x.code===picked.get(list.product))||list.find(x=>x.code.toLowerCase()===fold($('q').value))||list[0]
  }
+ function remember(list,x){picked.set(list.product,x.code)}
+ // Scroll only the thumbnail rail, never the surrounding page.
+ function reveal(bar){
+  const active=bar?.querySelector('[aria-pressed=true]');
+  if(!active||!bar.isConnected)return;
+  const r=active.getBoundingClientRect(),b=bar.getBoundingClientRect();
+  if(r.left<b.left)bar.scrollLeft-=Math.ceil(b.left-r.left);
+  else if(r.right>b.right)bar.scrollLeft+=Math.ceil(r.right-b.right)
+ }
+ function swipePhoto(photo,move){
+  let start;
+  const scaled=()=>window.visualViewport?.scale>1.01;
+  photo.addEventListener('touchstart',e=>{
+   start=e.touches.length===1&&!scaled()?e.touches[0]:null
+  },{passive:true});
+  photo.addEventListener('touchcancel',()=>{start=null},{passive:true});
+  photo.addEventListener('touchend',e=>{
+   const from=start,to=e.changedTouches[0];start=null;
+   if(!from||!to||e.touches.length||from.identifier!==to.identifier||scaled())return;
+   const dx=to.clientX-from.clientX,dy=to.clientY-from.clientY;
+   if(Math.abs(dx)<36||Math.abs(dx)<Math.abs(dy)*1.35)return;
+   if(e.cancelable)e.preventDefault();
+   move(dx<0?1:-1)
+  },{passive:false})
+ }
  function productCard(el,x,list,actions){
   const key=list.product;
   el.classList.add('webCard');
@@ -480,30 +523,50 @@ const studio=(()=>{
   tag.textContent=x.code+' · '+(list.length>1?(i+1)+' / '+list.length:'1 kare')+
    (key.startsWith('ref-')?' · Ürün eşleşmesi bekliyor':urls(x).length>1?' · Takım':'');
   heading.append(a,tag);el.prepend(heading);
-  const strip=document.createElement('div');strip.className='productStrip';
-  strip.setAttribute('role','group');strip.setAttribute('aria-label',a.textContent+' · Ürün fotoğrafları');
-  function change(y){
-   const top=el.getBoundingClientRect().top;
-   picked.set(key,y.code);draw();
-   const next=[...$('grid').children].find(card=>card.dataset.groupKey===key);
-   if(next)window.scrollBy(0,next.getBoundingClientRect().top-top)
-  }
+  const photo=el.querySelector('.photo');
+  photo.onclick=el.querySelector('.openNotes').onclick=()=>zoom(x,false,false,list);
   if(list.length>1){
-   const size=matchMedia('(min-width:366px) and (max-width:560px)').matches?3:5;
-   const start=Math.min(Math.max(0,i-Math.floor(size/2)),Math.max(0,list.length-size));
-   for(const y of list.slice(start,start+size)){
+   const strip=document.createElement('div'),track=document.createElement('div');
+   strip.className='productStrip';track.className='productTrack';
+   strip.setAttribute('role','group');strip.setAttribute('aria-label',a.textContent+' · Ürün fotoğrafları');
+   const active='.productTrack [aria-pressed=true]';
+   function change(index,focus){
+    const y=list[(index+list.length)%list.length];
+    if(x===y)return;
+    const left=track.scrollLeft,top=el.getBoundingClientRect().top;
+    const next=pager.changeProduct(el,list,y);
+    if(!next)return;
+    const rail=next.querySelector('.productTrack');
+    rail.scrollLeft=left;
+    reveal(rail);
+    if(focus)next.querySelector(focus)?.focus({preventScroll:true});
+    const drift=next.getBoundingClientRect().top-top;
+    if(Math.abs(drift)>1)window.scrollBy(0,drift)
+   }
+   function arrow(n){
+    const b=document.createElement('button');b.type='button';b.className='miniNav '+(n<0?'back':'forward');
+    b.textContent=n<0?'‹':'›';b.title=n<0?'Önceki kare':'Sonraki kare';b.setAttribute('aria-label',b.title);
+    b.onclick=()=>change(i+n,n<0?'.miniNav.back':'.miniNav.forward');
+    return b
+   }
+   list.forEach((y,j)=>{
     const b=document.createElement('button'),img=new Image();
     img.loading='lazy';img.src=y.src;img.alt=y.code;
-    b.title=y.code+' · '+y.title;b.setAttribute('aria-pressed',String(x===y));b.onclick=()=>change(y);b.append(img);strip.append(b)
-   }
-   if(list.length>size){
-    for(const n of [-1,1]){
-     const b=document.createElement('button');b.className='miniNav';b.textContent=n<0?'‹':'›';b.title=n<0?'Önceki kare':'Sonraki kare';
-     b.setAttribute('aria-label',b.title);
-     b.onclick=()=>change(list[(i+n+list.length)%list.length]);if(n<0)strip.prepend(b);else strip.append(b)
-    }
-   }
-   body.append(strip)
+    b.type='button';b.title=y.code+' · '+y.title;
+    b.setAttribute('aria-label',b.title+' · '+(j+1)+' / '+list.length);
+    b.setAttribute('aria-pressed',String(x===y));
+    b.tabIndex=x===y?0:-1;
+    b.onclick=()=>change(j,active);b.append(img);track.append(b)
+   });
+   strip.onkeydown=e=>{
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    const idx={ArrowLeft:i-1,ArrowRight:i+1,Home:0,End:list.length-1}[e.key];
+    if(typeof idx!=='number')return;
+    e.preventDefault();change(idx,active)
+   };
+   swipePhoto(photo,n=>change(i+n));
+   strip.append(arrow(-1),track,arrow(1));body.append(strip);
+   if(i)requestAnimationFrame(()=>reveal(track))
   }
   const detail=document.createElement('div');detail.className='productDetail';detail.textContent=x.desc||x.title;body.append(detail);
   actions?.querySelectorAll('button:not(.var,.yok,.add)').forEach(e=>e.remove());
@@ -563,7 +626,7 @@ const studio=(()=>{
   if(products)line+=(line?'  ·  ':'')+'Eklensin, seçili kareyi site için işaretler. Mağazada yayımlamaz.';
   hint.textContent=line;hint.hidden=!line
  }
- return {primary,mainPerson,options,source,collectionNames,decode,encode,sig,has,task,newShot,inView,visibleSource,byTime,updateModal,group,face,productCard,init,counters,get products(){return products}}
+ return {primary,mainPerson,options,source,collectionNames,decode,encode,sig,has,task,newShot,inView,visibleSource,byTime,updateModal,group,face,remember,reveal,productCard,init,counters,get products(){return products}}
 })();
 
-{const css=document.createElement("style");css.textContent="#mainReviewer {font:600 12px system-ui;color:#335d4e;padding:4px 10px;border-radius:20px;background:#e8ede7;margin-left:auto;margin-right:9px;white-space:nowrap}\n#app.library .lists{flex-wrap:wrap;gap:1px 17px}\n#app.library .lists a {white-space:nowrap}\n#app.library .viewBar{justify-content:flex-start;gap:5px}\n#app.library #viewCount{margin-left:auto}\n#app.library #productView {display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:7px 13px;font-size:14px;font-weight:650;border:1px solid #82a295;min-height:38px;background:#edf4ef;border-radius:7px;color:#204b3d;white-space:nowrap}\n#app.library #productView::before{content:\"\";width:13px;height:14px;border:1.5px solid currentColor;border-radius:2px;background:linear-gradient(currentColor,currentColor) center 69%/9px 1.5px no-repeat,linear-gradient(currentColor,currentColor) 2px 90%/5px 1px no-repeat}\n#app.library #productView[aria-pressed=false]:hover{background:#dfede3}\n#app.library #productView[aria-pressed=true] {background:#25493d;color:white}\n#collectionInfo,.workHint{font:13px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;color:#59665d}\n#collectionInfo{margin:0 0 14px}\n#workArea{margin:8px 0 13px}\n#workArea .workHint{margin-top:6px}\n#app .workButtons{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n#app .workButtons button,#app.library .webMeta .placement button{border:1px solid #bccac1;border-radius:7px;color:#214d3e;background:#fafbf8;min-height:38px;font:600 13px/1.2 system-ui;padding:7px 4px}\n#app .workButtons button:enabled:hover,#app.library .webMeta .placement button:enabled:hover{background:#edf3ed}\n#app .workButtons button[aria-pressed=true],#app.library .webMeta .placement button[aria-pressed=true]{background:#25493d;color:white;border-color:#25493d}\n#app.library #grid.productGrid {display:grid;grid-template-columns:repeat(auto-fill,minmax(264px,1fr));gap:22px 15px;align-items:stretch}\n#app.library #grid.productGrid:after{display:none}\n#app.library #grid article.webCard{border:1px solid #e1ded5;border-radius:10px;overflow:hidden;background:#fffefa;display:flex;flex-direction:column;min-width:0;max-width:none}\n#app.library #grid .webCard .photo{aspect-ratio:4/5;background:#efede7}\n#app.library #grid .webCard .webMeta{padding:12px;display:flex;flex-direction:column;gap:9px;flex:1}\n#app.library #grid .webCard{align-self:stretch}\n@supports (grid-template-rows:subgrid){\n #app.library #grid.productGrid article.webCard:not(:has(.restore)){\n  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid;grid-row:span 3;row-gap:0\n }\n}\n#app .productHeading{display:flex;flex-direction:column;gap:6px;padding:12px;justify-content:space-between}\n#app .productHeading .productName{font:600 16px/1.3 system-ui;color:#243931;text-decoration:none;overflow-wrap:anywhere}\n#app .productHeading a.productName:hover{text-decoration:underline}\n#app .webMeta .productDetail{font:13px/1.4 system-ui;color:#6f6b61;margin-bottom:auto;overflow-wrap:anywhere}\n#app .productHeading p{font:600 12px/1.25 system-ui;color:#426555;margin:0}\n#app .webMeta .placement{display:grid;grid-template-columns:1fr .65fr 1fr;gap:4px;margin:0}\n#app .webMeta .productStrip{display:flex;gap:4px;min-width:0}\n#app .webMeta .productStrip button{flex:1 1 0;max-width:54px;height:50px;min-width:0;padding:2px;border-radius:5px;background:transparent;border:2px solid transparent}\n#app .webMeta .productStrip button.miniNav{flex:0 1 30px;font-size:20px}\n#app .webMeta .productStrip button[aria-pressed=true]{border-color:#25493d}\n#app .webMeta .productStrip img{width:100%;height:100%;object-fit:contain;border-radius:2px}\n#app.library #grid .webCard .imageTools{opacity:1;visibility:visible}\n#app.library #grid .webCard .decisionBadge{bottom:52px}\n@media(max-width:1010px){\n #app.library .lists{flex-wrap:nowrap}\n #app.library .viewBar{gap:4px}\n #app.library #groupFilter{flex-wrap:wrap;max-width:100%;gap:2px}\n #app.library #groupFilter button,#app.library #productView{padding:7px 9px;font-size:13px}\n}\n@media(max-width:760px){\n #app.library .top{gap:4px;flex-wrap:wrap}\n #app.library #status{font-size:11px}\n #mainReviewer{margin-right:1px;font-size:11px;padding:3px 6px}\n #app.library #grid.productGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 7px}\n #app.library #grid .webCard .webMeta{padding:8px;gap:6px}\n #app .productHeading{padding:9px;gap:4px}\n #app .productHeading .productName{font-size:14px}\n #app .webMeta .productDetail,#app .productHeading p{font-size:12px}\n #app.library #grid .webCard .decisionBadge{bottom:6px}\n #app.library #grid .webCard .frame{margin-bottom:48px}\n #app.library #grid .webCard .frame .imageTools{padding:0 3px}\n #app.library #grid .webCard .pick button{font-size:14px;padding:1px}\n #app.library #grid .webCard .mobileLabel{font-size:11px}\n #app.library .webMeta .placement{display:flex;flex-wrap:wrap}\n #app.library .webMeta .placement button{flex:1 auto;padding:4px;font-size:12px}\n #app.library .webMeta .workButtons{grid-template-columns:1fr;gap:4px}\n #app.library .webMeta .productStrip{gap:1px}\n #app.library .webMeta .productStrip button{height:42px;padding:0}\n #app.library .webMeta .productStrip button.miniNav{flex-basis:25px}\n #app.library #viewCount{width:100%;margin:4px 0}\n}\n@media(max-width:365px){#app.library #grid.productGrid{grid-template-columns:minmax(0,1fr)}#mainReviewer{margin-left:0}}\n#app .workButtons button[aria-pressed=true]:enabled:hover,#app.library .webMeta .placement button[aria-pressed=true]:enabled:hover{color:white;background:#194132}\n#app.library .viewBar #groupFilter{order:0}\n#app.library .viewBar #productView{order:-1;margin-right:4px}\n#app.library .viewBar #viewCount{order:2}\n#app.library .lists{flex-wrap:nowrap;overflow:auto;scrollbar-width:thin}\n#app.library #grid .webCard .decisionBadge{max-width:calc(100% - 18px);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}\n#app.library .webMeta .placement button:disabled{opacity:.62}\n@media(max-width:760px){\n #app.library .viewBar{gap:2px;margin-bottom:7px}\n #app.library .viewBar #productView{gap:4px;margin-right:1px}\n #app.library .viewBar #groupFilter{display:contents}\n #app.library .viewBar button:is(#productView,[data-group]){font-size:12px;min-height:36px;padding:7px 6px}\n #app.library .viewBar #viewCount{font-size:12px}\n #app.library #grid .webCard .decisionBadge{white-space:normal}\n}\n@media(max-width:355px){#app.library .viewBar button:is(#productView,[data-group]){font-size:11px;padding:6px 4px}}\n@media(max-width:355px){#app.library #productView::before{display:none}}\n";document.head.append(css)}
+{const css=document.createElement("style");css.textContent="#mainReviewer {font:600 12px system-ui;color:#335d4e;padding:4px 10px;border-radius:20px;background:#e8ede7;margin-left:auto;margin-right:9px;white-space:nowrap}\n#app.library .lists{flex-wrap:wrap;gap:1px 17px}\n#app.library .lists a {white-space:nowrap}\n#app.library .viewBar{justify-content:flex-start;gap:5px}\n#app.library #viewCount{margin-left:auto}\n#app.library #productView {display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:7px 13px;font-size:14px;font-weight:650;border:1px solid #82a295;min-height:38px;background:#edf4ef;border-radius:7px;color:#204b3d;white-space:nowrap}\n#app.library #productView::before{content:\"\";width:13px;height:14px;border:1.5px solid currentColor;border-radius:2px;background:linear-gradient(currentColor,currentColor) center 69%/9px 1.5px no-repeat,linear-gradient(currentColor,currentColor) 2px 90%/5px 1px no-repeat}\n#app.library #productView[aria-pressed=false]:hover{background:#dfede3}\n#app.library #productView[aria-pressed=true] {background:#25493d;color:white}\n#collectionInfo,.workHint{font:13px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;color:#59665d}\n#collectionInfo{margin:0 0 14px}\n#workArea{margin:8px 0 13px}\n#workArea .workHint{margin-top:6px}\n#app .workButtons{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n#app .workButtons button,#app.library .webMeta .placement button{border:1px solid #bccac1;border-radius:7px;color:#214d3e;background:#fafbf8;min-height:38px;font:600 13px/1.2 system-ui;padding:7px 4px}\n#app .workButtons button:enabled:hover,#app.library .webMeta .placement button:enabled:hover{background:#edf3ed}\n#app .workButtons button[aria-pressed=true],#app.library .webMeta .placement button[aria-pressed=true]{background:#25493d;color:white;border-color:#25493d}\n#app.library #grid.productGrid {display:grid;grid-template-columns:repeat(auto-fill,minmax(264px,1fr));gap:22px 15px;align-items:stretch}\n#app.library #grid.productGrid:after{display:none}\n#app.library #grid article.webCard{border:1px solid #e1ded5;border-radius:10px;overflow:hidden;background:#fffefa;display:flex;flex-direction:column;min-width:0;max-width:none}\n#app.library #grid .webCard .photo{aspect-ratio:4/5;background:#efede7}\n#app.library #grid .webCard .webMeta{padding:12px;display:flex;flex-direction:column;gap:9px;flex:1}\n#app.library #grid .webCard{align-self:stretch}\n@supports (grid-template-rows:subgrid){\n #app.library #grid.productGrid article.webCard:not(:has(.restore)){\n  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid;grid-row:span 3;row-gap:0\n }\n}\n#app .productHeading{display:flex;flex-direction:column;gap:6px;padding:12px;justify-content:space-between}\n#app .productHeading .productName{font:600 16px/1.3 system-ui;color:#243931;text-decoration:none;overflow-wrap:anywhere}\n#app .productHeading a.productName:hover{text-decoration:underline}\n#app .webMeta .productDetail{font:13px/1.4 system-ui;color:#6f6b61;margin-bottom:auto;overflow-wrap:anywhere}\n#app .productHeading p{font:600 12px/1.25 system-ui;color:#426555;margin:0}\n#app .webMeta .placement{display:grid;grid-template-columns:1fr .65fr 1fr;gap:4px;margin:0}\n#app.library #grid .webCard:has(.productTrack) .photo{touch-action:pan-y pinch-zoom}\n#app .webMeta .productStrip{display:flex;gap:4px;min-width:0;align-items:center}\n#app .webMeta .productTrack{display:flex;flex:1;min-width:0;gap:4px;container-type:inline-size;justify-content:safe center;scroll-snap-type:x mandatory;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}\n#app .webMeta .productTrack::-webkit-scrollbar{display:none}\n#app .webMeta .productStrip button{box-sizing:border-box;flex:0 0 44px;height:54px;min-width:0;padding:2px;border-radius:6px;background:transparent;border:2px solid transparent}\n#app .webMeta .productStrip button.miniNav{flex-basis:32px;font:500 24px/1 system-ui;background:#f3f3ee;color:#284a3c;height:46px}\n#app.library .webMeta .productTrack button{scroll-snap-align:start}\n#app .webMeta .productStrip button:focus-visible{outline:2px solid #397c66;outline-offset:-2px}\n#app .webMeta .productStrip button[aria-pressed=true]{border-color:#25493d}\n#app .webMeta .productStrip img{display:block;width:100%;height:100%;object-fit:contain;border-radius:2px}\n#app.library #grid .webCard .imageTools{opacity:1;visibility:visible}\n#app.library #grid .webCard .decisionBadge{bottom:52px}\n@media(max-width:1010px){\n #app.library .lists{flex-wrap:nowrap}\n #app.library .viewBar{gap:4px}\n #app.library #groupFilter{flex-wrap:wrap;max-width:100%;gap:2px}\n #app.library #groupFilter button,#app.library #productView{padding:7px 9px;font-size:13px}\n}\n@media(max-width:760px){\n #app.library .top{gap:4px;flex-wrap:wrap}\n #app.library #status{font-size:11px}\n #mainReviewer{margin-right:1px;font-size:11px;padding:3px 6px}\n #app.library #grid.productGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 7px}\n #app.library #grid .webCard .webMeta{padding:8px;gap:6px}\n #app .productHeading{padding:9px;gap:4px}\n #app .productHeading .productName{font-size:14px}\n #app .webMeta .productDetail,#app .productHeading p{font-size:12px}\n #app.library #grid .webCard .decisionBadge{bottom:6px}\n #app.library #grid .webCard .frame{margin-bottom:48px}\n #app.library #grid .webCard .frame .imageTools{padding:0 3px}\n #app.library #grid .webCard .pick button{font-size:14px;padding:1px}\n #app.library #grid .webCard .mobileLabel{font-size:11px}\n #app.library .webMeta .placement{display:flex;flex-wrap:wrap}\n #app.library .webMeta .placement button{flex:1 auto;padding:4px;font-size:12px}\n #app.library .webMeta .workButtons{grid-template-columns:1fr;gap:4px}\n #app.library .webMeta .productStrip,#app.library .webMeta .productTrack{gap:2px}\n #app.library .webMeta .productStrip button{flex-basis:39px;height:47px;padding:1px}\n #app.library .webMeta .productStrip button.miniNav{flex-basis:29px}\n #app.library #viewCount{width:100%;margin:4px 0}\n}\n@media(max-width:365px){#app.library #grid.productGrid{grid-template-columns:minmax(0,1fr)}#mainReviewer{margin-left:0}}\n#app .workButtons button[aria-pressed=true]:enabled:hover,#app.library .webMeta .placement button[aria-pressed=true]:enabled:hover{color:white;background:#194132}\n#app.library .viewBar #groupFilter{order:0}\n#app.library .viewBar #productView{order:-1;margin-right:4px}\n#app.library .viewBar #viewCount{order:2}\n#app.library .lists{flex-wrap:nowrap;overflow:auto;scrollbar-width:thin}\n#app.library #grid .webCard .decisionBadge{max-width:calc(100% - 18px);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}\n#app.library .webMeta .placement button:disabled{opacity:.62}\n@media(max-width:760px){\n #app.library .viewBar{gap:2px;margin-bottom:7px}\n #app.library .viewBar #productView{gap:4px;margin-right:1px}\n #app.library .viewBar #groupFilter{display:contents}\n #app.library .viewBar button:is(#productView,[data-group]){font-size:12px;min-height:36px;padding:7px 6px}\n #app.library .viewBar #viewCount{font-size:12px}\n #app.library #grid .webCard .decisionBadge{white-space:normal}\n}\n@media(max-width:355px){#app.library .viewBar button:is(#productView,[data-group]){font-size:11px;padding:6px 4px}}\n@media(max-width:355px){#app.library #productView::before{display:none}}\n\n/* Fit whole photos between the two arrows, including at two-column phone widths. */\n#app.library .webMeta .productStrip .productTrack{gap:3px}\n#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 3px)/2)}\n@container(min-width:114px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 6px)/3)}}\n@container(min-width:161px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 9px)/4)}}\n@container(min-width:202px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 12px)/5)}}\n@container(min-width:246px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 15px)/6)}}\n#app #zoom :is(#prev,#next):disabled{opacity:.28;cursor:default}\n";document.head.append(css)}

@@ -397,7 +397,18 @@ const pager=(()=>{
   groups=lists;
   mount(false)
  }
- return {render,next}
+ // A product's cover is a view choice only. Keep the filters and other cards intact.
+ function changeProduct(card,list,x){
+  if(!card.isConnected||card.dataset.code===x.code)return;
+  studio.remember(list,x);
+  const old=card.querySelector('.photo img'),next=makeFrame(list,x);
+  snapshots.set(next,{list,state:signature(x)});
+  thumbnails?.unobserve(old);
+  card.replaceWith(next);
+  load(next.querySelector('.photo img'));
+  return next
+ }
+ return {render,next,changeProduct}
 })();
 
 function makeFrame(list,x){
@@ -482,7 +493,11 @@ function draw(){
  $('grid').classList.toggle('productGrid',studio.products);
  const rooms=grouped.filter(a=>a.length>1).length;
  $('viewCount').textContent=items.length+' kare'+(studio.products?' · '+grouped.length+' kart':rooms?' · '+rooms+' çok açılı mekân':'');
+ // A set photo can belong to several products. Keep the exact card that opened it.
  view=studio.products?items:grouped.flat();
+ if(studio.products&&dlg.open&&activeProduct){
+  view=grouped.find(list=>list.product===activeProduct)||[]
+ }
  for(const k of modes){
   $(k).setAttribute('aria-pressed',String(k===mode));
   const modeName=({covers:'Kapaklar',banners:'Bannerlar',homes:'Gerçek ev',pending:wowPage?'Benimkiler':'Bekleyen',keep:'Kalsın',all:'Tümü',notes:'Notlar',reviewWow:'✦ WOW'})[k];
@@ -522,9 +537,14 @@ function showOthers(){
   box.append(p)
  }
 }
-function zoom(x,focus=false,checked=false){
+let activeProduct='';
+function zoom(x,focus=false,checked=false,productList){
  if(!checked&&current&&(!revisions.canLeave()||library&&!lib.allowLeave()))return;
  gridFeedback.hide();
+ if(productList?.product&&studio.products){
+  activeProduct=productList.product;
+  view=productList
+ }
  current=x;$('pos').textContent=(view.indexOf(x)+1)+' / '+view.length;
  if(library){lib.open(x);album.modal(x)}else if(lucea)coverPicker.modal(x);
  photos.open(x);$('big').alt=lucea?x.title+' · '+x.desc:x.title;$('label').textContent=x.title;
@@ -578,7 +598,13 @@ dlg.onclose=()=>{
  revisions.close();
  photos.close();
  if(library)lib.close();
- current=null;draw()
+ const key=activeProduct;
+ activeProduct='';
+ current=null;draw();
+ if(key){
+  const card=[...$('grid').children].find(el=>el.dataset.groupKey===key);
+  if(card&&!card.contains(document.activeElement))card.querySelector('.photo')?.focus({preventScroll:true})
+ }
 };
 dlg.onkeydown=e=>{
  if(dlg.classList.contains('showInfo')||e.target.matches('textarea,input')||revisions.editing()||e.altKey||e.metaKey||e.ctrlKey)return;
