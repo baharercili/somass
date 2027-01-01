@@ -2,7 +2,7 @@
 const api='https://somass-secim.createandgotr.chatgpt.site/api/';
 const params=new URLSearchParams(location.search);
 // Preserve saved links (including searches and product-card mode) without reloading.
-if(params.get('koleksiyon')==='Fotoğraf arşivi'){
+if(['Fotoğraf arşivi','Web styling'].includes(params.get('koleksiyon'))){
  params.delete('koleksiyon');
  history.replaceState(history.state,'',location.pathname+(params.size?'?'+params:'')+location.hash)
 }
@@ -903,7 +903,7 @@ async function start(){
   return
  }
  const files=readGallery('boyutlar').catch(()=>({}));
- const sourcePages=new Map([['Tekil ürünler','soloList'],['SOFF onaylı','soffList'],['Web styling','webList']]);
+ const sourcePages=new Map([['Tekil ürünler','soloList'],['SOFF onaylı','soffList']]);
  $(!tab&&sourcePages.has(params.get('koleksiyon'))?sourcePages.get(params.get('koleksiyon')):dropped?'droppedList':tab==='gun'?'dayList':tab==='stil'?'styledList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
  if(lucea){
   $('pageTitle').textContent='Lucea';
