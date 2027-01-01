@@ -1,5 +1,31 @@
 [
  {
+  "code": "L2065",
+  "title": "Shizen · Viking · Avila 150",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Shizen",
+   "Viking",
+   "Avila",
+   "Seri 186"
+  ],
+  "tags": [
+   "Sabbia 1200 · Stilize",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-koyu-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese?variant=68441087279377",
+   "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+  ],
+  "desc": "Sabbia 1200 · Stilize",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2064",
   "title": "Fluted Konsol 160 cm | Koyu Meşe",
   "roomParent": "L2063",
