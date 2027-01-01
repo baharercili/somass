@@ -1,5 +1,29 @@
 [
  {
+  "code": "L1987",
+  "title": "Shizen bank · Çantasız",
+  "roomParent": "L1701",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Shizen",
+   "Revize",
+   "Seri 108"
+  ],
+  "tags": [
+   "Stilize",
+   "Shizen",
+   "Natürel meşe",
+   "Revize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-bank-naturel-mese"
+  ],
+  "desc": "Natürel meşe · L1701 antre · Bölge revizesi",
+  "w": 895,
+  "h": 1120
+ },
+ {
   "code": "L1979",
   "title": "Avila ve Viking · Antre",
   "series": "Stilize",
@@ -3653,6 +3677,29 @@
   "desc": "Koyu meşe · Kapalı 180 cm · 4 Luna · Oliva 1019 · Cut Out 158 cm · Özel kombin · Yemek odası",
   "w": 928,
   "h": 1152
+ },
+ {
+  "code": "L8034",
+  "title": "Henlow ilaveli masa · Tabla ve ayak birleşimi",
+  "roomParent": "L1822",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Henlow",
+   "Seri 107"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1986a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-180-235-cm-koyu-mese"
+  ],
+  "desc": "Seri 107 · L1986a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
  },
  {
   "code": "L8016",
