@@ -2,8 +2,10 @@
 const api='https://somass-secim.createandgotr.chatgpt.site/api/';
 const params=new URLSearchParams(location.search);
 // Preserve saved links (including searches and product-card mode) without reloading.
-if(['Fotoğraf arşivi','Web styling'].includes(params.get('koleksiyon'))){
- params.delete('koleksiyon');
+const retiredSource=['Fotoğraf arşivi','Web styling','SOFF onaylı'].includes(params.get('koleksiyon'));
+if(retiredSource||params.get('sekme')==='stil'){
+ if(retiredSource)params.delete('koleksiyon');
+ if(params.get('sekme')==='stil')params.delete('sekme');
  history.replaceState(history.state,'',location.pathname+(params.size?'?'+params:'')+location.hash)
 }
 if(params.get('koleksiyon')==='Rötuş'){
@@ -12,7 +14,7 @@ if(params.get('koleksiyon')==='Rötuş'){
  params.set('durum','tumu');
  history.replaceState(history.state,'',location.pathname+'?'+params+location.hash)
 }
-const tab=params.get('sekme'), dropped=tab==='elenen'||tab==='gitsinler', section=tab==='stil'?'Stilize':tab==='gun'?'Gün ışığı':'';
+const tab=params.get('sekme'), dropped=tab==='elenen'||tab==='gitsinler', section=tab==='gun'?'Gün ışığı':'';
 const lucea=false,inspiration=false,auditPage=false,library=true;
 let synced=false;
 const wowPage=params.get('sekme')==='wow';
@@ -167,7 +169,7 @@ const mine=code=>records.get(code)||{choice:'',note:'',version:0};
 const others=code=>[...(shared.get(code)?.values()||[])].filter(r=>r.person!==person);
 function choices(code){
  const me=mine(code),rows=others(code);
- if(me.choice||me.note||me.wow||me.tasks?.y||me.tasks?.k)rows.unshift({...me,person});
+ if(me.choice||me.note||me.wow||studio.hasTasks(me))rows.unshift({...me,person});
  return rows
 }
 function storageMessage(){
@@ -196,7 +198,7 @@ function storeRow(row){
  }
  if(!shared.has(row.code))shared.set(row.code,new Map());
  const m=shared.get(row.code);
- if(row.choice||row.note||row.wow||row.tasks?.y||row.tasks?.k)m.set(row.person,row);else m.delete(row.person)
+ if(row.choice||row.note||row.wow||studio.hasTasks(row))m.set(row.person,row);else m.delete(row.person)
 }
 async function refresh(){
  if(loading||document.hidden&&synced||!data.length)return;
@@ -903,8 +905,7 @@ async function start(){
   return
  }
  const files=readGallery('boyutlar').catch(()=>({}));
- const sourcePages=new Map([['Tekil ürünler','soloList'],['SOFF onaylı','soffList']]);
- $(!tab&&sourcePages.has(params.get('koleksiyon'))?sourcePages.get(params.get('koleksiyon')):dropped?'droppedList':tab==='gun'?'dayList':tab==='stil'?'styledList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
+ $(!tab&&params.get('koleksiyon')==='Tekil ürünler'?'soloList':dropped?'droppedList':tab==='gun'?'dayList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
  if(lucea){
   $('pageTitle').textContent='Lucea';
   document.title='Lucea · '+({renk:'Renkler',katalog:'Renk ve model kataloğu',takimlar:'Sehpa takımları'})[gallery];
