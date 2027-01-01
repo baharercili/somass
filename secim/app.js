@@ -351,7 +351,8 @@ const pager=(()=>{
    const list=groups[i],x=list.product?studio.face(list):library?album.face(list):list[0];
    const old=existing.get(list.product||x.code),snapshot=snapshots.get(old);
    const state=library?signature(x):'';
-   if(library&&snapshot&&snapshot.state===state&&snapshot.list.length===list.length&&
+   // One product can show different photos with identical review states.
+   if(library&&snapshot&&old.dataset.code===x.code&&snapshot.state===state&&snapshot.list.length===list.length&&
     list.every((item,index)=>item===snapshot.list[index])){
     existing.delete(list.product||x.code);
     cards.push(old);
