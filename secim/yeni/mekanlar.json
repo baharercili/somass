@@ -1,5 +1,77 @@
 [
  {
+  "code": "L1994",
+  "title": "Modesto · Ayna menteşesi ve iç bölmeler",
+  "roomParent": "L1993",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Modesto",
+   "Seri 115"
+  ],
+  "tags": [
+   "Stilize",
+   "Makyaj masası",
+   "Koyu meşe",
+   "Ek açılar"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-makyaj-masasi-puf-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Aynalı kapağın altındaki düzenleyici",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L1993",
+  "title": "Modesto makyaj masası ve puf",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Modesto",
+   "Seri 114"
+  ],
+  "tags": [
+   "Stilize",
+   "Makyaj masası",
+   "Puf",
+   "Koyu meşe",
+   "Yeşil"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-makyaj-masasi-puf-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Yeşil puf · Açık ayna",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L1992",
+  "title": "Diamond ilaveli masa · Pencere tarafındaki tabla köşesi",
+  "roomParent": "L1935",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Diamond",
+   "Seri 113"
+  ],
+  "tags": [
+   "Stilize",
+   "Natürel meşe",
+   "Diamond",
+   "Ek açılar"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Kapalı 180 × 100 cm · L1935 yemek odası",
+  "w": 895,
+  "h": 1120
+ },
+ {
   "code": "L1991",
   "title": "Ruben · Sırt kaydı ve döşeme",
   "roomParent": "L1935",
