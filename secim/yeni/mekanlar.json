@@ -1,5 +1,149 @@
 [
  {
+  "code": "L1991",
+  "title": "Ruben · Sırt kaydı ve döşeme",
+  "roomParent": "L1935",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Ruben",
+   "Seri 112"
+  ],
+  "tags": [
+   "Stilize",
+   "Natürel meşe",
+   "Ruben",
+   "Antracite 1032",
+   "Ek açılar"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/ruben-sandalye-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Durable Velvet Antracite 1032 · L1935 yemek odası",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L1936",
+  "title": "Cut Out geniş konsol · İç düzen",
+  "roomParent": "L1935",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Cut Out",
+   "Seri 63"
+  ],
+  "tags": [
+   "Natürel meşe · 185 cm",
+   "Ek açılar",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 185 cm · L1935 ek açısı",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L1935",
+  "title": "Diamond ilaveli · Ruben ve Cut Out",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Ruben",
+   "Cut Out",
+   "Seri 63"
+  ],
+  "tags": [
+   "Natürel meşe · 180 cm · 6 Ruben · Antracite 1032 · Cut Out 185 cm",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-naturel-mese",
+   "https://so-mass.com/products/ruben-sandalye-naturel-mese",
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 180 cm · 6 Ruben · Antracite 1032 · Cut Out 185 cm · Yemek odası",
+  "w": 928,
+  "h": 1152
+ },
+ {
+  "code": "L8006",
+  "title": "Ruben sandalye · Oturum köşesi",
+  "roomParent": "L1935",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Ruben",
+   "Seri 64"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1938a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/ruben-sandalye-naturel-mese",
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Seri 64 · L1938a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8005",
+  "title": "Diamond ilaveli masa · Ayak bağlantısı",
+  "roomParent": "L1935",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Diamond",
+   "Seri 64"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1937a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-naturel-mese"
+  ],
+  "desc": "Seri 64 · L1937a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
+  "code": "L8004",
+  "title": "Cut Out geniş konsol · İç düzen",
+  "roomParent": "L1935",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Cut Out",
+   "Seri 63"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1936a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Seri 63 · L1936a · Rötuş için orijinal",
+  "w": 928,
+  "h": 1152,
+  "retouch": true
+ },
+ {
   "code": "L1989",
   "title": "Shizen büyük kahve masası · Koyu meşe",
   "series": "Tekil ürün",
@@ -1268,125 +1412,6 @@
    "https://so-mass.com/products/noah-6-cekmeceli-sifonyer-koyu-mese"
   ],
   "desc": "Seri 43 · L1834b · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L1936",
-  "title": "Cut Out geniş konsol · İç düzen",
-  "roomParent": "L1935",
-  "series": "Tekil ürün",
-  "family": [
-   "Tekil ürünler",
-   "Ek açılar",
-   "Cut Out",
-   "Seri 63"
-  ],
-  "tags": [
-   "Natürel meşe · 185 cm",
-   "Ek açılar",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
-  ],
-  "desc": "Natürel meşe · 185 cm · L1935 ek açısı",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L1935",
-  "title": "Diamond ilaveli · Ruben ve Cut Out",
-  "series": "Stilize",
-  "family": [
-   "Takımlar",
-   "Yemek odası",
-   "Diamond",
-   "Ruben",
-   "Cut Out",
-   "Seri 63"
-  ],
-  "tags": [
-   "Natürel meşe · 180 cm · 6 Ruben · Antracite 1032 · Cut Out 185 cm",
-   "Yemek odası",
-   "Stilize"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-naturel-mese",
-   "https://so-mass.com/products/ruben-sandalye-naturel-mese",
-   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
-  ],
-  "desc": "Natürel meşe · 180 cm · 6 Ruben · Antracite 1032 · Cut Out 185 cm · Yemek odası",
-  "w": 928,
-  "h": 1152
- },
- {
-  "code": "L8006",
-  "title": "Ruben sandalye · Oturum köşesi",
-  "roomParent": "L1935",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Ruben",
-   "Seri 64"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1938a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/ruben-sandalye-naturel-mese",
-   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
-  ],
-  "desc": "Seri 64 · L1938a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L8005",
-  "title": "Diamond ilaveli masa · Ayak bağlantısı",
-  "roomParent": "L1935",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Diamond",
-   "Seri 64"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1937a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-180-cm-naturel-mese"
-  ],
-  "desc": "Seri 64 · L1937a · Rötuş için orijinal",
-  "w": 928,
-  "h": 1152,
-  "retouch": true
- },
- {
-  "code": "L8004",
-  "title": "Cut Out geniş konsol · İç düzen",
-  "roomParent": "L1935",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Cut Out",
-   "Seri 63"
-  ],
-  "tags": [
-   "Rötuş",
-   "L1936a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
-  ],
-  "desc": "Seri 63 · L1936a · Rötuş için orijinal",
   "w": 928,
   "h": 1152,
   "retouch": true
