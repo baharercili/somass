@@ -1,5 +1,29 @@
 [
  {
+  "code": "L2010",
+  "title": "Orden · Kapak içleri ve çekmeceler",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Orden",
+   "Seri 131"
+  ],
+  "tags": [
+   "Stilize",
+   "Koyu meşe",
+   "Kiler dolabı",
+   "Ek açılar"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/orden-kiler-dolabi-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Kiler dolabı",
+  "w": 895,
+  "h": 1120,
+  "legacyRoomParent": "L1684"
+ },
+ {
   "code": "L2008",
   "title": "Noah · Gardırobun iç düzeni",
   "series": "Tekil ürün",
@@ -4156,6 +4180,33 @@
   "desc": "Natürel meşe · 150 cm ve 87 × 145 cm · Özel kombin · Salon",
   "w": 928,
   "h": 1152
+ },
+ {
+  "code": "L8042",
+  "title": "Avila ve Shizen · Çıtalı kitaplıklı yaşam alanı",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Oturma odası",
+   "Avila",
+   "Shizen",
+   "Seri 130"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2009a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-150-cm-naturel-mese",
+   "https://so-mass.com/products/avila-citali-kitaplik-naturel-mese",
+   "https://so-mass.com/products/avila-berjer-naturel-mese?variant=68538022265105",
+   "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-naturel-mese",
+   "https://so-mass.com/products/shizen-yan-sehpa-naturel-mese"
+  ],
+  "desc": "Seri 130 · L2009a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
  },
  {
   "code": "L8040",
