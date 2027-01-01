@@ -4618,6 +4618,29 @@
   "legacyRoomParent": "L0275"
  },
  {
+  "code": "L8057",
+  "title": "Hiera · Karyola ve iki komodin",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yatak odası",
+   "Hiera",
+   "Seri 157"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2036a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-karyola-koyu-mese",
+   "https://so-mass.com/products/hiera-komodin-koyu-mese"
+  ],
+  "desc": "Seri 157 · L2036a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
+ },
+ {
   "code": "L8053",
   "title": "Watkins · Karyola ve iki komodin",
   "series": "Rötuş",
