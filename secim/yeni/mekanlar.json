@@ -1,5 +1,50 @@
 [
  {
+  "code": "L2083",
+  "title": "Hiera 6 Çekmeceli Şifonyer | Koyu Meşe",
+  "series": "Stilize",
+  "family": [
+   "Tekil ürünler",
+   "Şifonyer",
+   "Hiera",
+   "Seri 204"
+  ],
+  "tags": [
+   "145 × 42 × 87 cm · Koyu Meşe",
+   "Şifonyer",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-6-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "145 × 42 × 87 cm · Koyu Meşe",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L8063",
+  "title": "Hiera 6 Çekmeceli Şifonyer | Koyu Meşe · İç detay",
+  "roomParent": "L2083",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Şifonyer",
+   "Hiera",
+   "Seri 205"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2084a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-6-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Seri 205 · L2084a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
+ },
+ {
   "code": "L2081",
   "title": "Hiera komodin · Çekmece detayı",
   "roomParent": "L2080",
