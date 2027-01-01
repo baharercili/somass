@@ -1,8 +1,31 @@
 [
  {
+  "code": "L1989",
+  "title": "Shizen büyük kahve masası · Koyu meşe",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Shizen",
+   "Seri 110"
+  ],
+  "tags": [
+   "Stilize",
+   "Koyu meşe",
+   "Shizen",
+   "Ek açılar"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-koyu-mese"
+  ],
+  "desc": "87 × 145 cm · Tabla, ayak ve alt raf birleşimi",
+  "w": 895,
+  "h": 1120,
+  "legacyRoomParent": "L1809"
+ },
+ {
   "code": "L1987",
   "title": "Shizen bank · Çantasız",
-  "roomParent": "L1701",
   "series": "Tekil ürün",
   "family": [
    "Tekil ürünler",
@@ -21,7 +44,8 @@
   ],
   "desc": "Natürel meşe · L1701 antre · Bölge revizesi",
   "w": 895,
-  "h": 1120
+  "h": 1120,
+  "legacyRoomParent": "L1701"
  },
  {
   "code": "L1979",
@@ -3770,6 +3794,32 @@
   "desc": "Natürel meşe · 150 cm ve 87 × 145 cm · Özel kombin · Salon",
   "w": 928,
   "h": 1152
+ },
+ {
+  "code": "L8035",
+  "title": "Diamond ilaveli masa, Viking ve Avila 198",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yemek odası",
+   "Diamond",
+   "Viking",
+   "Avila",
+   "Seri 109"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1988a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-192-cm-koyu-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese?variant=68441086689553",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
+  ],
+  "desc": "Seri 109 · L1988a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
  },
  {
   "code": "L8031",

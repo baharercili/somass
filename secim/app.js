@@ -753,6 +753,10 @@ async function recentShots(){
    if(!/^L\d{4}$/.test(p.code)||!Number.isSafeInteger(w)||w<=0||!Number.isSafeInteger(h)||h<=0||
     !Array.isArray(p.family)||!Array.isArray(p.tags)||typeof p.title!=='string')throw Error();
    const file=p.code+'.jpg';
+   if(p.legacyRoomParent && !p.roomParent && /^L[0-9]{4}$/.test(p.legacyRoomParent) && Number(p.legacyRoomParent.slice(1))<=1817){
+    p.roomParent=p.legacyRoomParent;
+    delete p.legacyRoomParent;
+   }
    return {photo:{...p,recentSource:true,deviceOnly:!verifiedCodes.has(p.code),src:'kucuk/'+file,proof:'kiyas/'+file,
     family:[...new Set(p.retouch?p.family:['Yeni çekimler',...p.family])]},size:{w,h,url:'tam/'+file}}
   });
