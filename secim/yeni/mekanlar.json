@@ -345,6 +345,29 @@
   "h": 1120
  },
  {
+  "code": "L8054",
+  "title": "Avila 150 · Açık konsolun iç düzeni",
+  "roomParent": "L1979",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Avila",
+   "Seri 153"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2032a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Seri 153 · L2032a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
+ },
+ {
   "code": "L8051",
   "title": "Avila 150 · Açık konsolun iç düzeni",
   "roomParent": "L1979",
@@ -4523,6 +4546,29 @@
   "desc": "Natürel meşe · 150 cm ve 87 × 145 cm · Özel kombin · Salon",
   "w": 928,
   "h": 1152
+ },
+ {
+  "code": "L8053",
+  "title": "Watkins · Karyola ve iki komodin",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yatak odası",
+   "Watkins",
+   "Seri 152"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2031a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-4-cekmeceli-naturel-mese?variant=68475646378257",
+   "https://so-mass.com/products/watkins-komodin-naturel-mese"
+  ],
+  "desc": "Seri 152 · L2031a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
  },
  {
   "code": "L8050",
