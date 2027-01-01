@@ -1,5 +1,52 @@
 [
  {
+  "code": "L2033",
+  "title": "Avila · TV ünitesi ve çıtalı kitaplık",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam alanı",
+   "Avila",
+   "Seri 154"
+  ],
+  "tags": [
+   "Stilize",
+   "Natürel meşe",
+   "TV ünitesi",
+   "Kitaplık"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-180-cm-naturel-mese",
+   "https://so-mass.com/products/avila-citali-kitaplik-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 180 cm · Özel ikili",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L8055",
+  "title": "Avila 180 · TV ünitesinin içi",
+  "roomParent": "L2033",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Avila",
+   "Seri 155"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2034a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-180-cm-naturel-mese"
+  ],
+  "desc": "Seri 155 · L2034a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
+ },
+ {
   "code": "L2030",
   "title": "Avila 198 · Açık konsol",
   "roomParent": "L2029",
