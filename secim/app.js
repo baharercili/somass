@@ -486,6 +486,7 @@ function draw(){
   if(lists.banners)lists.banners=bannerPicker.list(lists.all);
   if(lists.covers)lists.covers=lists.all.filter(coverPicker.selected)
  }
+ if(studio.task()==='k')studio.checkLists(lists);
  const items=lists[mode];
  if(!wowPage&&!revisionPage)album.summary(items);
  if(revisionPage)$('summary').textContent=items.length+' fotoğraf · '+items.reduce((n,x)=>n+revisions.get(x).marks.length,0)+' işaretli bölge';
@@ -515,6 +516,11 @@ function draw(){
  if(library)$('empty').textContent='Bu filtrelere uygun kayıt bulunamadı.';
  if(dropped&&!base.length)$('empty').textContent='Henüz elenen kare yok.';
  if(studio.task()&&!base.length)$('empty').textContent='Bekleyen talep yok.';
+ if(studio.task()==='k'){
+  if(!base.length)$('empty').textContent='Henüz kontrol için işaretlenen fotoğraf yok.';
+  else if(all.length&&mode==='pending')$('empty').textContent='Bekleyen kontrol yok. Sonuçları “Kontrol edildi” bölümünde görebilirsin.';
+  else if(all.length&&mode==='reviewed')$('empty').textContent='Henüz sonuçlanan kontrol yok.';
+ }
  if(revisionPage&&!base.length)$('empty').textContent='Henüz revize edilecek fotoğraf yok. Fotoğrafı açıp “Revize edilecek” düğmesine dokun veya bir bölgeye not ekle.';
  if(wowPage)$('empty').textContent=q||f||mode!=='all'?'Bu filtreye uygun WOW seçimi yok.':'Henüz öncelikli kare yok. Styling seçiminde fotoğrafın sol üstündeki ✦ WOW düğmesine dokun.';
  if(mode==='banners'&&!view.length)$('empty').textContent=bannerPicker.ready()?'Bu görünümde banner yok. Fotoğrafı açıp “Banner” düğmesiyle ekleyebilirsin.':'Bannerlar yükleniyor…';
@@ -938,6 +944,8 @@ async function start(){
   $('summary').textContent='Instagram, ana sayfa ve blog için en çok WOW alan kareler önce gelir.';
   $('wowIntro').textContent='WOW verdiğin çekimler burada toplanır.';
  }
+ // A completed result belongs to one photo, even if several share a room.
+ if(tab==='kontrol'&&!params.has('grup'))params.set('grup','kareler');
  if(library){lib.init();studio.init()}
  if(dropped){$('pending').hidden=true;$('keep').hidden=true}
  for(const id of ['tools','modes','undo'])$(id).hidden=false;

@@ -316,6 +316,7 @@ const album=(()=>{
   if(x.deviceOnly)tags.push('Bu cihaz');
   if(studio.has(x,'y'))tags.push('Yeniden üret');
   if(studio.has(x,'k'))tags.push('Kontrol et');
+  else if(studio.marked(x)&&studio.task()!=='k')tags.push('Kontrol edildi');
   if(v.conflict)tags.push('Oylar farklı');
   else if(v.keep)tags.push('✓');
   else if(v.blocked)tags.push('×');
@@ -326,7 +327,7 @@ const album=(()=>{
    const badge=node('span','decisionBadge',tags.join(' · '));
    if(v.conflict)badge.classList.add('conflicting');
    else if(v.blocked)badge.classList.add('rejected');
-   if(!x.deviceOnly&&!v.conflict&&!notes&&!r.requested&&vote.querySelector('[aria-pressed=true]'))badge.classList.add('repeatChoice');
+   if(!x.deviceOnly&&!v.conflict&&!notes&&!r.requested&&!studio.marked(x)&&!studio.has(x,'y')&&vote.querySelector('[aria-pressed=true]'))badge.classList.add('repeatChoice');
    frame.append(badge)
   }
   if(list.length>1){
@@ -355,6 +356,7 @@ const album=(()=>{
   const restore=el.querySelector('.restore'),site=el.querySelector('.placement,.localReview');
   el.replaceChildren(frame);
   if(list.product)studio.productCard(el,x,list,site);
+  studio.checkCaption(el,x);
   if(restore)el.append(restore);
  }
 
@@ -405,10 +407,14 @@ const studio=(()=>{
  const id=(c,t,v)=>c+'-'+t+'-'+v;
  const pending=(r,c,t)=>r.tasks?.[t]&&!complete[id(c,t,r.tasks[t])];
  const has=(x,t)=>choices(x.code).some(r=>pending(r,x.code,t));
- const sig=x=>Object.keys(labels).map(t=>[!!pending(mine(x.code),x.code,t),has(x,t),mine(x.code).tasks?.[t]]).join('/');
+ // The shared mark belongs to the photo. A result ends the work, not the mark.
+ const marked=x=>choices(x.code).some(r=>r.tasks?.k);
+ const results=(x,t)=>[...new Set(choices(x.code).map(r=>complete[id(x.code,t,r.tasks?.[t])]).filter(Boolean))];
+ const sig=x=>Object.keys(labels).map(t=>[!!pending(mine(x.code),x.code,t),has(x,t),mine(x.code).tasks?.[t],results(x,t).map(r=>r.sonuc)]).join('/');
  const task=()=>tab==='yeniden'?'y':tab==='kontrol'?'k':'';
  const newShot=x=>x.recentSource&&!x.retouch;
  function inView(x){
+  if(task()==='k')return marked(x);
   if(task())return has(x,task());
   if(dropped)return stats(x).blocked;
   if(revisionPage)return revisions.get(x).requested;
@@ -424,9 +430,10 @@ const studio=(()=>{
   const box=document.createElement('div');box.className='workButtons'+(compact?' smaller':'');
   for(const t of ['y','k']){
    const b=document.createElement('button'),me=mine(x.code),on=!!pending(me,x.code,t);
-   b.type='button';b.dataset.job=t;b.textContent=(on?'✓ ':'')+labels[t];
+   const checked=t==='k'&&!on&&!!complete[id(x.code,t,me.tasks?.[t])];
+   b.type='button';b.dataset.job=t;b.textContent=checked?'Tekrar kontrol et':(on?'✓ ':'')+labels[t];
    b.setAttribute('aria-pressed',String(on));
-   b.setAttribute('aria-label',x.code+' · '+labels[t]);
+   b.setAttribute('aria-label',x.code+' · '+(checked?'Tekrar kontrol et':labels[t]));
    b.title=on?'Talebimi geri al':t==='y'?'Aslı koru ve yeni bir çekim iste':'Katalogla karşılaştırılmasını iste';
    b.onclick=()=>{
     const row=mine(x.code),tasks={...row.tasks};
@@ -454,13 +461,49 @@ const studio=(()=>{
   p.textContent=text.length?text.join(' · ')+' — '+(x.deviceOnly?'Bu cihazda, ortak kayıt bekleniyor':busy?(failed?'Bağlantı bekliyor':'Kaydediliyor…'):'Ortak sırada'):'Talepler ortak listeye eklenir. Asıl görsel korunur.';
   box.append(p);
   for(const t of ['y','k']){
-   const ids=new Set(choices(x.code).map(r=>id(x.code,t,r.tasks?.[t])));
-   for(const key of ids){
-    const done=complete[key];if(!done)continue;
-    const info=document.createElement('p');info.textContent=labels[t]+' · '+done.sonuc;
-    if(done.kod){const a=document.createElement('a');a.href='./?kod='+done.kod;a.textContent=' '+done.kod+' →';info.append(a)}
+   for(const done of results(x,t)){
+    const info=document.createElement('p');info.className='jobResult';info.textContent=(t==='k'?'Kontrol sonucu':labels[t])+' · '+done.sonuc;
+    if(done.kod&&done.kod!==x.code){const a=document.createElement('a');a.href='./?kod='+done.kod;a.textContent=' '+done.kod+' →';info.append(a)}
     box.append(info)
    }
+  }
+ }
+ function checkCaption(el,x){
+  if(task()!=='k')return;
+  const box=document.createElement('div'),label=document.createElement('strong');
+  const waiting=has(x,'k');
+  box.className='checkCaption';
+  label.textContent=x.code+' · '+(waiting?'Kontrol bekliyor':'Kontrol edildi');
+  if(waiting)label.className='awaiting';
+  box.append(label);
+  for(const done of results(x,'k')){
+   const note=document.createElement('p');note.textContent=done.sonuc;
+   box.append(note)
+  }
+  (el.querySelector('.webMeta')||el).append(box)
+ }
+ const checkModes={all:'Tümü',pending:'Bekleyen',reviewed:'Kontrol edildi'};
+ function checkTabs(){
+  const bar=document.createElement('div');bar.id='checkTabs';
+  bar.setAttribute('role','group');bar.setAttribute('aria-label','Kontrol durumu');
+  for(const [key,label] of Object.entries(checkModes)){
+   const b=document.createElement('button');b.type='button';b.dataset.check=key;
+   b.setAttribute('aria-controls','grid');b.textContent=label;
+   b.onclick=()=>{mode=key;reset()};
+   bar.append(b)
+  }
+  $('pending').hidden=true;
+  $('collectionInfo').before(bar)
+ }
+ function checkLists(lists){
+  const waiting=lists.all.filter(x=>has(x,'k'));
+  lists.pending=waiting;
+  const open=new Set(waiting);
+  lists.reviewed=lists.all.filter(x=>!open.has(x));
+  for(const b of $('checkTabs').children){
+   const key=b.dataset.check;
+   b.textContent=checkModes[key]+' '+lists[key].length;
+   b.setAttribute('aria-pressed',String(mode===key))
   }
  }
  let products=new URLSearchParams(location.search).get('grup')==='urun';
@@ -605,6 +648,7 @@ const studio=(()=>{
   options();restoreFamily();
   toggleProducts(products);
   const tip=document.createElement('div');tip.id='collectionInfo';tip.setAttribute('role','status');$('grid').before(tip);
+  if(task()==='k')checkTabs();
   const help=document.createElement('span');help.id='mainReviewer';help.textContent=primary()?'Ana tarayıcı':'Ortak galeri';
   help.title='Ana tarayıcının Kalsın ve Gitsin kararları öncelikli. Diğer oylar korunur.';$('status').before(help);
   const chosen=document.querySelector('.lists [aria-current=page]');
@@ -615,18 +659,19 @@ const studio=(()=>{
   const count=shots.filter(x=>!stats(x).blocked).length;
   $('retouchList').textContent='Rötuş '+ret.length;
   $('revisionList').textContent='Revize edilecek'+(revisions.ready?' '+active.length:'');
-  for(const [n,t] of [['kontrol','k'],['yeniden','y']])$(n+'List').textContent=labels[t]+' '+all.filter(x=>has(x,t)).length;
+  $('kontrolList').textContent=labels.k+' '+all.filter(marked).length;
+  $('yenidenList').textContent=labels.y+' '+all.filter(x=>has(x,'y')).length;
   const hint=$('collectionInfo'),f=source();
   const archived=active.filter(x=>x.retouch).length;
   let line='';
   if(f==='Yeni çekimler')line=shots.length+' çekim · '+count+' seçimde · '+(shots.length-count)+' Gitsinler’de. Rötuşlar ayrı listede.';
   if(f==='Rötuş')line='Üretimde hata bulunan orijinaller. '+(revisions.ready?archived+' açık · '+(ret.length-archived)+' tamamlandı.':'');
   if(revisionPage&&revisions.ready)line=archived+' rötuş · '+(active.length-archived)+' diğer revize. Bitirilen işlerin notları korunur.';
-  if(task())line=task()==='y'?'Yeni çekim talepleri. Orijinal kareler korunur.':'Ürün ve katalog karşılaştırması bekleyen kareler.';
+  if(task())line=task()==='y'?'Yeni çekim talepleri. Orijinal kareler korunur.':'Kontrol sonuçlarını fotoğrafların altında görebilirsin.';
   if(products)line+=(line?'  ·  ':'')+'Eklensin, seçili kareyi site için işaretler. Mağazada yayımlamaz.';
   hint.textContent=line;hint.hidden=!line
  }
- return {primary,mainPerson,options,source,collectionNames,decode,encode,sig,has,task,newShot,inView,visibleSource,byTime,updateModal,group,face,remember,reveal,productCard,init,counters,get products(){return products}}
+ return {primary,mainPerson,options,source,collectionNames,decode,encode,sig,has,task,newShot,inView,visibleSource,byTime,updateModal,group,face,remember,reveal,productCard,init,counters,checkLists,checkCaption,marked,get products(){return products}}
 })();
 
-{const css=document.createElement("style");css.textContent="#mainReviewer {font:600 12px system-ui;color:#335d4e;padding:4px 10px;border-radius:20px;background:#e8ede7;margin-left:auto;margin-right:9px;white-space:nowrap}\n#app.library .lists{flex-wrap:wrap;gap:1px 17px}\n#app.library .lists a {white-space:nowrap}\n#app.library .viewBar{justify-content:flex-start;gap:5px}\n#app.library #viewCount{margin-left:auto}\n#app.library #productView {display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:7px 13px;font-size:14px;font-weight:650;border:1px solid #82a295;min-height:38px;background:#edf4ef;border-radius:7px;color:#204b3d;white-space:nowrap}\n#app.library #productView::before{content:\"\";width:13px;height:14px;border:1.5px solid currentColor;border-radius:2px;background:linear-gradient(currentColor,currentColor) center 69%/9px 1.5px no-repeat,linear-gradient(currentColor,currentColor) 2px 90%/5px 1px no-repeat}\n#app.library #productView[aria-pressed=false]:hover{background:#dfede3}\n#app.library #productView[aria-pressed=true] {background:#25493d;color:white}\n#collectionInfo,.workHint{font:13px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;color:#59665d}\n#collectionInfo{margin:0 0 14px}\n#workArea{margin:8px 0 13px}\n#workArea .workHint{margin-top:6px}\n#app .workButtons{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n#app .workButtons button,#app.library .webMeta .placement button{border:1px solid #bccac1;border-radius:7px;color:#214d3e;background:#fafbf8;min-height:38px;font:600 13px/1.2 system-ui;padding:7px 4px}\n#app .workButtons button:enabled:hover,#app.library .webMeta .placement button:enabled:hover{background:#edf3ed}\n#app .workButtons button[aria-pressed=true],#app.library .webMeta .placement button[aria-pressed=true]{background:#25493d;color:white;border-color:#25493d}\n#app.library #grid.productGrid {display:grid;grid-template-columns:repeat(auto-fill,minmax(264px,1fr));gap:22px 15px;align-items:stretch}\n#app.library #grid.productGrid:after{display:none}\n#app.library #grid article.webCard{border:1px solid #e1ded5;border-radius:10px;overflow:hidden;background:#fffefa;display:flex;flex-direction:column;min-width:0;max-width:none}\n#app.library #grid .webCard .photo{aspect-ratio:4/5;background:#efede7}\n#app.library #grid .webCard .webMeta{padding:12px;display:flex;flex-direction:column;gap:9px;flex:1}\n#app.library #grid .webCard{align-self:stretch}\n@supports (grid-template-rows:subgrid){\n #app.library #grid.productGrid article.webCard:not(:has(.restore)){\n  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid;grid-row:span 3;row-gap:0\n }\n}\n#app .productHeading{display:flex;flex-direction:column;gap:6px;padding:12px;justify-content:space-between}\n#app .productHeading .productName{font:600 16px/1.3 system-ui;color:#243931;text-decoration:none;overflow-wrap:anywhere}\n#app .productHeading a.productName:hover{text-decoration:underline}\n#app .webMeta .productDetail{font:13px/1.4 system-ui;color:#6f6b61;margin-bottom:auto;overflow-wrap:anywhere}\n#app .productHeading p{font:600 12px/1.25 system-ui;color:#426555;margin:0}\n#app .webMeta .placement{display:grid;grid-template-columns:1fr .65fr 1fr;gap:4px;margin:0}\n#app.library #grid .webCard:has(.productTrack) .photo{touch-action:pan-y pinch-zoom}\n#app .webMeta .productStrip{display:flex;gap:4px;min-width:0;align-items:center}\n#app .webMeta .productTrack{display:flex;flex:1;min-width:0;gap:4px;container-type:inline-size;justify-content:safe center;scroll-snap-type:x mandatory;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}\n#app .webMeta .productTrack::-webkit-scrollbar{display:none}\n#app .webMeta .productStrip button{box-sizing:border-box;flex:0 0 44px;height:54px;min-width:0;padding:2px;border-radius:6px;background:transparent;border:2px solid transparent}\n#app .webMeta .productStrip button.miniNav{flex-basis:32px;font:500 24px/1 system-ui;background:#f3f3ee;color:#284a3c;height:46px}\n#app.library .webMeta .productTrack button{scroll-snap-align:start}\n#app .webMeta .productStrip button:focus-visible{outline:2px solid #397c66;outline-offset:-2px}\n#app .webMeta .productStrip button[aria-pressed=true]{border-color:#25493d}\n#app .webMeta .productStrip img{display:block;width:100%;height:100%;object-fit:contain;border-radius:2px}\n#app.library #grid .webCard .imageTools{opacity:1;visibility:visible}\n#app.library #grid .webCard .decisionBadge{bottom:52px}\n@media(max-width:1010px){\n #app.library .lists{flex-wrap:nowrap}\n #app.library .viewBar{gap:4px}\n #app.library #groupFilter{flex-wrap:wrap;max-width:100%;gap:2px}\n #app.library #groupFilter button,#app.library #productView{padding:7px 9px;font-size:13px}\n}\n@media(max-width:760px){\n #app.library .top{gap:4px;flex-wrap:wrap}\n #app.library #status{font-size:11px}\n #mainReviewer{margin-right:1px;font-size:11px;padding:3px 6px}\n #app.library #grid.productGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 7px}\n #app.library #grid .webCard .webMeta{padding:8px;gap:6px}\n #app .productHeading{padding:9px;gap:4px}\n #app .productHeading .productName{font-size:14px}\n #app .webMeta .productDetail,#app .productHeading p{font-size:12px}\n #app.library #grid .webCard .decisionBadge{bottom:6px}\n #app.library #grid .webCard .frame{margin-bottom:48px}\n #app.library #grid .webCard .frame .imageTools{padding:0 3px}\n #app.library #grid .webCard .pick button{font-size:14px;padding:1px}\n #app.library #grid .webCard .mobileLabel{font-size:11px}\n #app.library .webMeta .placement{display:flex;flex-wrap:wrap}\n #app.library .webMeta .placement button{flex:1 auto;padding:4px;font-size:12px}\n #app.library .webMeta .workButtons{grid-template-columns:1fr;gap:4px}\n #app.library .webMeta .productStrip,#app.library .webMeta .productTrack{gap:2px}\n #app.library .webMeta .productStrip button{flex-basis:39px;height:47px;padding:1px}\n #app.library .webMeta .productStrip button.miniNav{flex-basis:29px}\n #app.library #viewCount{width:100%;margin:4px 0}\n}\n@media(max-width:365px){#app.library #grid.productGrid{grid-template-columns:minmax(0,1fr)}#mainReviewer{margin-left:0}}\n#app .workButtons button[aria-pressed=true]:enabled:hover,#app.library .webMeta .placement button[aria-pressed=true]:enabled:hover{color:white;background:#194132}\n#app.library .viewBar #groupFilter{order:0}\n#app.library .viewBar #productView{order:-1;margin-right:4px}\n#app.library .viewBar #viewCount{order:2}\n#app.library .lists{flex-wrap:nowrap;overflow:auto;scrollbar-width:thin}\n#app.library #grid .webCard .decisionBadge{max-width:calc(100% - 18px);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}\n#app.library .webMeta .placement button:disabled{opacity:.62}\n@media(max-width:760px){\n #app.library .viewBar{gap:2px;margin-bottom:7px}\n #app.library .viewBar #productView{gap:4px;margin-right:1px}\n #app.library .viewBar #groupFilter{display:contents}\n #app.library .viewBar button:is(#productView,[data-group]){font-size:12px;min-height:36px;padding:7px 6px}\n #app.library .viewBar #viewCount{font-size:12px}\n #app.library #grid .webCard .decisionBadge{white-space:normal}\n}\n@media(max-width:355px){#app.library .viewBar button:is(#productView,[data-group]){font-size:11px;padding:6px 4px}}\n@media(max-width:355px){#app.library #productView::before{display:none}}\n\n/* Fit whole photos between the two arrows, including at two-column phone widths. */\n#app.library .webMeta .productStrip .productTrack{gap:3px}\n#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 3px)/2)}\n@container(min-width:114px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 6px)/3)}}\n@container(min-width:161px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 9px)/4)}}\n@container(min-width:202px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 12px)/5)}}\n@container(min-width:246px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 15px)/6)}}\n#app #zoom :is(#prev,#next):disabled{opacity:.28;cursor:default}\n";document.head.append(css)}
+{const css=document.createElement("style");css.textContent="#mainReviewer {font:600 12px system-ui;color:#335d4e;padding:4px 10px;border-radius:20px;background:#e8ede7;margin-left:auto;margin-right:9px;white-space:nowrap}\n#app.library .lists{flex-wrap:wrap;gap:1px 17px}\n#app.library .lists a {white-space:nowrap}\n#app.library .viewBar{justify-content:flex-start;gap:5px}\n#app.library #viewCount{margin-left:auto}\n#app.library #productView {display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:7px 13px;font-size:14px;font-weight:650;border:1px solid #82a295;min-height:38px;background:#edf4ef;border-radius:7px;color:#204b3d;white-space:nowrap}\n#app.library #productView::before{content:\"\";width:13px;height:14px;border:1.5px solid currentColor;border-radius:2px;background:linear-gradient(currentColor,currentColor) center 69%/9px 1.5px no-repeat,linear-gradient(currentColor,currentColor) 2px 90%/5px 1px no-repeat}\n#app.library #productView[aria-pressed=false]:hover{background:#dfede3}\n#app.library #productView[aria-pressed=true] {background:#25493d;color:white}\n#collectionInfo,.workHint{font:13px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;color:#59665d}\n#collectionInfo{margin:0 0 14px}\n#workArea{margin:8px 0 13px}\n#workArea .workHint{margin-top:6px}\n#app .workButtons{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n#app .workButtons button,#app.library .webMeta .placement button{border:1px solid #bccac1;border-radius:7px;color:#214d3e;background:#fafbf8;min-height:38px;font:600 13px/1.2 system-ui;padding:7px 4px}\n#app .workButtons button:enabled:hover,#app.library .webMeta .placement button:enabled:hover{background:#edf3ed}\n#app .workButtons button[aria-pressed=true],#app.library .webMeta .placement button[aria-pressed=true]{background:#25493d;color:white;border-color:#25493d}\n#app.library #grid.productGrid {display:grid;grid-template-columns:repeat(auto-fill,minmax(264px,1fr));gap:22px 15px;align-items:stretch}\n#app.library #grid.productGrid:after{display:none}\n#app.library #grid article.webCard{border:1px solid #e1ded5;border-radius:10px;overflow:hidden;background:#fffefa;display:flex;flex-direction:column;min-width:0;max-width:none}\n#app.library #grid .webCard .photo{aspect-ratio:4/5;background:#efede7}\n#app.library #grid .webCard .webMeta{padding:12px;display:flex;flex-direction:column;gap:9px;flex:1}\n#app.library #grid .webCard{align-self:stretch}\n@supports (grid-template-rows:subgrid){\n #app.library #grid.productGrid article.webCard:not(:has(.restore)){\n  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid;grid-row:span 3;row-gap:0\n }\n}\n#app .productHeading{display:flex;flex-direction:column;gap:6px;padding:12px;justify-content:space-between}\n#app .productHeading .productName{font:600 16px/1.3 system-ui;color:#243931;text-decoration:none;overflow-wrap:anywhere}\n#app .productHeading a.productName:hover{text-decoration:underline}\n#app .webMeta .productDetail{font:13px/1.4 system-ui;color:#6f6b61;margin-bottom:auto;overflow-wrap:anywhere}\n#app .productHeading p{font:600 12px/1.25 system-ui;color:#426555;margin:0}\n#app .webMeta .placement{display:grid;grid-template-columns:1fr .65fr 1fr;gap:4px;margin:0}\n#app.library #grid .webCard:has(.productTrack) .photo{touch-action:pan-y pinch-zoom}\n#app .webMeta .productStrip{display:flex;gap:4px;min-width:0;align-items:center}\n#app .webMeta .productTrack{display:flex;flex:1;min-width:0;gap:4px;container-type:inline-size;justify-content:safe center;scroll-snap-type:x mandatory;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}\n#app .webMeta .productTrack::-webkit-scrollbar{display:none}\n#app .webMeta .productStrip button{box-sizing:border-box;flex:0 0 44px;height:54px;min-width:0;padding:2px;border-radius:6px;background:transparent;border:2px solid transparent}\n#app .webMeta .productStrip button.miniNav{flex-basis:32px;font:500 24px/1 system-ui;background:#f3f3ee;color:#284a3c;height:46px}\n#app.library .webMeta .productTrack button{scroll-snap-align:start}\n#app .webMeta .productStrip button:focus-visible{outline:2px solid #397c66;outline-offset:-2px}\n#app .webMeta .productStrip button[aria-pressed=true]{border-color:#25493d}\n#app .webMeta .productStrip img{display:block;width:100%;height:100%;object-fit:contain;border-radius:2px}\n#app.library #grid .webCard .imageTools{opacity:1;visibility:visible}\n#app.library #grid .webCard .decisionBadge{bottom:52px}\n@media(max-width:1010px){\n #app.library .lists{flex-wrap:nowrap}\n #app.library .viewBar{gap:4px}\n #app.library #groupFilter{flex-wrap:wrap;max-width:100%;gap:2px}\n #app.library #groupFilter button,#app.library #productView{padding:7px 9px;font-size:13px}\n}\n@media(max-width:760px){\n #app.library .top{gap:4px;flex-wrap:wrap}\n #app.library #status{font-size:11px}\n #mainReviewer{margin-right:1px;font-size:11px;padding:3px 6px}\n #app.library #grid.productGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 7px}\n #app.library #grid .webCard .webMeta{padding:8px;gap:6px}\n #app .productHeading{padding:9px;gap:4px}\n #app .productHeading .productName{font-size:14px}\n #app .webMeta .productDetail,#app .productHeading p{font-size:12px}\n #app.library #grid .webCard .decisionBadge{bottom:6px}\n #app.library #grid .webCard .frame{margin-bottom:48px}\n #app.library #grid .webCard .frame .imageTools{padding:0 3px}\n #app.library #grid .webCard .pick button{font-size:14px;padding:1px}\n #app.library #grid .webCard .mobileLabel{font-size:11px}\n #app.library .webMeta .placement{display:flex;flex-wrap:wrap}\n #app.library .webMeta .placement button{flex:1 auto;padding:4px;font-size:12px}\n #app.library .webMeta .workButtons{grid-template-columns:1fr;gap:4px}\n #app.library .webMeta .productStrip,#app.library .webMeta .productTrack{gap:2px}\n #app.library .webMeta .productStrip button{flex-basis:39px;height:47px;padding:1px}\n #app.library .webMeta .productStrip button.miniNav{flex-basis:29px}\n #app.library #viewCount{width:100%;margin:4px 0}\n}\n@media(max-width:365px){#app.library #grid.productGrid{grid-template-columns:minmax(0,1fr)}#mainReviewer{margin-left:0}}\n#app .workButtons button[aria-pressed=true]:enabled:hover,#app.library .webMeta .placement button[aria-pressed=true]:enabled:hover{color:white;background:#194132}\n#app.library .viewBar #groupFilter{order:0}\n#app.library .viewBar #productView{order:-1;margin-right:4px}\n#app.library .viewBar #viewCount{order:2}\n#app.library .lists{flex-wrap:nowrap;overflow:auto;scrollbar-width:thin}\n#app.library #grid .webCard .decisionBadge{max-width:calc(100% - 18px);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}\n#app.library .webMeta .placement button:disabled{opacity:.62}\n@media(max-width:760px){\n #app.library .viewBar{gap:2px;margin-bottom:7px}\n #app.library .viewBar #productView{gap:4px;margin-right:1px}\n #app.library .viewBar #groupFilter{display:contents}\n #app.library .viewBar button:is(#productView,[data-group]){font-size:12px;min-height:36px;padding:7px 6px}\n #app.library .viewBar #viewCount{font-size:12px}\n #app.library #grid .webCard .decisionBadge{white-space:normal}\n}\n@media(max-width:355px){#app.library .viewBar button:is(#productView,[data-group]){font-size:11px;padding:6px 4px}}\n@media(max-width:355px){#app.library #productView::before{display:none}}\n\n/* Fit whole photos between the two arrows, including at two-column phone widths. */\n#app.library .webMeta .productStrip .productTrack{gap:3px}\n#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 3px)/2)}\n@container(min-width:114px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 6px)/3)}}\n@container(min-width:161px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 9px)/4)}}\n@container(min-width:202px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 12px)/5)}}\n@container(min-width:246px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 15px)/6)}}\n#app #zoom :is(#prev,#next):disabled{opacity:.28;cursor:default}\n#checkTabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 9px}\n#checkTabs button{background:transparent;border:1px solid #becdc4;border-radius:8px;padding:7px 13px;color:#244a3d;font-size:14px;min-height:40px;white-space:nowrap}\n#checkTabs button[aria-pressed=true]{background:#25493d;border-color:#25493d;color:#fff}\n#app.library #grid .checkCaption{display:block;margin:10px 0 18px;color:#423f37;font:14px/1.48 system-ui;overflow-wrap:anywhere;text-align:left}\n#app.library #grid .checkCaption strong{display:block;color:#235443;font:650 13px/1.4 system-ui}\n#app.library #grid .checkCaption strong.awaiting{color:#80501e}\n#app.library #grid .checkCaption p{margin:6px 0 0}\n#app.library #grid .webMeta .checkCaption{margin:5px 0 0;padding-top:9px;border-top:1px solid #deded5}\n#workArea .jobResult{color:#234939;background:#eaf0eb;padding:10px 12px;font-size:14px;line-height:1.5;border-radius:8px}\n@media(max-width:600px){\n #checkTabs{gap:4px}\n #checkTabs button{font-size:12px;padding:5px 7px;flex:1 1 auto;min-height:42px}\n #app.library #grid .checkCaption{font-size:13px;margin:6px 3px 14px}\n #app.library #grid .checkCaption strong{font-size:12px}\n}\n";document.head.append(css)}
