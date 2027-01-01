@@ -1,4 +1,230 @@
 'use strict';
+// Store only ordered photo codes. Review state, room covers and the storefront stay independent.
+const cardOrder=(()=>{
+ const saved=new Map();
+ const pref='somass:product-sort:1';
+ let fetching,loaded=false,lastRead=0,sort,dialog;
+ const el=(tag,cls,text)=>{
+  const node=document.createElement(tag);
+  if(cls)node.className=cls;
+  if(text)node.textContent=text;
+  if(tag==='button')node.type='button';
+  return node
+ };
+ const valid=row=>typeof row?.product==='string'&&Number.isSafeInteger(row.version)&&row.version>0&&
+  Array.isArray(row.codes)&&row.codes.every(c=>typeof c==='string')&&new Set(row.codes).size===row.codes.length;
+ function accept(row){
+  if((saved.get(row.product)?.version||0)>=row.version)return false;
+  saved.set(row.product,row);return true
+ }
+ async function sync(){
+  if(fetching)return fetching;
+  fetching=(async()=>{
+   try{
+    const res=await fetch(api+'sira',{cache:'no-store',signal:AbortSignal.timeout(10000)});
+    if(!res.ok)throw Error();
+    const {rows}=await res.json();
+    if(!Array.isArray(rows)||!rows.every(valid))throw Error();
+    let changed=false;
+    for(const row of rows)if(accept(row))changed=true;
+    lastRead=Date.now();loaded=true;
+    if(changed&&synced&&studio.products&&!dlg.open)draw();
+    return true
+   }catch{return false}
+  })();
+  try{return await fetching}finally{fetching=null}
+ }
+ function toggle(on){
+  if(!sort){
+   sort=el('select');sort.id='cardSort';
+   sort.setAttribute('aria-label','Ürün kartlarını sırala');
+   sort.append(new Option('En yeni kare','new'),new Option('Ürün adı · A–Z','name'),new Option('Ürün adı · Z–A','reverse'),new Option('En çok fotoğraf','count'));
+   try{sort.value=localStorage.getItem(pref)||'new'}catch{}
+   if(sort.selectedIndex<0)sort.value='new';
+   sort.onchange=()=>{try{localStorage.setItem(pref,sort.value)}catch{}reset()};
+   $('viewCount').before(sort);
+   const refresh=()=>{
+    if(studio.products&&!document.hidden&&!dialog&&!dlg.open&&Date.now()-lastRead>12000)sync()
+   };
+   document.addEventListener('visibilitychange',refresh);
+   setInterval(refresh,20000)
+  }
+  sort.hidden=!on;
+  if(on)sync()
+ }
+ const compare=new Intl.Collator('tr',{numeric:true,sensitivity:'base'});
+ function sortCards(cards,name){
+  if(sort?.value==='count')cards.sort((a,b)=>b.length-a.length);
+  if(['name','reverse'].includes(sort?.value)){
+   const sign=sort.value==='name'?1:-1;
+   cards.sort((a,b)=>sign*compare.compare(name(a.product,a[0]),name(b.product,b[0])))
+  }
+  return cards
+ }
+ function apply(list){
+  const row=saved.get(list.product);
+  if(!row||list.length<2)return list;
+  const rank=new Map(row.codes.map((code,i)=>[code,i]));
+  list.sort((a,b)=>(rank.get(a.code)??Infinity)-(rank.get(b.code)??Infinity));
+  return list
+ }
+ // Reordering a filtered subset must never erase or shuffle the hidden photos.
+ function merge(product,codes){
+  const visible=new Set(codes);
+  const all=new Set(saved.get(product)?.codes);
+  for(const x of data.filter(x=>studio.urls(x).includes(product)).sort(studio.byTime))all.add(x.code);
+  for(const c of codes)all.add(c);
+  let i=0;
+  return [...all].map(c=>visible.has(c)?codes[i++]:c)
+ }
+ function button(body,card,list,name){
+  const b=el('button','sortPhotos','Fotoğrafları sırala');
+  b.setAttribute('aria-haspopup','dialog');
+  b.setAttribute('aria-label',name+' · Fotoğrafları sırala');
+  b.onclick=()=>open(card,list,name);
+  body.append(b)
+ }
+ function open(card,list,name){
+  if(dialog)return;
+  const product=list.product;
+  const box=dialog=el('dialog');box.id='photoOrder';box.setAttribute('aria-labelledby','orderTitle');
+  const title=el('h2','','Fotoğrafları sırala');title.id='orderTitle';
+  const header=el('div','orderHead');
+  const hint=el('p','','Fotoğrafı sürükle veya taşıma düğmelerini kullan. İlk kare kartta önde görünür.');
+  header.append(title,el('strong','orderName',name),hint);
+  const rail=el('ol','orderRows');
+  const status=el('p','orderStatus','Ortak sıra yükleniyor…');status.role='status';
+  const buttons=el('div','orderActions');
+  const cancel=el('button','cancelOrder','Vazgeç'),save=el('button','main saveOrder','Sırayı kaydet');
+  save.disabled=true;
+  buttons.append(cancel,save);
+  const foot=el('div','orderFoot');foot.append(status,buttons);
+  box.append(header,rail,foot);document.body.append(box);
+  let items=[],original=[],version=0,busy=false,drag=null;
+  box.oncancel=e=>{if(busy)e.preventDefault()};
+  box.onclose=()=>{box.remove();dialog=null};
+  cancel.onclick=()=>box.close();
+  box.showModal();
+  const action=(label,cls,fn)=>{
+   const b=el('button',cls,label);
+   b.onclick=fn;
+   return b
+  };
+  function update(){
+   const changed=items.some((x,i)=>x!==original[i]);
+   save.disabled=busy||!changed;
+   for(const [i,row] of [...rail.children].entries()){
+    row.querySelector('.position').textContent=String(i+1);
+    row.querySelector('.first').disabled=row.querySelector('.earlier').disabled=busy||i===0;
+    row.querySelector('.later').disabled=busy||i===items.length-1;
+    row.querySelector('.first').textContent=i?'Başa al':'İlk kare'
+   }
+  }
+  function move(row,to,focus){
+   const from=[...rail.children].indexOf(row);
+   if(busy||from<0||to===from||to<0||to>=items.length)return;
+   items.splice(to,0,...items.splice(from,1));
+   rail.insertBefore(row,rail.children[to+(to>from?1:0)]||null);
+   update();
+   const target=row.querySelector('.'+focus);
+   (target?.disabled?row:target||row).focus({preventScroll:true});
+   row.scrollIntoView({block:'nearest'});
+   status.textContent=items[to].code+' · '+(to+1)+'. sırada. Kaydedince herkes görecek.'
+  }
+  function paint(){
+   const a=[...list];a.product=product;
+   items=apply(a);original=[...items];version=saved.get(product)?.version||0;
+   rail.replaceChildren();
+   for(const x of items){
+    const row=el('li','orderRow');row.tabIndex=-1;row.dataset.code=x.code;
+    const handle=el('span','dragHandle');
+    handle.title='Sürükleyerek taşı';
+    const img=new Image();img.alt=x.code;img.src=x.src;img.loading='lazy';img.draggable=false;
+    handle.append(el('span','position'),img);
+    const index=()=>items.indexOf(x);
+    const group=el('div','moveButtons');
+    group.append(action('Başa al','first',()=>move(row,0,'first')),action('Öne','earlier',()=>move(row,index()-1,'earlier')),action('Geri','later',()=>move(row,index()+1,'later')));
+    for(const b of group.children)b.setAttribute('aria-label',x.code+' · '+b.textContent);
+    row.append(handle,el('span','orderCode',x.code),group);
+    rail.append(row);
+    handle.onpointerdown=e=>{
+     if(busy||drag||!e.isPrimary||e.button!==0)return;
+     drag={row,from:index(),to:index(),y:e.clientY};
+     handle.setPointerCapture(e.pointerId);
+     row.classList.add('moving')
+    };
+    handle.onpointermove=e=>{
+     if(drag?.row!==row||!e.isPrimary)return;
+     if(Math.abs(e.clientY-drag.y)<6)return;
+     const bounds=rail.getBoundingClientRect();
+     if(e.clientY<bounds.top+30)rail.scrollTop-=15;
+     if(e.clientY>bounds.bottom-30)rail.scrollTop+=15;
+     const hit=document.elementFromPoint(e.clientX,Math.min(bounds.bottom-1,Math.max(bounds.top+1,e.clientY)))?.closest('.orderRow');
+     if(!hit||!rail.contains(hit))return;
+     drag.to=[...rail.children].indexOf(hit);
+     for(const r of rail.children)r.classList.remove('dropBefore','dropAfter');
+     if(drag.to!==drag.from)hit.classList.add(drag.to<drag.from?'dropBefore':'dropAfter')
+    };
+    handle.onpointerup=handle.onlostpointercapture=handle.onpointercancel=e=>{
+     if(drag?.row!==row)return;
+     const to=drag.to;drag=null;
+     for(const r of rail.children)r.classList.remove('moving','dropBefore','dropAfter');
+     if(e.type==='pointerup')move(row,to,'dragHandle')
+    }
+   }
+   update();
+   status.textContent='Sıralama bu ürün için herkesle paylaşılır.'
+  }
+  async function read(){
+   save.disabled=true;
+   const ok=await sync();
+   if(!box.open)return;
+   if(!ok&&!loaded){
+    status.textContent='Ortak sıralama alınamadı. Bağlantını kontrol et.';
+    save.textContent='Yeniden dene';save.disabled=false;save.onclick=read;return
+   }
+   save.textContent='Sırayı kaydet';save.onclick=submit;
+   paint()
+  }
+  async function submit(){
+   if(busy||save.disabled)return;
+   busy=true;cancel.disabled=true;update();
+   const codes=merge(product,items.map(x=>x.code));
+   status.textContent='Ortak sıra kaydediliyor…';
+   try{
+    const res=await fetch(api+'sira',{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},
+      body:JSON.stringify({product,version,codes}),signal:AbortSignal.timeout(15000)});
+    if(res.status===409){
+     await sync();
+     status.textContent='Bu kartın sırası başka bir yerde değişti. Yeni sırayı yükleyip tekrar düzenle.';
+     save.textContent='Yeni sırayı yükle';save.onclick=read;return
+    }
+    if(!res.ok)throw Error();
+    const row=await res.json();
+    if(!valid(row)||row.product!==product||row.version!==version+1||row.codes.join()!==codes.join())throw Error();
+    accept(row)
+   }catch{
+    status.textContent='Sıra doğrulanamadı. Düzenlemen açık kaldı, tekrar kaydedebilirsin.';return
+   }finally{
+    busy=false;cancel.disabled=false;update()
+   }
+   const find=()=>[...$('grid').children].find(c=>c.dataset.groupKey===product);
+   const top=find()?.getBoundingClientRect().top;
+   studio.remember(list,items[0]);
+   box.close();draw();
+   const next=find(),b=next?.querySelector('.sortPhotos');
+   if(next&&top!==undefined)window.scrollBy(0,next.getBoundingClientRect().top-top);
+   if(b){
+    b.focus({preventScroll:true});b.textContent='Sıra kaydedildi';
+    setTimeout(()=>{b.textContent='Fotoğrafları sırala'},2100)
+   }
+  }
+  read()
+ }
+ return {button,apply,toggle,sortCards}
+})();
+
+'use strict';
 const album=(()=>{
  const selected=new Map(),places=new Map(),busy=new Set();
  let fetching=false,ready=false,syncError='',saveError='';
@@ -62,7 +288,7 @@ const album=(()=>{
  }
  const accepted=x=>stats(x).keep;
  function visible(x){
-  if(revisionPage)return revisions.get(x).requested;
+  if(revisionPage)return studio.inView(x);
   if(dropped)return stats(x).blocked;
   if(stats(x).blocked)return false;
   return inspiration||x.fromStyle||!x.fromPrompt||accepted(x)
@@ -320,7 +546,8 @@ const album=(()=>{
   if(v.conflict)tags.push('Oylar farklı');
   else if(v.keep)tags.push('✓');
   else if(v.blocked)tags.push('×');
-  if(r.requested)tags.push('Revize');else if(x.retouch)tags.push('Rötuş');
+  if(r.requested)tags.push('Revize');
+  else if(revisionPage)tags.push(studio.revisionOpen(x)?'Açık':'Tamamlandı');
   const notes=revisions.notes(x).length;
   if(notes)tags.push(notes+' not');
   if(tags.length){
@@ -417,12 +644,57 @@ const studio=(()=>{
   if(task()==='k')return marked(x);
   if(task())return has(x,task());
   if(dropped)return stats(x).blocked;
-  if(revisionPage)return revisions.get(x).requested;
-  if(source()==='Rötuş')return !!x.retouch;
+  if(revisionPage){
+   const r=revisions.get(x);
+   return !!(x.retouch||r.requested||r.wasRequested||r.marks.length)
+  }
   return !x.retouch&&album.visible(x)
  }
  function visibleSource(x){
   const f=source();return !f||(f==='Yeni çekimler'?newShot(x):x.family.includes(f))
+ }
+ const revisionModes={acik:'Açık',biten:'Tamamlanan',tumu:'Tümü'};
+ let statusFilter='acik';
+ function revisionOpen(x){
+  const r=revisions.get(x);
+  // Imported originals can arrive just before their first shared mark.
+  return !!(r.requested||(x.retouch&&!r.version))
+ }
+ function revisionControls(){
+  const value=params.get('durum');
+  if(Object.hasOwn(revisionModes,value))statusFilter=value;
+  else if(params.has('kod'))statusFilter='tumu';
+  const bar=document.createElement('div');
+  bar.id='revisionTabs';bar.setAttribute('role','group');bar.setAttribute('aria-label','Revize durumu');
+  for(const [v,label] of Object.entries(revisionModes)){
+   const b=document.createElement('button');
+   b.type='button';b.textContent=label;b.dataset.status=v;b.setAttribute('aria-controls','grid');
+   b.onclick=()=>{
+    statusFilter=v;
+    const url=new URL(location.href);
+    url.searchParams.set('durum',v);
+    history.replaceState(history.state,'',url);
+    reset()
+   };
+   bar.append(b)
+  }
+  $('collectionInfo').before(bar)
+ }
+ let resultSize=0;
+ function revisionFilter(items){
+  const acik=[],biten=[];
+  for(const x of items)(revisionOpen(x)?acik:biten).push(x);
+  const groups={acik,biten,tumu:items};
+  for(const b of $('revisionTabs').children){
+   const key=b.dataset.status;
+   b.textContent=revisionModes[key]+' '+groups[key].length;
+   b.setAttribute('aria-pressed',String(statusFilter===key))
+  }
+  resultSize=items.length;
+  return groups[statusFilter]
+ }
+ function revisionEmpty(){
+  if(resultSize)$('empty').textContent=statusFilter==='acik'?'Açık revize kalmadı. Notları Tamamlanan bölümünde görebilirsin.':'Henüz tamamlanmış revize yok.'
  }
  const number=x=>Number((x.retouch?x.tags?.find(t=>/^L\d{4}[a-z]+$/.test(t))||'L0000':x.code).slice(1,5))||0;
  const byTime=(a,b)=>number(b)-number(a)||b.code.localeCompare(a.code);
@@ -521,7 +793,9 @@ const studio=(()=>{
    if(!groups.has(key)){const list=[];list.product=key;groups.set(key,list)}
    groups.get(key).push(x)
   }
-  return [...groups.values()]
+  const cards=[...groups.values()];
+  for(const list of cards)cardOrder.apply(list);
+  return cardOrder.sortCards(cards,productName)
  }
  const productName=(key,x)=>catalog[key.split('?')[0]]||(key.startsWith('ref-')?x.title:key.split('/products/')[1].split('?')[0].replaceAll('-',' ').replace(/^./,c=>c.toUpperCase()));
  function face(list){
@@ -609,6 +883,7 @@ const studio=(()=>{
    };
    swipePhoto(photo,n=>change(i+n));
    strip.append(arrow(-1),track,arrow(1));body.append(strip);
+   cardOrder.button(body,el,list,a.textContent);
    if(i)requestAnimationFrame(()=>reveal(track))
   }
   const detail=document.createElement('div');detail.className='productDetail';detail.textContent=x.desc||x.title;body.append(detail);
@@ -618,6 +893,7 @@ const studio=(()=>{
  }
  function toggleProducts(on){
   products=on;
+  cardOrder.toggle(on);
   $('productView').setAttribute('aria-pressed',String(on));
   const url=new URL(location.href);
   if(on)url.searchParams.set('grup','urun');else if(url.searchParams.get('grup')==='urun')url.searchParams.delete('grup');
@@ -637,7 +913,7 @@ const studio=(()=>{
  }
  function init(){
   addNav('yeniden',labels.y);addNav('kontrol',labels.k);
-  $('normalList').after($('droppedList'),$('retouchList'),$('revisionList'),$('kontrolList'),$('yenidenList'));
+  $('normalList').after($('droppedList'),$('revisionList'),$('kontrolList'),$('yenidenList'));
   if(task()){
    $('normalList').removeAttribute('aria-current');
    document.title='SO-MASS · '+labels[task()];$('pageTitle').textContent=labels[task()]
@@ -649,29 +925,29 @@ const studio=(()=>{
   toggleProducts(products);
   const tip=document.createElement('div');tip.id='collectionInfo';tip.setAttribute('role','status');$('grid').before(tip);
   if(task()==='k')checkTabs();
+  if(revisionPage)revisionControls();
   const help=document.createElement('span');help.id='mainReviewer';help.textContent=primary()?'Ana tarayıcı':'Ortak galeri';
   help.title='Ana tarayıcının Kalsın ve Gitsin kararları öncelikli. Diğer oylar korunur.';$('status').before(help);
   const chosen=document.querySelector('.lists [aria-current=page]');
   if(chosen)requestAnimationFrame(()=>{const bar=chosen.parentNode;if(chosen.offsetLeft-bar.offsetLeft+chosen.offsetWidth>bar.clientWidth)bar.scrollLeft=Math.max(0,chosen.offsetLeft-bar.offsetLeft-15)});
  }
  function counters(all){
-  const shots=all.filter(newShot),ret=all.filter(x=>x.retouch),active=all.filter(x=>revisions.get(x).requested);
-  const count=shots.filter(x=>!stats(x).blocked).length;
-  $('retouchList').textContent='Rötuş '+ret.length;
-  $('revisionList').textContent='Revize edilecek'+(revisions.ready?' '+active.length:'');
+  const active=all.filter(revisionOpen);
+  $('revisionList').textContent='Revize'+(revisions.ready?' '+active.length:'');
+  $('revisionList').title='Açık revizeler ve tamamlanan işler';
   $('kontrolList').textContent=labels.k+' '+all.filter(marked).length;
   $('yenidenList').textContent=labels.y+' '+all.filter(x=>has(x,'y')).length;
   const hint=$('collectionInfo'),f=source();
-  const archived=active.filter(x=>x.retouch).length;
   let line='';
-  if(f==='Yeni çekimler')line=shots.length+' çekim · '+count+' seçimde · '+(shots.length-count)+' Gitsinler’de. Rötuşlar ayrı listede.';
-  if(f==='Rötuş')line='Üretimde hata bulunan orijinaller. '+(revisions.ready?archived+' açık · '+(ret.length-archived)+' tamamlandı.':'');
-  if(revisionPage&&revisions.ready)line=archived+' rötuş · '+(active.length-archived)+' diğer revize. Bitirilen işlerin notları korunur.';
+  if(f==='Yeni çekimler'){
+   const shots=all.filter(newShot),count=shots.filter(x=>!stats(x).blocked).length;
+   line=shots.length+' çekim · '+count+' seçimde · '+(shots.length-count)+' Gitsinler’de. Rötuşlar Revize bölümünde.'
+  }
   if(task())line=task()==='y'?'Yeni çekim talepleri. Orijinal kareler korunur.':'Kontrol sonuçlarını fotoğrafların altında görebilirsin.';
   if(products)line+=(line?'  ·  ':'')+'Eklensin, seçili kareyi site için işaretler. Mağazada yayımlamaz.';
   hint.textContent=line;hint.hidden=!line
  }
- return {primary,mainPerson,options,source,collectionNames,decode,encode,sig,has,task,newShot,inView,visibleSource,byTime,updateModal,group,face,remember,reveal,productCard,init,counters,checkLists,checkCaption,marked,get products(){return products}}
+ return {revisionFilter,revisionOpen,revisionEmpty,urls,primary,mainPerson,options,source,collectionNames,decode,encode,sig,has,task,newShot,inView,visibleSource,byTime,updateModal,group,face,remember,reveal,productCard,init,counters,checkLists,checkCaption,marked,get products(){return products}}
 })();
 
-{const css=document.createElement("style");css.textContent="#mainReviewer {font:600 12px system-ui;color:#335d4e;padding:4px 10px;border-radius:20px;background:#e8ede7;margin-left:auto;margin-right:9px;white-space:nowrap}\n#app.library .lists{flex-wrap:wrap;gap:1px 17px}\n#app.library .lists a {white-space:nowrap}\n#app.library .viewBar{justify-content:flex-start;gap:5px}\n#app.library #viewCount{margin-left:auto}\n#app.library #productView {display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:7px 13px;font-size:14px;font-weight:650;border:1px solid #82a295;min-height:38px;background:#edf4ef;border-radius:7px;color:#204b3d;white-space:nowrap}\n#app.library #productView::before{content:\"\";width:13px;height:14px;border:1.5px solid currentColor;border-radius:2px;background:linear-gradient(currentColor,currentColor) center 69%/9px 1.5px no-repeat,linear-gradient(currentColor,currentColor) 2px 90%/5px 1px no-repeat}\n#app.library #productView[aria-pressed=false]:hover{background:#dfede3}\n#app.library #productView[aria-pressed=true] {background:#25493d;color:white}\n#collectionInfo,.workHint{font:13px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;color:#59665d}\n#collectionInfo{margin:0 0 14px}\n#workArea{margin:8px 0 13px}\n#workArea .workHint{margin-top:6px}\n#app .workButtons{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n#app .workButtons button,#app.library .webMeta .placement button{border:1px solid #bccac1;border-radius:7px;color:#214d3e;background:#fafbf8;min-height:38px;font:600 13px/1.2 system-ui;padding:7px 4px}\n#app .workButtons button:enabled:hover,#app.library .webMeta .placement button:enabled:hover{background:#edf3ed}\n#app .workButtons button[aria-pressed=true],#app.library .webMeta .placement button[aria-pressed=true]{background:#25493d;color:white;border-color:#25493d}\n#app.library #grid.productGrid {display:grid;grid-template-columns:repeat(auto-fill,minmax(264px,1fr));gap:22px 15px;align-items:stretch}\n#app.library #grid.productGrid:after{display:none}\n#app.library #grid article.webCard{border:1px solid #e1ded5;border-radius:10px;overflow:hidden;background:#fffefa;display:flex;flex-direction:column;min-width:0;max-width:none}\n#app.library #grid .webCard .photo{aspect-ratio:4/5;background:#efede7}\n#app.library #grid .webCard .webMeta{padding:12px;display:flex;flex-direction:column;gap:9px;flex:1}\n#app.library #grid .webCard{align-self:stretch}\n@supports (grid-template-rows:subgrid){\n #app.library #grid.productGrid article.webCard:not(:has(.restore)){\n  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid;grid-row:span 3;row-gap:0\n }\n}\n#app .productHeading{display:flex;flex-direction:column;gap:6px;padding:12px;justify-content:space-between}\n#app .productHeading .productName{font:600 16px/1.3 system-ui;color:#243931;text-decoration:none;overflow-wrap:anywhere}\n#app .productHeading a.productName:hover{text-decoration:underline}\n#app .webMeta .productDetail{font:13px/1.4 system-ui;color:#6f6b61;margin-bottom:auto;overflow-wrap:anywhere}\n#app .productHeading p{font:600 12px/1.25 system-ui;color:#426555;margin:0}\n#app .webMeta .placement{display:grid;grid-template-columns:1fr .65fr 1fr;gap:4px;margin:0}\n#app.library #grid .webCard:has(.productTrack) .photo{touch-action:pan-y pinch-zoom}\n#app .webMeta .productStrip{display:flex;gap:4px;min-width:0;align-items:center}\n#app .webMeta .productTrack{display:flex;flex:1;min-width:0;gap:4px;container-type:inline-size;justify-content:safe center;scroll-snap-type:x mandatory;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}\n#app .webMeta .productTrack::-webkit-scrollbar{display:none}\n#app .webMeta .productStrip button{box-sizing:border-box;flex:0 0 44px;height:54px;min-width:0;padding:2px;border-radius:6px;background:transparent;border:2px solid transparent}\n#app .webMeta .productStrip button.miniNav{flex-basis:32px;font:500 24px/1 system-ui;background:#f3f3ee;color:#284a3c;height:46px}\n#app.library .webMeta .productTrack button{scroll-snap-align:start}\n#app .webMeta .productStrip button:focus-visible{outline:2px solid #397c66;outline-offset:-2px}\n#app .webMeta .productStrip button[aria-pressed=true]{border-color:#25493d}\n#app .webMeta .productStrip img{display:block;width:100%;height:100%;object-fit:contain;border-radius:2px}\n#app.library #grid .webCard .imageTools{opacity:1;visibility:visible}\n#app.library #grid .webCard .decisionBadge{bottom:52px}\n@media(max-width:1010px){\n #app.library .lists{flex-wrap:nowrap}\n #app.library .viewBar{gap:4px}\n #app.library #groupFilter{flex-wrap:wrap;max-width:100%;gap:2px}\n #app.library #groupFilter button,#app.library #productView{padding:7px 9px;font-size:13px}\n}\n@media(max-width:760px){\n #app.library .top{gap:4px;flex-wrap:wrap}\n #app.library #status{font-size:11px}\n #mainReviewer{margin-right:1px;font-size:11px;padding:3px 6px}\n #app.library #grid.productGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 7px}\n #app.library #grid .webCard .webMeta{padding:8px;gap:6px}\n #app .productHeading{padding:9px;gap:4px}\n #app .productHeading .productName{font-size:14px}\n #app .webMeta .productDetail,#app .productHeading p{font-size:12px}\n #app.library #grid .webCard .decisionBadge{bottom:6px}\n #app.library #grid .webCard .frame{margin-bottom:48px}\n #app.library #grid .webCard .frame .imageTools{padding:0 3px}\n #app.library #grid .webCard .pick button{font-size:14px;padding:1px}\n #app.library #grid .webCard .mobileLabel{font-size:11px}\n #app.library .webMeta .placement{display:flex;flex-wrap:wrap}\n #app.library .webMeta .placement button{flex:1 auto;padding:4px;font-size:12px}\n #app.library .webMeta .workButtons{grid-template-columns:1fr;gap:4px}\n #app.library .webMeta .productStrip,#app.library .webMeta .productTrack{gap:2px}\n #app.library .webMeta .productStrip button{flex-basis:39px;height:47px;padding:1px}\n #app.library .webMeta .productStrip button.miniNav{flex-basis:29px}\n #app.library #viewCount{width:100%;margin:4px 0}\n}\n@media(max-width:365px){#app.library #grid.productGrid{grid-template-columns:minmax(0,1fr)}#mainReviewer{margin-left:0}}\n#app .workButtons button[aria-pressed=true]:enabled:hover,#app.library .webMeta .placement button[aria-pressed=true]:enabled:hover{color:white;background:#194132}\n#app.library .viewBar #groupFilter{order:0}\n#app.library .viewBar #productView{order:-1;margin-right:4px}\n#app.library .viewBar #viewCount{order:2}\n#app.library .lists{flex-wrap:nowrap;overflow:auto;scrollbar-width:thin}\n#app.library #grid .webCard .decisionBadge{max-width:calc(100% - 18px);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}\n#app.library .webMeta .placement button:disabled{opacity:.62}\n@media(max-width:760px){\n #app.library .viewBar{gap:2px;margin-bottom:7px}\n #app.library .viewBar #productView{gap:4px;margin-right:1px}\n #app.library .viewBar #groupFilter{display:contents}\n #app.library .viewBar button:is(#productView,[data-group]){font-size:12px;min-height:36px;padding:7px 6px}\n #app.library .viewBar #viewCount{font-size:12px}\n #app.library #grid .webCard .decisionBadge{white-space:normal}\n}\n@media(max-width:355px){#app.library .viewBar button:is(#productView,[data-group]){font-size:11px;padding:6px 4px}}\n@media(max-width:355px){#app.library #productView::before{display:none}}\n\n/* Fit whole photos between the two arrows, including at two-column phone widths. */\n#app.library .webMeta .productStrip .productTrack{gap:3px}\n#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 3px)/2)}\n@container(min-width:114px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 6px)/3)}}\n@container(min-width:161px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 9px)/4)}}\n@container(min-width:202px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 12px)/5)}}\n@container(min-width:246px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 15px)/6)}}\n#app #zoom :is(#prev,#next):disabled{opacity:.28;cursor:default}\n#checkTabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 9px}\n#checkTabs button{background:transparent;border:1px solid #becdc4;border-radius:8px;padding:7px 13px;color:#244a3d;font-size:14px;min-height:40px;white-space:nowrap}\n#checkTabs button[aria-pressed=true]{background:#25493d;border-color:#25493d;color:#fff}\n#app.library #grid .checkCaption{display:block;margin:10px 0 18px;color:#423f37;font:14px/1.48 system-ui;overflow-wrap:anywhere;text-align:left}\n#app.library #grid .checkCaption strong{display:block;color:#235443;font:650 13px/1.4 system-ui}\n#app.library #grid .checkCaption strong.awaiting{color:#80501e}\n#app.library #grid .checkCaption p{margin:6px 0 0}\n#app.library #grid .webMeta .checkCaption{margin:5px 0 0;padding-top:9px;border-top:1px solid #deded5}\n#workArea .jobResult{color:#234939;background:#eaf0eb;padding:10px 12px;font-size:14px;line-height:1.5;border-radius:8px}\n@media(max-width:600px){\n #checkTabs{gap:4px}\n #checkTabs button{font-size:12px;padding:5px 7px;flex:1 1 auto;min-height:42px}\n #app.library #grid .checkCaption{font-size:13px;margin:6px 3px 14px}\n #app.library #grid .checkCaption strong{font-size:12px}\n}\n";document.head.append(css)}
+{const css=document.createElement("style");css.textContent="#mainReviewer {font:600 12px system-ui;color:#335d4e;padding:4px 10px;border-radius:20px;background:#e8ede7;margin-left:auto;margin-right:9px;white-space:nowrap}\n#app.library .lists{flex-wrap:wrap;gap:1px 17px}\n#app.library .lists a {white-space:nowrap}\n#app.library .viewBar{justify-content:flex-start;gap:5px}\n#app.library #viewCount{margin-left:auto}\n#app.library #productView {display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:7px 13px;font-size:14px;font-weight:650;border:1px solid #82a295;min-height:38px;background:#edf4ef;border-radius:7px;color:#204b3d;white-space:nowrap}\n#app.library #productView::before{content:\"\";width:13px;height:14px;border:1.5px solid currentColor;border-radius:2px;background:linear-gradient(currentColor,currentColor) center 69%/9px 1.5px no-repeat,linear-gradient(currentColor,currentColor) 2px 90%/5px 1px no-repeat}\n#app.library #productView[aria-pressed=false]:hover{background:#dfede3}\n#app.library #productView[aria-pressed=true] {background:#25493d;color:white}\n#collectionInfo,.workHint{font:13px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;color:#59665d}\n#collectionInfo{margin:0 0 14px}\n#workArea{margin:8px 0 13px}\n#workArea .workHint{margin-top:6px}\n#app .workButtons{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n#app .workButtons button,#app.library .webMeta .placement button{border:1px solid #bccac1;border-radius:7px;color:#214d3e;background:#fafbf8;min-height:38px;font:600 13px/1.2 system-ui;padding:7px 4px}\n#app .workButtons button:enabled:hover,#app.library .webMeta .placement button:enabled:hover{background:#edf3ed}\n#app .workButtons button[aria-pressed=true],#app.library .webMeta .placement button[aria-pressed=true]{background:#25493d;color:white;border-color:#25493d}\n#app.library #grid.productGrid {display:grid;grid-template-columns:repeat(auto-fill,minmax(264px,1fr));gap:22px 15px;align-items:stretch}\n#app.library #grid.productGrid:after{display:none}\n#app.library #grid article.webCard{border:1px solid #e1ded5;border-radius:10px;overflow:hidden;background:#fffefa;display:flex;flex-direction:column;min-width:0;max-width:none}\n#app.library #grid .webCard .photo{aspect-ratio:4/5;background:#efede7}\n#app.library #grid .webCard .webMeta{padding:12px;display:flex;flex-direction:column;gap:9px;flex:1}\n#app.library #grid .webCard{align-self:stretch}\n@supports (grid-template-rows:subgrid){\n #app.library #grid.productGrid article.webCard:not(:has(.restore)){\n  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid;grid-row:span 3;row-gap:0\n }\n}\n#app .productHeading{display:flex;flex-direction:column;gap:6px;padding:12px;justify-content:space-between}\n#app .productHeading .productName{font:600 16px/1.3 system-ui;color:#243931;text-decoration:none;overflow-wrap:anywhere}\n#app .productHeading a.productName:hover{text-decoration:underline}\n#app .webMeta .productDetail{font:13px/1.4 system-ui;color:#6f6b61;margin-bottom:auto;overflow-wrap:anywhere}\n#app .productHeading p{font:600 12px/1.25 system-ui;color:#426555;margin:0}\n#app .webMeta .placement{display:grid;grid-template-columns:1fr .65fr 1fr;gap:4px;margin:0}\n#app.library #grid .webCard:has(.productTrack) .photo{touch-action:pan-y pinch-zoom}\n#app .webMeta .productStrip{display:flex;gap:4px;min-width:0;align-items:center}\n#app .webMeta .productTrack{display:flex;flex:1;min-width:0;gap:4px;container-type:inline-size;justify-content:safe center;scroll-snap-type:x mandatory;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}\n#app .webMeta .productTrack::-webkit-scrollbar{display:none}\n#app .webMeta .productStrip button{box-sizing:border-box;flex:0 0 44px;height:54px;min-width:0;padding:2px;border-radius:6px;background:transparent;border:2px solid transparent}\n#app .webMeta .productStrip button.miniNav{flex-basis:32px;font:500 24px/1 system-ui;background:#f3f3ee;color:#284a3c;height:46px}\n#app.library .webMeta .productTrack button{scroll-snap-align:start}\n#app .webMeta .productStrip button:focus-visible{outline:2px solid #397c66;outline-offset:-2px}\n#app .webMeta .productStrip button[aria-pressed=true]{border-color:#25493d}\n#app .webMeta .productStrip img{display:block;width:100%;height:100%;object-fit:contain;border-radius:2px}\n#app.library #grid .webCard .imageTools{opacity:1;visibility:visible}\n#app.library #grid .webCard .decisionBadge{bottom:52px}\n@media(max-width:1010px){\n #app.library .lists{flex-wrap:nowrap}\n #app.library .viewBar{gap:4px}\n #app.library #groupFilter{flex-wrap:wrap;max-width:100%;gap:2px}\n #app.library #groupFilter button,#app.library #productView{padding:7px 9px;font-size:13px}\n}\n@media(max-width:760px){\n #app.library .top{gap:4px;flex-wrap:wrap}\n #app.library #status{font-size:11px}\n #mainReviewer{margin-right:1px;font-size:11px;padding:3px 6px}\n #app.library #grid.productGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 7px}\n #app.library #grid .webCard .webMeta{padding:8px;gap:6px}\n #app .productHeading{padding:9px;gap:4px}\n #app .productHeading .productName{font-size:14px}\n #app .webMeta .productDetail,#app .productHeading p{font-size:12px}\n #app.library #grid .webCard .decisionBadge{bottom:6px}\n #app.library #grid .webCard .frame{margin-bottom:48px}\n #app.library #grid .webCard .frame .imageTools{padding:0 3px}\n #app.library #grid .webCard .pick button{font-size:14px;padding:1px}\n #app.library #grid .webCard .mobileLabel{font-size:11px}\n #app.library .webMeta .placement{display:flex;flex-wrap:wrap}\n #app.library .webMeta .placement button{flex:1 auto;padding:4px;font-size:12px}\n #app.library .webMeta .workButtons{grid-template-columns:1fr;gap:4px}\n #app.library .webMeta .productStrip,#app.library .webMeta .productTrack{gap:2px}\n #app.library .webMeta .productStrip button{flex-basis:39px;height:47px;padding:1px}\n #app.library .webMeta .productStrip button.miniNav{flex-basis:29px}\n #app.library #viewCount{width:100%;margin:4px 0}\n}\n@media(max-width:365px){#app.library #grid.productGrid{grid-template-columns:minmax(0,1fr)}#mainReviewer{margin-left:0}}\n#app .workButtons button[aria-pressed=true]:enabled:hover,#app.library .webMeta .placement button[aria-pressed=true]:enabled:hover{color:white;background:#194132}\n#app.library .viewBar #groupFilter{order:0}\n#app.library .viewBar #productView{order:-1;margin-right:4px}\n#app.library .viewBar #viewCount{order:2}\n#app.library .lists{flex-wrap:nowrap;overflow:auto;scrollbar-width:thin}\n#app.library #grid .webCard .decisionBadge{max-width:calc(100% - 18px);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}\n#app.library .webMeta .placement button:disabled{opacity:.62}\n@media(max-width:760px){\n #app.library .viewBar{gap:2px;margin-bottom:7px}\n #app.library .viewBar #productView{gap:4px;margin-right:1px}\n #app.library .viewBar #groupFilter{display:contents}\n #app.library .viewBar button:is(#productView,[data-group]){font-size:12px;min-height:36px;padding:7px 6px}\n #app.library .viewBar #viewCount{font-size:12px}\n #app.library #grid .webCard .decisionBadge{white-space:normal}\n}\n@media(max-width:355px){#app.library .viewBar button:is(#productView,[data-group]){font-size:11px;padding:6px 4px}}\n@media(max-width:355px){#app.library #productView::before{display:none}}\n\n/* Fit whole photos between the two arrows, including at two-column phone widths. */\n#app.library .webMeta .productStrip .productTrack{gap:3px}\n#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 3px)/2)}\n@container(min-width:114px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 6px)/3)}}\n@container(min-width:161px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 9px)/4)}}\n@container(min-width:202px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 12px)/5)}}\n@container(min-width:246px){#app.library .webMeta .productStrip .productTrack button{flex-basis:calc((100% - 15px)/6)}}\n#app #zoom :is(#prev,#next):disabled{opacity:.28;cursor:default}\n:is(#checkTabs,#revisionTabs){display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 9px}\n:is(#checkTabs,#revisionTabs) button{background:transparent;border:1px solid #becdc4;border-radius:8px;padding:7px 13px;color:#244a3d;font-size:14px;min-height:40px;white-space:nowrap}\n:is(#checkTabs,#revisionTabs) button[aria-pressed=true]{background:#25493d;border-color:#25493d;color:#fff}\n#app.library #grid .checkCaption{display:block;margin:10px 0 18px;color:#423f37;font:14px/1.48 system-ui;overflow-wrap:anywhere;text-align:left}\n#app.library #grid .checkCaption strong{display:block;color:#235443;font:650 13px/1.4 system-ui}\n#app.library #grid .checkCaption strong.awaiting{color:#80501e}\n#app.library #grid .checkCaption p{margin:6px 0 0}\n#app.library #grid .webMeta .checkCaption{margin:5px 0 0;padding-top:9px;border-top:1px solid #deded5}\n#workArea .jobResult{color:#234939;background:#eaf0eb;padding:10px 12px;font-size:14px;line-height:1.5;border-radius:8px}\n@media(max-width:600px){\n :is(#checkTabs,#revisionTabs){gap:4px}\n :is(#checkTabs,#revisionTabs) button{font-size:12px;padding:5px 7px;flex:1 1 auto;min-height:42px}\n #app.library #grid .checkCaption{font-size:13px;margin:6px 3px 14px}\n #app.library #grid .checkCaption strong{font-size:12px}\n}\n\n#app.library #cardSort{width:auto;max-width:100%;min-height:38px;font-size:14px;color:#264c40;border-color:#b5c4ba;background-color:#fffefa}\n#app.library #grid .webMeta button.sortPhotos{display:block;align-self:stretch;min-height:40px;padding:7px 4px;border:1px solid #a3b7ac;background:#f5f8f4;color:#234b3d;font:600 14px/1.25 system-ui;border-radius:8px}\n#app.library #grid .webMeta button.sortPhotos:hover{background:#e4eee6}\n#photoOrder{width:min(605px,96vw);max-width:96vw;max-height:90vh;max-height:90dvh;box-sizing:border-box;overflow:hidden;padding:0;border-radius:17px;color:#263e33;background:#fffefa;box-shadow:0 20px 75px #1117}\n#photoOrder[open]{display:flex;flex-direction:column}\n#photoOrder .orderHead,#photoOrder .orderFoot{padding:18px 21px;flex:none}\n#photoOrder h2{font:640 22px/1.2 system-ui;letter-spacing:-.03em;margin:0 0 7px}\n#photoOrder .orderName{display:block;font:550 16px/1.4 system-ui;overflow-wrap:anywhere}\n#photoOrder p{font:400 14px/1.4 system-ui;color:#4e5e53;margin:6px 0 0}\n#photoOrder .orderRows{overflow:auto;overscroll-behavior:contain;min-height:0;margin:0;padding:0;list-style:none;border-block:1px solid #deded5}\n#photoOrder .orderRow{display:flex;align-items:center;gap:12px;padding:8px 18px;border-bottom:1px solid #e8e7df;position:relative}\n#photoOrder .orderRow:first-child{background:#eef4ee}\n#photoOrder .orderRow:last-child{border-bottom:0}\n#photoOrder .orderRow.moving{background:#d7e7d6}\n#photoOrder .dropBefore{box-shadow:inset 0 3px #235443}\n#photoOrder .dropAfter{box-shadow:inset 0 -3px #235443}\n#photoOrder .dragHandle{display:flex;align-items:center;gap:10px;touch-action:none;user-select:none;-webkit-touch-callout:none;cursor:grab}\n#photoOrder .moving .dragHandle{cursor:grabbing}\n#photoOrder .position{min-width:1.4em;text-align:center;font:600 15px system-ui;pointer-events:none}\n#photoOrder .dragHandle img{width:68px;height:85px;object-fit:contain;background:#edece7;border-radius:5px;pointer-events:none}\n#photoOrder .orderCode{font:600 14px system-ui}\n#photoOrder .moveButtons,#photoOrder .orderActions{display:flex;margin-left:auto;gap:6px}\n#photoOrder button{font:550 14px system-ui;padding:8px 11px;min-height:44px}\n#photoOrder .first:disabled{opacity:1;color:#27523f;border-color:transparent;background:transparent}\n#photoOrder .orderActions{gap:8px;justify-content:flex-end}\n#photoOrder .orderStatus{margin:0 0 10px}\n#photoOrder button.saveOrder{padding-inline:19px}\n@media(max-width:520px){\n #app.library #cardSort{font-size:14px;min-height:40px;padding:6px 9px}\n #app.library #grid .webMeta button.sortPhotos{font-size:14px;min-height:43px}\n #photoOrder .orderHead,#photoOrder .orderFoot{padding:13px}\n #photoOrder .orderRow{gap:5px;padding:6px 8px;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto}\n #photoOrder .dragHandle{grid-row:1/3;gap:5px}\n #photoOrder .orderCode{margin-left:6px}\n #photoOrder .moveButtons{margin:0;gap:4px}\n #photoOrder .moveButtons button{flex:1 0 auto;padding:7px 4px;min-width:38px}\n #photoOrder .dragHandle img{width:62px;height:78px}\n #photoOrder .orderActions button{flex:1 1 auto;padding:8px}\n}\n@media(max-height:490px){#photoOrder .orderHead p,#photoOrder .orderName{display:none}#photoOrder .orderHead,#photoOrder .orderFoot{padding:6px 14px}#photoOrder .orderStatus{margin-bottom:4px}}\n";document.head.append(css)}

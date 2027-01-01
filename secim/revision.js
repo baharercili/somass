@@ -23,6 +23,7 @@ const revisions=(()=>{
   if(old.version!==version){reload(code);throw Error('changed')}
   const row={...old,code,version:version+1,marks:old.marks.slice()};
   const {action,id,x,y,w,h,note}=change;
+  if(row.requested||action==='add'||action==='edit'||action==='flag'&&change.requested)row.wasRequested=true;
   if(action==='home')row.realHome=!!change.realHome;
   else if(action==='flag')row.requested=!!change.requested;
   else if(action==='add'){
@@ -141,7 +142,7 @@ const revisions=(()=>{
    return
   }
   b.textContent=on?(revisionPage?'Revizeyi bitir':'✓ Revizede'):'Revize edilecek';
-  b.title=on?'Notları koru ve revize listesinden çıkar':'Revize listesine ekle';
+  b.title=on?'Notları koru ve Tamamlanan bölümüne taşı':'Revize listesine ekle';
   b.onclick=()=>save(x,{action:'flag',requested:!on})
  }
  function card(el,x){

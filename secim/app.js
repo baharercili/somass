@@ -1,6 +1,13 @@
 'use strict';
 const api='https://somass-secim.createandgotr.chatgpt.site/api/';
 const params=new URLSearchParams(location.search);
+// Preserve saved links (including searches and product-card mode) without reloading.
+if(params.get('koleksiyon')==='Rötuş'){
+ params.delete('koleksiyon');
+ params.set('sekme','revize');
+ params.set('durum','tumu');
+ history.replaceState(history.state,'',location.pathname+'?'+params+location.hash)
+}
 const tab=params.get('sekme'), dropped=tab==='elenen'||tab==='gitsinler', section=tab==='stil'?'Stilize':tab==='gun'?'Gün ışığı':'';
 const lucea=false,inspiration=false,auditPage=false,library=true;
 let synced=false;
@@ -465,10 +472,6 @@ function draw(){
  const matches=x=>(!hasText||x.text)&&studio.visibleSource(x)&&(!f||studio.collectionNames(x).has(f));
  const available=synced&&(!revisionPage||revisions.ready)?data:data.filter(x=>x.deviceOnly);
  const base=available.filter(studio.inView);
- if(revisionPage){
-  const n=base.reduce((sum,x)=>sum+revisions.get(x).marks.length,0);
-  $('summary').textContent=base.length+' fotoğraf · '+n+' işaretli bölge';
- }
  if(lucea)$('summary').textContent=base.length+' fotoğraf · Aynı fotoğrafın tüm galerilerde tek kaydı var.';
  const room=library&&!studio.products&&lib.grouping!=='frames'&&album.searchRoom(base,q);
  let all=base.filter(x=>matches(x)&&(!model||x.model===model)&&(!q||(room&&room===x.room)||x.search.includes(q)||revisions.notes(x).some(n=>fold(n).includes(q))));
@@ -478,6 +481,7 @@ function draw(){
  }
  if(library)all=album.bySite(all);
  if(!wowPage)all.sort(studio.byTime);
+ if(revisionPage)all=studio.revisionFilter(all);
  const lists={all,homes:all.filter(x=>revisions.get(x).realHome),pending:all.filter(x=>wowPage?mine(x.code).wow:library?!stats(x).blocked&&!album.accepted(x):!mine(x.code).choice),keep:all.filter(x=>library?album.accepted(x):mine(x.code).choice==='k'),notes:all.filter(x=>revisions.notes(x).length)};
  if(coverPicker.active()){lists.covers=all.filter(coverPicker.selected);lists.banners=bannerPicker.list(all)}
  if(library)lists.reviewWow=all.filter(x=>stats(x).wows);
@@ -522,6 +526,7 @@ function draw(){
   else if(all.length&&mode==='reviewed')$('empty').textContent='Henüz sonuçlanan kontrol yok.';
  }
  if(revisionPage&&!base.length)$('empty').textContent='Henüz revize edilecek fotoğraf yok. Fotoğrafı açıp “Revize edilecek” düğmesine dokun veya bir bölgeye not ekle.';
+ if(revisionPage&&base.length&&!all.length)studio.revisionEmpty();
  if(wowPage)$('empty').textContent=q||f||mode!=='all'?'Bu filtreye uygun WOW seçimi yok.':'Henüz öncelikli kare yok. Styling seçiminde fotoğrafın sol üstündeki ✦ WOW düğmesine dokun.';
  if(mode==='banners'&&!view.length)$('empty').textContent=bannerPicker.ready()?'Bu görünümde banner yok. Fotoğrafı açıp “Banner” düğmesiyle ekleyebilirsin.':'Bannerlar yükleniyor…';
  else if(mode==='covers'&&!view.length)$('empty').textContent=coverPicker.ready()?'Bu görünümde seçilmiş kapak yok. Fotoğrafı açıp “Kapak yap” düğmesini kullanabilirsin.':'Kapaklar yükleniyor…';
@@ -893,7 +898,7 @@ async function start(){
   return
  }
  const files=readGallery('boyutlar').catch(()=>({}));
- const sourcePages=new Map([['Rötuş','retouchList'],['Tekil ürünler','soloList'],['SOFF onaylı','soffList'],['Fotoğraf arşivi','archiveList'],['Web styling','webList']]);
+ const sourcePages=new Map([['Tekil ürünler','soloList'],['SOFF onaylı','soffList'],['Fotoğraf arşivi','archiveList'],['Web styling','webList']]);
  $(!tab&&sourcePages.has(params.get('koleksiyon'))?sourcePages.get(params.get('koleksiyon')):dropped?'droppedList':tab==='gun'?'dayList':tab==='stil'?'styledList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
  if(lucea){
   $('pageTitle').textContent='Lucea';
@@ -908,9 +913,9 @@ async function start(){
  if(wowPage||revisionPage){
 
   $('app').classList.add(revisionPage?'revisionPage':'wowPage');
-  $('pageTitle').textContent=revisionPage?'Revize edilecek':'WOW seçkisi';
+  $('pageTitle').textContent=revisionPage?'Revize':'WOW seçkisi';
   document.title='SO-MASS · '+$('pageTitle').textContent;
-  if(revisionPage)$('wowIntro').textContent='İşaretleri görmek için fotoğrafı aç. “Revizeyi bitir” kareyi bu listeden çıkarır ve notlarını korur.';
+  if(revisionPage)$('wowIntro').textContent='Rötuşlar ve revize talepleri burada. Fotoğrafı açınca bölge notlarını görebilirsin.';
   mode='all'
  }
  const sizes=await files;
@@ -935,7 +940,7 @@ async function start(){
  if(coverPicker.active()&&params.get('secim')==='kapak')mode='covers';
  if(coverPicker.active()&&params.get('secim')==='banner')mode='banners';
  const query=(params.get('ara')||params.get('q'))?.trim();
- if(query&&library&&!inspiration&&!wowPage&&!revisionPage)$('q').value=query;
+ if(query&&library&&!inspiration&&!wowPage)$('q').value=query;
  const code=(params.get('kod')||'').toUpperCase();
  if(/^[LPG][0-9]{4}$/.test(code)&&data.some(x=>x.code===code)){$('q').value=code;mode='all'}
  $('summary').textContent='Ortak seçimler yükleniyor…';
@@ -945,7 +950,7 @@ async function start(){
   $('wowIntro').textContent='WOW verdiğin çekimler burada toplanır.';
  }
  // A completed result belongs to one photo, even if several share a room.
- if(tab==='kontrol'&&!params.has('grup'))params.set('grup','kareler');
+ if((tab==='kontrol'||revisionPage)&&!params.has('grup'))params.set('grup','kareler');
  if(library){lib.init();studio.init()}
  if(dropped){$('pending').hidden=true;$('keep').hidden=true}
  for(const id of ['tools','modes','undo'])$(id).hidden=false;
