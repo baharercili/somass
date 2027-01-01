@@ -1,5 +1,51 @@
 [
  {
+  "code": "L2067",
+  "title": "Noah Karyola & Komodin Takımı",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Noah",
+   "Seri 188"
+  ],
+  "tags": [
+   "Natürel meşe · 160 × 200 cm · İki komodin",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-karyola-ahsap-baslikli-naturel-mese?variant=53143475552529",
+   "https://so-mass.com/products/noah-2-cekmeceli-komodin-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 160 × 200 cm · İki komodin",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2066",
+  "title": "Avila Konsol - 150 cm | Koyu Meşe",
+  "roomParent": "L2065",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Avila",
+   "Seri 187"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yemek odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-koyu-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2065",
   "title": "Shizen · Viking · Avila 150",
   "series": "Stilize",
