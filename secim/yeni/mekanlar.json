@@ -1,5 +1,53 @@
 [
  {
+  "code": "L2074",
+  "title": "Watkins TV Ünitesi - 210 cm | Natürel Meşe",
+  "roomParent": "L2073",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yaşam odası",
+   "Watkins",
+   "Seri 195"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yaşam odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-tv-unitesi-210-cm-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2073",
+  "title": "Watkins 210 · Watkins kitaplık · Vasso",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam odası",
+   "Watkins",
+   "Vasso",
+   "Seri 194"
+  ],
+  "tags": [
+   "Natürel meşe · Üç parça",
+   "Yaşam odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-tv-unitesi-210-cm-naturel-mese",
+   "https://so-mass.com/products/watkins-kitaplik-naturel-mese",
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Üç parça",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2072",
   "title": "Avila Konsol - 150 cm | Natürel Meşe",
   "roomParent": "L2071",
