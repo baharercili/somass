@@ -1,5 +1,29 @@
 [
  {
+  "code": "L2001",
+  "title": "SOFF · Sağ kolçak ve kadife dokusu",
+  "roomParent": "L2000",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "SOFF",
+   "Seri 122"
+  ],
+  "tags": [
+   "Stilize",
+   "Koltuk",
+   "Natürel meşe",
+   "Ek açılar"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-uclu-koltuk-226x107?variant=68242353586449"
+  ],
+  "desc": "Bosco 1020 · Sağ ön köşe ve ince meşe baza",
+  "w": 895,
+  "h": 1120
+ },
+ {
   "code": "L2000",
   "title": "SOFF üçlü koltuk ve Shizen büyük kahve masası",
   "series": "Stilize",
