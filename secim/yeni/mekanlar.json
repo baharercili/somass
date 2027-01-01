@@ -4375,6 +4375,30 @@
   "legacyRoomParent": "L1762"
  },
  {
+  "code": "L8050",
+  "title": "SOFF ve Vasso · Yaşam alanı",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yaşam alanı",
+   "SOFF",
+   "Vasso",
+   "Seri 145"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2024a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-cift-dinlenmeli-kanepe-iki-ucgen-sehpali-510x267?variant=68212987101457",
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-naturel-mese"
+  ],
+  "desc": "Seri 145 · L2024a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
+ },
+ {
   "code": "L8049",
   "title": "Watkins · Karyola ve iki komodin",
   "series": "Rötuş",
