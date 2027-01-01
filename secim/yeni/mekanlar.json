@@ -1,5 +1,150 @@
 [
  {
+  "code": "L2064",
+  "title": "Fluted Konsol 160 cm | Koyu Meşe",
+  "roomParent": "L2063",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Fluted",
+   "Seri 185"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yemek odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2063",
+  "title": "Diamond 180 · Luna · Fluted 160",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Luna",
+   "Fluted",
+   "Seri 184"
+  ],
+  "tags": [
+   "Biscotto 1133 · Gün ışığı",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-sabit-yemek-masasi-180-cm-koyu-mese",
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953",
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+  ],
+  "desc": "Biscotto 1133 · Gün ışığı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2062",
+  "title": "SOFF Dörtlü Koltuk - 321x107 cm",
+  "roomParent": "L2061",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Oturma odası",
+   "SOFF",
+   "Seri 183"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Oturma odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-dortlu-koltuk-321x107"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2061",
+  "title": "SOFF dörtlü koltuk ve Shizen orta sehpa",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Oturma odası",
+   "SOFF",
+   "Shizen",
+   "Seri 182"
+  ],
+  "tags": [
+   "Avorio 1006 · 321 × 107 cm · Koyu meşe orta sehpa",
+   "Oturma odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-dortlu-koltuk-321x107",
+   "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-koyu-mese"
+  ],
+  "desc": "Avorio 1006 · 321 × 107 cm · Koyu meşe orta sehpa",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2060",
+  "title": "Cut Out Geniş Konsol | Natürel Meşe",
+  "roomParent": "L2059",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Cut",
+   "Seri 181"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yemek odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2059",
+  "title": "Diamond 180 · Luna · Cut Out 185",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Luna",
+   "Cut",
+   "Seri 180"
+  ],
+  "tags": [
+   "Moka 1219 · Gün ışığı",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-sabit-yemek-masasi-180-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810725137",
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "Moka 1219 · Gün ışığı",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2058",
   "title": "Luna Sandalye | Natürel Meşe · Durable Velvet Bosco 1020",
   "roomParent": "L2057",
