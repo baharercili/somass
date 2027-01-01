@@ -15,8 +15,9 @@ const wowPage=params.get('sekme')==='wow';
 const revisionPage=params.get('sekme')==='revize';
 const gallery=lucea&&['katalog','takimlar'].includes(params.get('galeri'))?params.get('galeri'):'renk';
 const teams=gallery==='takimlar';
-const $=id=>document.getElementById(id),dlg=$('zoom'),modes=['pending','keep','all','notes','homes'];
+const $=id=>document.getElementById(id),dlg=$('zoom'),modes=['keep','all','notes','homes'];
 let lib,hasText=false;
+if(!wowPage)modes.unshift('pending');
 if(library&&!wowPage&&!revisionPage)modes.push('reviewWow');
 if(coverPicker.active())modes.push('covers','banners');
 
@@ -53,7 +54,7 @@ function updateImportLinks(family){
 function wowCaption(el,x){
  const active=!!mine(x.code).wow,{wows,blocked}=stats(x);
  const action=active?'WOW işaretimi kaldır':'WOW ver';
- const count=wows?wows+' kişi WOW verdi':'Henüz WOW yok';
+ const count=wows?wows+' tarayıcıdan WOW geldi':'Henüz WOW yok';
  const info=x.kind==='ref'?'Bu işaret İlham görselleri sekmesinde görünür.':blocked?'Gitsin oyu olduğu için WOW seçkisine girmez.':'Instagram, ana sayfa ve blog için öncelikli seçim.';
  el.setAttribute('aria-pressed',String(active));
  el.setAttribute('aria-label',x.code+' · '+action+' · '+count);
@@ -482,16 +483,16 @@ function draw(){
  if(library)all=album.bySite(all);
  if(!wowPage)all.sort(studio.byTime);
  if(revisionPage)all=studio.revisionFilter(all);
- const lists={all,homes:all.filter(x=>revisions.get(x).realHome),pending:all.filter(x=>wowPage?mine(x.code).wow:library?!stats(x).blocked&&!album.accepted(x):!mine(x.code).choice),keep:all.filter(x=>library?album.accepted(x):mine(x.code).choice==='k'),notes:all.filter(x=>revisions.notes(x).length)};
+ const lists={all,homes:all.filter(x=>revisions.get(x).realHome),pending:all.filter(x=>library?!stats(x).blocked&&!album.accepted(x):!mine(x.code).choice),keep:all.filter(x=>library?album.accepted(x):mine(x.code).choice==='k'),notes:all.filter(x=>revisions.notes(x).length)};
  if(coverPicker.active()){lists.covers=all.filter(coverPicker.selected);lists.banners=bannerPicker.list(all)}
- if(library)lists.reviewWow=all.filter(x=>stats(x).wows);
+ if(modes.includes('reviewWow'))lists.reviewWow=all.filter(x=>stats(x).wows);
  if(library&&lib.grouping&&!studio.products){
   for(const k of modes)if(k!=='covers'&&k!=='banners')lists[k]=album.filter(lists[k],lib.grouping);
   if(lists.banners)lists.banners=bannerPicker.list(lists.all);
   if(lists.covers)lists.covers=lists.all.filter(coverPicker.selected)
  }
  if(studio.task()==='k')studio.checkLists(lists);
- const items=lists[mode];
+ const items=studio.wowItems(lists);
  if(!wowPage&&!revisionPage)album.summary(items);
  if(revisionPage)$('summary').textContent=items.length+' fotoğraf · '+items.reduce((n,x)=>n+revisions.get(x).marks.length,0)+' işaretli bölge';
  const grouped=studio.products?studio.group(items):lib.grouping!=='frames'?album.group(items):items.map(x=>[x]);
@@ -505,7 +506,7 @@ function draw(){
  }
  for(const k of modes){
   $(k).setAttribute('aria-pressed',String(k===mode));
-  const modeName=({covers:'Kapaklar',banners:'Bannerlar',homes:'Gerçek ev',pending:wowPage?'Benimkiler':'Bekleyen',keep:'Kalsın',all:'Tümü',notes:'Notlar',reviewWow:'✦ WOW'})[k];
+  const modeName=({covers:'Kapaklar',banners:'Bannerlar',homes:'Gerçek ev',pending:'Bekleyen',keep:'Kalsın',all:'Tümü',notes:'Notlar',reviewWow:'✦ WOW'})[k];
   const count=library&&!revisionPage?album.count(lists[k]):lists[k].length;
   if($(k).parentElement===$('modes')&&coverPicker.active()){
    const number=document.createElement('span');number.className='modeCount';number.textContent=count;
@@ -527,7 +528,7 @@ function draw(){
  }
  if(revisionPage&&!base.length)$('empty').textContent='Henüz revize edilecek fotoğraf yok. Fotoğrafı açıp “Revize edilecek” düğmesine dokun veya bir bölgeye not ekle.';
  if(revisionPage&&base.length&&!all.length)studio.revisionEmpty();
- if(wowPage)$('empty').textContent=q||f||mode!=='all'?'Bu filtreye uygun WOW seçimi yok.':'Henüz öncelikli kare yok. Styling seçiminde fotoğrafın sol üstündeki ✦ WOW düğmesine dokun.';
+ if(wowPage||mode==='reviewWow')$('empty').textContent=studio.wowEmpty();
  if(mode==='banners'&&!view.length)$('empty').textContent=bannerPicker.ready()?'Bu görünümde banner yok. Fotoğrafı açıp “Banner” düğmesiyle ekleyebilirsin.':'Bannerlar yükleniyor…';
  else if(mode==='covers'&&!view.length)$('empty').textContent=coverPicker.ready()?'Bu görünümde seçilmiş kapak yok. Fotoğrafı açıp “Kapak yap” düğmesini kullanabilirsin.':'Kapaklar yükleniyor…';
  else if(lucea)$('empty').textContent='Bu filtrelere uygun kayıt bulunamadı.';
@@ -946,8 +947,8 @@ async function start(){
  $('summary').textContent='Ortak seçimler yükleniyor…';
 
  if(wowPage){
-  $('summary').textContent='Instagram, ana sayfa ve blog için en çok WOW alan kareler önce gelir.';
-  $('wowIntro').textContent='WOW verdiğin çekimler burada toplanır.';
+  $('pending').hidden=true;
+  $('wowIntro').textContent='Ortak beğeniler iki sekmede de görünür.';
  }
  // A completed result belongs to one photo, even if several share a room.
  if((tab==='kontrol'||revisionPage)&&!params.has('grup'))params.set('grup','kareler');
