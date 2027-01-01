@@ -1,5 +1,29 @@
 [
  {
+  "code": "L2079",
+  "title": "Breeze üçlü · Açık raf detayı",
+  "roomParent": "L2078",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yaşam alanı",
+   "Breeze",
+   "Seri 200"
+  ],
+  "tags": [
+   "Natürel meşe · 267,5 cm · Özel kombin",
+   "Yaşam alanı",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-rafli-unite-naturel-mese",
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 267,5 cm · Özel kombin",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2078",
   "title": "Breeze üçlü · Raflı ünite ve konsol",
   "series": "Stilize",
@@ -19,6 +43,54 @@
    "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
   ],
   "desc": "Natürel meşe · 267,5 cm · Özel kombin",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L8062",
+  "title": "Breeze üçlü · Açık raf detayı",
+  "roomParent": "L2078",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yaşam alanı",
+   "Breeze",
+   "Seri 200"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2079a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-rafli-unite-naturel-mese",
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ],
+  "desc": "Seri 200 · L2079a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
+ },
+ {
+  "code": "L2077",
+  "title": "Breeze ikili · Açık raf detayı",
+  "roomParent": "L2076",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yaşam alanı",
+   "Breeze",
+   "Seri 198"
+  ],
+  "tags": [
+   "Natürel meşe · 225 cm · Özel kombin",
+   "Yaşam alanı",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-rafli-unite-naturel-mese",
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 225 cm · Özel kombin",
   "w": 896,
   "h": 1120
  },
