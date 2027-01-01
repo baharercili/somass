@@ -1,5 +1,50 @@
 [
  {
+  "code": "L2081",
+  "title": "Hiera komodin · Çekmece detayı",
+  "roomParent": "L2080",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Komodin",
+   "Hiera",
+   "Seri 202"
+  ],
+  "tags": [
+   "Koyu meşe · 45 × 42 × 52 cm",
+   "Komodin",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-komodin-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 45 × 42 × 52 cm",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2080",
+  "title": "Hiera komodin · Koyu meşe",
+  "series": "Stilize",
+  "family": [
+   "Tekil ürünler",
+   "Komodin",
+   "Hiera",
+   "Seri 201"
+  ],
+  "tags": [
+   "Koyu meşe · 45 × 42 × 52 cm",
+   "Komodin",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-komodin-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 45 × 42 × 52 cm",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2079",
   "title": "Breeze üçlü · Açık raf detayı",
   "roomParent": "L2078",
