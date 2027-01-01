@@ -1,5 +1,99 @@
 [
  {
+  "code": "L2056",
+  "title": "Hiera 6 Çekmeceli Şifonyer | Koyu Meşe",
+  "roomParent": "L2055",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Hiera",
+   "Seri 177"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yatak odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-6-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2055",
+  "title": "Hiera yatak odası · Dört parça",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Hiera",
+   "Seri 176"
+  ],
+  "tags": [
+   "Koyu meşe · 160 × 200 cm · İki komodin ve altı çekmeceli şifonyer",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-karyola-koyu-mese",
+   "https://so-mass.com/products/hiera-komodin-koyu-mese",
+   "https://so-mass.com/products/hiera-6-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 160 × 200 cm · İki komodin ve altı çekmeceli şifonyer",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2050",
+  "title": "Watkins Kitaplık | Koyu Meşe",
+  "roomParent": "L2049",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Orta sehpa ve kitaplık",
+   "Watkins",
+   "Seri 171"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Orta sehpa ve kitaplık",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-kitaplik-koyu-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2049",
+  "title": "Linea orta sehpa · Watkins kitaplık",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Orta sehpa ve kitaplık",
+   "Linea",
+   "Watkins",
+   "Seri 170"
+  ],
+  "tags": [
+   "Koyu meşe · Özel kombin · Orta sehpa ve kitaplık",
+   "Orta sehpa ve kitaplık",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/linea-orta-sehpa-koyu-mese",
+   "https://so-mass.com/products/watkins-kitaplik-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Özel kombin · Orta sehpa ve kitaplık",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2048",
   "title": "Hiera Komodin | Koyu Meşe",
   "roomParent": "L2047",
