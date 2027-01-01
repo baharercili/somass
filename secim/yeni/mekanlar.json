@@ -1,5 +1,52 @@
 [
  {
+  "code": "L2069",
+  "title": "SOFF Çift Dinlenmeli · Vasso",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam odası",
+   "SOFF",
+   "Vasso",
+   "Seri 190"
+  ],
+  "tags": [
+   "Özel kombin · Eucalipto 1355 · Natürel meşe",
+   "Yaşam odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-cift-dinlenmeli-kanepe-226x167?variant=68212984742161",
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-naturel-mese"
+  ],
+  "desc": "Özel kombin · Eucalipto 1355 · Natürel meşe",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2068",
+  "title": "Noah 2 Çekmeceli Komodin | Natürel Meşe",
+  "roomParent": "L2067",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Noah",
+   "Seri 189"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yatak odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-cekmeceli-komodin-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2067",
   "title": "Noah Karyola & Komodin Takımı",
   "series": "Stilize",
