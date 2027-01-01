@@ -342,6 +342,29 @@
   "legacyRoomParent": "L1771"
  },
  {
+  "code": "L8058",
+  "title": "Noah · Kasa ve açık kapaklar",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Noah",
+   "Seri 158"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2037a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-kapakli-gardirop-naturel-mese"
+  ],
+  "desc": "Seri 158 · L2037a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true,
+  "legacyRoomParent": "L1771"
+ },
+ {
   "code": "L2015",
   "title": "Viking · İp örgüsü ve ön köşe",
   "roomParent": "L1979",
@@ -390,6 +413,29 @@
   "desc": "Natürel meşe · Avila 150 cm · Viking ip örgü",
   "w": 895,
   "h": 1120
+ },
+ {
+  "code": "L8059",
+  "title": "Viking · Örgü ve sırt bağlantısı",
+  "roomParent": "L1979",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Viking",
+   "Seri 159"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2038a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-naturel-mese"
+  ],
+  "desc": "Seri 159 · L2038a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
  },
  {
   "code": "L8054",
@@ -627,6 +673,29 @@
   "desc": "Natürel meşe · 237 cm açık masa · Durable Velvet Calce 1036",
   "w": 895,
   "h": 1120
+ },
+ {
+  "code": "L8060",
+  "title": "Diamond · Tabla çerçevesi ve ilave",
+  "roomParent": "L1998",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Diamond",
+   "Seri 160"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2039a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-192-cm-naturel-mese"
+  ],
+  "desc": "Seri 160 · L2039a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
  },
  {
   "code": "L8038",
