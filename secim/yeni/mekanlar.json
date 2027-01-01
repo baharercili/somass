@@ -1,5 +1,28 @@
 [
  {
+  "code": "L2070",
+  "title": "SOFF Çift Dinlenmeli Kanepe - 226x167 cm",
+  "roomParent": "L2069",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yaşam odası",
+   "SOFF",
+   "Seri 191"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yaşam odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-cift-dinlenmeli-kanepe-226x167?variant=68212984742161"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2069",
   "title": "SOFF Çift Dinlenmeli · Vasso",
   "series": "Stilize",
