@@ -1,5 +1,52 @@
 [
  {
+  "code": "L2026",
+  "title": "Diamond 180 · Uzun kenar ve meşe yüzey",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Diamond",
+   "Seri 147"
+  ],
+  "tags": [
+   "Stilize",
+   "Koyu meşe",
+   "Masa",
+   "Ek açılar"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-sabit-yemek-masasi-180-cm-koyu-mese"
+  ],
+  "desc": "Sabit masa · Koyu meşe",
+  "w": 895,
+  "h": 1120,
+  "legacyRoomParent": "L1762"
+ },
+ {
+  "code": "L8043",
+  "title": "Diamond 180 · Tabla köşesi",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Diamond",
+   "Seri 132"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2011a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-sabit-yemek-masasi-180-cm-koyu-mese"
+  ],
+  "desc": "Seri 132 · L2011a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true,
+  "legacyRoomParent": "L1762"
+ },
+ {
   "code": "L2022",
   "title": "Fluted · Konsol içi",
   "series": "Tekil ürün",
@@ -193,6 +240,29 @@
   "desc": "Natürel meşe · Avila 150 cm · Viking ip örgü",
   "w": 895,
   "h": 1120
+ },
+ {
+  "code": "L8051",
+  "title": "Avila 150 · Açık konsolun iç düzeni",
+  "roomParent": "L1979",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Avila",
+   "Seri 146"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2025a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Seri 146 · L2025a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
  },
  {
   "code": "L8041",
@@ -4350,29 +4420,6 @@
   "desc": "Natürel meşe · 150 cm ve 87 × 145 cm · Özel kombin · Salon",
   "w": 928,
   "h": 1152
- },
- {
-  "code": "L8043",
-  "title": "Diamond 180 · Tabla köşesi",
-  "series": "Rötuş",
-  "family": [
-   "Rötuş",
-   "Ek açılar",
-   "Diamond",
-   "Seri 132"
-  ],
-  "tags": [
-   "Rötuş",
-   "L2011a"
-  ],
-  "catalog": [
-   "https://so-mass.com/products/diamond-sabit-yemek-masasi-180-cm-koyu-mese"
-  ],
-  "desc": "Seri 132 · L2011a · Rötuş için orijinal",
-  "w": 895,
-  "h": 1120,
-  "retouch": true,
-  "legacyRoomParent": "L1762"
  },
  {
   "code": "L8050",
