@@ -4182,6 +4182,29 @@
   "h": 1152
  },
  {
+  "code": "L8043",
+  "title": "Diamond 180 · Tabla köşesi",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Diamond",
+   "Seri 132"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2011a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-sabit-yemek-masasi-180-cm-koyu-mese"
+  ],
+  "desc": "Seri 132 · L2011a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true,
+  "legacyRoomParent": "L1762"
+ },
+ {
   "code": "L8042",
   "title": "Avila ve Shizen · Çıtalı kitaplıklı yaşam alanı",
   "series": "Rötuş",
