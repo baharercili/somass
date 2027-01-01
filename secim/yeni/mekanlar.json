@@ -1,5 +1,53 @@
 [
  {
+  "code": "L1997",
+  "title": "Watkins · Başlık ve meşe birleşimi",
+  "roomParent": "L1996",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Watkins",
+   "Seri 118"
+  ],
+  "tags": [
+   "Stilize",
+   "Karyola",
+   "Natürel meşe",
+   "Ek açılar"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-naturel-mese"
+  ],
+  "desc": "Fulya Yeşil 5495/07 · Döşeme ve yuvarlatılmış başlık",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L1996",
+  "title": "Watkins karyola ve iki komodin",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Watkins",
+   "Seri 117"
+  ],
+  "tags": [
+   "Stilize",
+   "Yatak odası",
+   "Watkins",
+   "Fulya 5495/07"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-2-cekmeceli-naturel-mese",
+   "https://so-mass.com/products/watkins-komodin-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Fulya Yeşil 5495/07 · 160 × 200 cm · İki çekmece",
+  "w": 895,
+  "h": 1120
+ },
+ {
   "code": "L1994",
   "title": "Modesto · Ayna menteşesi ve iç bölmeler",
   "roomParent": "L1993",
@@ -3891,6 +3939,30 @@
   "desc": "Natürel meşe · 150 cm ve 87 × 145 cm · Özel kombin · Salon",
   "w": 928,
   "h": 1152
+ },
+ {
+  "code": "L8037",
+  "title": "SOFF çift dinlenmeli kanepe ve Vasso",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Oturma odası",
+   "SOFF",
+   "Vasso",
+   "Seri 116"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1995a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-cift-dinlenmeli-kanepe-iki-ucgen-sehpali-510x267",
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-naturel-mese"
+  ],
+  "desc": "Seri 116 · L1995a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
  },
  {
   "code": "L8036",
