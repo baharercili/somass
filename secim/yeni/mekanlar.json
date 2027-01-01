@@ -1,5 +1,28 @@
 [
  {
+  "code": "L2072",
+  "title": "Avila Konsol - 150 cm | Natürel Meşe",
+  "roomParent": "L2071",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Avila",
+   "Seri 193"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yemek odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2071",
   "title": "Moris 200 · Altı Viking ip örgülü · Avila 150",
   "series": "Stilize",
@@ -5397,6 +5420,31 @@
   "h": 1120,
   "retouch": true,
   "legacyRoomParent": "L0275"
+ },
+ {
+  "code": "L8061",
+  "title": "Watkins 210 · Watkins kitaplık · Vasso",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Yaşam odası",
+   "Watkins",
+   "Vasso",
+   "Seri 194"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2073a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-tv-unitesi-210-cm-naturel-mese",
+   "https://so-mass.com/products/watkins-kitaplik-naturel-mese",
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-naturel-mese"
+  ],
+  "desc": "Seri 194 · L2073a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
  },
  {
   "code": "L8057",
