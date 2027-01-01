@@ -1,5 +1,78 @@
 [
  {
+  "code": "L2022",
+  "title": "Fluted · Konsol içi",
+  "series": "Tekil ürün",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Fluted",
+   "Seri 143"
+  ],
+  "tags": [
+   "Stilize",
+   "Natürel meşe",
+   "Konsol",
+   "Ek açılar"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 160 cm · Açık görünüm",
+  "w": 895,
+  "h": 1120,
+  "legacyRoomParent": "L1752"
+ },
+ {
+  "code": "L2020",
+  "title": "SOFF ve Shizen · Yaşam alanı",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam alanı",
+   "SOFF",
+   "Shizen",
+   "Seri 141"
+  ],
+  "tags": [
+   "Stilize",
+   "Natürel meşe",
+   "Koltuk",
+   "Orta sehpa"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-dortlu-koltuk-dikdortgen-sehpali-368x107?variant=68212980941073",
+   "https://so-mass.com/products/soff-dikdortgen-ahsap-modul?variant=68175712846097",
+   "https://so-mass.com/products/shizen-buyuk-kahve-masasi-87x145-cm-naturel-mese"
+  ],
+  "desc": "Ardesia 1026 · Natürel meşe · Özel eşleştirme",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L8048",
+  "title": "SOFF · Dikdörtgen ara sehpa",
+  "roomParent": "L2020",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "SOFF",
+   "Seri 142"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2021a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/soff-dikdortgen-ahsap-modul?variant=68175712846097"
+  ],
+  "desc": "Seri 142 · L2021a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
+ },
+ {
   "code": "L2019",
   "title": "Cut Out · Açık konsol",
   "series": "Tekil ürün",
