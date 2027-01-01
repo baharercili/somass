@@ -1,5 +1,57 @@
 [
  {
+  "code": "L2027",
+  "title": "Avila ve Shizen · Çıtalı kitaplıklı yaşam alanı",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Oturma odası",
+   "Avila",
+   "Shizen",
+   "Seri 148"
+  ],
+  "tags": [
+   "Stilize",
+   "Oturma odası",
+   "Avila",
+   "Shizen",
+   "Durable Velvet Ambra 1013"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-150-cm-koyu-mese",
+   "https://so-mass.com/products/avila-citali-kitaplik-koyu-mese",
+   "https://so-mass.com/products/avila-berjer-koyu-mese?variant=68538028491025",
+   "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-koyu-mese",
+   "https://so-mass.com/products/shizen-yan-sehpa-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Avila 150 cm · İki Ambra 1013 berjer · Shizen 120 × 72 cm ve yan sehpa",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L8052",
+  "title": "Avila 150 · TV ünitesinin içi",
+  "roomParent": "L2027",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Avila",
+   "Seri 149"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2028a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-tv-unitesi-150-cm-koyu-mese"
+  ],
+  "desc": "Seri 149 · L2028a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
+ },
+ {
   "code": "L2026",
   "title": "Diamond 180 · Uzun kenar ve meşe yüzey",
   "series": "Tekil ürün",
