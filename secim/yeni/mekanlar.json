@@ -26,6 +26,29 @@
   "h": 1120
  },
  {
+  "code": "L8032",
+  "title": "Avila 150 · Açık konsolun iç düzeni",
+  "roomParent": "L1979",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Ek açılar",
+   "Avila",
+   "Seri 103"
+  ],
+  "tags": [
+   "Rötuş",
+   "L1982a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Seri 103 · L1982a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
+ },
+ {
   "code": "L8030",
   "title": "Avila konsol · Açık raf ve çekmeceler",
   "roomParent": "L1979",
