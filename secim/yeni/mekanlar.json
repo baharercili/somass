@@ -1,5 +1,31 @@
 [
  {
+  "code": "L1979",
+  "title": "Avila ve Viking · Antre",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Antre",
+   "Avila",
+   "Viking",
+   "Seri 100"
+  ],
+  "tags": [
+   "Avila",
+   "Viking",
+   "İp örgü",
+   "Natürel meşe",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese",
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Avila 150 cm · Viking ip örgü",
+  "w": 895,
+  "h": 1120
+ },
+ {
   "code": "L1978",
   "title": "Moby çalışma masası · Sağ çekmece ve tabla",
   "roomParent": "L1919",
