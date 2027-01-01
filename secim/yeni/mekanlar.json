@@ -1,5 +1,97 @@
 [
  {
+  "code": "L2048",
+  "title": "Hiera Komodin | Koyu Meşe",
+  "roomParent": "L2047",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Hiera",
+   "Seri 169"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yatak odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-komodin-koyu-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2047",
+  "title": "Hiera karyola ve iki komodin",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Hiera",
+   "Seri 168"
+  ],
+  "tags": [
+   "Koyu meşe · 160 × 200 cm · Üç parça",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-karyola-koyu-mese",
+   "https://so-mass.com/products/hiera-komodin-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 160 × 200 cm · Üç parça",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2046",
+  "title": "Shizen Yan Sehpa | Koyu Meşe",
+  "roomParent": "L2045",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Sehpa takımı",
+   "Shizen",
+   "Seri 167"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Sehpa takımı",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-yan-sehpa-koyu-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2045",
+  "title": "Shizen orta ve yan sehpa",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Sehpa takımı",
+   "Shizen",
+   "Seri 166"
+  ],
+  "tags": [
+   "Koyu meşe · 120 × 72 ve 40 × 40 cm · Özel kombin · Sehpa takımı",
+   "Sehpa takımı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-koyu-mese",
+   "https://so-mass.com/products/shizen-yan-sehpa-koyu-mese"
+  ],
+  "desc": "Koyu meşe · 120 × 72 ve 40 × 40 cm · Özel kombin · Sehpa takımı",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2044",
   "title": "Laodikya üçlü zigon sehpa",
   "series": "Stilize",
