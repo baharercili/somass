@@ -1,5 +1,95 @@
 [
  {
+  "code": "L2268",
+  "title": "Avila Çıtalı Kitaplık | Koyu Meşe",
+  "roomParent": "L2267",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Kitaplık",
+   "Avila",
+   "Seri 389"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Kitaplık",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-citali-kitaplik-koyu-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2267",
+  "title": "Avila Çıtalı Kitaplık | Koyu Meşe",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Kitaplık",
+   "Avila",
+   "Seri 388"
+  ],
+  "tags": [
+   "Koyu meşe · Sol ön çapraz",
+   "Kitaplık",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-citali-kitaplik-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Sol ön çapraz",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2266",
+  "title": "Avila Çıtalı Kitaplık | Natürel Meşe",
+  "roomParent": "L2265",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Kitaplık",
+   "Avila",
+   "Seri 387"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Kitaplık",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-citali-kitaplik-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2265",
+  "title": "Avila Çıtalı Kitaplık | Natürel Meşe",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Kitaplık",
+   "Avila",
+   "Seri 386"
+  ],
+  "tags": [
+   "Natürel meşe · Ön görünüm",
+   "Kitaplık",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-citali-kitaplik-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Ön görünüm",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2264",
   "title": "Modesto Döşemeli Bank | Natürel Meşe",
   "roomParent": "L2263",
@@ -10507,6 +10597,28 @@
   "h": 1120,
   "retouch": true,
   "legacyRoomParent": "L0275"
+ },
+ {
+  "code": "L8068",
+  "title": "Avila Çıtalı Kitaplık | Koyu Meşe",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Kitaplık",
+   "Avila",
+   "Seri 388"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2267a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-citali-kitaplik-koyu-mese"
+  ],
+  "desc": "Seri 388 · L2267a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
  },
  {
   "code": "L8064",
