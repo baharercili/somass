@@ -3,6 +3,34 @@
 const photos=(()=>{
  const formats={'image/jpeg':'jpg','image/png':'png','image/webp':'webp','image/avif':'avif'};
  const pending=new Set();
+ const css=document.createElement('style');
+ css.textContent=`
+ #zoomFile .originalLink,.download .originalLink{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:7px 10px;min-height:44px;box-sizing:border-box;border-radius:8px;border:1px solid #b7cabf;color:var(--forest);font-weight:600;font-size:14px;text-decoration:none;touch-action:manipulation}
+ #zoomFile .originalLink:hover,.download .originalLink:hover{background:#edf3ef}
+ #zoomFile .fileStatus,.download .fileStatus{display:block;flex:1 0 100%;max-width:100%;font-size:13px;line-height:1.4;overflow-wrap:anywhere;text-align:left;color:var(--forest)}
+ .download .fileStatus:empty,#zoomFile .fileStatus:empty{display:none}
+ #zoomFile .fileStatus.problem,.download .fileStatus.problem{color:var(--red)}
+ #zoomFile{justify-content:flex-start;gap:6px 10px}
+ #zoomFile>span{margin-left:auto}
+ @media(max-width:540px){#zoomFile>span{font-size:12px;margin-left:0}#zoomFile button,#zoomFile .originalLink{font-size:14px;padding-inline:10px}}
+ `;
+ document.head.append(css);
+ function original(box,x){
+  if(box.querySelector('.originalLink'))return;
+  const a=document.createElement('a');
+  a.className='originalLink';a.href=x.asset.url;a.target='_blank';a.rel='noopener noreferrer';
+  a.textContent='Tam boy aç ↗';
+  a.setAttribute('aria-label',x.code+' · Tam boy aç · Yeni sekme');
+  box.querySelector('button').after(a)
+ }
+ function feedback(box,text,problem=false){
+  let out=box.querySelector('.fileStatus');
+  if(!out){
+   out=document.createElement('output');out.className='fileStatus';out.setAttribute('role','status');out.setAttribute('aria-live','polite');box.append(out)
+  }
+  out.classList.toggle('problem',problem);
+  out.textContent=text
+ }
  let active;
  function dimensions(a){return a.w+' × '+a.h+' px'}
  async function load(x,signal){
@@ -19,7 +47,7 @@ const photos=(()=>{
    probe.src=url;
    await probe.decode();
    if(probe.naturalWidth!==a.w||probe.naturalHeight!==a.h)throw Error();
-   return {url,ext}
+   return {url,ext,blob}
   }catch(error){URL.revokeObjectURL(url);throw error}
  }
  function control(box,x){
@@ -36,39 +64,49 @@ const photos=(()=>{
   btn.setAttribute('aria-label',x.code+' · Tam boy indir · '+size.textContent);
   btn.onclick=()=>save(box,x);
   box.append(btn,size);
+  if(box.id==='zoomFile'){original(box,x);feedback(box,'')}
   if(pending.has(x.code))state(box,'busy')
  }
- function state(box,status){
+ function state(box,status,x,name){
   const button=box.querySelector('button');
   if(!button)return;
   button.disabled=status==='busy';
   button.textContent=status==='busy'?'Hazırlanıyor…':status==='error'?'Tekrar indir':'Tam boy indir';
-  const message=box.querySelector('small')||document.createElement('small');
-  message.setAttribute('role','status');
-  message.textContent=status==='error'?'Tam boy açılamadı. Küçük dosya kaydedilmedi.':'';
-  if(status==='error')box.append(message);else message.remove()
+  if(status==='error'){
+   if(x)original(box,x);
+   feedback(box,'Tam boy indirilemedi. Tam boy aç bağlantısıyla dosyayı açıp kaydedebilirsin.',true)
+  }else if(status==='sent'){
+   feedback(box,'İndirme isteği gönderildi. '+name)
+  }else if(box.querySelector('.fileStatus'))feedback(box,'')
  }
  async function save(box,x){
   if(pending.has(x.code))return;
   pending.add(x.code);
   state(box,'busy');
-  let release,failed=false;
+  let release,name,failed=false;
   try{
    const shown=active?.x===x?active:null;
    const file=shown?.file||await load(x,AbortSignal.timeout(60000));
+   const url=new URL(x.asset.url,document.baseURI);
+   const sameSite=url.origin===location.origin;
+   // Keep a separate object URL for external originals if the viewer closes during a save.
    if(shown?.file!==file)release=file.url;
+   else if(!sameSite)release=URL.createObjectURL(file.blob);
    const anchor=document.createElement('a');
-   anchor.href=file.url;
-   anchor.download='SO-MASS-'+x.code+'-'+x.asset.w+'x'+x.asset.h+'.'+file.ext;
-   document.body.append(anchor);anchor.click();anchor.remove()
+   anchor.href=sameSite?url.href:release;
+   name='SO-MASS-'+x.code+'-'+x.asset.w+'x'+x.asset.h+'.'+file.ext;
+   anchor.download=name;anchor.hidden=true;
+   const host=box.isConnected?box:document.querySelector('dialog[open]')||document.body;
+   host.append(anchor);
+   try{anchor.click()}finally{anchor.remove()}
   }catch{failed=true}
   finally{
    if(release)setTimeout(()=>URL.revokeObjectURL(release),30000);
    pending.delete(x.code);
-   if(box.id!=='zoomFile'||active?.x===x)state(box,failed?'error':'ready');
+   if(box.dataset.file===x.code&&(box.id!=='zoomFile'||active?.x===x))state(box,failed?'error':'sent',x,name);
    const gridControl=document.querySelector('#grid [data-file="'+x.code+'"]');
    if(gridControl&&gridControl!==box)state(gridControl,'ready');
-   if(active?.x===x&&box!==$('zoomFile'))state($('zoomFile'),'ready')
+   if(active?.x===x&&box!==$('zoomFile'))state($('zoomFile'),failed?'error':'sent',x,name)
   }
  }
  function close(){
@@ -98,9 +136,7 @@ const photos=(()=>{
   }catch{
    if(active!==item)return;
    img.src=x.src;
-   const text=document.createElement('small');
-   text.textContent='Tam boy açılamadı. Önizleme gösteriliyor.';
-   box.append(text)
+   feedback(box,'Önizleme gösteriliyor. Orijinal için Tam boy aç bağlantısını kullanabilirsin.',true)
   }finally{
    clearTimeout(timeout);
    if(active===item){
