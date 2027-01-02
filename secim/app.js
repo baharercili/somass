@@ -484,7 +484,7 @@ function draw(){
  const base=available.filter(studio.inView);
  if(lucea)$('summary').textContent=base.length+' fotoğraf · Aynı fotoğrafın tüm galerilerde tek kaydı var.';
  const room=library&&!studio.products&&lib.grouping!=='frames'&&album.searchRoom(base,q);
- let all=base.filter(x=>matches(x)&&(!model||x.model===model)&&(!q||(room&&room===x.room)||x.search.includes(q)||revisions.notes(x).some(n=>fold(n).includes(q))));
+ let all=base.filter(x=>matches(x)&&(!model||x.model===model)&&(!q||studio.editionFilter(x,q,room)));
  if(wowPage){
   all=all.map(x=>({x,...stats(x)})).filter(r=>r.wows&&!r.blocked&&!r.x.review)
    .sort((a,b)=>b.wows-a.wows||a.x.code.localeCompare(b.x.code)).map(r=>r.x);
@@ -529,7 +529,7 @@ function draw(){
  syncStatus();pager.render(grouped);
  if(library)$('empty').textContent='Bu filtrelere uygun kayıt bulunamadı.';
  if(dropped&&!base.length)$('empty').textContent='Henüz elenen kare yok.';
- if(studio.task()&&!base.length)$('empty').textContent='Bekleyen talep yok.';
+ if(studio.task()&&!base.length)$('empty').textContent=studio.resultView()?'Henüz tamamlanmış çekim yok.':'Bekleyen talep yok.';
  if(studio.task()==='k'){
   if(!base.length)$('empty').textContent='Henüz kontrol için işaretlenen fotoğraf yok.';
   else if(all.length&&mode==='pending')$('empty').textContent='Bekleyen kontrol yok. Sonuçları “Kontrol edildi” bölümünde görebilirsin.';

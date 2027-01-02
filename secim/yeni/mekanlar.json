@@ -1,5 +1,28 @@
 [
  {
+  "code": "L2255",
+  "title": "Watkins Dresuar - 120 cm | Natürel Meşe",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "Dresuar",
+   "Seri 376"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Detay",
+   "Dresuar"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dresuar-120-cm-naturel-mese"
+  ],
+  "desc": "L1667 · Açık çekmece ve kavisli yan detay",
+  "w": 896,
+  "h": 1120,
+  "legacyRoomParent": "L1667"
+ },
+ {
   "code": "L2249",
   "title": "Modesto 2 Çekmeceli Komodin | Natürel Meşe · İç detay",
   "roomParent": "L2089",
@@ -4847,6 +4870,29 @@
   "desc": "Natürel meşe · 225 cm · Özel kombin",
   "w": 896,
   "h": 1120
+ },
+ {
+  "code": "L2075",
+  "title": "Avila Konsol - 150 cm | Natürel Meşe",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Avila",
+   "Seri 196"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yemek odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "L1642 · Aynı mekânda açık konsol",
+  "w": 896,
+  "h": 1120,
+  "legacyRoomParent": "L0159"
  },
  {
   "code": "L2074",
