@@ -853,7 +853,7 @@ function sharedFlow(refresh=false){
 let galleryPromise,unavailable=false;
 async function recentShots(){
  try{
-  const res=await fetch('./yeni/mekanlar.json?v=0861b2f2cb7b',{cache:'no-cache',credentials:'omit',signal:AbortSignal.timeout(9000)});
+  const res=await fetch('./yeni/mekanlar.json?v=1c6eb375dfe9',{cache:'no-cache',credentials:'omit',signal:AbortSignal.timeout(9000)});
   if(!res.ok)throw Error();
   const items=(await res.json()).filter(inGallery);
   await reviewStatus(items);

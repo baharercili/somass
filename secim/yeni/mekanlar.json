@@ -1,5 +1,112 @@
 [
  {
+  "code": "L2513",
+  "series": "Ek açı",
+  "title": "Yemek odası takımı · Diamond, Luna ve Silva · Üst çapraz",
+  "roomParent": "L1842",
+  "setShot": "angle",
+  "teamName": "Yemek odası takımı · Diamond, Luna ve Silva",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Luna",
+   "Silva",
+   "Ek açılar",
+   "Seri 634"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 ek seri",
+   "Yeni çekim",
+   "Ek açı",
+   "Üst çapraz",
+   "Takım",
+   "Natürel meşe",
+   "Durable Velvet Pesca 1021",
+   "Seri 634"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese",
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Üst çapraz · Diamond Ø120 cm · Dört Luna Pesca 1021 · Silva 100 cm · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2514",
+  "series": "Ek açı",
+  "title": "Yemek odası takımı · Diamond, Luna ve Silva · Silva yönüne çapraz",
+  "roomParent": "L1842",
+  "setShot": "angle",
+  "teamName": "Yemek odası takımı · Diamond, Luna ve Silva",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Luna",
+   "Silva",
+   "Ek açılar",
+   "Seri 635"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 ek seri",
+   "Yeni çekim",
+   "Ek açı",
+   "Silva yönüne çapraz",
+   "Takım",
+   "Natürel meşe",
+   "Durable Velvet Pesca 1021",
+   "Seri 635"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese",
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Silva yönüne çapraz · Diamond Ø120 cm · Dört Luna Pesca 1021 · Silva 100 cm · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2515",
+  "series": "Ek açı",
+  "title": "Yemek odası takımı · Diamond, Luna ve Silva · Oturma hizasından",
+  "roomParent": "L1842",
+  "setShot": "angle",
+  "teamName": "Yemek odası takımı · Diamond, Luna ve Silva",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Luna",
+   "Silva",
+   "Ek açılar",
+   "Seri 636"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 ek seri",
+   "Yeni çekim",
+   "Ek açı",
+   "Oturma hizasından",
+   "Takım",
+   "Natürel meşe",
+   "Durable Velvet Pesca 1021",
+   "Seri 636"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese"
+  ],
+  "desc": "Oturma hizasından · Diamond Ø120 cm · Dört Luna Pesca 1021 · Silva solda kısmen görünüyor · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
   "code": "L2474",
   "series": "Ön görünüm",
   "title": "Luna sandalye · Bosco 1020 · Ön çapraz",

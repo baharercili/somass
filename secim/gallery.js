@@ -1284,7 +1284,7 @@ const studio=(()=>{
   const tag=document.createElement('p');
   tag.textContent=x.code+' · '+(list.length>1?(i+1)+' / '+list.length:'1 kare')+
    (teamCard(x,key)?' · Takım':key.startsWith('ref-')?' · Ürün eşleşmesi bekliyor':urls(x).length>1?' · Takım':'')+
-   (x.setShot?(x.setShot==='detail'?' · Detay':' · Ön görünüm'):'');
+   (x.setShot?(x.setShot==='detail'?' · Detay':x.setShot==='angle'?' · Ek açı':' · Ön görünüm'):'');
   heading.append(a,tag);el.prepend(heading);
   const photo=el.querySelector('.photo');
   photo.onclick=el.querySelector('.openNotes').onclick=()=>zoom(x,false,false,list);
