@@ -1,5 +1,177 @@
 [
  {
+  "code": "L2163",
+  "title": "Modesto yatak odası · Şifonyer ve komodin detayı",
+  "roomParent": "L2161",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Karyola",
+   "Komodin",
+   "Şifonyer",
+   "Modesto",
+   "Seri 284"
+  ],
+  "tags": [
+   "Takım 06 · 160 × 200 cm · koyu meşe · Parmaklıklı · 4 çekmeceli şifonyer",
+   "L1760",
+   "Lambri yatak odaları",
+   "Şifonyer ve komodin detayı"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-parmaklikli-karyola-koyu-mese-160x200-cm",
+   "https://so-mass.com/products/modesto-2-cekmeceli-komodin-koyu-mese",
+   "https://so-mass.com/products/modesto-4-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Takım 06 · 160 × 200 cm · koyu meşe · Parmaklıklı · 4 çekmeceli şifonyer",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2162",
+  "title": "Modesto yatak odası · Sağ çapraz",
+  "roomParent": "L2161",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Karyola",
+   "Komodin",
+   "Şifonyer",
+   "Modesto",
+   "Seri 283"
+  ],
+  "tags": [
+   "Takım 06 · 160 × 200 cm · koyu meşe · Parmaklıklı · 4 çekmeceli şifonyer",
+   "L1760",
+   "Lambri yatak odaları",
+   "Sağ çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-parmaklikli-karyola-koyu-mese-160x200-cm",
+   "https://so-mass.com/products/modesto-2-cekmeceli-komodin-koyu-mese",
+   "https://so-mass.com/products/modesto-4-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Takım 06 · 160 × 200 cm · koyu meşe · Parmaklıklı · 4 çekmeceli şifonyer",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2161",
+  "title": "Modesto yatak odası · Genel görünüm",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Karyola",
+   "Komodin",
+   "Şifonyer",
+   "Modesto",
+   "Seri 282"
+  ],
+  "tags": [
+   "Takım 06 · 160 × 200 cm · koyu meşe · Parmaklıklı · 4 çekmeceli şifonyer",
+   "L1760",
+   "Lambri yatak odaları",
+   "Genel görünüm"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-parmaklikli-karyola-koyu-mese-160x200-cm",
+   "https://so-mass.com/products/modesto-2-cekmeceli-komodin-koyu-mese",
+   "https://so-mass.com/products/modesto-4-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Takım 06 · 160 × 200 cm · koyu meşe · Parmaklıklı · 4 çekmeceli şifonyer",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2160",
+  "title": "Watkins yatak odası · Şifonyer ve komodin detayı",
+  "roomParent": "L2158",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Karyola",
+   "Komodin",
+   "Şifonyer",
+   "Watkins",
+   "Seri 281"
+  ],
+  "tags": [
+   "Takım 05 · 160 × 200 cm · natürel meşe · 4 çekmeceli · Bosco 1020 · 4 çekmeceli şifonyer",
+   "L1760",
+   "Lambri yatak odaları",
+   "Şifonyer ve komodin detayı"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-4-cekmeceli-naturel-mese?variant=68472462246161",
+   "https://so-mass.com/products/watkins-komodin-naturel-mese",
+   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-naturel-mese"
+  ],
+  "desc": "Takım 05 · 160 × 200 cm · natürel meşe · 4 çekmeceli · Bosco 1020 · 4 çekmeceli şifonyer",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2159",
+  "title": "Watkins yatak odası · Sağ çapraz",
+  "roomParent": "L2158",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Karyola",
+   "Komodin",
+   "Şifonyer",
+   "Watkins",
+   "Seri 280"
+  ],
+  "tags": [
+   "Takım 05 · 160 × 200 cm · natürel meşe · 4 çekmeceli · Bosco 1020 · 4 çekmeceli şifonyer",
+   "L1760",
+   "Lambri yatak odaları",
+   "Sağ çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-4-cekmeceli-naturel-mese?variant=68472462246161",
+   "https://so-mass.com/products/watkins-komodin-naturel-mese",
+   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-naturel-mese"
+  ],
+  "desc": "Takım 05 · 160 × 200 cm · natürel meşe · 4 çekmeceli · Bosco 1020 · 4 çekmeceli şifonyer",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2158",
+  "title": "Watkins yatak odası · Genel görünüm",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Karyola",
+   "Komodin",
+   "Şifonyer",
+   "Watkins",
+   "Seri 279"
+  ],
+  "tags": [
+   "Takım 05 · 160 × 200 cm · natürel meşe · 4 çekmeceli · Bosco 1020 · 4 çekmeceli şifonyer",
+   "L1760",
+   "Lambri yatak odaları",
+   "Genel görünüm"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-160x200-cm-4-cekmeceli-naturel-mese?variant=68472462246161",
+   "https://so-mass.com/products/watkins-komodin-naturel-mese",
+   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-naturel-mese"
+  ],
+  "desc": "Takım 05 · 160 × 200 cm · natürel meşe · 4 çekmeceli · Bosco 1020 · 4 çekmeceli şifonyer",
+  "w": 892,
+  "h": 1115
+ },
+ {
   "code": "L2157",
   "title": "Hiera yatak odası · Şifonyer ve komodin detayı",
   "roomParent": "L2155",
