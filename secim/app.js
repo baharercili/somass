@@ -382,7 +382,7 @@ const pager=(()=>{
  function signature(x){
   const v=stats(x),me=mine(x.code);
   return [v.initial,v.keep,v.blocked,v.conflict,v.wows,me.choice,!!me.wow,
-   revisions.get(x).requested,revisions.notes(x).length,studio.sig(x),studio.products,studio.products?album.placeStamp(x):0].join('|')
+   revisions.get(x).requested,revisions.notes(x).length,studio.sig(x),x.room,photos.roomSize(x),studio.products,lib.grouping,studio.products?album.placeStamp(x):0].join('|')
  }
  function mount(append){
   const limit=Math.min(groups.length,shown);
@@ -489,7 +489,10 @@ function makeFrame(list,x){
   }
   revisions.card(el,x);
   cardFooter(el,x);getPart('.write').onclick=()=>zoom(x,true);
-  if(library)album.exhibit(el,x,list);
+  if(library){
+   album.exhibit(el,x,list);
+   if(list.product||lib.grouping!=='frames')photos.roomButton(el.querySelector('.webMeta')||el,x)
+  }
   return el
 }
 function draw(){
@@ -544,6 +547,8 @@ function draw(){
  const roomsWithVotes=new Set(items.map(x=>x.roomParent||x.code));
  const extras=anglePool.filter(x=>roomsWithVotes.has(x.roomParent)&&!items.includes(x));
  const cardsWithAngles=extras.length?items.concat(extras):items;
+ photos.setRooms(cardsWithAngles);
+ if(dlg.open&&current)photos.roomButton($('roomDownload'),current);
  const grouped=studio.products?studio.group(cardsWithAngles):lib.grouping!=='frames'?album.group(items):items.map(x=>[x]);
  $('grid').classList.toggle('productGrid',studio.products);
  const rooms=grouped.filter(a=>a.length>1).length;
@@ -609,7 +614,7 @@ function zoom(x,focus=false,checked=false,productList){
  }
  current=x;$('pos').textContent=(view.indexOf(x)+1)+' / '+view.length;
  if(library){lib.open(x);album.modal(x)}else if(lucea)coverPicker.modal(x);
- photos.open(x);$('big').alt=lucea?x.title+' · '+x.desc:x.title;$('label').textContent=x.title;
+ photos.open(x);photos.roomButton($('roomDownload'),x);$('big').alt=lucea?x.title+' · '+x.desc:x.title;$('label').textContent=x.title;
  $('details').textContent=[x.desc,x.info?.description,x.scene,x.palette,x.ref,x.code].filter(Boolean).join(' · ');$('note').value=mine(x.code).note;
  if(auditPage)cutouts.detail(x);
  else{pick($('pick'),x);noteStatus();showOthers();wowCaption($('wowZoom'),x)}
