@@ -770,7 +770,16 @@ const studio=(()=>{
   L7805:"Rulolar Breeze kitaplığın tek rafına yatay yerleştirildi. Rafın içinden geçen kısım düzeltildi.",
   L7806:"Sürgülü kapı sola alındı. Masanın sol köşesi ve iki sol ayağı artık görünüyor.",
   L7808:"Pencere yansıması hafifletildi. Baylor’ın üçüncü ahşap kolu ve camla birleştiği pul görünür hâle geldi.",
-  L7809:"Luna’nın iki arka ayağı ve temas gölgeleri, genel açıdaki gibi mavi dokumanın içine alındı."
+  L7809:"Luna’nın iki arka ayağı ve temas gölgeleri, genel açıdaki gibi mavi dokumanın içine alındı.",
+  L7810:"Aplik kablosu masanın arkasına geri eklendi. Kalemliğin uzun yüzü genel açıyla aynı yöne çevrildi.",
+  L7811:"Orden’in iki kapağı yedişer eşit dilime ayrıldı. Kulp hizası korundu ve sağ kenar görünür hâle geldi.",
+  L7807:"Breeze kitaplığın tabanı ile Moby çalışma masasının sağ ayağı arasındaki boşluk genel açıya göre düzenlendi.",
+  L7812:"Öndeki koltuk sola alındı. Avila TV ünitesinin sol kapağı, ayağı ve orta gözü görünür hâle geldi.",
+  L7813:"Vasso’nun cam raf altındaki Y bağlantısı ve arka ayağa uzanan kolu görünür hâle getirildi.",
+  L7814:"Moris yemek masasında eksik olan dördüncü Luna sandalye aynı döşemeyle eklendi.",
+  L7818:"Orden’in alt çıtası gövdeyle aynı beyaza çevrildi. Üstteki meşe çıta korundu.",
+  L7815:"Sarı X tabure küçültülüp beyaz dolabın yanına alındı. Ölçek tezgâh ve dolaba göre ayarlandı.",
+  L7816:"Bakış açısı sağa kaydırıldı. Masa ve sandalyeler solda kaldı. Cut Out’un iki ön ayağı ve sağ yan yüzü görünüyor."
  };
  const existingVersions={L2029:'L2041',L2030:'L2040'};
  const hasVersion=x=>Object.hasOwn(versions,x.code);
