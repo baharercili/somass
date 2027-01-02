@@ -760,7 +760,17 @@ const studio=(()=>{
   L2093:"Sol pencerenin üstüne, aynı odanın genel açısıyla uyumlu ahşap jaluzi eklendi.",
   L2096:"Plak kutusu terastan alınıp masanın pencereye yakın ucuna taşındı.",
   L2015:"Viking’in dört sırt çıtası örgü oturağın arkasından alt kayda kadar uzatıldı. Birleşim arka çaprazdan gösterildi.",
-  L2007:"Diamond ilaveli masada tek orta parçanın iki birleşim çizgisi ve ön kenarı karşıdan gösterildi."
+  L2007:"Diamond ilaveli masada tek orta parçanın iki birleşim çizgisi ve ön kenarı karşıdan gösterildi.",
+  L2008:"Noah gardırobun üst köşeleri ve kapak açısı katalogdaki ön görünüşe yaklaştırıldı. Sol kapaktaki ayna ve alt çekmece korunuyor.",
+  L7801:"Moris bankın çakışan iki ayağı farklı açıdan ayrıldı. Dört ayağın zeminle teması görünüyor.",
+  L7802:"Noah şifonyer duvara hizalandı. İki çerçeve, genel plandaki konumlarıyla kadraja alındı.",
+  L8056:"Diamond sabit masa konsola paralel yerleştirildi. İç alanın meşe damarı kısa kenara çevrildi. Dış çerçeve ve ön kenardaki çift çizgi korundu.",
+  L7803:"Moby çalışma masasının sağ çekmecesi, tabla köşesi ve ayağı kadraja alındı.",
+  L7804:"Baylor’ın sol bağlantısı tamamlandı. Camın altındaki üç metal pul da görünüyor.",
+  L7805:"Rulolar Breeze kitaplığın tek rafına yatay yerleştirildi. Rafın içinden geçen kısım düzeltildi.",
+  L7806:"Sürgülü kapı sola alındı. Masanın sol köşesi ve iki sol ayağı artık görünüyor.",
+  L7808:"Pencere yansıması hafifletildi. Baylor’ın üçüncü ahşap kolu ve camla birleştiği pul görünür hâle geldi.",
+  L7809:"Luna’nın iki arka ayağı ve temas gölgeleri, genel açıdaki gibi mavi dokumanın içine alındı."
  };
  const existingVersions={L2029:'L2041',L2030:'L2040'};
  const hasVersion=x=>Object.hasOwn(versions,x.code);
