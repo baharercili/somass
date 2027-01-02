@@ -1,5 +1,29 @@
 [
  {
+  "code": "L2286",
+  "title": "Avila Konsol - 150 cm | Natürel Meşe",
+  "roomParent": "L2275",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Konsol",
+   "Avila",
+   "Seri 407"
+  ],
+  "tags": [
+   "Aynı mekân · Kapalı konsol",
+   "Konsol",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Kapalı konsol",
+  "w": 896,
+  "h": 1120,
+  "closedAngle": true
+ },
+ {
   "code": "L2276",
   "title": "Diamond İlaveli Yemek Masası - 192 cm | Natürel Meşe",
   "roomParent": "L2275",
@@ -47,6 +71,30 @@
   "desc": "Natürel meşe · Ecrù 1015 · Sağda köşe sediri",
   "w": 896,
   "h": 1120
+ },
+ {
+  "code": "L2285",
+  "title": "Avila Konsol - 150 cm | Natürel Meşe",
+  "roomParent": "L2273",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Konsol",
+   "Avila",
+   "Seri 406"
+  ],
+  "tags": [
+   "Aynı mekân · Kapalı konsol",
+   "Konsol",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Kapalı konsol",
+  "w": 896,
+  "h": 1120,
+  "closedAngle": true
  },
  {
   "code": "L2274",
@@ -98,6 +146,30 @@
   "h": 1120
  },
  {
+  "code": "L2284",
+  "title": "Avila Konsol - 150 cm | Natürel Meşe",
+  "roomParent": "L2271",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Konsol",
+   "Avila",
+   "Seri 405"
+  ],
+  "tags": [
+   "Aynı mekân · Kapalı konsol",
+   "Konsol",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Kapalı konsol",
+  "w": 896,
+  "h": 1120,
+  "closedAngle": true
+ },
+ {
   "code": "L2272",
   "title": "Avila Konsol - 150 cm | Natürel Meşe",
   "roomParent": "L2271",
@@ -145,6 +217,30 @@
   "desc": "Natürel meşe · Ecrù 1015",
   "w": 896,
   "h": 1120
+ },
+ {
+  "code": "L2283",
+  "title": "Avila Geniş Konsol - 198 cm | Koyu Meşe",
+  "roomParent": "L2269",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Konsol",
+   "Avila",
+   "Seri 404"
+  ],
+  "tags": [
+   "Aynı mekân · Kapalı konsol",
+   "Konsol",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
+  ],
+  "desc": "Aynı mekân · Kapalı konsol",
+  "w": 896,
+  "h": 1120,
+  "closedAngle": true
  },
  {
   "code": "L2270",
