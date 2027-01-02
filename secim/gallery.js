@@ -779,7 +779,16 @@ const studio=(()=>{
   L7814:"Moris yemek masasında eksik olan dördüncü Luna sandalye aynı döşemeyle eklendi.",
   L7818:"Orden’in alt çıtası gövdeyle aynı beyaza çevrildi. Üstteki meşe çıta korundu.",
   L7815:"Sarı X tabure küçültülüp beyaz dolabın yanına alındı. Ölçek tezgâh ve dolaba göre ayarlandı.",
-  L7816:"Bakış açısı sağa kaydırıldı. Masa ve sandalyeler solda kaldı. Cut Out’un iki ön ayağı ve sağ yan yüzü görünüyor."
+  L7816:"Bakış açısı sağa kaydırıldı. Masa ve sandalyeler solda kaldı. Cut Out’un iki ön ayağı ve sağ yan yüzü görünüyor.",
+  L7819:"Sarı X tabure dolabın yanında küçültüldü. Tezgâhla yükseklik oranı ve ayakların yere teması düzenlendi.",
+  L7821:"Orden’in iki kapağı ve sağ dış dikmesi kadraja alındı. Her iki kapakta yedişer dilim görünüyor.",
+  L7824:"Orden’in iki kapağı açıldı. Üst rafları, kapak içlerini, yedi çekmeceyi ve şişelikleri göstermek için kadraj genişletildi.",
+  L7822:"Vasso’nun sağ ayağı ince kenarı görünecek açıdan çekildi. Cam rafın desteği ve ahşap geçme görünüyor.",
+  L7823:"Cut Out’un sağ tutamağı karşıdan gösterildi. Yarım dairenin ortası kapak birleşimiyle hizalandı.",
+  L7825:"İki üst rafın altına katalogdaki gibi dörder ahşap fincan askısı eklendi. Çekmeceler ve şişelikler aynı kaldı.",
+  L1861:"Avila 150’nin sağ yanını göstermek için daha yakın bir çapraz açı kullandım. Dikey damarlı panel çerçevenin içine alındı. Sağ ayakla birleşimi görünüyor.",
+  L7817:"Dolaba daha karşıdan bakacak şekilde açı değiştirildi. Sol ve sağ kapakta yedişer dilim var.",
+  L7820:"Kapakların orta birleşimi ortalandı. Önden bakışta iki kapak aynı genişlikte ve her biri yedi eşit dilimden oluşuyor."
  };
  const existingVersions={L2029:'L2041',L2030:'L2040'};
  const hasVersion=x=>Object.hasOwn(versions,x.code);
