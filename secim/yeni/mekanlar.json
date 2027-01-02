@@ -1,5 +1,30 @@
 [
  {
+  "code": "L2097",
+  "title": "Viking İp Örgülü Sandalye | Natürel Meşe",
+  "roomParent": "L2096",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Viking",
+   "Moris",
+   "Seri 218"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yemek odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-naturel-mese",
+   "https://so-mass.com/products/moris-sabit-buyuk-yemek-masasi-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2096",
   "title": "Moris 200 · Altı Viking ip örgülü · Avila 150",
   "series": "Stilize",

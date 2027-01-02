@@ -3,9 +3,10 @@ const api='https://somass-secim.createandgotr.chatgpt.site/api/';
 const params=new URLSearchParams(location.search);
 // Preserve saved links (including searches and product-card mode) without reloading.
 const retiredSource=['Fotoğraf arşivi','Web styling','SOFF onaylı'].includes(params.get('koleksiyon'));
-if(retiredSource||params.get('sekme')==='stil'){
+const retiredTab=['stil','gun'].includes(params.get('sekme'));
+if(retiredSource||retiredTab){
  if(retiredSource)params.delete('koleksiyon');
- if(params.get('sekme')==='stil')params.delete('sekme');
+ if(retiredTab)params.delete('sekme');
  history.replaceState(history.state,'',location.pathname+(params.size?'?'+params:'')+location.hash)
 }
 if(params.get('koleksiyon')==='Rötuş'){
@@ -14,7 +15,9 @@ if(params.get('koleksiyon')==='Rötuş'){
  params.set('durum','tumu');
  history.replaceState(history.state,'',location.pathname+'?'+params+location.hash)
 }
-const tab=params.get('sekme'), dropped=tab==='elenen'||tab==='gitsinler', section=tab==='gun'?'Gün ışığı':'';
+const tab=params.get('sekme'), dropped=tab==='elenen'||tab==='gitsinler';
+// library.js reads this optional section title when opening the gallery.
+const section='';
 const lucea=false,inspiration=false,auditPage=false,library=true;
 let synced=false;
 const wowPage=params.get('sekme')==='wow';
@@ -49,7 +52,7 @@ function updateImportLinks(family){
  const count=$('rejectedCount');
  count.textContent=lib.items.filter(x=>stats(x).blocked).length;
  count.hidden=false;
- $('importNav').hidden=!source.length||!!section||wowPage||revisionPage||!!family&&family!=='Yemek odası takımları';
+ $('importNav').hidden=!source.length||wowPage||revisionPage||!!family&&family!=='Yemek odası takımları';
  const links=[$('reviewedPhotos'),$('rejectedPhotos')];
  links.forEach((link,i)=>{
   link.querySelector('span').textContent=i?source.length-visible:visible;
@@ -859,12 +862,10 @@ function watchFlow(){
    lib.items.unshift(...added);
    album.linkRooms(lib.items);
    if(added.some(x=>x.room))$('groupFilter').hidden=false;
-   const visible=added.filter(x=>!section||x.series===section);
-   if(!visible.length)return;
-   data.unshift(...visible);
+   data.unshift(...added);
    studio.options();
    const code=params.get('kod')?.toUpperCase();
-   if(code&&!$('q').value&&visible.some(x=>x.code===code))$('q').value=code;
+   if(code&&!$('q').value&&added.some(x=>x.code===code))$('q').value=code;
    const anchor=scrollY>250?[...$('grid').querySelectorAll('.photo')].find(el=>el.getBoundingClientRect().bottom>0):null;
    const y=anchor?.getBoundingClientRect().top;
    draw();
@@ -905,7 +906,7 @@ async function start(){
   return
  }
  const files=readGallery('boyutlar').catch(()=>({}));
- $(!tab&&params.get('koleksiyon')==='Tekil ürünler'?'soloList':dropped?'droppedList':tab==='gun'?'dayList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
+ $(!tab&&params.get('koleksiyon')==='Tekil ürünler'?'soloList':dropped?'droppedList':wowPage?'wowList':revisionPage?'revisionList':'normalList').setAttribute('aria-current','page');
  if(lucea){
   $('pageTitle').textContent='Lucea';
   document.title='Lucea · '+({renk:'Renkler',katalog:'Renk ve model kataloğu',takimlar:'Sehpa takımları'})[gallery];
@@ -914,7 +915,7 @@ async function start(){
  const file=lucea?(gallery==='renk'?'lucea':'lucea-'+gallery):'fotograflar';
  if(library){
   lib=await openLibrary();
-  data=lib.items.filter(x=>!section||x.series===section);mode='all'
+  data=lib.items.slice();mode='all'
  }else data=await readGallery(file);
  if(wowPage||revisionPage){
 
