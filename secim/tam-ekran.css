@@ -1,0 +1,32 @@
+/* SO-MASS full-size photo viewer */
+html:has(#smFull[open]),body:has(#smFull[open]){overflow:hidden;overscroll-behavior:none}
+#smFull:not([open]),#smFull [hidden]{display:none!important}
+#smFull[open],#smFull::backdrop{background:#101110}
+#smFull[open]{display:block;position:fixed;inset:0;margin:0;width:100%;height:100vh;height:100dvh;max-width:none;max-height:none;min-width:0;min-height:0;padding:0;border:0;border-radius:0;overflow:hidden;box-shadow:none;color:#fff;color-scheme:dark}
+#smFull .smStage{position:absolute;inset:0;width:100%;height:100%;background:#101110;color:white;overflow:hidden;isolation:isolate;user-select:none;-webkit-user-select:none;outline:none}
+#smFull .smScroll{position:absolute;inset:0;overflow:auto;overscroll-behavior:none;scrollbar-width:none;touch-action:pan-y pinch-zoom;display:flex;cursor:pointer}
+#smFull .smScroll::-webkit-scrollbar{display:none}
+#smFull .smScroll img{display:block;flex:none;max-width:none;max-height:none;width:100%;height:100%;margin:auto;padding:0;border:0;border-radius:0;object-fit:contain;background:none;pointer-events:none}
+#smFull .smScroll.smLarge{cursor:grab;touch-action:pan-x pan-y pinch-zoom}
+#smFull .smScroll.smLarge:active{cursor:grabbing}
+#smFull .smTools{position:absolute;inset:0;pointer-events:none;--edge:clamp(9px,1.6vw,22px);--left:max(var(--edge),env(safe-area-inset-left));--right:max(var(--edge),env(safe-area-inset-right));--top:calc(var(--edge) + env(safe-area-inset-top));--bottom:calc(var(--edge) + env(safe-area-inset-bottom))}
+#smFull .smCount,#smFull .smName,#smFull button,#app #zoom #canvasBox .smOpen,#viewer .smOpen{box-sizing:border-box;background:rgba(16,19,17,.76);color:white;box-shadow:0 1px 7px #0002;border:1px solid #ffffff26;border-radius:30px;display:flex;align-items:center;justify-content:center;gap:7px;margin:0;min-width:44px;min-height:44px;padding:0;line-height:1;font:550 14px/1.3 system-ui,sans-serif;text-align:center;opacity:1;letter-spacing:0;white-space:nowrap}
+#smFull .smCount,#smFull .smName{position:absolute;padding:8px 15px;min-height:37px;overflow:hidden;font-variant-numeric:tabular-nums}
+#smFull .smCount{left:var(--left);top:calc(var(--top) + 3px)}
+#smFull .smName{left:50%;bottom:var(--bottom);transform:translateX(-50%);width:max-content;max-width:calc(100% - var(--left) - var(--right));line-height:1.45;text-wrap:balance;white-space:normal;overflow-wrap:anywhere;border-radius:19px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+#smFull button,#app #zoom #canvasBox .smOpen,#viewer .smOpen{width:46px;height:46px;flex:none;cursor:pointer;touch-action:manipulation;pointer-events:auto;-webkit-tap-highlight-color:transparent}
+#smFull button:hover,#app #zoom #canvasBox .smOpen:hover,#viewer .smOpen:hover{background:#193e33}
+#smFull button:focus-visible,#app #zoom #canvasBox .smOpen:focus-visible,#viewer .smOpen:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#smFull button svg,.smOpen svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
+#smFull .smActions{position:absolute;right:var(--right);top:var(--top);display:flex;gap:8px}
+#smFull .smPrev,#smFull .smNext{position:absolute;top:50%;transform:translateY(-50%)}
+#smFull .smPrev{left:var(--left)}#smFull .smNext{right:var(--right)}
+#smFull .smWait{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font:500 14px system-ui;color:white;background:#101110cc;border-radius:12px;padding:10px 15px;text-align:center;pointer-events:none}
+#app #zoom #canvasBox .smOpen{position:absolute;bottom:10px;right:max(10px,env(safe-area-inset-right));width:auto;height:44px;padding:0 13px;z-index:2}
+#app #zoom #canvasBox .smOpen svg{width:17px;height:17px}
+#app #zoom #canvasBox:has(#regions.drawing) .smOpen,#app #zoom:has(#editor:not([hidden])) .smOpen{display:none}
+#viewer .smOpen{margin-left:auto;margin-right:6px;border-radius:50%}
+#app #zoom #big,#viewer #view,#pair figure>a{cursor:zoom-in}
+@media(max-width:600px){#smFull .smName{font-size:12px}#smFull .smCount{font-size:13px}#smFull button{height:44px;width:44px}#app #zoom #canvasBox .smOpen{font-size:13px;padding:0 11px}}
+@media(max-height:540px) and (orientation:landscape){#app #zoom #canvasBox .smOpen{right:66px}}
+

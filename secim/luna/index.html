@@ -32,7 +32,9 @@ figcaption a{display:block;padding:4px 0}.modes{justify-content:start;gap:24px;b
 @media(max-width:960px){main{display:block;max-width:760px;padding:22px 0}header{max-width:760px;min-height:58px}.gallery{position:static}.pair{margin-top:16px}aside{margin-top:20px}.group{grid-template-columns:repeat(4,minmax(0,1fr))}.modes{margin-bottom:0}h2{margin:16px 0 8px}}
 @media(max-width:640px){main,header{width:92%}.brand{gap:10px}.brand b{font-size:15px}.brand span{padding-left:10px;font-size:13px}header a{font-size:13px}.angle{width:100%}.angle button{padding:9px 2px}.title p{margin-top:4px}
 .pair{gap:8px;margin-top:12px}figcaption{align-items:start;flex-direction:column;padding-top:9px;gap:0;font-size:14px}figcaption a{font-size:13px;padding:9px 0}figcaption span{font-size:11px;margin:0}.expand{right:7px;bottom:7px;width:26px;height:26px;font-size:15px}aside{margin-top:8px}.group{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.swatch img{width:40px;height:40px}.modes button{font-size:15px;padding:6px 0 10px}}
-</style></head>
+</style><link rel="stylesheet" href="../tam-ekran.css?v=70a5d646a4d5">
+<script defer src="../tam-ekran.js?v=8bc05e99cd32"></script>
+</head>
 <body><header><div class="brand"><b>SO-MASS</b><span>Luna sandalye</span></div><a href="../?grup=kareler&amp;ara=Luna%20Pencere" class="out">Tüm kareler</a></header>
 <main><section class="gallery" aria-label="Meşe karşılaştırması">
 <div class="row"><div class="title" aria-live="polite"><h1 id="name"></h1><p id="material"></p></div><div class="angle" id="angle" role="group" aria-label="İki sandalye için açı seç"></div></div>
@@ -83,8 +85,8 @@ function render(){
   const key=wood+'-'+id,v=db[key],c=room?groups[key][n]:'',src=room?(local?local[c]:'../tam/'+c+'.jpg'):v.photos[n];
   const label='Luna '+v.name+' '+v.code+' · '+v.wood+' · '+labels[mode][n];
   const f=document.createElement('figure'),zoom=document.createElement('a'),img=new Image(),cap=document.createElement('figcaption');
-  zoom.href=src;zoom.target='_blank';zoom.rel='noopener';zoom.setAttribute('aria-label',label+' tam boy');img.alt=label;img.src=src;
-  zoom.append(img);zoom.insertAdjacentHTML('beforeend','<span aria-hidden="true" class="expand">↗</span>');
+  zoom.href=src;zoom.target='_blank';zoom.rel='noopener';zoom.setAttribute('aria-label',label+' · Tam ekran');zoom.setAttribute('aria-haspopup','dialog');zoom.title='Tam ekran';img.alt=label;img.src=src;
+  zoom.append(img);zoom.insertAdjacentHTML('beforeend','<span aria-hidden="true" class="expand">⛶</span>');
   const line=document.createElement('div');line.innerHTML='<b>'+v.wood+'</b> '+(c?'<span>'+c+'</span>':'');
   const a=document.createElement('a');
   if(room||local){a.href=src;a.download=(c?c+' - ':'')+label+'.jpg';a.textContent='İndir ↓';a.setAttribute('aria-label',label+' indir')}
