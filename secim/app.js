@@ -541,6 +541,7 @@ function draw(){
  }
  if(studio.task()==='k')studio.checkLists(lists);
  const items=studio.wowItems(lists);
+ if($('lunaCompare'))$('lunaCompare').hidden=approvedPage||revisionPage||!items.some(x=>x.tags?.includes('Luna Pencere'))||!(/luna/i.test($('q').value)||items.length<=48);
  if(approvedPage)$('summary').textContent=items.length+' onaylı kare';
  else if(!wowPage&&!revisionPage)album.summary(items);
  if(revisionPage)$('summary').textContent=items.length+' fotoğraf · '+items.reduce((n,x)=>n+revisions.get(x).marks.length,0)+' işaretli bölge';
@@ -850,7 +851,7 @@ function sharedFlow(refresh=false){
 let galleryPromise,unavailable=false;
 async function recentShots(){
  try{
-  const res=await fetch('./yeni/mekanlar.json?v=151e05c1f8ec',{cache:'no-cache',credentials:'omit',signal:AbortSignal.timeout(9000)});
+  const res=await fetch('./yeni/mekanlar.json?v=0861b2f2cb7b',{cache:'no-cache',credentials:'omit',signal:AbortSignal.timeout(9000)});
   if(!res.ok)throw Error();
   const items=(await res.json()).filter(inGallery);
   await reviewStatus(items);
@@ -881,6 +882,7 @@ function flowItems(refresh=false){
 }
 const assetRoot=p=>p.recentSource?'':streamRoot;
 function indexPhoto(x){
+ if(['L1733','L1743','L2103','L2104','L2105','L2106','L2107','L2466','L2467'].includes(x.code)&&!x.tags?.includes('Luna Pencere'))x.tags=[...(x.tags||[]),'Luna Pencere'];
  if(x.deviceOnly)deviceCodes.add(x.code);
  else collectLocal(x);
  x.search=fold([x.title,x.desc,x.code,...x.family,x.ref,x.series,x.palette,x.scene,x.summary,x.layout,x.vibe,x.tags?.join(' '),x.room,x.info?.name,x.info?.description,x.info?.styles?.join(' '),x.text&&lib?.texts[x.text]].join(' '));

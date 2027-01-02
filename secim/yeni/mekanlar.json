@@ -1,5 +1,1097 @@
 [
  {
+  "code": "L2474",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Bosco 1020 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 595"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Bosco 1020",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 595",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813182737"
+  ],
+  "desc": "Koyu meşe · Durable Velvet Bosco 1020 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2475",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Bosco 1020 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 596",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Bosco 1020",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 596",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813182737"
+  ],
+  "desc": "Koyu meşe · Durable Velvet Bosco 1020 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2474"
+ },
+ {
+  "code": "L2476",
+  "series": "Detay",
+  "title": "Luna sandalye · Bosco 1020 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 597",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Bosco 1020",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 597",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813182737"
+  ],
+  "desc": "Koyu meşe · Durable Velvet Bosco 1020 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2474",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2477",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Amarena 1023 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 598"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Amarena 1023",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 598",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810331921"
+  ],
+  "desc": "Natürel meşe · Durable Velvet Amarena 1023 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2478",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Amarena 1023 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 599",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Amarena 1023",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 599",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810331921"
+  ],
+  "desc": "Natürel meşe · Durable Velvet Amarena 1023 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2477"
+ },
+ {
+  "code": "L2479",
+  "series": "Detay",
+  "title": "Luna sandalye · Amarena 1023 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 600",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Amarena 1023",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 600",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810331921"
+  ],
+  "desc": "Natürel meşe · Durable Velvet Amarena 1023 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2477",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2480",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Indaco 1025 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 601"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Indaco 1025",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 601",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813313809"
+  ],
+  "desc": "Koyu meşe · Durable Velvet Indaco 1025 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2481",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Indaco 1025 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 602",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Indaco 1025",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 602",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813313809"
+  ],
+  "desc": "Koyu meşe · Durable Velvet Indaco 1025 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2480"
+ },
+ {
+  "code": "L2482",
+  "series": "Detay",
+  "title": "Luna sandalye · Indaco 1025 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 603",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Indaco 1025",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 603",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813313809"
+  ],
+  "desc": "Koyu meşe · Durable Velvet Indaco 1025 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2480",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2483",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Ecrù 1015 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 604"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Ecrù 1015",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 604",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405814001937"
+  ],
+  "desc": "Koyu meşe · Natural Melanj Boucle Ecrù 1015 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2484",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Ecrù 1015 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 605",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Ecrù 1015",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 605",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405814001937"
+  ],
+  "desc": "Koyu meşe · Natural Melanj Boucle Ecrù 1015 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2483"
+ },
+ {
+  "code": "L2485",
+  "series": "Detay",
+  "title": "Luna sandalye · Ecrù 1015 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 606",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Ecrù 1015",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 606",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405814001937"
+  ],
+  "desc": "Koyu meşe · Natural Melanj Boucle Ecrù 1015 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2483",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2486",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Castagna 1041 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 607"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Castagna 1041",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 607",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813969169"
+  ],
+  "desc": "Koyu meşe · Micro Boucle Castagna 1041 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2487",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Castagna 1041 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 608",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Castagna 1041",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 608",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813969169"
+  ],
+  "desc": "Koyu meşe · Micro Boucle Castagna 1041 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2486"
+ },
+ {
+  "code": "L2488",
+  "series": "Detay",
+  "title": "Luna sandalye · Castagna 1041 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 609",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Castagna 1041",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 609",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813969169"
+  ],
+  "desc": "Koyu meşe · Micro Boucle Castagna 1041 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2486",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2489",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Biscotto 1133 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 610"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Biscotto 1133",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 610",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810659601"
+  ],
+  "desc": "Natürel meşe · Plush Vintage Chenille Biscotto 1133 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2490",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Biscotto 1133 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 611",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Biscotto 1133",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 611",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810659601"
+  ],
+  "desc": "Natürel meşe · Plush Vintage Chenille Biscotto 1133 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2489"
+ },
+ {
+  "code": "L2491",
+  "series": "Detay",
+  "title": "Luna sandalye · Biscotto 1133 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 612",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Biscotto 1133",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 612",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810659601"
+  ],
+  "desc": "Natürel meşe · Plush Vintage Chenille Biscotto 1133 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2489",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2492",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Mimosa 1017 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 613"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Mimosa 1017",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 613",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811118353"
+  ],
+  "desc": "Natürel meşe · Natural Melanj Boucle Mimosa 1017 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2493",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Mimosa 1017 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 614",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Mimosa 1017",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 614",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811118353"
+  ],
+  "desc": "Natürel meşe · Natural Melanj Boucle Mimosa 1017 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2492"
+ },
+ {
+  "code": "L2494",
+  "series": "Detay",
+  "title": "Luna sandalye · Mimosa 1017 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 615",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Mimosa 1017",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 615",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811118353"
+  ],
+  "desc": "Natürel meşe · Natural Melanj Boucle Mimosa 1017 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2492",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2495",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Mimosa 1017 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 616"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Mimosa 1017",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 616",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405814034705"
+  ],
+  "desc": "Koyu meşe · Natural Melanj Boucle Mimosa 1017 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2496",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Mimosa 1017 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 617",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Mimosa 1017",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 617",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405814034705"
+  ],
+  "desc": "Koyu meşe · Natural Melanj Boucle Mimosa 1017 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2495"
+ },
+ {
+  "code": "L2497",
+  "series": "Detay",
+  "title": "Luna sandalye · Mimosa 1017 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 618",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Mimosa 1017",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 618",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405814034705"
+  ],
+  "desc": "Koyu meşe · Natural Melanj Boucle Mimosa 1017 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2495",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2498",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Nebbia 1351 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 619"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Nebbia 1351",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 619",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810823441"
+  ],
+  "desc": "Natürel meşe · Plush Vintage Chenille Nebbia 1351 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2499",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Nebbia 1351 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 620",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Nebbia 1351",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 620",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810823441"
+  ],
+  "desc": "Natürel meşe · Plush Vintage Chenille Nebbia 1351 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2498"
+ },
+ {
+  "code": "L2500",
+  "series": "Detay",
+  "title": "Luna sandalye · Nebbia 1351 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 621",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Nebbia 1351",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 621",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810823441"
+  ],
+  "desc": "Natürel meşe · Plush Vintage Chenille Nebbia 1351 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2498",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2501",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Nebbia 1351 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 622"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Nebbia 1351",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 622",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813739793"
+  ],
+  "desc": "Koyu meşe · Plush Vintage Chenille Nebbia 1351 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2502",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Nebbia 1351 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 623",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Nebbia 1351",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 623",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813739793"
+  ],
+  "desc": "Koyu meşe · Plush Vintage Chenille Nebbia 1351 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2501"
+ },
+ {
+  "code": "L2503",
+  "series": "Detay",
+  "title": "Luna sandalye · Nebbia 1351 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 624",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Nebbia 1351",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 624",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813739793"
+  ],
+  "desc": "Koyu meşe · Plush Vintage Chenille Nebbia 1351 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2501",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2504",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Ecrù 1015 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 625"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Ecrù 1015",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 625",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811085585"
+  ],
+  "desc": "Natürel meşe · Natural Melanj Boucle Ecrù 1015 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2505",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Ecrù 1015 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 626",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Ecrù 1015",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 626",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811085585"
+  ],
+  "desc": "Natürel meşe · Natural Melanj Boucle Ecrù 1015 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2504"
+ },
+ {
+  "code": "L2506",
+  "series": "Detay",
+  "title": "Luna sandalye · Ecrù 1015 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 627",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Ecrù 1015",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 627",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811085585"
+  ],
+  "desc": "Natürel meşe · Natural Melanj Boucle Ecrù 1015 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2504",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2507",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Castagna 1041 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 628"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Castagna 1041",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 628",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811052817"
+  ],
+  "desc": "Natürel meşe · Micro Boucle Castagna 1041 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2508",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Castagna 1041 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 629",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Castagna 1041",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 629",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811052817"
+  ],
+  "desc": "Natürel meşe · Micro Boucle Castagna 1041 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2507"
+ },
+ {
+  "code": "L2509",
+  "series": "Detay",
+  "title": "Luna sandalye · Castagna 1041 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 630",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Castagna 1041",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 630",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811052817"
+  ],
+  "desc": "Natürel meşe · Micro Boucle Castagna 1041 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2507",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2510",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Biscotto 1133 · Ön çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 631"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Biscotto 1133",
+   "Şeftali tonlu pencere",
+   "Ön çapraz",
+   "Seri 631",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953"
+  ],
+  "desc": "Koyu meşe · Plush Vintage Chenille Biscotto 1133 · Ön çapraz",
+  "w": 892,
+  "h": 1115,
+  "setShot": "front"
+ },
+ {
+  "code": "L2511",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Biscotto 1133 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 632",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Biscotto 1133",
+   "Şeftali tonlu pencere",
+   "Arka çapraz",
+   "Seri 632",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953"
+  ],
+  "desc": "Koyu meşe · Plush Vintage Chenille Biscotto 1133 · Arka çapraz",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2510"
+ },
+ {
+  "code": "L2512",
+  "series": "Detay",
+  "title": "Luna sandalye · Biscotto 1133 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 633",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Biscotto 1133",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı",
+   "Seri 633",
+   "Yeni çekim",
+   "Luna Pencere"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953"
+  ],
+  "desc": "Koyu meşe · Plush Vintage Chenille Biscotto 1133 · Sırt bağlantısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2510",
+  "setShot": "detail"
+ },
+ {
   "code": "L2468",
   "series": "Ön görünüm",
   "title": "Luna sandalye · Ecrù 1015 · Ön görünüm",
