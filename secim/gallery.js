@@ -788,7 +788,8 @@ const studio=(()=>{
   L7825:"İki üst rafın altına katalogdaki gibi dörder ahşap fincan askısı eklendi. Çekmeceler ve şişelikler aynı kaldı.",
   L1861:"Avila 150’nin sağ yanını göstermek için daha yakın bir çapraz açı kullandım. Dikey damarlı panel çerçevenin içine alındı. Sağ ayakla birleşimi görünüyor.",
   L7817:"Dolaba daha karşıdan bakacak şekilde açı değiştirildi. Sol ve sağ kapakta yedişer dilim var.",
-  L7820:"Kapakların orta birleşimi ortalandı. Önden bakışta iki kapak aynı genişlikte ve her biri yedi eşit dilimden oluşuyor."
+  L7820:"Kapakların orta birleşimi ortalandı. Önden bakışta iki kapak aynı genişlikte ve her biri yedi eşit dilimden oluşuyor.",
+  L2092:"Öndeki üç Viking’in dörder sırt çıtası örgünün arkasından aşağı uzatıldı. Her birinde oturağın altında ayrı ahşap bağlantı ve açıklık görünüyor."
  };
  const existingVersions={L2029:'L2041',L2030:'L2040'};
  const hasVersion=x=>Object.hasOwn(versions,x.code);
