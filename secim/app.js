@@ -20,6 +20,7 @@ const tab=params.get('sekme'), dropped=tab==='elenen'||tab==='gitsinler';
 const section='';
 const lucea=false,inspiration=false,auditPage=false,library=true;
 let synced=false;
+const approvedPage=tab==='onaylandi';
 const wowPage=params.get('sekme')==='wow';
 const revisionPage=params.get('sekme')==='revize';
 const gallery=lucea&&['katalog','takimlar'].includes(params.get('galeri'))?params.get('galeri'):'renk';
@@ -52,7 +53,7 @@ function updateImportLinks(family){
  const count=$('rejectedCount');
  count.textContent=lib.items.filter(x=>stats(x).blocked).length;
  count.hidden=false;
- $('importNav').hidden=!source.length||wowPage||revisionPage||!!family&&family!=='Yemek odası takımları';
+ $('importNav').hidden=!source.length||wowPage||revisionPage||approvedPage||!!family&&family!=='Yemek odası takımları';
  const links=[$('reviewedPhotos'),$('rejectedPhotos')];
  links.forEach((link,i)=>{
   link.querySelector('span').textContent=i?source.length-visible:visible;
@@ -101,7 +102,7 @@ function get(k){
 const olderLocal=new Set();
 function oldReview(c){
  const r=get('tarayici:'+c), b=get('bolge:'+c);
- const choice=r&&['k','g',''].includes(r.choice)&&typeof r.note==='string'&&Number.isSafeInteger(r.version)&&(r.choice||r.note||r.wow)?r:null;
+ const choice=r&&['k','g',''].includes(r.choice)&&typeof r.note==='string'&&Number.isSafeInteger(r.version)&&(r.choice||r.note||r.wow||r.tasks?.b)?r:null;
  const region=b?.code===c&&Array.isArray(b.marks)&&Number.isSafeInteger(b.version)&&(b.realHome||b.requested||b.marks.length)?b:null;
  const sig=(choice?.version||0)+'/'+(region?.version||0);
  return {choice,region,sig,needed:!!((choice||region)&&get('aktarildi:'+c)!==sig)}
@@ -132,12 +133,14 @@ function transferPanel(){
     if(choice){
      const r=mine(code);
      if(!r.version&&!r.dirty){
-      save(code,choice.choice,choice.note,false,!!choice.wow);
+      const flags={...r.tasks};
+      if(choice.tasks?.b)flags.b=choice.tasks.b;
+      save(code,choice.choice,choice.note,false,!!choice.wow,flags);
       while(sending)await new Promise(ok=>setTimeout(ok,120));
      }
      const saved=mine(code);
      if(saved.dirty||failed||offline)throw Error();
-     if(saved.choice!==choice.choice||saved.note!==choice.note||!!saved.wow!==!!choice.wow)conflict=true
+     if((choice.tasks?.b&&!saved.tasks?.b)||saved.choice!==choice.choice||saved.note!==choice.note||!!saved.wow!==!!choice.wow)conflict=true
     }
     if(region)await revisions.importLocal(x,region);
     if(conflict){kept.push(code);continue}
@@ -267,7 +270,7 @@ function noteStatus(){
 function save(code,choice,note,remember=true,wow=!!mine(code).wow,tasks=mine(code).tasks||{}){
  const before=mine(code);
  if(before.choice===choice&&before.note===note&&!!before.wow===wow&&JSON.stringify(before.tasks||{})===JSON.stringify(tasks))return false;
- if(studio.encode({note,tasks}).length>600){window.alert('Talep ve not birlikte 600 karakteri geçiyor. Kaydın korunuyor. Notu biraz kısaltıp tekrar dene.');return false}
+ if(studio.encode({note,tasks}).length>600){window.alert('İşaretler ve not birlikte 600 karakteri geçiyor. Kaydın korunuyor. Notu biraz kısaltıp tekrar dene.');return false}
  gridFeedback.hide();
  if(remember)historyStack.push({code,choice:before.choice,note:before.note,wow:!!before.wow,tasks:before.tasks||{}});
  const row={choice,note,wow,tasks,version:Math.max(Date.now(),before.version+1),dirty:!deviceCodes.has(code)};
@@ -283,7 +286,9 @@ function choose(x,choice){
  if(dlg.open)revisions.close();
  const i=view.indexOf(x),me=mine(x.code);
  const note=dlg.open?$('note').value.trim():me.note;
- if(!save(x.code,choice,note))return;
+ const flags={...me.tasks};
+ if(choice==='g')delete flags.b;
+ if(!save(x.code,choice,note,true,!!me.wow,flags))return;
  draw();
  if(!dlg.open&&!view.includes(x))gridFeedback.show(x,choice);
  if(dlg.open){
@@ -299,6 +304,22 @@ function choose(x,choice){
   }
  }
 }
+// Approvals are per frame and reviewer. Neither a vote nor a production request.
+function toggleApproval(x){
+ if(!dlg.open||current!==x)return;
+ const row=mine(x.code),flags={...row.tasks},removing=!!flags.b;
+ if(!removing&&(row.choice==='g'||stats(x).blocked))return;
+ if(removing&&approvedPage&&(!revisions.canLeave()||!lib.allowLeave()))return;
+ if(removing)delete flags.b;else flags.b=String(Date.now());
+ const note=$('note').value.trim();
+ if(!save(x.code,row.choice,note,true,!!row.wow,flags))return;
+ draw();
+ if(removing&&approvedPage){dlg.close();return}
+ pick($('pick'),x);
+ $('note').value=note;noteStatus();showOthers();
+ $('approveFrame').focus({preventScroll:true});
+ viewer.notice(removing?'Onay geri alındı':x.deviceOnly?'Bu cihazda onaylandı':'Bitti / Onaylandı listesine eklendi')
+}
 function pick(el,x){
  el.replaceChildren();
  for(const v of ['k','g']){
@@ -309,6 +330,15 @@ function pick(el,x){
   if(active&&fallback)b.title=fallback==='g'?'Kontrol edilen klasörde yok':'Kontrol edilen klasörde var';
   b.setAttribute('aria-pressed',String(active));b.disabled=active;
   b.onclick=()=>choose(x,v);el.append(b)
+ }
+ if(el===$('pick')&&library){
+  const b=document.createElement('button'),on=studio.approved(x);
+  b.type='button';b.id='approveFrame';b.setAttribute('aria-pressed',String(on));
+  b.textContent=on?'✓ Onaylandı · Geri al':'Onayla';
+  b.disabled=!on&&(mine(x.code).choice==='g'||stats(x).blocked);
+  b.title=b.disabled?'Önce Gitsin kararını kaldır':on?'Bu karenin onayını geri al':'Bu kareyi Bitti / Onaylandı listesine ekle';
+  b.setAttribute('aria-label',x.code+' · '+b.textContent);
+  b.onclick=()=>toggleApproval(x);el.append(b)
  }
 }
 function cardFooter(card,x){
@@ -490,7 +520,8 @@ function draw(){
    .sort((a,b)=>b.wows-a.wows||a.x.code.localeCompare(b.x.code)).map(r=>r.x);
  }
  if(library)all=album.bySite(all);
- if(!wowPage)all.sort(studio.byTime);
+ if(approvedPage)all.sort((a,b)=>Number(mine(b.code).tasks.b)-Number(mine(a.code).tasks.b)||studio.byTime(a,b));
+ else if(!wowPage)all.sort(studio.byTime);
  if(revisionPage)all=studio.revisionFilter(all);
  const lists={all,homes:all.filter(x=>revisions.get(x).realHome),pending:all.filter(x=>library?!stats(x).blocked&&!album.accepted(x):!mine(x.code).choice),keep:all.filter(x=>library?album.accepted(x):mine(x.code).choice==='k'),notes:all.filter(x=>revisions.notes(x).length)};
  if(coverPicker.active()){lists.covers=all.filter(coverPicker.selected);lists.banners=bannerPicker.list(all)}
@@ -502,7 +533,8 @@ function draw(){
  }
  if(studio.task()==='k')studio.checkLists(lists);
  const items=studio.wowItems(lists);
- if(!wowPage&&!revisionPage)album.summary(items);
+ if(approvedPage)$('summary').textContent=items.length+' onaylı kare';
+ else if(!wowPage&&!revisionPage)album.summary(items);
  if(revisionPage)$('summary').textContent=items.length+' fotoğraf · '+items.reduce((n,x)=>n+revisions.get(x).marks.length,0)+' işaretli bölge';
  const grouped=studio.products?studio.group(items):lib.grouping!=='frames'?album.group(items):items.map(x=>[x]);
  $('grid').classList.toggle('productGrid',studio.products);
@@ -516,7 +548,7 @@ function draw(){
  for(const k of modes){
   $(k).setAttribute('aria-pressed',String(k===mode));
   const modeName=({covers:'Kapaklar',banners:'Bannerlar',homes:'Gerçek ev',pending:'Bekleyen',keep:'Kalsın',all:'Tümü',notes:'Notlar',reviewWow:'✦ WOW'})[k];
-  const count=library&&!revisionPage?album.count(lists[k]):lists[k].length;
+  const count=library&&!revisionPage&&!approvedPage?album.count(lists[k]):lists[k].length;
   if($(k).parentElement===$('modes')&&coverPicker.active()){
    const number=document.createElement('span');number.className='modeCount';number.textContent=count;
    $(k).replaceChildren(modeName+' ',number)
@@ -528,6 +560,7 @@ function draw(){
  $('undo').disabled=!historyStack.length;
  syncStatus();pager.render(grouped);
  if(library)$('empty').textContent='Bu filtrelere uygun kayıt bulunamadı.';
+ if(approvedPage&&!base.length)$('empty').textContent='Henüz onay verdiğin bir kare yok. Styling seçiminde bir fotoğraf açıp “Onayla”ya dokun.';
  if(dropped&&!base.length)$('empty').textContent='Henüz elenen kare yok.';
  if(studio.task()&&!base.length)$('empty').textContent=studio.resultView()?'Henüz tamamlanmış çekim yok.':'Bekleyen talep yok.';
  if(studio.task()==='k'){
@@ -957,7 +990,7 @@ async function start(){
   $('wowIntro').textContent='Ortak beğeniler iki sekmede de görünür.';
  }
  // A completed result belongs to one photo, even if several share a room.
- if((tab==='kontrol'||revisionPage)&&!params.has('grup'))params.set('grup','kareler');
+ if((tab==='kontrol'||revisionPage||approvedPage)&&!params.has('grup'))params.set('grup','kareler');
  if(library){lib.init();studio.init()}
  if(dropped){$('pending').hidden=true;$('keep').hidden=true}
  for(const id of ['tools','modes','undo'])$(id).hidden=false;
