@@ -746,7 +746,12 @@ const studio=(()=>{
   L1940:'Pencere önündeki eldivenler kaldırıldı.',
   L8058:'Çekmecenin sol yanındaki metal ray kaldırıldı.',
   L2029:'Konsoldaki meyve tabağı kaldırıldı. Yeni kare L2041.',
-  L2030:'Konsoldaki meyve tabağı kaldırıldı. Yeni kare L2040.'
+  L2030:'Konsoldaki meyve tabağı kaldırıldı. Yeni kare L2040.',
+  L0570:"Natürel meşe Capella ve askısı konsola göre küçültüldü.",
+  L0571:"Siyah meşe Capella ve askısı konsola göre küçültüldü.",
+  L1714:"Antredeki Capella ve ip askısı küçültüldü.",
+  L1875:"Modesto komodinin ön köşesi yuvarlatıldı. İki geçme izi ve üst kenar birleşimi düzeltildi.",
+  L1913:"Avila berjerin kolçağı ve ön dikmesi inceltildi."
  };
  const existingVersions={L2029:'L2041',L2030:'L2040'};
  const hasVersion=x=>Object.hasOwn(versions,x.code);
