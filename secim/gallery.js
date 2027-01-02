@@ -751,7 +751,16 @@ const studio=(()=>{
   L0571:"Siyah meşe Capella ve askısı konsola göre küçültüldü.",
   L1714:"Antredeki Capella ve ip askısı küçültüldü.",
   L1875:"Modesto komodinin ön köşesi yuvarlatıldı. İki geçme izi ve üst kenar birleşimi düzeltildi.",
-  L1913:"Avila berjerin kolçağı ve ön dikmesi inceltildi."
+  L1913:"Avila berjerin kolçağı ve ön dikmesi inceltildi.",
+  L1771:"Noah gardırobun ön yüzünü çevreleyen kalın kenarlar inceltildi. Üst tabla ve çekmece birleşimleri düzeltildi.",
+  L1776:"Ön görünüşte kapaklar yan kenarlara kadar uzatıldı. Kalın dış çerçeve kaldırıldı.",
+  L2017:"Noah gardırobun sağ kenarındaki kalın çerçeve inceltildi. Kadraj, köşe birleşimini göstermek için sola genişletildi.",
+  L1592:"Pencere önündeki mavi kumaş kaldırıldı.",
+  L1621:"Pencere önündeki şişe ve içindeki dal kaldırıldı.",
+  L2093:"Sol pencerenin üstüne, aynı odanın genel açısıyla uyumlu ahşap jaluzi eklendi.",
+  L2096:"Plak kutusu terastan alınıp masanın pencereye yakın ucuna taşındı.",
+  L2015:"Viking’in dört sırt çıtası örgü oturağın arkasından alt kayda kadar uzatıldı. Birleşim arka çaprazdan gösterildi.",
+  L2007:"Diamond ilaveli masada tek orta parçanın iki birleşim çizgisi ve ön kenarı karşıdan gösterildi."
  };
  const existingVersions={L2029:'L2041',L2030:'L2040'};
  const hasVersion=x=>Object.hasOwn(versions,x.code);
