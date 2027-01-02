@@ -48,10 +48,11 @@ function stats(x){
  return {initial,keep,blocked:drop&&!keep,conflict:drop&&keep,wows:all.filter(r=>r.wow).length}
 }
 function updateImportLinks(family){
- const source=lib.items.filter(x=>x.initialChoice);
+ const active=lib.items.filter(x=>!studio.approved(x));
+ const source=active.filter(x=>x.initialChoice);
  const visible=source.filter(x=>!stats(x).blocked).length;
  const count=$('rejectedCount');
- count.textContent=lib.items.filter(x=>stats(x).blocked).length;
+ count.textContent=active.filter(x=>stats(x).blocked).length;
  count.hidden=false;
  $('importNav').hidden=!source.length||wowPage||revisionPage||approvedPage||!!family&&family!=='Yemek odası takımları';
  const links=[$('reviewedPhotos'),$('rejectedPhotos')];
@@ -309,16 +310,13 @@ function toggleApproval(x){
  if(!dlg.open||current!==x)return;
  const row=mine(x.code),flags={...row.tasks},removing=!!flags.b;
  if(!removing&&(row.choice==='g'||stats(x).blocked))return;
- if(removing&&approvedPage&&(!revisions.canLeave()||!lib.allowLeave()))return;
+ if(!studio.belongs(x)||!revisions.canLeave()||!lib.allowLeave())return;
  if(removing)delete flags.b;else flags.b=String(Date.now());
  const note=$('note').value.trim();
  if(!save(x.code,row.choice,note,true,!!row.wow,flags))return;
+ dlg.close();
  draw();
- if(removing&&approvedPage){dlg.close();return}
- pick($('pick'),x);
- $('note').value=note;noteStatus();showOthers();
- $('approveFrame').focus({preventScroll:true});
- viewer.notice(removing?'Onay geri alındı':x.deviceOnly?'Bu cihazda onaylandı':'Bitti / Onaylandı listesine eklendi')
+ gridFeedback.show(x,removing?'unapprove':'approve')
 }
 function pick(el,x){
  el.replaceChildren();
@@ -336,7 +334,7 @@ function pick(el,x){
   b.type='button';b.id='approveFrame';b.setAttribute('aria-pressed',String(on));
   b.textContent=on?'✓ Onaylandı · Geri al':'Onayla';
   b.disabled=!on&&(mine(x.code).choice==='g'||stats(x).blocked);
-  b.title=b.disabled?'Önce Gitsin kararını kaldır':on?'Bu karenin onayını geri al':'Bu kareyi Bitti / Onaylandı listesine ekle';
+  b.title=b.disabled?'Önce Gitsin kararını kaldır':on?'Bu kareyi önceki listelerine geri getir':'Bu kareyi Bitti / Onaylandı sekmesine taşı';
   b.setAttribute('aria-label',x.code+' · '+b.textContent);
   b.onclick=()=>toggleApproval(x);el.append(b)
  }
@@ -500,7 +498,12 @@ function draw(){
  if((!synced||revisionPage&&!revisions.ready)&&!deviceCodes.size)return;
  $('grid').removeAttribute('aria-busy');
  const q=fold($('q').value),f=$('family').value,model=$('model').value;
- if(library){updateImportLinks(studio.source()||f);studio.counters(lib.items)}
+ if(library){
+  updateImportLinks(studio.source()||f);studio.counters(lib.items);
+  // A second open tab can move a frame. Never discard an unfinished edit.
+  if(dlg.open&&current&&!studio.belongs(current)&&!revisions.editing()&&
+     $('note').value.trim()===mine(current.code).note&&$('editor').hidden)dlg.close()
+ }
  if(!tab&&!revisionPage&&!wowPage){
   const active=[...document.querySelectorAll('nav.lists a')].find(a=>new URL(a.href).searchParams.get('koleksiyon')===studio.source())||$('normalList');
   for(const a of document.querySelectorAll('nav.lists a')){
@@ -760,12 +763,14 @@ const gridFeedback=(()=>{
  let timeout,previous;
  const hide=()=>{clearTimeout(timeout);box.hidden=true;previous=null};
  function show(x,choice){
-  if(!compact.matches||!historyStack.length)return;
+  const moved=choice==='approve'||choice==='unapprove';
+  if((!compact.matches&&!moved)||!historyStack.length)return;
+  box.classList.toggle('approvalMove',moved);
   const prior=historyStack[historyStack.length-1];
   if(prior.code!==x.code)return;
   previous={prior,saved:mine(x.code)};
   box.hidden=false;
-  message.textContent=x.code+' · '+label(choice);
+  message.textContent=x.code+' · '+(choice==='approve'?'Onaylandı':choice==='unapprove'?'Onay geri alındı':label(choice));
   timeout=setTimeout(hide,5200)
  }
  button.onclick=()=>{
@@ -806,7 +811,9 @@ window.addEventListener('storage',e=>{
  const code=subkey.replace(/^tarayici:/,'');
  if(recordKey(code)!==subkey)return;
  if(!/^[LPG]\d+$/.test(code)||!data.some(x=>x.code===code))return;
+ const wasApproved=!!mine(code).tasks?.b;
  loadRecord(code);draw();
+ if(dlg.open&&current&&wasApproved!==!!mine(code).tasks?.b)album.modal(current);
  if(dlg.open&&current?.code===code){
   wowCaption($('wowZoom'),current);pick($('pick'),current);
  }
