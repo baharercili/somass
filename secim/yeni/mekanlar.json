@@ -1,5 +1,127 @@
 [
  {
+  "code": "L2102",
+  "title": "Azora berjer ikilisi ve Baylor camlı orta sehpa",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Okuma köşesi",
+   "Azora",
+   "Baylor",
+   "Seri 223"
+  ],
+  "tags": [
+   "Azora",
+   "Cotto 1017",
+   "Lichene 1024",
+   "İkili"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/azora-berjer-naturel-mese",
+   "https://so-mass.com/products/azora-berjer-koyu-mese",
+   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Cotto 1017 ve koyu meşe · Lichene 1024",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2101",
+  "title": "Azora berjer · Kolçak ve döşeme",
+  "roomParent": "L2100",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Berjer",
+   "Azora",
+   "Seri 222",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe · Plush Vintage Chenille Lichene 1024",
+   "Okuma köşesi",
+   "Ön çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/azora-berjer-koyu-mese"
+  ],
+  "desc": "Koyu meşe · Plush Vintage Chenille Lichene 1024",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2100",
+  "title": "Azora berjer · Koyu meşe",
+  "series": "Stilize",
+  "family": [
+   "Tekil ürünler",
+   "Berjer",
+   "Azora",
+   "Seri 221",
+   "Baylor"
+  ],
+  "tags": [
+   "Koyu meşe · Plush Vintage Chenille Lichene 1024",
+   "Okuma köşesi",
+   "Ön çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/azora-berjer-koyu-mese",
+   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
+  ],
+  "desc": "Koyu meşe · Plush Vintage Chenille Lichene 1024",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2099",
+  "title": "Azora berjer · Kolçak ve döşeme",
+  "roomParent": "L2098",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Berjer",
+   "Azora",
+   "Seri 220",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe · Durable Velvet Cotto 1017",
+   "Okuma köşesi",
+   "Ön çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/azora-berjer-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Durable Velvet Cotto 1017",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2098",
+  "title": "Azora berjer · Natürel meşe",
+  "series": "Stilize",
+  "family": [
+   "Tekil ürünler",
+   "Berjer",
+   "Azora",
+   "Seri 219",
+   "Baylor"
+  ],
+  "tags": [
+   "Natürel meşe · Durable Velvet Cotto 1017",
+   "Okuma köşesi",
+   "Ön çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/azora-berjer-naturel-mese",
+   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Durable Velvet Cotto 1017",
+  "w": 892,
+  "h": 1115
+ },
+ {
   "code": "L2097",
   "title": "Viking İp Örgülü Sandalye | Natürel Meşe",
   "roomParent": "L2096",
