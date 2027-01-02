@@ -3,6 +3,8 @@
 const coverPicker=(()=>{
  const rows=new Map(), options=new Map(), chosen=new Map();
  const byCode=new Map(), defaults=new Map();
+ const failures=new Map(), frames=new WeakMap();
+ const conflict='Başka bir seçim kaydedildi. Güncel kapağı kontrol edip tekrar dene.';
  let products=[],loading=false,saving=false,error='';
  const active=()=>!inspiration&&params.get('sekme')!=='eksik';
  const key=x=>x.copy||x.code;
@@ -44,16 +46,39 @@ const coverPicker=(()=>{
   }
   return changed
  }
- function repaint(){
-  $('coverModalError').textContent=error;
-  const msg=$('coverWarning');
+ function warning(msg){
   msg.replaceChildren();
+  for(const [variant,{change,photo}] of failures){
+   const retry=document.createElement('button'),cancel=document.createElement('button');
+   retry.type=cancel.type='button';
+   retry.textContent='Yeniden dene';cancel.textContent='Vazgeç';
+   retry.disabled=cancel.disabled=saving;
+   retry.onclick=()=>save(change);
+   cancel.onclick=()=>{failures.delete(variant);repaint()};
+   msg.append(photo+(change.code?' kapak olarak kaydedilemedi. ':' kapağı kaldırılamadı. '),retry,' ',cancel,document.createElement('br'))
+  }
   if(error){
-   const retry=document.createElement('button');retry.textContent='Yeniden dene';
+   const retry=document.createElement('button');retry.type='button';retry.textContent='Listeyi yenile';
    retry.onclick=sync;msg.append(error+' ',retry)
   }
+ }
+ function repaint(){
+  // A reply may have been lost after a successful write. Never replay over a newer choice.
+  for(const [variant,{change}] of failures){
+   const row=rows.get(variant);
+   if(!row||row.version<=change.version)continue;
+   failures.delete(variant);
+   if(row.code!==change.code)error=conflict
+  }
+  warning($('coverModalError'));
+  warning($('coverWarning'));
   if(!synced)return;
   draw();
+  // The gallery reuses existing cards across syncs, including their buttons.
+  for(const b of document.querySelectorAll('#grid .makeCover')){
+   const x=frames.get(b);
+   if(x)button(x,b)
+  }
   if(dlg.open&&current){
    if(auditPage)cutouts.refreshCover(current);
    else if(library)album.modal(current);
@@ -91,18 +116,23 @@ const coverPicker=(()=>{
  async function save(change){
   if(saving||!change.variant)return;
   saving=true;
+  const photo=change.code||rows.get(change.variant)?.code;
+  failures.delete(change.variant);
+  warning($('coverModalError'));warning($('coverWarning'));
   const pop=$('coverDialog'),inDialog=pop.open;
   const controls=Array.from(pop.querySelectorAll('button,select')).filter(el=>!el.disabled);
   for(const el of controls)el.disabled=true;
   const fail='Kapak seçimi kaydedilemedi. Tekrar dene.';
+  $('coverError').textContent='';
   let issue='';
   try{
    const res=await fetch(api+'kapak-secimi',{method:'POST',credentials:'omit',
     headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(change),
     keepalive:true,signal:AbortSignal.timeout(15000)});
    if(res.status===409){
-    issue='Başka bir seçim kaydedildi. Güncel kapağı kontrol edip tekrar dene.';
-    await sync()
+    await sync();
+    const latest=rows.get(change.variant);
+    if(!latest||latest.version<=change.version||latest.code!==change.code)issue=conflict
    }else{
     if(!res.ok)throw Error();
     const row=await res.json();
@@ -117,13 +147,15 @@ const coverPicker=(()=>{
    if(issue===fail&&inDialog)$('coverError').textContent=issue;
    else{
     if(inDialog)pop.close();
-    error=issue
+    if(issue===fail)failures.set(change.variant,{change,photo});
+    else if(issue)error=issue
    }
    repaint()
   }
  }
- function button(x){
-  const b=document.createElement('button'),row=picked(x);
+ function button(x,b=document.createElement('button')){
+  frames.set(b,x);
+  const row=picked(x);
   const variant=row?.variant||(!multiple(x)&&defaults.get(key(x)))||'photo:'+x.code;
   const name=label(variant);
   b.className='makeCover';b.type='button';
