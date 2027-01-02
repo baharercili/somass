@@ -1,5 +1,121 @@
 [
  {
+  "code": "L2107",
+  "title": "Luna sandalye · Indaco 1025 · Sırt bağlantısı",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 228",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe · Durable Velvet Indaco 1025",
+   "Şeftali tonlu pencere",
+   "Sırt bağlantısı"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810397457"
+  ],
+  "desc": "Natürel meşe · Durable Velvet Indaco 1025",
+  "w": 892,
+  "h": 1115,
+  "legacyRoomParent": "L1733"
+ },
+ {
+  "code": "L2106",
+  "title": "Luna sandalye · Amarena 1023 · Ön çapraz",
+  "roomParent": "L2105",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 227",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe · Durable Velvet Amarena 1023",
+   "Şeftali tonlu pencere",
+   "Ön çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813248273"
+  ],
+  "desc": "Koyu meşe · Durable Velvet Amarena 1023",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2105",
+  "title": "Luna sandalye · Amarena 1023 · Arka çapraz",
+  "series": "Stilize",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 226"
+  ],
+  "tags": [
+   "Koyu meşe · Durable Velvet Amarena 1023",
+   "Şeftali tonlu pencere",
+   "Arka çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813248273"
+  ],
+  "desc": "Koyu meşe · Durable Velvet Amarena 1023",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2104",
+  "title": "Luna sandalye · Bosco 1020 · Ön çapraz",
+  "roomParent": "L2103",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 225",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe · Durable Velvet Bosco 1020",
+   "Şeftali tonlu pencere",
+   "Ön çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810266385"
+  ],
+  "desc": "Natürel meşe · Durable Velvet Bosco 1020",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2103",
+  "title": "Luna sandalye · Bosco 1020 · Arka çapraz",
+  "series": "Stilize",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Seri 224"
+  ],
+  "tags": [
+   "Natürel meşe · Durable Velvet Bosco 1020",
+   "Şeftali tonlu pencere",
+   "Arka çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810266385"
+  ],
+  "desc": "Natürel meşe · Durable Velvet Bosco 1020",
+  "w": 892,
+  "h": 1115
+ },
+ {
   "code": "L2102",
   "title": "Azora berjer ikilisi ve Baylor camlı orta sehpa",
   "series": "Stilize",
