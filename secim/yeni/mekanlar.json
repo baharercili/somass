@@ -1,5 +1,50 @@
 [
  {
+  "code": "L2095",
+  "title": "Silva Alçak Camlı Vitrin | Natürel Meşe",
+  "roomParent": "L2094",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Vitrin",
+   "Silva",
+   "Seri 216"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Vitrin",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2094",
+  "title": "Silva Alçak Camlı Vitrin",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Vitrin",
+   "Silva",
+   "Seri 215"
+  ],
+  "tags": [
+   "Natürel meşe · Cam kapaklı alçak vitrin",
+   "Vitrin",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Cam kapaklı alçak vitrin",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2093",
   "title": "Avila Konsol - 150 cm | Natürel Meşe",
   "roomParent": "L2092",
