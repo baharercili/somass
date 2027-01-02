@@ -152,6 +152,44 @@
   open(()=>({...items[at],number:at+1,total:items.length}),d=>{at=(at+d+items.length)%items.length})
  }
  function plain(e){return !e.defaultPrevented&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.shiftKey&&e.button===0}
+ // Take the active filter before pagination. Browsing never opens a review or changes a vote.
+ const allPhotos=byId('smGalleryFull');
+ if(allPhotos){
+  const grid=byId('grid');
+  function startGallery(first){
+   const seen=new Set(),items=[];
+   function include(x){
+    if(!x||seen.has(x.code))return;
+    seen.add(x.code);
+    const edited=library&&studio.roomVersion(x);
+    items.push({src:edited||x.asset?.url||x.full||x.src,preview:edited||x.src,alt:x.code+' · '+x.title,code:x.code})
+   }
+   for(const x of view)include(x);
+   if(first)include(first);
+   if(!items.length)return;
+   const initial=first?.code||grid.querySelector('article .smCardFull')?.dataset.start;
+   browse(items,Math.max(0,items.findIndex(p=>p.code===initial)))
+  }
+  allPhotos.innerHTML=expand+'Tam ekran';
+  allPhotos.onclick=()=>startGallery();
+  // Cards may be replaced when a user switches angles or scrolls to the next page.
+  window.smGalleryCard=(frame,x)=>{
+   frame.querySelector('.expand')?.remove();
+   const b=document.createElement('button');
+   b.type='button';b.className='smCardFull';b.innerHTML=expand;
+   b.dataset.start=x.code;b.title='Tam ekran';b.setAttribute('aria-haspopup','dialog');
+   b.setAttribute('aria-label',x.code+' · Tam ekran');
+   b.onclick=e=>{e.stopPropagation();startGallery(x)};
+   frame.append(b)
+  };
+  document.addEventListener('keydown',e=>{
+   if(e.defaultPrevented||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.key.toLowerCase()!=='f'||
+    document.querySelector('dialog[open]')||e.target.closest('textarea,input,select,[contenteditable]')||allPhotos.hidden)return;
+   e.preventDefault();
+   const active=e.target.closest('article')?.querySelector('.smCardFull');
+   (active||allPhotos).click()
+  })
+ }
  if(byId('pair')&&byId('samples')){
   byId('pair').addEventListener('click',e=>{
    const link=e.target.closest('figure > a');if(!link||!plain(e))return;

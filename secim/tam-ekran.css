@@ -30,3 +30,33 @@ html:has(#smFull[open]),body:has(#smFull[open]){overflow:hidden;overscroll-behav
 @media(max-width:600px){#smFull .smName{font-size:12px}#smFull .smCount{font-size:13px}#smFull button{height:44px;width:44px}#app #zoom #canvasBox .smOpen{font-size:13px;padding:0 11px}}
 @media(max-height:540px) and (orientation:landscape){#app #zoom #canvasBox .smOpen{right:66px}}
 
+/* Keep the gallery viewer separate from voting and the angle switcher. */
+#app .viewBar #smGalleryFull:not([hidden]){
+ display:inline-flex;order:3;align-items:center;justify-content:center;gap:7px;flex:none;
+ min-height:40px;padding:8px 14px;border-radius:8px;border:1px solid #93afa1;color:#1d493a;background:#f3f8f4;
+ font:600 14px/1.15 system-ui,sans-serif;white-space:nowrap;cursor:pointer;touch-action:manipulation
+}
+#app .viewBar #smGalleryFull[hidden]{display:none}
+#app .viewBar #smGalleryFull:hover{background:#e3eee6}
+#app .viewBar #smGalleryFull svg,#app #grid .frame .smCardFull svg{
+ width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;pointer-events:none
+}
+#app #grid .frame .smCardFull{
+ position:absolute;top:6px;right:6px;z-index:2;display:grid;place-items:center;
+ width:40px;height:40px;min-width:0;min-height:0;margin:0;padding:0;
+ color:white;background:#101913a8;border:1px solid #ffffff42;border-radius:50%;cursor:pointer;
+ box-shadow:0 1px 4px #0002;touch-action:manipulation;-webkit-tap-highlight-color:transparent
+}
+#app #grid .frame .smCardFull:hover,#app #grid .frame .smCardFull:focus-visible{background:#1d493a}
+#app.library #grid .frame:has(.smCardFull) .roomCount{right:51px}
+#app.library #grid .frame:has(.smCardFull){container-type:inline-size}
+@container (max-width:205px){
+ #app.library #grid .frame:has(.smCardFull) .roomCount{right:5px;top:49px;min-height:28px;font-size:11px;padding:0 8px}
+ #app.library #grid .frame:has(.smCardFull) .edition{max-width:calc(100% - 76px);font-size:10px;overflow:hidden;text-overflow:ellipsis}
+}
+@media(max-width:760px){
+ #app.library .viewBar #viewCount{width:auto;margin:3px 0;flex:1 0 calc(100% - 126px);max-width:calc(100% - 126px)}
+ #app .viewBar #smGalleryFull:not([hidden]){font-size:13px;min-height:40px;padding:6px 12px;margin:3px 0 3px auto}
+ #app #grid .frame .smCardFull{right:5px;top:5px;width:39px;height:39px}
+}
+

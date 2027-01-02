@@ -493,6 +493,7 @@ function makeFrame(list,x){
    album.exhibit(el,x,list);
    if(list.product||lib.grouping!=='frames')photos.roomButton(el.querySelector('.webMeta')||el,x)
   }
+  window.smGalleryCard?.(getPart('.frame'),x);
   return el
 }
 function draw(){
@@ -573,6 +574,7 @@ function draw(){
  $('banners').hidden=!coverPicker.active();$('banners').disabled=!bannerPicker.ready();
  $('undo').disabled=!historyStack.length;
  syncStatus();pager.render(grouped);
+ if($('smGalleryFull'))$('smGalleryFull').hidden=!window.smGalleryCard||!view.length;
  if(library)$('empty').textContent='Bu filtrelere uygun kayıt bulunamadı.';
  if(approvedPage&&!base.length)$('empty').textContent='Henüz onay verdiğin bir kare yok. Styling seçiminde bir fotoğraf açıp “Onayla”ya dokun.';
  if(dropped&&!base.length)$('empty').textContent='Henüz elenen kare yok.';
