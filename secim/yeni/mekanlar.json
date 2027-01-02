@@ -1,5 +1,2539 @@
 [
  {
+  "code": "L2445",
+  "title": "Diamond Sabit Yemek Masası - 180 cm | Koyu Meşe · Tabla kenarı ve ayak açısı",
+  "legacyRoomParent": "L0280",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Fluted",
+   "Yemek Masası",
+   "Seri 566"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Tabla kenarı ve ayak açısı",
+   "Ana kare L0280"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-sabit-yemek-masasi-180-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla kenarı ve ayak açısı",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2444",
+  "title": "Diamond Yuvarlak Sabit Yemek Masası - 120 cm | Koyu Meşe · Dairesel tabla kenarı",
+  "legacyRoomParent": "L1587",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Avila",
+   "Yemek Masası",
+   "Seri 565"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Dairesel tabla kenarı",
+   "Ana kare L1587"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Dairesel tabla kenarı",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2443",
+  "title": "Cut Out Konsol | Natürel Meşe · Yarım daire ve meşe yüzey",
+  "legacyRoomParent": "L1591",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Shizen",
+   "Cut",
+   "Konsol",
+   "Seri 564"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Konsol",
+   "Yarım daire ve meşe yüzey",
+   "Ana kare L1591"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-konsol-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Yarım daire ve meşe yüzey",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2442",
+  "title": "Cut Out Konsol | Koyu Meşe · Yarım daire ve kapak çizgisi",
+  "legacyRoomParent": "L1604",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Cut",
+   "Konsol",
+   "Seri 563"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Konsol",
+   "Yarım daire ve kapak çizgisi",
+   "Ana kare L1604"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Yarım daire ve kapak çizgisi",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2441",
+  "title": "Breeze TV ve Konsol Ünitesi | Koyu Meşe · Çıtalı kenar ve raf aralığı",
+  "legacyRoomParent": "L1615",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Breeze",
+   "TV Ünitesi",
+   "Seri 562"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "TV Ünitesi",
+   "Çıtalı kenar ve raf aralığı",
+   "Ana kare L1615"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Çıtalı kenar ve raf aralığı",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2440",
+  "title": "Henlow İlaveli Yemek Masası 145-185 cm | Koyu Meşe · Masa köşesi ve kayıt",
+  "legacyRoomParent": "L1617",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Avila",
+   "Yemek Masası",
+   "Seri 561"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Masa köşesi ve kayıt",
+   "Ana kare L1617"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Masa köşesi ve kayıt",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2439",
+  "title": "Fluted Konsol 160 cm | Natürel Meşe · Meşe yivler ve kapak aralığı",
+  "legacyRoomParent": "L1655",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Fluted",
+   "Konsol",
+   "Seri 560"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Konsol",
+   "Meşe yivler ve kapak aralığı",
+   "Ana kare L1655"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Meşe yivler ve kapak aralığı",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2438",
+  "title": "Henlow Sabit Dikdörtgen Yemek Masası 160 cm | Koyu Meşe · Tabla altı ve dikme",
+  "legacyRoomParent": "L1656",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Avila",
+   "Yemek Masası",
+   "Seri 559"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Tabla altı ve dikme",
+   "Ana kare L1656"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla altı ve dikme",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2437",
+  "title": "Shizen İlaveli Yemek Masası | Natürel Meşe · Masif kenar ve ayak",
+  "legacyRoomParent": "L1657",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Shizen",
+   "Cut",
+   "Yemek Masası",
+   "Seri 558"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Masif kenar ve ayak",
+   "Ana kare L1657"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Masif kenar ve ayak",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2436",
+  "title": "Fluted Konsol 160 cm | Koyu Meşe · Oluklu kapak köşesi",
+  "legacyRoomParent": "L1658",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Fluted",
+   "Konsol",
+   "Seri 557"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Konsol",
+   "Oluklu kapak köşesi",
+   "Ana kare L1658"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Oluklu kapak köşesi",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2435",
+  "title": "Breeze TV ve Konsol Ünitesi | Natürel Meşe · Açık rafın çıta bağlantısı",
+  "legacyRoomParent": "L1659",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Breeze",
+   "TV Ünitesi",
+   "Seri 556"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "TV Ünitesi",
+   "Açık rafın çıta bağlantısı",
+   "Ana kare L1659"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Açık rafın çıta bağlantısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2434",
+  "title": "Diamond Yuvarlak Sabit Yemek Masası - 120 cm | Koyu Meşe · Dairesel yüzey ve kenar",
+  "legacyRoomParent": "L1661",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Cut",
+   "Yemek Masası",
+   "Seri 555"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Dairesel yüzey ve kenar",
+   "Ana kare L1661"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Dairesel yüzey ve kenar",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2433",
+  "title": "Diamond Yuvarlak Sabit Yemek Masası - 120 cm | Natürel Meşe · Yuvarlak tabla kenarı",
+  "legacyRoomParent": "L1662",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Cut",
+   "Yemek Masası",
+   "Seri 554"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Yuvarlak tabla kenarı",
+   "Ana kare L1662"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Yuvarlak tabla kenarı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2432",
+  "title": "Henlow Sabit Dikdörtgen Yemek Masası 160 cm | Koyu Meşe · Tabla ve köşe hattı",
+  "legacyRoomParent": "L1663",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Breeze",
+   "Yemek Masası",
+   "Seri 553"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Tabla ve köşe hattı",
+   "Ana kare L1663"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla ve köşe hattı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2431",
+  "title": "Cut Out Geniş Konsol | Koyu Meşe · Kapak çifti ve üst tabla",
+  "legacyRoomParent": "L1664",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Cut",
+   "Konsol",
+   "Seri 552"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Konsol",
+   "Kapak çifti ve üst tabla",
+   "Ana kare L1664"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-genis-konsol-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Kapak çifti ve üst tabla",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2430",
+  "title": "Fluted Konsol 160 cm | Natürel Meşe · Üst kenar ve yivler",
+  "legacyRoomParent": "L1669",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Shizen",
+   "Fluted",
+   "Konsol",
+   "Seri 551"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Konsol",
+   "Üst kenar ve yivler",
+   "Ana kare L1669"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Üst kenar ve yivler",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2429",
+  "title": "Henlow Sabit Dikdörtgen Yemek Masası 160 cm | Koyu Meşe · Koyu meşe kenar ve kayıt",
+  "legacyRoomParent": "L1670",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Avila",
+   "Yemek Masası",
+   "Seri 550"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Koyu meşe kenar ve kayıt",
+   "Ana kare L1670"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Koyu meşe kenar ve kayıt",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2428",
+  "title": "Diamond Yuvarlak Sabit Yemek Masası - 120 cm | Natürel Meşe · Yuvarlak tabla ve damar yönü",
+  "legacyRoomParent": "L1671",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Avila",
+   "Yemek Masası",
+   "Seri 549"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Yuvarlak tabla ve damar yönü",
+   "Ana kare L1671"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Yuvarlak tabla ve damar yönü",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2427",
+  "title": "Fluted Konsol 160 cm | Koyu Meşe · Oluklu yüzey ve üst köşe",
+  "legacyRoomParent": "L1672",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Diamond",
+   "Fluted",
+   "Konsol",
+   "Seri 548"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Konsol",
+   "Oluklu yüzey ve üst köşe",
+   "Ana kare L1672"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/fluted-konsol-160-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Oluklu yüzey ve üst köşe",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2426",
+  "title": "Breeze TV ve Konsol Ünitesi | Natürel Meşe · Raf bitişi ve düşey çıtalar",
+  "legacyRoomParent": "L1673",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Breeze",
+   "TV Ünitesi",
+   "Seri 547"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "TV Ünitesi",
+   "Raf bitişi ve düşey çıtalar",
+   "Ana kare L1673"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Raf bitişi ve düşey çıtalar",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2425",
+  "title": "Cut Out Geniş Konsol | Natürel Meşe · Kapak derzi ve yarım daire",
+  "legacyRoomParent": "L1675",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Cut",
+   "Konsol",
+   "Seri 546"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Konsol",
+   "Kapak derzi ve yarım daire",
+   "Ana kare L1675"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-genis-konsol-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Kapak derzi ve yarım daire",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2424",
+  "title": "Cut Out Konsol | Koyu Meşe · Koyu meşe kapak oyuntusu",
+  "legacyRoomParent": "L1676",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Cut",
+   "Konsol",
+   "Seri 545"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Konsol",
+   "Koyu meşe kapak oyuntusu",
+   "Ana kare L1676"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Koyu meşe kapak oyuntusu",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2423",
+  "title": "Shizen İlaveli Yemek Masası | Natürel Meşe · Tabla kenarı ve ahşap geçiş",
+  "legacyRoomParent": "L1677",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Shizen",
+   "Cut",
+   "Yemek Masası",
+   "Seri 544"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Tabla kenarı ve ahşap geçiş",
+   "Ana kare L1677"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla kenarı ve ahşap geçiş",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2422",
+  "title": "Henlow İlaveli Yemek Masası 145-185 cm | Koyu Meşe · Tabla ucu ve köşe birleşimi",
+  "legacyRoomParent": "L1678",
+  "series": "Detay",
+  "family": [
+   "Luna",
+   "Henlow",
+   "Avila",
+   "Yemek Masası",
+   "Seri 543"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Tabla ucu ve köşe birleşimi",
+   "Ana kare L1678"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla ucu ve köşe birleşimi",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2421",
+  "title": "Cut Out Konsol | Koyu Meşe · Yarım daire tutamak",
+  "legacyRoomParent": "L0270",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Cut Out",
+   "Konsol",
+   "Cut",
+   "Seri 542"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Konsol",
+   "Yarım daire tutamak",
+   "Ana kare L0270"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/cut-out-konsol-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Yarım daire tutamak",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2420",
+  "title": "Fluted Konsol 160 cm | Natürel Meşe · Düşey kabartmalar ve üst kenar",
+  "legacyRoomParent": "L0277",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Fluted",
+   "Konsol",
+   "Seri 541"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Konsol",
+   "Düşey kabartmalar ve üst kenar",
+   "Ana kare L0277"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/fluted-konsol-160-cm-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Düşey kabartmalar ve üst kenar",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "code": "L2419",
+  "title": "Shizen Yan Sehpa | Natürel Meşe · Yan sehpa köşesi ve ayak",
+  "legacyRoomParent": "L0283",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Shizen",
+   "Sehpa",
+   "Seri 540"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Sehpa",
+   "Yan sehpa köşesi ve ayak",
+   "Ana kare L0283"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-yan-sehpa-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Yan sehpa köşesi ve ayak",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2418",
+  "title": "Modesto Tek Çekmeceli Komodin | Natürel Meşe · Komodin yan dikmesi",
+  "legacyRoomParent": "L0284",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Komodin",
+   "Seri 539"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Komodin",
+   "Komodin yan dikmesi",
+   "Ana kare L0284"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-tek-cekmeceli-komodin-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Komodin yan dikmesi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2417",
+  "title": "Linea Orta Sehpa | Natürel Meşe · Elips kenar ve ayak",
+  "legacyRoomParent": "L0296",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Linea",
+   "Orta Sehpa",
+   "Seri 538"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Orta Sehpa",
+   "Elips kenar ve ayak",
+   "Ana kare L0296"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/linea-orta-sehpa-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Elips kenar ve ayak",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2416",
+  "title": "Hiera 5 Çekmeceli Şifonyer | Koyu Meşe · Üst tabla ve çekmece aralığı",
+  "legacyRoomParent": "L0297",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Hiera",
+   "Şifonyer",
+   "Seri 537"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Şifonyer",
+   "Üst tabla ve çekmece aralığı",
+   "Ana kare L0297"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-5-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Üst tabla ve çekmece aralığı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2415",
+  "title": "Watkins Dresuar - 90 cm | Natürel Meşe · Çekmece ve kavisli yan çerçeve",
+  "legacyRoomParent": "L0298",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "Dresuar",
+   "Seri 536"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Dresuar",
+   "Çekmece ve kavisli yan çerçeve",
+   "Ana kare L0298"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dresuar-90-cm-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Çekmece ve kavisli yan çerçeve",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2414",
+  "title": "Breeze Kitaplık | Natürel Meşe · Raf ve dikey çıtalar",
+  "legacyRoomParent": "L0299",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Kitaplık",
+   "Seri 535"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Kitaplık",
+   "Raf ve dikey çıtalar",
+   "Ana kare L0299"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-kitaplik-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Raf ve dikey çıtalar",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2413",
+  "title": "Moby Çalışma Masası | Natürel Meşe | Yeşil Linolyum · Yeşil tabla ve çekmece köşesi",
+  "legacyRoomParent": "L1578",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Moby",
+   "Çalışma Masası",
+   "Seri 534"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Çalışma Masası",
+   "Yeşil tabla ve çekmece köşesi",
+   "Ana kare L1578"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-yesil-linolyum"
+  ],
+  "desc": "İşçilik detayı · Yeşil tabla ve çekmece köşesi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2412",
+  "title": "Hiera Komodin | Koyu Meşe · Raf ve çekmece ağzı",
+  "legacyRoomParent": "L1579",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Hiera",
+   "Komodin",
+   "Seri 533"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Komodin",
+   "Raf ve çekmece ağzı",
+   "Ana kare L1579"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-komodin-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Raf ve çekmece ağzı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2411",
+  "title": "Watkins TV Ünitesi - 180 cm | Natürel Meşe · Yumuşak köşe ve kapak çizgisi",
+  "legacyRoomParent": "L1580",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "TV Ünitesi",
+   "Seri 532"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "TV Ünitesi",
+   "Yumuşak köşe ve kapak çizgisi",
+   "Ana kare L1580"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-tv-unitesi-180-cm-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Yumuşak köşe ve kapak çizgisi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2410",
+  "title": "Shizen Bank | Koyu Meşe · Oturma yüzeyi ve ayak birleşimi",
+  "legacyRoomParent": "L1581",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Shizen",
+   "Bank",
+   "Seri 531"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Bank",
+   "Oturma yüzeyi ve ayak birleşimi",
+   "Ana kare L1581"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-bank-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Oturma yüzeyi ve ayak birleşimi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2409",
+  "title": "Laodikya Zigon Sehpa | Natürel Meşe · İç içe geçen tabla kenarları",
+  "legacyRoomParent": "L1592",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Laodikya",
+   "Sehpa",
+   "Seri 530"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Sehpa",
+   "İç içe geçen tabla kenarları",
+   "Ana kare L1592"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/laodikya-zigon-sehpa-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · İç içe geçen tabla kenarları",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2408",
+  "title": "Modesto Parmaklıklı Karyola | Koyu Meşe | 160x200 cm · Başlık çıtaları",
+  "legacyRoomParent": "L1593",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Karyola",
+   "Seri 529"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Karyola",
+   "Başlık çıtaları",
+   "Ana kare L1593"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-parmaklikli-karyola-koyu-mese-160x200-cm"
+  ],
+  "desc": "İşçilik detayı · Başlık çıtaları",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2407",
+  "title": "Watkins Kitaplık | Natürel Meşe · Raf ve yan panel",
+  "legacyRoomParent": "L1594",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "Kitaplık",
+   "Seri 528"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Kitaplık",
+   "Raf ve yan panel",
+   "Ana kare L1594"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-kitaplik-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Raf ve yan panel",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2406",
+  "title": "Noah 6 Çekmeceli Şifonyer | Koyu Meşe · Deri kulp",
+  "legacyRoomParent": "L1595",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Noah",
+   "Şifonyer",
+   "Seri 527"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Şifonyer",
+   "Deri kulp",
+   "Ana kare L1595"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-6-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Deri kulp",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2405",
+  "title": "Shizen Küçük Kahve Masası 72x120 cm | Koyu Meşe · Tabla ve yan kayıt",
+  "legacyRoomParent": "L1606",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Shizen",
+   "Orta Sehpa",
+   "Seri 526"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Orta Sehpa",
+   "Tabla ve yan kayıt",
+   "Ana kare L1606"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla ve yan kayıt",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2404",
+  "title": "Modesto 2 Çekmeceli Komodin | Natürel Meşe · Çekmece ve köşe",
+  "legacyRoomParent": "L1607",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Komodin",
+   "Seri 525"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Komodin",
+   "Çekmece ve köşe",
+   "Ana kare L1607"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-2-cekmeceli-komodin-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Çekmece ve köşe",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2403",
+  "title": "Watkins TV Ünitesi - 210 cm | Koyu Meşe · Kavisli çerçeve",
+  "legacyRoomParent": "L1609",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "TV Ünitesi",
+   "Seri 524"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "TV Ünitesi",
+   "Kavisli çerçeve",
+   "Ana kare L1609"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-tv-unitesi-210-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Kavisli çerçeve",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2402",
+  "title": "Silva Alçak Camlı Vitrin | Natürel Meşe · Vitrin çerçevesi",
+  "legacyRoomParent": "L1620",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Silva",
+   "Vitrin",
+   "Seri 523"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Vitrin",
+   "Vitrin çerçevesi",
+   "Ana kare L1620"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Vitrin çerçevesi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2401",
+  "title": "X Tabure | Natürel Meşe · Meşe oturak",
+  "legacyRoomParent": "L1621",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "X",
+   "Tabure",
+   "Seri 522"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Tabure",
+   "Meşe oturak",
+   "Ana kare L1621"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Meşe oturak",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2400",
+  "title": "Modesto 4 Çekmeceli Şifonyer | Koyu Meşe · Çekmece geçmesi",
+  "legacyRoomParent": "L1623",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Şifonyer",
+   "Seri 521"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Şifonyer",
+   "Çekmece geçmesi",
+   "Ana kare L1623"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-4-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Çekmece geçmesi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2399",
+  "title": "Watkins Kitaplık | Koyu Meşe · Kitaplık kapağı",
+  "legacyRoomParent": "L1665",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "Kitaplık",
+   "Seri 520"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Kitaplık",
+   "Kitaplık kapağı",
+   "Ana kare L1665"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-kitaplik-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Kitaplık kapağı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2398",
+  "title": "Linea Orta Sehpa | Koyu Meşe · Tabla pahı",
+  "legacyRoomParent": "L1666",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Linea",
+   "Orta Sehpa",
+   "Seri 519"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Orta Sehpa",
+   "Tabla pahı",
+   "Ana kare L1666"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/linea-orta-sehpa-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla pahı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2397",
+  "title": "Noah 2 Çekmeceli Komodin | Natürel Meşe · Komodin kulpu",
+  "legacyRoomParent": "L1668",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Noah",
+   "Komodin",
+   "Seri 518"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Komodin",
+   "Komodin kulpu",
+   "Ana kare L1668"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-cekmeceli-komodin-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Komodin kulpu",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2396",
+  "title": "Breeze Askılık | Bordo/Mor · Askı ve gövde",
+  "legacyRoomParent": "L1679",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Askılık",
+   "Seri 517"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Askılık",
+   "Askı ve gövde",
+   "Ana kare L1679"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-bordo-mor"
+  ],
+  "desc": "İşçilik detayı · Askı ve gövde",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2395",
+  "title": "Moby Çalışma Masası | Natürel Meşe | Siyah Linolyum · Linolyum kenarı",
+  "legacyRoomParent": "L1680",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Moby",
+   "Çalışma Masası",
+   "Seri 516"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Çalışma Masası",
+   "Linolyum kenarı",
+   "Ana kare L1680"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese-siyah-linolyum"
+  ],
+  "desc": "İşçilik detayı · Linolyum kenarı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2394",
+  "title": "Laodikya Kanepe Sehpa | Koyu Meşe · Tabla ve dikme",
+  "legacyRoomParent": "L1681",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Laodikya",
+   "Sehpa",
+   "Seri 515"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Sehpa",
+   "Tabla ve dikme",
+   "Ana kare L1681"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/laodikya-kanepe-sehpa-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla ve dikme",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2393",
+  "title": "Shizen Yan Sehpa | Natürel Meşe · Yan sehpa kenarı",
+  "legacyRoomParent": "L1741",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yaşam odası",
+   "Avila",
+   "Shizen",
+   "Sehpa",
+   "Seri 514"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Sehpa",
+   "Yan sehpa kenarı",
+   "Ana kare L1741"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-yan-sehpa-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Yan sehpa kenarı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2392",
+  "title": "Henlow Sabit Dikdörtgen Yemek Masası 160 cm | Natürel Meşe · Masa kenarı",
+  "legacyRoomParent": "L1739",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Henlow",
+   "Luna",
+   "Cut",
+   "Yemek Masası",
+   "Seri 513"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Masa kenarı",
+   "Ana kare L1739"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-sabit-dikdortgen-yemek-masasi-160-cm-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Masa kenarı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2391",
+  "title": "Breeze Raflı Ünite | Siyah Meşe · Siyah raf ve dikme",
+  "legacyRoomParent": "L1730",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Kitaplık",
+   "Seri 512"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Kitaplık",
+   "Siyah raf ve dikme",
+   "Ana kare L1730"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-rafli-unite-siyah"
+  ],
+  "desc": "İşçilik detayı · Siyah raf ve dikme",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2390",
+  "title": "Vasso Camlı Kahve Masası | Natürel Meşe · Sehpa kenarı",
+  "legacyRoomParent": "L1683",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Vasso",
+   "Orta Sehpa",
+   "Seri 511"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Orta Sehpa",
+   "Sehpa kenarı",
+   "Ana kare L1683"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/vasso-camli-kahve-masasi-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Sehpa kenarı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2389",
+  "title": "Troya Kitaplık | Lale Masif · Raf ve düşey panel",
+  "legacyRoomParent": "L1685",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Troya",
+   "Kitaplık",
+   "Seri 510"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Kitaplık",
+   "Raf ve düşey panel",
+   "Ana kare L1685"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/troya-kitaplik-lale-masif"
+  ],
+  "desc": "İşçilik detayı · Raf ve düşey panel",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2388",
+  "title": "Hiera 6 Çekmeceli Şifonyer | Koyu Meşe · Çekmece çizgisi",
+  "legacyRoomParent": "L1687",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Hiera",
+   "Şifonyer",
+   "Seri 509"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Şifonyer",
+   "Çekmece çizgisi",
+   "Ana kare L1687"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-6-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Çekmece çizgisi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2387",
+  "title": "Watkins Dresuar - 90 cm | Koyu Meşe · Çekmece ucu",
+  "legacyRoomParent": "L1688",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "Dresuar",
+   "Seri 508"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Dresuar",
+   "Çekmece ucu",
+   "Ana kare L1688"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dresuar-90-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Çekmece ucu",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2386",
+  "title": "Breeze Raflı Ünite | Natürel Meşe · Raf ve çıta",
+  "legacyRoomParent": "L1689",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Kitaplık",
+   "Seri 507"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Kitaplık",
+   "Raf ve çıta",
+   "Ana kare L1689"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-rafli-unite-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Raf ve çıta",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2385",
+  "title": "X Tabure | Lale Masif Soluk Yeşil · Oturak ve taşıyıcı",
+  "legacyRoomParent": "L1690",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "X",
+   "Tabure",
+   "Seri 506"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Tabure",
+   "Oturak ve taşıyıcı",
+   "Ana kare L1690"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-soluk-yesil"
+  ],
+  "desc": "İşçilik detayı · Oturak ve taşıyıcı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2384",
+  "title": "Laodikya Zigon Sehpa | Koyu Meşe · Üçlü tabla geçişi",
+  "legacyRoomParent": "L1691",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Laodikya",
+   "Sehpa",
+   "Seri 505"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Sehpa",
+   "Üçlü tabla geçişi",
+   "Ana kare L1691"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/laodikya-zigon-sehpa-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Üçlü tabla geçişi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2383",
+  "title": "Noah 2 Çekmeceli Komodin | Koyu Meşe · Deri kulp",
+  "legacyRoomParent": "L1692",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Noah",
+   "Komodin",
+   "Seri 504"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Komodin",
+   "Deri kulp",
+   "Ana kare L1692"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-cekmeceli-komodin-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Deri kulp",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2382",
+  "title": "Watkins TV Ünitesi - 210 cm | Natürel Meşe · Sürgü ve çerçeve",
+  "legacyRoomParent": "L1694",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "TV Ünitesi",
+   "Seri 503"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "TV Ünitesi",
+   "Sürgü ve çerçeve",
+   "Ana kare L1694"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-tv-unitesi-210-cm-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Sürgü ve çerçeve",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2381",
+  "title": "Moris Küçük Bank 40x110 cm | Koyu Meşe · Bank birleşimi",
+  "legacyRoomParent": "L1695",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Moris",
+   "Bank",
+   "Seri 502"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Bank",
+   "Bank birleşimi",
+   "Ana kare L1695"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moris-kucuk-bank-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Bank birleşimi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2380",
+  "title": "Breeze Askılık | Soluk Yeşil · Askı ucu",
+  "legacyRoomParent": "L1697",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Askılık",
+   "Seri 501"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Askılık",
+   "Askı ucu",
+   "Ana kare L1697"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-soluk-yesil"
+  ],
+  "desc": "İşçilik detayı · Askı ucu",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2379",
+  "title": "Modesto 4 Çekmeceli Şifonyer | Natürel Meşe · Üst köşe geçmesi",
+  "legacyRoomParent": "L1698",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Şifonyer",
+   "Seri 500"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Şifonyer",
+   "Üst köşe geçmesi",
+   "Ana kare L1698"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-4-cekmeceli-sifonyer-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Üst köşe geçmesi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2378",
+  "title": "Laodikya Kanepe Sehpa | Natürel Meşe · Tabla ve yan bağlantı",
+  "legacyRoomParent": "L1699",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Laodikya",
+   "Sehpa",
+   "Seri 499"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Sehpa",
+   "Tabla ve yan bağlantı",
+   "Ana kare L1699"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/laodikya-kanepe-sehpa-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla ve yan bağlantı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2377",
+  "title": "Moby Çalışma Masası | Natürel Meşe · Çekmece ve kenar",
+  "legacyRoomParent": "L1700",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Moby",
+   "Çalışma Masası",
+   "Seri 498"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Çalışma Masası",
+   "Çekmece ve kenar",
+   "Ana kare L1700"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moby-calisma-masasi-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Çekmece ve kenar",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2376",
+  "title": "Baylor Camlı Kahve Masası ⌀90 | Natürel Meşe · Cam kenarı ve meşe",
+  "legacyRoomParent": "L1703",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Baylor",
+   "Orta Sehpa",
+   "Seri 497"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Orta Sehpa",
+   "Cam kenarı ve meşe",
+   "Ana kare L1703"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Cam kenarı ve meşe",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2375",
+  "title": "X Tabure | Lale Masif Bordo/Mor · Boyalı oturak",
+  "legacyRoomParent": "L1704",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "X",
+   "Tabure",
+   "Seri 496"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Tabure",
+   "Boyalı oturak",
+   "Ana kare L1704"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-bordo-mor"
+  ],
+  "desc": "İşçilik detayı · Boyalı oturak",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2374",
+  "title": "Breeze Kitaplık | Siyah Meşe · Çıta ve raf",
+  "legacyRoomParent": "L1705",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Kitaplık",
+   "Seri 495"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Kitaplık",
+   "Çıta ve raf",
+   "Ana kare L1705"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-kitaplik-siyah"
+  ],
+  "desc": "İşçilik detayı · Çıta ve raf",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2373",
+  "title": "Noah 2 Kapaklı Gardırop | Natürel Meşe · Alt çekmece ve ayak",
+  "legacyRoomParent": "L1707",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Noah",
+   "Gardırop",
+   "Seri 494"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Gardırop",
+   "Alt çekmece ve ayak",
+   "Ana kare L1707"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-kapakli-gardirop-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Alt çekmece ve ayak",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2372",
+  "title": "Vasso Ahşap Kahve Masası | Natürel Meşe · Sehpa rafı",
+  "legacyRoomParent": "L1708",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Vasso",
+   "Orta Sehpa",
+   "Seri 493"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Orta Sehpa",
+   "Sehpa rafı",
+   "Ana kare L1708"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Sehpa rafı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2371",
+  "title": "Modesto 5 Çekmeceli Şifonyer | Koyu Meşe · Şifonyer köşesi",
+  "legacyRoomParent": "L1709",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Şifonyer",
+   "Seri 492"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Şifonyer",
+   "Şifonyer köşesi",
+   "Ana kare L1709"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Şifonyer köşesi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2370",
+  "title": "Breeze Askılık | Turkuaz · Raf ve askı ayağı",
+  "legacyRoomParent": "L1710",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Askılık",
+   "Seri 491"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Askılık",
+   "Raf ve askı ayağı",
+   "Ana kare L1710"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-turkuaz"
+  ],
+  "desc": "İşçilik detayı · Raf ve askı ayağı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2369",
+  "title": "Folde Katlanır Masa | Natürel Meşe · Tabla kenarı ve ayak",
+  "legacyRoomParent": "L1712",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Folde",
+   "Yemek Masası",
+   "Seri 490"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Tabla kenarı ve ayak",
+   "Ana kare L1712"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/folde-katlanir-masa-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla kenarı ve ayak",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2368",
+  "title": "Silva Alçak Camlı Vitrin | Koyu Meşe · Cam ve çerçeve",
+  "legacyRoomParent": "L1713",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Silva",
+   "Vitrin",
+   "Seri 489"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Vitrin",
+   "Cam ve çerçeve",
+   "Ana kare L1713"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Cam ve çerçeve",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2367",
+  "title": "Shizen Yan Sehpa | Koyu Meşe · Tabla ve ayak",
+  "legacyRoomParent": "L1715",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Shizen",
+   "Sehpa",
+   "Seri 488"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Sehpa",
+   "Tabla ve ayak",
+   "Ana kare L1715"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-yan-sehpa-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla ve ayak",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2366",
+  "title": "Moris Büyük Bank 40x150 cm | Natürel Meşe · Tabla ve dikme",
+  "legacyRoomParent": "L1717",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Moris",
+   "Bank",
+   "Seri 487"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Bank",
+   "Tabla ve dikme",
+   "Ana kare L1717"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moris-buyuk-bank-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla ve dikme",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2365",
+  "title": "Noir Geniş Kitaplık | Siyah · Raf ve dikme",
+  "legacyRoomParent": "L1720",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Noir",
+   "Kitaplık",
+   "Seri 486"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Kitaplık",
+   "Raf ve dikme",
+   "Ana kare L1720"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noir-genis-kitaplik-siyah"
+  ],
+  "desc": "İşçilik detayı · Raf ve dikme",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2364",
+  "title": "Orden Kiler Dolabı | Natürel Meşe · Dikey çıta ve kulp",
+  "legacyRoomParent": "L1718",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Orden",
+   "Kiler Dolabı",
+   "Seri 485"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Kiler Dolabı",
+   "Dikey çıta ve kulp",
+   "Ana kare L1718"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/orden-kiler-dolabi-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Dikey çıta ve kulp",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2363",
+  "title": "Hiera Karyola | Koyu Meşe | 160x200 cm · Başlık kenarı",
+  "legacyRoomParent": "L1719",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Hiera",
+   "Karyola",
+   "Seri 484"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Karyola",
+   "Başlık kenarı",
+   "Ana kare L1719"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/hiera-karyola-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Başlık kenarı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2362",
+  "title": "Troya Sabit Yemek Masası | Lale Masif · Tabla köşesi",
+  "legacyRoomParent": "L1721",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Troya",
+   "Yemek Masası",
+   "Seri 483"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Tabla köşesi",
+   "Ana kare L1721"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/troya-sabit-yemek-masasi-lale-masif"
+  ],
+  "desc": "İşçilik detayı · Tabla köşesi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2361",
+  "title": "Laodikya Kanepe Sehpa | Beyaz · Masa kenarı",
+  "legacyRoomParent": "L1724",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Laodikya",
+   "Sehpa",
+   "Seri 482"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Sehpa",
+   "Masa kenarı",
+   "Ana kare L1724"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/laodikya-kanepe-sehpa-beyaz"
+  ],
+  "desc": "İşçilik detayı · Masa kenarı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2360",
+  "title": "Breeze Askılık | Orta Koyu Yeşil · Askı birleşimi",
+  "legacyRoomParent": "L1725",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Breeze",
+   "Askılık",
+   "Seri 481"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Askılık",
+   "Askı birleşimi",
+   "Ana kare L1725"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-askilik-orta-koyu-yesil"
+  ],
+  "desc": "İşçilik detayı · Askı birleşimi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2359",
+  "title": "X Tabure | Lale Masif Orta Pembe/Kırmızı · Oturak ve ayak",
+  "legacyRoomParent": "L1735",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "X",
+   "Tabure",
+   "Seri 480"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Tabure",
+   "Oturak ve ayak",
+   "Ana kare L1735"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-orta-pembe-kirmizi"
+  ],
+  "desc": "İşçilik detayı · Oturak ve ayak",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2358",
+  "title": "X Tabure | Lale Masif Turkuaz · Oturak kenarı",
+  "legacyRoomParent": "L1722",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "X",
+   "Tabure",
+   "Seri 479"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Tabure",
+   "Oturak kenarı",
+   "Ana kare L1722"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/x-tabure-lale-masif-turkuaz"
+  ],
+  "desc": "İşçilik detayı · Oturak kenarı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2357",
+  "title": "Laodikya Zigon Sehpa | Natürel Meşe · İç içe tabla kenarları",
+  "legacyRoomParent": "L1740",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Sehpa takımı",
+   "Laodikya",
+   "Sehpa",
+   "Seri 478"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Sehpa",
+   "İç içe tabla kenarları",
+   "Ana kare L1740"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/laodikya-zigon-sehpa-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · İç içe tabla kenarları",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2356",
+  "title": "Linea Orta Sehpa | Koyu Meşe · Pah ve ayak",
+  "legacyRoomParent": "L1742",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Orta sehpa ve kitaplık",
+   "Linea",
+   "Watkins",
+   "Orta Sehpa",
+   "Seri 477"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Orta Sehpa",
+   "Pah ve ayak",
+   "Ana kare L1742"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/linea-orta-sehpa-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Pah ve ayak",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2355",
+  "title": "Shizen Küçük Kahve Masası 72x120 cm | Natürel Meşe · Yuvarlatılmış köşe",
+  "legacyRoomParent": "L1732",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Shizen",
+   "Orta Sehpa",
+   "Seri 476"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Orta Sehpa",
+   "Yuvarlatılmış köşe",
+   "Ana kare L1732"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-kucuk-kahve-masasi-72x120-cm-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Yuvarlatılmış köşe",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2354",
+  "title": "Watkins Dresuar - 120 cm | Koyu Meşe · Çekmece ve kavis",
+  "legacyRoomParent": "L1723",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Watkins",
+   "Dresuar",
+   "Seri 475"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Dresuar",
+   "Çekmece ve kavis",
+   "Ana kare L1723"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dresuar-120-cm-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Çekmece ve kavis",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2353",
+  "title": "Vasso Ahşap Kahve Masası | Koyu Meşe · Tabla kenarı ve raf",
+  "legacyRoomParent": "L1737",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Vasso",
+   "Orta Sehpa",
+   "Seri 474"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Orta Sehpa",
+   "Tabla kenarı ve raf",
+   "Ana kare L1737"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/vasso-ahsap-kahve-masasi-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla kenarı ve raf",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2352",
+  "title": "Baylor Camlı Kahve Masası ⌀90 | Koyu Meşe · Cam ve taşıyıcı",
+  "legacyRoomParent": "L1727",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Baylor",
+   "Orta Sehpa",
+   "Seri 473"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Orta Sehpa",
+   "Cam ve taşıyıcı",
+   "Ana kare L1727"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/baylor-camli-kahve-masasi-90-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Cam ve taşıyıcı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2351",
+  "title": "Noah Ahşap Başlıklı Karyola | Koyu Meşe · Ayakucu köşesi",
+  "legacyRoomParent": "L1738",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Noah",
+   "Karyola",
+   "Seri 472"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Karyola",
+   "Ayakucu köşesi",
+   "Ana kare L1738"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-karyola-ahsap-baslik-koyu-mese?variant=53143516283153"
+  ],
+  "desc": "İşçilik detayı · Ayakucu köşesi",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2350",
+  "title": "Noah 2 Kapaklı Gardırop | Koyu Meşe · Dolap kapakları ve kulp",
+  "legacyRoomParent": "L1734",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Noah",
+   "Gardırop",
+   "Seri 471"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Gardırop",
+   "Dolap kapakları ve kulp",
+   "Ana kare L1734"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-2-kapakli-gardirop-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Dolap kapakları ve kulp",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2349",
+  "title": "Noah 6 Çekmeceli Şifonyer | Natürel Meşe · Deri kulp ve çekmece",
+  "legacyRoomParent": "L1726",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Noah",
+   "Şifonyer",
+   "Seri 470"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Şifonyer",
+   "Deri kulp ve çekmece",
+   "Ana kare L1726"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/noah-6-cekmeceli-sifonyer-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Deri kulp ve çekmece",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2348",
+  "title": "Henlow İlaveli Yemek Masası 145-185 cm | Natürel Meşe · Tabla ve ayak",
+  "legacyRoomParent": "L1731",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Henlow",
+   "Yemek Masası",
+   "Seri 469"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Yemek Masası",
+   "Tabla ve ayak",
+   "Ana kare L1731"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/henlow-ilaveli-yemek-masasi-145-185-cm-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla ve ayak",
+  "w": 1816,
+  "h": 2270
+ },
+ {
+  "code": "L2347",
+  "title": "Modesto 5 Çekmeceli Şifonyer | Natürel Meşe · Üst köşe ve geçme",
+  "legacyRoomParent": "L1736",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Şifonyer",
+   "Seri 468"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Şifonyer",
+   "Üst köşe ve geçme",
+   "Ana kare L1736"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-naturel-mese"
+  ],
+  "desc": "İşçilik detayı · Üst köşe ve geçme",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2346",
+  "title": "Modesto 2 Çekmeceli Komodin | Koyu Meşe · Tabla ve çekmece birleşimi",
+  "legacyRoomParent": "L1729",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Modesto",
+   "Komodin",
+   "Seri 467"
+  ],
+  "tags": [
+   "İşçilik detayı",
+   "İşçilik 100",
+   "Komodin",
+   "Tabla ve çekmece birleşimi",
+   "Ana kare L1729"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-2-cekmeceli-komodin-koyu-mese"
+  ],
+  "desc": "İşçilik detayı · Tabla ve çekmece birleşimi",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2286",
   "title": "Avila Konsol - 150 cm | Natürel Meşe",
   "roomParent": "L2275",
