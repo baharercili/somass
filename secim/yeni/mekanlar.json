@@ -1,5 +1,91 @@
 [
  {
+  "code": "L2148",
+  "title": "Watkins yatak odası · Şifonyer ve komodin detayı",
+  "roomParent": "L2146",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Karyola",
+   "Komodin",
+   "Şifonyer",
+   "Watkins",
+   "Seri 269"
+  ],
+  "tags": [
+   "Takım 01 · 160 × 200 cm · koyu meşe · Çekmecesiz · Siena 1015 · 4 çekmeceli şifonyer",
+   "L1760",
+   "Lambri yatak odaları",
+   "Şifonyer ve komodin detayı"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-koyu-mese-160x200-cm?variant=68457115615505",
+   "https://so-mass.com/products/watkins-komodin-koyu-mese",
+   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Takım 01 · 160 × 200 cm · koyu meşe · Çekmecesiz · Siena 1015 · 4 çekmeceli şifonyer",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2147",
+  "title": "Watkins yatak odası · Sağ çapraz",
+  "roomParent": "L2146",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Karyola",
+   "Komodin",
+   "Şifonyer",
+   "Watkins",
+   "Seri 268"
+  ],
+  "tags": [
+   "Takım 01 · 160 × 200 cm · koyu meşe · Çekmecesiz · Siena 1015 · 4 çekmeceli şifonyer",
+   "L1760",
+   "Lambri yatak odaları",
+   "Sağ çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-koyu-mese-160x200-cm?variant=68457115615505",
+   "https://so-mass.com/products/watkins-komodin-koyu-mese",
+   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Takım 01 · 160 × 200 cm · koyu meşe · Çekmecesiz · Siena 1015 · 4 çekmeceli şifonyer",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2146",
+  "title": "Watkins yatak odası · Genel görünüm",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Karyola",
+   "Komodin",
+   "Şifonyer",
+   "Watkins",
+   "Seri 267"
+  ],
+  "tags": [
+   "Takım 01 · 160 × 200 cm · koyu meşe · Çekmecesiz · Siena 1015 · 4 çekmeceli şifonyer",
+   "L1760",
+   "Lambri yatak odaları",
+   "Genel görünüm"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/watkins-dosemeli-karyola-koyu-mese-160x200-cm?variant=68457115615505",
+   "https://so-mass.com/products/watkins-komodin-koyu-mese",
+   "https://so-mass.com/products/watkins-4-cekmeceli-sifonyer-koyu-mese"
+  ],
+  "desc": "Takım 01 · 160 × 200 cm · koyu meşe · Çekmecesiz · Siena 1015 · 4 çekmeceli şifonyer",
+  "w": 892,
+  "h": 1115
+ },
+ {
   "code": "L2145",
   "title": "Noah ahşap başlıklı karyola ve iki komodin",
   "series": "Stilize",
