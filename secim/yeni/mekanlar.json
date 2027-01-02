@@ -1,5 +1,182 @@
 [
  {
+  "code": "L2468",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Ecrù 1015 · Ön görünüm",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Ek açılar",
+   "Seri 589"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Ecrù 1015",
+   "Çizgili storlu yemek odası",
+   "Seri 589",
+   "Ön görünüm",
+   "Yeni çekim",
+   "Luna Flow",
+   "L0057"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811085585"
+  ],
+  "desc": "Natürel meşe · Ecrù 1015 · L2460 ek açısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2460",
+  "setShot": "front"
+ },
+ {
+  "code": "L2469",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Ecrù 1015 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Ek açılar",
+   "Seri 590"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Ecrù 1015",
+   "Çizgili storlu yemek odası",
+   "Seri 590",
+   "Arka çapraz",
+   "Yeni çekim",
+   "Luna Flow",
+   "L0057"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811085585"
+  ],
+  "desc": "Natürel meşe · Ecrù 1015 · L2460 ek açısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2460"
+ },
+ {
+  "code": "L2470",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Castagna 1041 · Ön görünüm",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Ek açılar",
+   "Seri 591"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Castagna 1041",
+   "Yün halılı müzik odası",
+   "Seri 591",
+   "Ön görünüm",
+   "Yeni çekim",
+   "Luna Flow",
+   "L0065"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811052817"
+  ],
+  "desc": "Natürel meşe · Castagna 1041 · L2462 ek açısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2462",
+  "setShot": "front"
+ },
+ {
+  "code": "L2471",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Castagna 1041 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Ek açılar",
+   "Seri 592"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Castagna 1041",
+   "Yün halılı müzik odası",
+   "Seri 592",
+   "Arka çapraz",
+   "Yeni çekim",
+   "Luna Flow",
+   "L0065"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811052817"
+  ],
+  "desc": "Natürel meşe · Castagna 1041 · L2462 ek açısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2462"
+ },
+ {
+  "code": "L2472",
+  "series": "Ön görünüm",
+  "title": "Luna sandalye · Biscotto 1133 · Ön görünüm",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Ek açılar",
+   "Seri 593"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Biscotto 1133",
+   "Bakır aplikli daire",
+   "Seri 593",
+   "Ön görünüm",
+   "Yeni çekim",
+   "Luna Flow",
+   "L0068"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953"
+  ],
+  "desc": "Koyu meşe · Biscotto 1133 · L2464 ek açısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2464",
+  "setShot": "front"
+ },
+ {
+  "code": "L2473",
+  "series": "Arka çapraz",
+  "title": "Luna sandalye · Biscotto 1133 · Arka çapraz",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Ek açılar",
+   "Seri 594"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Biscotto 1133",
+   "Bakır aplikli daire",
+   "Seri 594",
+   "Arka çapraz",
+   "Yeni çekim",
+   "Luna Flow",
+   "L0068"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953"
+  ],
+  "desc": "Koyu meşe · Biscotto 1133 · L2464 ek açısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2464"
+ },
+ {
   "code": "L2460",
   "series": "Yeniden çekim",
   "title": "Luna Ecrù 1015 · Shizen ve Avila 198",
