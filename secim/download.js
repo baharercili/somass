@@ -75,6 +75,10 @@ const photos=(()=>{
   if(status==='error'){
    if(x)original(box,x);
    feedback(box,'Tam boy indirilemedi. Tam boy aç bağlantısıyla dosyayı açıp kaydedebilirsin.',true)
+  }else if(status==='saved'){
+   feedback(box,'Kaydedildi · '+name)
+  }else if(status==='cancelled'){
+   feedback(box,'Dosya kaydedilmedi. Tekrar deneyebilir veya Tam boy aç ile dosyayı açabilirsin.')
   }else if(status==='sent'){
    feedback(box,'İndirme isteği gönderildi. '+name)
   }else if(box.querySelector('.fileStatus'))feedback(box,'')
@@ -83,30 +87,51 @@ const photos=(()=>{
   if(pending.has(x.code))return;
   pending.add(x.code);
   state(box,'busy');
-  let release,name,failed=false;
+  let release,name,result='error';
   try{
    const shown=active?.x===x?active:null;
    const file=shown?.file||await load(x,AbortSignal.timeout(60000));
+   name='SO-MASS-'+x.code+'-'+x.asset.w+'x'+x.asset.h+'.'+file.ext;
+   if(shown?.file!==file)release=file.url;
+   // Ask for a destination synchronously on the user's click when the original is ready.
+   if(typeof window.showSaveFilePicker==='function'&&window.isSecureContext&&(shown?.file===file||navigator.userActivation?.isActive)){
+    let handle;
+    try{
+     feedback(box,'Kaydetmek için bir konum seç.');
+     handle=await window.showSaveFilePicker({
+      startIn:'downloads',suggestedName:name,
+      types:[{description:'SO-MASS fotoğrafı',accept:{[file.blob.type]:['.'+file.ext]}}]
+     })
+    }catch(error){
+     if(error.name==='AbortError'){result='cancelled';return}
+     // Browsers that expose an unavailable picker can still accept a normal download.
+    }
+    if(handle){
+     if(box.dataset.file===x.code)feedback(box,'Dosya kaydediliyor…');
+     const out=await handle.createWritable();
+     try{await out.write(file.blob);await out.close()}
+     catch(error){try{await out.abort()}catch{}throw error}
+     name=handle.name;result='saved';return
+    }
+   }
    const url=new URL(x.asset.url,document.baseURI);
    const sameSite=url.origin===location.origin;
    // Keep a separate object URL for external originals if the viewer closes during a save.
-   if(shown?.file!==file)release=file.url;
-   else if(!sameSite)release=URL.createObjectURL(file.blob);
+   if(!release&&!sameSite)release=URL.createObjectURL(file.blob);
    const anchor=document.createElement('a');
    anchor.href=sameSite?url.href:release;
-   name='SO-MASS-'+x.code+'-'+x.asset.w+'x'+x.asset.h+'.'+file.ext;
    anchor.download=name;anchor.hidden=true;
    const host=box.isConnected?box:document.querySelector('dialog[open]')||document.body;
    host.append(anchor);
-   try{anchor.click()}finally{anchor.remove()}
-  }catch{failed=true}
+   try{anchor.click();result='sent'}finally{anchor.remove()}
+  }catch{result='error'}
   finally{
    if(release)setTimeout(()=>URL.revokeObjectURL(release),30000);
    pending.delete(x.code);
-   if(box.dataset.file===x.code&&(box.id!=='zoomFile'||active?.x===x))state(box,failed?'error':'sent',x,name);
+   if(box.dataset.file===x.code&&(box.id!=='zoomFile'||active?.x===x))state(box,result,x,name);
    const gridControl=document.querySelector('#grid [data-file="'+x.code+'"]');
    if(gridControl&&gridControl!==box)state(gridControl,'ready');
-   if(active?.x===x&&box!==$('zoomFile'))state($('zoomFile'),failed?'error':'sent',x,name)
+   if(active?.x===x&&box!==$('zoomFile'))state($('zoomFile'),result,x,name)
   }
  }
  function close(){
