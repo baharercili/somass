@@ -830,11 +830,18 @@ window.addEventListener('storage',e=>{
 });
 // Newly checked photographs are available as soon as their assets are uploaded.
 // The local catalogue is always authoritative once a photograph ships with Pages.
+// Retired photo IDs also apply to legacy manifests and incoming stream replays.
+const retiredPhotos=new Set();
+for(const range of '40-41 45 49 51-54 56 58-61 66-67 75-76 78-79 82-83 92-93 97 111 113 116 124-138 140 143 145-148 151 156-159 161-164 168-174 176-177 179-180 182-183 186 188 190 192-194 197-199 204 206-211 214-215 218 220 223-229 231 233 235-237 239-247 250 252-253 255 257-262 265-268 283 285 301 303 305-314 316 318-319 322-326 328-329 331-345 347-350 352-381 383-589 591-757 759-773 776-784 787-788 791-794 796 798 801-805 807-809 812-813 815 818-820 822-833 836 839 841-843 845 847-848 851-860 862-866 899 901-903 907-926 935-941 943 945 948-951 953-954 957-961 964-966 968 973-974 976-977 979-985 992-997 999-1000 1002-1008 1011-1012 1015-1017 1020-1023 1025-1027 1029 1031-1034 1037-1041 1043-1053 1056-1058 1060-1064 1067-1068 1071-1086 1088-1108 1110-1308 1310-1528 1530-1567 1580 1593 1607 1610 1623 1658-1659 1665-1666 1672 1674 1678 1681 1685-1686 1688 1690 1694 1698-1701 1706-1708 1711-1712 1716 1719 1727 1735-1736 1790 1801 1868 1921 1924-1926 1989 2001 2020 2029 2045 2061-2062 2064 2069-2070 2092-2093 2096-2097 2207 2269 2271 2273-2276 2283-2286 2347 2349 2365 2370 2374 2430 2432 2436-2438 2440-2441 2444-2445 7840-7842 7895 7897-7898 7900 8038 8067'.split(' ')){
+ const [start,end=start]=range.split('-').map(Number);
+ for(let n=start;n<=end;n++)retiredPhotos.add('L'+String(n).padStart(4,'0'))
+}
+const inGallery=x=>!retiredPhotos.has(x.code);
 const streamRoot='https://raw.githubusercontent.com/baharercili/somass/secim-orijinaller/secim/';
 let streamPromise;
 function sharedFlow(refresh=false){
  if(refresh||!streamPromise)streamPromise=fetch(streamRoot+'akis.json?t='+Math.floor(Date.now()/60000),{credentials:'omit',cache:'no-cache',signal:AbortSignal.timeout(refresh?15000:5000)})
-  .then(res=>res.ok?res.json():[]).then(rows=>rows.filter(({photo:p,size:s})=>
+  .then(res=>res.ok?res.json():[]).then(rows=>rows.filter(({photo:p,size:s})=>inGallery(p)&&
     /^L[0-9]{4}$/.test(p.code)&&Number(p.code.slice(1))>=270&&p.src==='kucuk/'+p.code+'.jpg'&&p.proof==='kiyas/'+p.code+'.jpg'&&s.url==='tam/'+p.code+'.jpg'&&Number.isSafeInteger(s.w)&&Number.isSafeInteger(s.h)&&Array.isArray(p.family)&&Array.isArray(p.tags)))
   .catch(()=>[]);
  return streamPromise
@@ -843,9 +850,9 @@ function sharedFlow(refresh=false){
 let galleryPromise,unavailable=false;
 async function recentShots(){
  try{
-  const res=await fetch('./yeni/mekanlar.json',{cache:'no-cache',credentials:'omit',signal:AbortSignal.timeout(9000)});
+  const res=await fetch('./yeni/mekanlar.json?v=0b7c69f2c43c',{cache:'no-cache',credentials:'omit',signal:AbortSignal.timeout(9000)});
   if(!res.ok)throw Error();
-  const items=await res.json();
+  const items=(await res.json()).filter(inGallery);
   await reviewStatus(items);
   const rows=items.map(({w,h,...p})=>{
    if(!/^L\d{4}$/.test(p.code)||!Number.isSafeInteger(w)||w<=0||!Number.isSafeInteger(h)||h<=0||
@@ -930,9 +937,10 @@ function watchFlow(){
  dlg.addEventListener('close',update)
 }
 async function readGallery(file){
- const res=await fetch('./'+file+'.json?v=78',{cache:'no-cache'});
+ const res=await fetch('./'+file+'.json?v=0b7c69f2c43c',{cache:'no-cache'});
  if(!res.ok)throw Error();
- const base=await res.json();
+ const rows=await res.json();
+ const base=file==='fotograflar'?rows.filter(inGallery):rows;
  if(file==='fotograflar'||file==='boyutlar'){
   const recent=await flowItems();
   if(file==='fotograflar'){
