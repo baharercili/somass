@@ -68,6 +68,29 @@
   "retouch": true
  },
  {
+  "code": "L2082",
+  "title": "Breeze ikili · Raflı ünite ve konsol",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yaşam alanı",
+   "Breeze",
+   "Seri 203"
+  ],
+  "tags": [
+   "Siyah ve koyu meşe · 225 cm · Özel kombin",
+   "Yaşam alanı",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/breeze-rafli-unite-siyah",
+   "https://so-mass.com/products/breeze-tv-konsol-unitesi-koyu-mese"
+  ],
+  "desc": "Siyah ve koyu meşe · 225 cm · Özel kombin",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2081",
   "title": "Hiera komodin · Çekmece detayı",
   "roomParent": "L2080",
