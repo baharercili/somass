@@ -1,5 +1,54 @@
 [
  {
+  "code": "L2093",
+  "title": "Avila Konsol - 150 cm | Natürel Meşe",
+  "roomParent": "L2092",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Avila",
+   "Seri 214"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yemek odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2092",
+  "title": "Moris 200 · Altı Viking ip örgülü · Avila 150",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Moris",
+   "Viking",
+   "Avila",
+   "Seri 213"
+  ],
+  "tags": [
+   "Natürel meşe · 6 sandalye · 150 cm konsol",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/moris-sabit-buyuk-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-naturel-mese",
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 6 sandalye · 150 cm konsol",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2091",
   "title": "Noah 2 Çekmeceli Komodin | Natürel Meşe",
   "roomParent": "L2090",
