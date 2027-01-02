@@ -1,5 +1,225 @@
 [
  {
+  "code": "L2276",
+  "title": "Diamond İlaveli Yemek Masası - 192 cm | Natürel Meşe",
+  "roomParent": "L2275",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Masa",
+   "Diamond",
+   "Seri 397"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Masa",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-192-cm-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2275",
+  "title": "Diamond ilaveli 192, sekiz Viking ve Avila 150",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Viking",
+   "Avila",
+   "Seri 396"
+  ],
+  "tags": [
+   "Natürel meşe · Ecrù 1015 · Sağda köşe sediri",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-192-cm-naturel-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761598225",
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Ecrù 1015 · Sağda köşe sediri",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2274",
+  "title": "Viking Döşemeli Sandalye · Natürel meşe · Ecrù 1015",
+  "roomParent": "L2273",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Sandalye",
+   "Viking",
+   "Seri 395"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Sandalye",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761598225"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2273",
+  "title": "Diamond 192 ilaveli, sekiz Viking ve Avila 150",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Viking",
+   "Avila",
+   "Seri 394"
+  ],
+  "tags": [
+   "Natürel meşe · Ecrù 1015 · Yağmurlu pencere",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-192-cm-naturel-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761598225",
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Ecrù 1015 · Yağmurlu pencere",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2272",
+  "title": "Avila Konsol - 150 cm | Natürel Meşe",
+  "roomParent": "L2271",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Konsol",
+   "Avila",
+   "Seri 393"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Konsol",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2271",
+  "title": "Diamond ilaveli masa, altı Viking ve Avila 150",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Viking",
+   "Avila",
+   "Seri 392"
+  ],
+  "tags": [
+   "Natürel meşe · Ecrù 1015",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-ilaveli-yemek-masasi-192-cm-naturel-mese",
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440761598225",
+   "https://so-mass.com/products/avila-konsol-150-cm-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Ecrù 1015",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2270",
+  "title": "Avila Geniş Konsol - 198 cm | Koyu Meşe",
+  "roomParent": "L2269",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Konsol",
+   "Avila",
+   "Seri 391"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Konsol",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2269",
+  "title": "Shizen masa ve bank, dört Viking, Avila 198",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Shizen",
+   "Viking",
+   "Avila",
+   "Seri 390"
+  ],
+  "tags": [
+   "Koyu meşe · İp örgülü Viking",
+   "Yemek odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-koyu-mese",
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-koyu-mese",
+   "https://so-mass.com/products/shizen-bank-koyu-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
+  ],
+  "desc": "Koyu meşe · İp örgülü Viking",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L8069",
+  "title": "Avila Geniş Konsol - 198 cm | Koyu Meşe",
+  "roomParent": "L2269",
+  "series": "Rötuş",
+  "family": [
+   "Rötuş",
+   "Konsol",
+   "Avila",
+   "Seri 391"
+  ],
+  "tags": [
+   "Rötuş",
+   "L2270a"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese"
+  ],
+  "desc": "Seri 391 · L2270a · Rötuş için orijinal",
+  "w": 895,
+  "h": 1120,
+  "retouch": true
+ },
+ {
   "code": "L2268",
   "title": "Avila Çıtalı Kitaplık | Koyu Meşe",
   "roomParent": "L2267",
