@@ -143,7 +143,8 @@
   ],
   "desc": "Kapak birleşimi ve kulplar · Dikey meşe kayıtlar ve iki ahşap kulp · L1842 ek açısı",
   "w": 895,
-  "h": 1120
+  "h": 1120,
+  "imageVersion": "0bfc320c8b9b"
  },
  {
   "code": "L2451",
@@ -227,7 +228,8 @@
   ],
   "desc": "Üst köşe · Üst tabla, kapak çerçevesi ve menteşe · L1842 ek açısı",
   "w": 895,
-  "h": 1120
+  "h": 1120,
+  "imageVersion": "b90260e4657f"
  },
  {
   "code": "L2454",
@@ -339,7 +341,8 @@
   ],
   "desc": "Sırt dikişi · Pesca 1021 kadifenin dokusu ve sırt kavisi · L1842 ek açısı",
   "w": 895,
-  "h": 1120
+  "h": 1120,
+  "imageVersion": "baffa4c18e2c"
  },
  {
   "code": "L2458",
