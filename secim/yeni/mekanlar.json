@@ -1,5 +1,491 @@
 [
  {
+  "code": "L2247",
+  "title": "Viking döşemeli sandalye · İşçilik detayı",
+  "roomParent": "L2232",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 368",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Ceviz · Bej",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "İşçilik detayı"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-ceviz?variant=50875340783889"
+  ],
+  "desc": "Ceviz · Bej",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2242",
+  "title": "Viking döşemeli sandalye · Arka çapraz",
+  "roomParent": "L2232",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 363",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Ceviz · Bej",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Arka çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-ceviz?variant=50875340783889"
+  ],
+  "desc": "Ceviz · Bej",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2237",
+  "title": "Viking döşemeli sandalye · Yan profil",
+  "roomParent": "L2232",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 358",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Ceviz · Bej",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Yan profil"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-ceviz?variant=50875340783889"
+  ],
+  "desc": "Ceviz · Bej",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2232",
+  "title": "Viking döşemeli sandalye · Ön çapraz",
+  "series": "Stilize",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 353"
+  ],
+  "tags": [
+   "Ceviz · Bej",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Ön çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-ceviz?variant=50875340783889"
+  ],
+  "desc": "Ceviz · Bej",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2246",
+  "title": "Viking döşemeli sandalye · İşçilik detayı",
+  "roomParent": "L2231",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 367",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe · Indaco 1025",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "İşçilik detayı"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440760910097"
+  ],
+  "desc": "Natürel meşe · Indaco 1025",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2241",
+  "title": "Viking döşemeli sandalye · Arka çapraz",
+  "roomParent": "L2231",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 362",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe · Indaco 1025",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Arka çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440760910097"
+  ],
+  "desc": "Natürel meşe · Indaco 1025",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2236",
+  "title": "Viking döşemeli sandalye · Yan profil",
+  "roomParent": "L2231",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 357",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe · Indaco 1025",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Yan profil"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440760910097"
+  ],
+  "desc": "Natürel meşe · Indaco 1025",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2231",
+  "title": "Viking döşemeli sandalye · Ön çapraz",
+  "series": "Stilize",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 352"
+  ],
+  "tags": [
+   "Natürel meşe · Indaco 1025",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Ön çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-naturel-mese?variant=68440760910097"
+  ],
+  "desc": "Natürel meşe · Indaco 1025",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2245",
+  "title": "Viking döşemeli sandalye · İşçilik detayı",
+  "roomParent": "L2230",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 366",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe · Amarena 1023",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "İşçilik detayı"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese?variant=68441086918929"
+  ],
+  "desc": "Koyu meşe · Amarena 1023",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2240",
+  "title": "Viking döşemeli sandalye · Arka çapraz",
+  "roomParent": "L2230",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 361",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe · Amarena 1023",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Arka çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese?variant=68441086918929"
+  ],
+  "desc": "Koyu meşe · Amarena 1023",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2235",
+  "title": "Viking döşemeli sandalye · Yan profil",
+  "roomParent": "L2230",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 356",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Koyu meşe · Amarena 1023",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Yan profil"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese?variant=68441086918929"
+  ],
+  "desc": "Koyu meşe · Amarena 1023",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2230",
+  "title": "Viking döşemeli sandalye · Ön çapraz",
+  "series": "Stilize",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 351"
+  ],
+  "tags": [
+   "Koyu meşe · Amarena 1023",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Ön çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-dosemeli-sandalye-koyu-mese?variant=68441086918929"
+  ],
+  "desc": "Koyu meşe · Amarena 1023",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2244",
+  "title": "Viking ip örgülü sandalye · İşçilik detayı",
+  "roomParent": "L2229",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 365",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Ceviz · İp örgü",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "İşçilik detayı"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-ceviz"
+  ],
+  "desc": "Ceviz · İp örgü",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2239",
+  "title": "Viking ip örgülü sandalye · Arka çapraz",
+  "roomParent": "L2229",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 360",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Ceviz · İp örgü",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Arka çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-ceviz"
+  ],
+  "desc": "Ceviz · İp örgü",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2234",
+  "title": "Viking ip örgülü sandalye · Yan profil",
+  "roomParent": "L2229",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 355",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Ceviz · İp örgü",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Yan profil"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-ceviz"
+  ],
+  "desc": "Ceviz · İp örgü",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2229",
+  "title": "Viking ip örgülü sandalye · Ön çapraz",
+  "series": "Stilize",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 350"
+  ],
+  "tags": [
+   "Ceviz · İp örgü",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Ön çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-ceviz"
+  ],
+  "desc": "Ceviz · İp örgü",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2243",
+  "title": "Viking ip örgülü sandalye · İşçilik detayı",
+  "roomParent": "L2228",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 364",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe · İp örgü",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "İşçilik detayı"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-naturel-mese"
+  ],
+  "desc": "Natürel meşe · İp örgü",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2238",
+  "title": "Viking ip örgülü sandalye · Arka çapraz",
+  "roomParent": "L2228",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 359",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe · İp örgü",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Arka çapraz"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-naturel-mese"
+  ],
+  "desc": "Natürel meşe · İp örgü",
+  "w": 892,
+  "h": 1115
+ },
+ {
+  "code": "L2233",
+  "title": "Viking ip örgülü sandalye · Yan profil",
+  "roomParent": "L2228",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Viking",
+   "Seri 354",
+   "Ek açılar"
+  ],
+  "tags": [
+   "Natürel meşe · İp örgü",
+   "Viking pencere serisi",
+   "Pencere nişi",
+   "L1957",
+   "Yan profil"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/viking-ip-orgulu-sandalye-naturel-mese"
+  ],
+  "desc": "Natürel meşe · İp örgü",
+  "w": 892,
+  "h": 1115
+ },
+ {
   "code": "L2228",
   "title": "Viking ip örgülü sandalye · Ön çapraz",
   "series": "Stilize",
