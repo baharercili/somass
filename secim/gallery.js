@@ -61,11 +61,13 @@ const cardOrder=(()=>{
   }
   return cards
  }
- function apply(list){
+ function apply(list,front=()=>false){
   const row=saved.get(list.product);
   if(!row||list.length<2)return list;
   const rank=new Map(row.codes.map((code,i)=>[code,i]));
-  list.sort((a,b)=>(rank.get(a.code)??Infinity)-(rank.get(b.code)??Infinity));
+  // Previously ordered galleries have never ranked the new front. Honour all explicit placements.
+  const position=x=>rank.get(x.code)??(front(x)?-1:Infinity);
+  list.sort((a,b)=>position(a)-position(b));
   return list
  }
  // Reordering a filtered subset must never erase or shuffle the hidden photos.
@@ -540,6 +542,7 @@ const album=(()=>{
   info.append(open,vote);
   const tags=[],r=revisions.get(x),v=stats(x);
   if(studio.approved(x))tags.push('✓ Onaylandı');
+  if(x.setShot&&!studio.approved(x))tags.push('Yeni çekim');
   if(x.deviceOnly)tags.push('Bu cihaz');
   if(studio.has(x,'y'))tags.push('Yeniden üret');
   if(studio.has(x,'a'))tags.push('Ek açı');
@@ -624,7 +627,7 @@ const studio=(()=>{
  const shotNames={y:labels.y,a:labels.a,sonuc:'Yeni çekim'};
  const shotFilter=()=>resultView()?'sonuc':task();
  function editionSearch(x,q){
-  if(q==='yeni cekim'||q==='yeni cekimler')return !!origin(x);
+  if(q==='yeni cekim'||q==='yeni cekimler')return !!origin(x)||!!x.setShot;
   if(q==='orijinal'||q==='orijinaller')return retakes.has(x.code);
   if(resultView()&&origin(x)&&q===fold(origin(x)))return true;
   return null
@@ -1204,9 +1207,12 @@ const studio=(()=>{
  }
  let products=new URLSearchParams(location.search).get('grup')==='urun';
  const picked=new Map(),keys=new WeakMap();
+ const teamKey=x=>'ref-'+(x.roomParent||x.code);
+ const teamCard=(x,key)=>!!x.teamName&&teamKey(x)===key;
  function urls(x){
   if(!keys.has(x)){
    const arr=new Set((x.catalog||[]).filter(u=>/^https:\/\/so-mass\.com\/products\/[a-zA-Z0-9_-]+(?:\?[^#]*)?$/.test(u)));
+   if(x.teamName)arr.add(teamKey(x));
    keys.set(x,arr.size?[...arr]:['ref-'+(x.cover||x.code)])
   }
   return keys.get(x)
@@ -1218,12 +1224,24 @@ const studio=(()=>{
    groups.get(key).push(x)
   }
   const cards=[...groups.values()];
-  for(const list of cards)cardOrder.apply(list);
+  for(const list of cards){
+   const front=x=>x.setShot==='front'||(x.setShot==='team'&&teamCard(x,list.product));
+   if(list.some(front))list.sort((a,b)=>Number(front(b))-Number(front(a)));
+   cardOrder.apply(list,front)
+  }
+  const team=cards.find(c=>teamCard(c[0],c.product));
+  if(team&&cards.every(c=>c.some(x=>teamKey(x)===team.product)))
+   cards.unshift(...cards.splice(cards.indexOf(team),1));
   return cardOrder.sortCards(cards,productName)
  }
- const productName=(key,x)=>catalog[key.split('?')[0]]||(key.startsWith('ref-')?x.title:key.split('/products/')[1].split('?')[0].replaceAll('-',' ').replace(/^./,c=>c.toUpperCase()));
+ const productName=(key,x)=>teamCard(x,key)?x.teamName:
+  key.split('?')[0]==='https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese'?'Silva büfe · Alçak camlı vitrin | Natürel meşe':
+  catalog[key.split('?')[0]]||(key.startsWith('ref-')?x.title:key.split('/products/')[1].split('?')[0].replaceAll('-',' ').replace(/^./,c=>c.toUpperCase()));
  function face(list){
-  return list.find(x=>x.code===picked.get(list.product))||list.find(x=>x.code.toLowerCase()===fold($('q').value))||list[0]
+  const query=fold($('q').value);
+  const byCode=list.find(x=>x.code.toLowerCase()===query);
+  const roomSearch=byCode?.teamName&&list.some(x=>x.setShot&&x.roomParent===byCode.code);
+  return list.find(x=>x.code===picked.get(list.product))||(!roomSearch&&byCode)||list[0]
  }
  function remember(list,x){picked.set(list.product,x.code)}
  // Scroll only the thumbnail rail, never the surrounding page.
@@ -1262,7 +1280,8 @@ const studio=(()=>{
   const i=list.indexOf(x);
   const tag=document.createElement('p');
   tag.textContent=x.code+' · '+(list.length>1?(i+1)+' / '+list.length:'1 kare')+
-   (key.startsWith('ref-')?' · Ürün eşleşmesi bekliyor':urls(x).length>1?' · Takım':'');
+   (teamCard(x,key)?' · Takım':key.startsWith('ref-')?' · Ürün eşleşmesi bekliyor':urls(x).length>1?' · Takım':'')+
+   (x.setShot?(x.setShot==='detail'?' · Detay':' · Ön görünüm'):'');
   heading.append(a,tag);el.prepend(heading);
   const photo=el.querySelector('.photo');
   photo.onclick=el.querySelector('.openNotes').onclick=()=>zoom(x,false,false,list);
@@ -1307,7 +1326,7 @@ const studio=(()=>{
    };
    swipePhoto(photo,n=>change(i+n));
    strip.append(arrow(-1),track,arrow(1));body.append(strip);
-   cardOrder.button(body,el,list,a.textContent);
+   if(!teamCard(x,key))cardOrder.button(body,el,list,a.textContent);
    if(i)requestAnimationFrame(()=>reveal(track))
   }
   const detail=document.createElement('div');detail.className='productDetail';detail.textContent=x.desc||x.title;body.append(detail);

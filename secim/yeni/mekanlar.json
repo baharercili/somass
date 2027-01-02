@@ -1,5 +1,403 @@
 [
  {
+  "code": "L2446",
+  "title": "Yemek odası takımı · Diamond, Luna ve Silva · Takımın önden görünümü",
+  "roomParent": "L1842",
+  "setShot": "team",
+  "series": "Ön görünüm",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Diamond",
+   "Luna",
+   "Silva",
+   "Ek açılar",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 ön",
+   "Yeni çekim",
+   "Ön görünüm",
+   "Takımın önden görünümü",
+   "Takım",
+   "Diamond Ø120 cm, dört Luna Pesca 1021 ve Silva 100 cm"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese",
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Takımın önden görünümü · Diamond Ø120 cm, dört Luna Pesca 1021 ve Silva 100 cm · L1842 ek açısı",
+  "w": 895,
+  "h": 1120,
+  "teamName": "Yemek odası takımı · Diamond, Luna ve Silva"
+ },
+ {
+  "code": "L2447",
+  "title": "Silva alçak camlı vitrin · Kapalı ön görünüm",
+  "roomParent": "L1842",
+  "setShot": "front",
+  "series": "Ön görünüm",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Silva",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 ön",
+   "Yeni çekim",
+   "Ön görünüm",
+   "Kapalı ön görünüm",
+   "Silva",
+   "Natürel meşe · 100 × 120 cm · İki cam kapak"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Kapalı ön görünüm · Natürel meşe · 100 × 120 cm · İki cam kapak · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2448",
+  "title": "Diamond yuvarlak sabit yemek masası · Ön görünüm",
+  "roomParent": "L1842",
+  "setShot": "front",
+  "series": "Ön görünüm",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Diamond",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 ön",
+   "Yeni çekim",
+   "Ön görünüm",
+   "Ön görünüm",
+   "Diamond",
+   "Natürel meşe · Ø120 cm · Dört parçalı tabla deseni"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese"
+  ],
+  "desc": "Ön görünüm · Natürel meşe · Ø120 cm · Dört parçalı tabla deseni · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2449",
+  "title": "Luna sandalye · Ön görünüm",
+  "roomParent": "L1842",
+  "setShot": "front",
+  "series": "Ön görünüm",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Luna",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 ön",
+   "Yeni çekim",
+   "Ön görünüm",
+   "Ön görünüm",
+   "Luna",
+   "Natürel meşe · Durable Velvet Pesca 1021"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese"
+  ],
+  "desc": "Ön görünüm · Natürel meşe · Durable Velvet Pesca 1021 · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2450",
+  "title": "Silva · Kapak birleşimi ve kulplar",
+  "roomParent": "L1842",
+  "setShot": "detail",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Silva",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 detay",
+   "Yeni çekim",
+   "Detay",
+   "Kapak birleşimi ve kulplar",
+   "Silva",
+   "Dikey meşe kayıtlar ve iki ahşap kulp"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Kapak birleşimi ve kulplar · Dikey meşe kayıtlar ve iki ahşap kulp · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2451",
+  "title": "Silva · Alt köşe ve ayak",
+  "roomParent": "L1842",
+  "setShot": "detail",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Silva",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 detay",
+   "Yeni çekim",
+   "Detay",
+   "Alt köşe ve ayak",
+   "Silva",
+   "Cam kapak alt kaydı ve yuvarlak meşe ayak"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Alt köşe ve ayak · Cam kapak alt kaydı ve yuvarlak meşe ayak · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2452",
+  "title": "Silva · Pirinç menteşe",
+  "roomParent": "L1842",
+  "setShot": "detail",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Silva",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 detay",
+   "Yeni çekim",
+   "Detay",
+   "Pirinç menteşe",
+   "Silva",
+   "Sağ kapak bağlantısı ve cam raf kenarı"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Pirinç menteşe · Sağ kapak bağlantısı ve cam raf kenarı · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2453",
+  "title": "Silva · Üst köşe",
+  "roomParent": "L1842",
+  "setShot": "detail",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Silva",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 detay",
+   "Yeni çekim",
+   "Detay",
+   "Üst köşe",
+   "Silva",
+   "Üst tabla, kapak çerçevesi ve menteşe"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/silva-alcak-camli-vitrin-naturel-mese"
+  ],
+  "desc": "Üst köşe · Üst tabla, kapak çerçevesi ve menteşe · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2454",
+  "title": "Diamond · Tabla merkezi",
+  "roomParent": "L1842",
+  "setShot": "detail",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Diamond",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 detay",
+   "Yeni çekim",
+   "Detay",
+   "Tabla merkezi",
+   "Diamond",
+   "Dört farklı yönde buluşan meşe damarları"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese"
+  ],
+  "desc": "Tabla merkezi · Dört farklı yönde buluşan meşe damarları · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2455",
+  "title": "Diamond · Tabla kenarı",
+  "roomParent": "L1842",
+  "setShot": "detail",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Diamond",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 detay",
+   "Yeni çekim",
+   "Detay",
+   "Tabla kenarı",
+   "Diamond",
+   "Kavisli kenar ve katman birleşimi"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese"
+  ],
+  "desc": "Tabla kenarı · Kavisli kenar ve katman birleşimi · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2456",
+  "title": "Diamond · Ayak birleşimi",
+  "roomParent": "L1842",
+  "setShot": "detail",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Diamond",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 detay",
+   "Yeni çekim",
+   "Detay",
+   "Ayak birleşimi",
+   "Diamond",
+   "Tablanın altında birleşen meşe ayaklar"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-naturel-mese"
+  ],
+  "desc": "Ayak birleşimi · Tablanın altında birleşen meşe ayaklar · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2457",
+  "title": "Luna · Sırt dikişi",
+  "roomParent": "L1842",
+  "setShot": "detail",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Luna",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 detay",
+   "Yeni çekim",
+   "Detay",
+   "Sırt dikişi",
+   "Luna",
+   "Pesca 1021 kadifenin dokusu ve sırt kavisi"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese"
+  ],
+  "desc": "Sırt dikişi · Pesca 1021 kadifenin dokusu ve sırt kavisi · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2458",
+  "title": "Luna · Oturum ön köşesi",
+  "roomParent": "L1842",
+  "setShot": "detail",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Luna",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 detay",
+   "Yeni çekim",
+   "Detay",
+   "Oturum ön köşesi",
+   "Luna",
+   "Kadife oturumun meşe ön ayakla birleşimi"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese"
+  ],
+  "desc": "Oturum ön köşesi · Kadife oturumun meşe ön ayakla birleşimi · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
+  "code": "L2459",
+  "title": "Luna · Arka kayıt",
+  "roomParent": "L1842",
+  "setShot": "detail",
+  "series": "Detay",
+  "family": [
+   "Tekil ürünler",
+   "Ek açılar",
+   "Luna",
+   "Seri 567"
+  ],
+  "tags": [
+   "L1842 Flow",
+   "L1842 detay",
+   "Yeni çekim",
+   "Detay",
+   "Arka kayıt",
+   "Luna",
+   "Sırtın altında ahşap iskelet ve döşeme birleşimi"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese"
+  ],
+  "desc": "Arka kayıt · Sırtın altında ahşap iskelet ve döşeme birleşimi · L1842 ek açısı",
+  "w": 895,
+  "h": 1120
+ },
+ {
   "code": "L2445",
   "title": "Diamond Sabit Yemek Masası - 180 cm | Koyu Meşe · Tabla kenarı ve ayak açısı",
   "legacyRoomParent": "L0280",
@@ -10881,7 +11279,8 @@
   ],
   "desc": "Natürel meşe · Diamond Ø120 cm · Luna Pesca 1021 · Silva 100 cm · Özel kombin · Yemek odası",
   "w": 928,
-  "h": 1152
+  "h": 1152,
+  "teamName": "Yemek odası takımı · Diamond, Luna ve Silva"
  },
  {
   "code": "L8015",

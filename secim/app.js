@@ -518,6 +518,8 @@ function draw(){
  if(lucea)$('summary').textContent=base.length+' fotoğraf · Aynı fotoğrafın tüm galerilerde tek kaydı var.';
  const room=library&&!studio.products&&lib.grouping!=='frames'&&album.searchRoom(base,q);
  let all=base.filter(x=>matches(x)&&(!model||x.model===model)&&(!q||studio.editionFilter(x,q,room)));
+ // Only add eligible angles to product cards, after the personal WOW filter has counted votes.
+ const anglePool=studio.products&&wowPage&&mode==='all'?album.bySite(all.filter(x=>x.setShot&&!x.review&&!stats(x).blocked)):[];
  if(wowPage){
   all=all.map(x=>({x,...stats(x)})).filter(r=>r.wows&&!r.blocked&&!r.x.review)
    .sort((a,b)=>b.wows-a.wows||a.x.code.localeCompare(b.x.code)).map(r=>r.x);
@@ -539,10 +541,13 @@ function draw(){
  if(approvedPage)$('summary').textContent=items.length+' onaylı kare';
  else if(!wowPage&&!revisionPage)album.summary(items);
  if(revisionPage)$('summary').textContent=items.length+' fotoğraf · '+items.reduce((n,x)=>n+revisions.get(x).marks.length,0)+' işaretli bölge';
- const grouped=studio.products?studio.group(items):lib.grouping!=='frames'?album.group(items):items.map(x=>[x]);
+ const roomsWithVotes=new Set(items.map(x=>x.roomParent||x.code));
+ const extras=anglePool.filter(x=>roomsWithVotes.has(x.roomParent)&&!items.includes(x));
+ const cardsWithAngles=extras.length?items.concat(extras):items;
+ const grouped=studio.products?studio.group(cardsWithAngles):lib.grouping!=='frames'?album.group(items):items.map(x=>[x]);
  $('grid').classList.toggle('productGrid',studio.products);
  const rooms=grouped.filter(a=>a.length>1).length;
- $('viewCount').textContent=items.length+' kare'+(studio.products?' · '+grouped.length+' kart':rooms?' · '+rooms+' çok açılı mekân':'');
+ $('viewCount').textContent=items.length+(extras.length?' WOW · '+extras.length+' ek açı':' kare')+(studio.products?' · '+grouped.length+' kart':rooms?' · '+rooms+' çok açılı mekân':'');
  // A set photo can belong to several products. Keep the exact card that opened it.
  view=studio.products?items:grouped.flat();
  if(studio.products&&dlg.open&&activeProduct){
