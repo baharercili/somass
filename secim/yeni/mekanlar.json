@@ -1,5 +1,99 @@
 [
  {
+  "code": "L2261",
+  "title": "Modesto 5 Çekmeceli Şifonyer | Natürel Meşe",
+  "roomParent": "L2260",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Modesto",
+   "Seri 382"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yatak odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2260",
+  "title": "Modesto parmaklıklı karyola, iki komodin ve şifonyer",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Modesto",
+   "Seri 381"
+  ],
+  "tags": [
+   "Natürel meşe · Kırmızı abajurlu yatak odası",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-parmaklikli-karyola-naturel-mese-160x200-cm",
+   "https://so-mass.com/products/modesto-2-cekmeceli-komodin-naturel-mese",
+   "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-naturel-mese"
+  ],
+  "desc": "Natürel meşe · Kırmızı abajurlu yatak odası",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2259",
+  "title": "Modesto 2 Çekmeceli Komodin | Natürel Meşe",
+  "roomParent": "L2258",
+  "series": "Detay",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Modesto",
+   "Seri 380"
+  ],
+  "tags": [
+   "Aynı mekân · Detay açısı",
+   "Yatak odası",
+   "Detay"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-2-cekmeceli-komodin-naturel-mese"
+  ],
+  "desc": "Aynı mekân · Detay açısı",
+  "w": 896,
+  "h": 1120
+ },
+ {
+  "code": "L2258",
+  "title": "Modesto parmaklıklı karyola, iki komodin ve şifonyer",
+  "series": "Stilize",
+  "family": [
+   "Takımlar",
+   "Yatak odası",
+   "Modesto",
+   "Seri 379"
+  ],
+  "tags": [
+   "Natürel meşe · 160 × 200 cm · 5 çekmeceli şifonyer",
+   "Yatak odası",
+   "Stilize"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/modesto-parmaklikli-karyola-naturel-mese-160x200-cm",
+   "https://so-mass.com/products/modesto-2-cekmeceli-komodin-naturel-mese",
+   "https://so-mass.com/products/modesto-5-cekmeceli-sifonyer-naturel-mese"
+  ],
+  "desc": "Natürel meşe · 160 × 200 cm · 5 çekmeceli şifonyer",
+  "w": 896,
+  "h": 1120
+ },
+ {
   "code": "L2257",
   "title": "Breeze TV ve Konsol Ünitesi | Natürel Meşe",
   "roomParent": "L2256",
