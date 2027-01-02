@@ -1,5 +1,254 @@
 [
  {
+  "code": "L2460",
+  "series": "Yeniden çekim",
+  "title": "Luna Ecrù 1015 · Shizen ve Avila 198",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Yeniden çekimler",
+   "Luna",
+   "Shizen",
+   "Avila",
+   "Seri 581"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Ecrù 1015",
+   "Çizgili storlu yemek odası",
+   "Seri 581",
+   "Takım",
+   "Yeni çekim",
+   "Luna Flow",
+   "L0057"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811085585"
+  ],
+  "desc": "Natürel meşe · Ecrù 1015 · L0057 yeniden çekimi",
+  "w": 892,
+  "h": 1115,
+  "teamName": "Yemek odası takımı · Luna Ecrù 1015 · Shizen ve Avila 198"
+ },
+ {
+  "code": "L2461",
+  "series": "Detay",
+  "title": "Luna sandalye · Ecrù 1015 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Ek açılar",
+   "Seri 582"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Ecrù 1015",
+   "Çizgili storlu yemek odası",
+   "Seri 582",
+   "Sırt bağlantısı",
+   "Yeni çekim",
+   "Luna Flow",
+   "L0057"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811085585"
+  ],
+  "desc": "Natürel meşe · Ecrù 1015 · L2460 ek açısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2460",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2462",
+  "series": "Yeniden çekim",
+  "title": "Luna Castagna 1041 · Shizen ve Avila 198",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Yeniden çekimler",
+   "Luna",
+   "Shizen",
+   "Avila",
+   "Seri 583"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Castagna 1041",
+   "Yün halılı müzik odası",
+   "Seri 583",
+   "Takım",
+   "Yeni çekim",
+   "Luna Flow",
+   "L0065"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/shizen-ilaveli-yemek-masasi-naturel-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-naturel-mese",
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811052817"
+  ],
+  "desc": "Natürel meşe · Castagna 1041 · L0065 yeniden çekimi",
+  "w": 892,
+  "h": 1115,
+  "teamName": "Yemek odası takımı · Luna Castagna 1041 · Shizen ve Avila 198"
+ },
+ {
+  "code": "L2463",
+  "series": "Detay",
+  "title": "Luna sandalye · Castagna 1041 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Ek açılar",
+   "Seri 584"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Castagna 1041",
+   "Yün halılı müzik odası",
+   "Seri 584",
+   "Sırt bağlantısı",
+   "Yeni çekim",
+   "Luna Flow",
+   "L0065"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405811052817"
+  ],
+  "desc": "Natürel meşe · Castagna 1041 · L2462 ek açısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2462",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2464",
+  "series": "Yeniden çekim",
+  "title": "Luna Biscotto 1133 · Diamond Ø120 ve Avila 198",
+  "family": [
+   "Takımlar",
+   "Yemek odası",
+   "Yeniden çekimler",
+   "Luna",
+   "Diamond",
+   "Avila",
+   "Seri 585"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Biscotto 1133",
+   "Bakır aplikli daire",
+   "Seri 585",
+   "Takım",
+   "Yeni çekim",
+   "Luna Flow",
+   "L0068"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/diamond-yuvarlak-sabit-yemek-masasi-120-cm-koyu-mese",
+   "https://so-mass.com/products/avila-genis-konsol-198-cm-koyu-mese",
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953"
+  ],
+  "desc": "Koyu meşe · Biscotto 1133 · L0068 yeniden çekimi",
+  "w": 892,
+  "h": 1115,
+  "teamName": "Yemek odası takımı · Luna Biscotto 1133 · Diamond Ø120 ve Avila 198"
+ },
+ {
+  "code": "L2465",
+  "series": "Detay",
+  "title": "Luna sandalye · Biscotto 1133 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Ek açılar",
+   "Seri 586"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Biscotto 1133",
+   "Bakır aplikli daire",
+   "Seri 586",
+   "Sırt bağlantısı",
+   "Yeni çekim",
+   "Luna Flow",
+   "L0068"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813575953"
+  ],
+  "desc": "Koyu meşe · Biscotto 1133 · L2464 ek açısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2464",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2466",
+  "series": "Detay",
+  "title": "Luna sandalye · Bosco 1020 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Ek açılar",
+   "Seri 587"
+  ],
+  "tags": [
+   "Natürel meşe",
+   "Bosco 1020",
+   "Şeftali tonlu pencere",
+   "Seri 587",
+   "Sırt bağlantısı",
+   "Yeni çekim",
+   "Luna Flow",
+   "L2103"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-naturel-mese?variant=68405810266385"
+  ],
+  "desc": "Natürel meşe · Bosco 1020 · L2103 ek açısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2103",
+  "setShot": "detail"
+ },
+ {
+  "code": "L2467",
+  "series": "Detay",
+  "title": "Luna sandalye · Amarena 1023 · Sırt bağlantısı",
+  "family": [
+   "Tekil ürünler",
+   "Sandalye",
+   "Luna",
+   "Ek açılar",
+   "Seri 588"
+  ],
+  "tags": [
+   "Koyu meşe",
+   "Amarena 1023",
+   "Şeftali tonlu pencere",
+   "Seri 588",
+   "Sırt bağlantısı",
+   "Yeni çekim",
+   "Luna Flow",
+   "L2105"
+  ],
+  "catalog": [
+   "https://so-mass.com/products/luna-sandalye-koyu-mese?variant=68405813248273"
+  ],
+  "desc": "Koyu meşe · Amarena 1023 · L2105 ek açısı",
+  "w": 892,
+  "h": 1115,
+  "roomParent": "L2105",
+  "setShot": "detail"
+ },
+ {
   "code": "L2446",
   "title": "Yemek odası takımı · Diamond, Luna ve Silva · Takımın önden görünümü",
   "roomParent": "L1842",
